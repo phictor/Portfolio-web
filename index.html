@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<title>Emmanuel Adediran</title>
+<meta name="claude:search" content="Personal portfolio website of a software engineering researcher and AI product builder in Ibadan, Nigeria. Shows research, products, a filterable publications list, leadership roles, a career timeline and contact details. Opens on an illustrated skyline of terracotta roofs whose light follows the local time.">
+<meta name="description" content="Dr Emmanuel A. Adediran is a software engineering researcher at Lead City University, Ibadan, working on AI that finds faults in code and reasoning that can be checked.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta property="og:title" content="Dr Emmanuel A. Adediran">
+<meta property="og:description" content="Software engineering researcher and AI product builder in Ibadan, Nigeria.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23232f86'/%3E%3Cpath d='M3 20 9 10h14l6 10z' fill='%23e0683c'/%3E%3Cpath d='M6 20h20v7H6z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rethink+Sans:wght@400;500;700;800&display=swap">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Emmanuel Adebowale Adediran","honorificPrefix":"Dr","jobTitle":"Director, CTIARD","worksFor":{"@type":"CollegeOrUniversity","name":"Lead City University"},"sameAs":["https://scholar.google.com/citations?user=i-OIwjIAAAAJ","https://orcid.org/0000-0002-4064-4607","https://www.researchgate.net/profile/Emmanuel-Adediran-5","https://www.linkedin.com/in/emmanuel-adediran-162160100","https://github.com/phictor"]}</script>
+</head>
+<body>
+<a class="skip" href="#research">Skip to content</a>
+<header class="hero" id="top" data-time="day">
+<nav class="pad" aria-label="Main"><a href="#research">Research</a><a href="#products">Products</a><a href="#publications">Publications</a><a href="#leadership">Leadership</a><a href="#career">Career</a><a href="#contact">Contact</a><button type="button" id="clock" title="Change the light">Ibadan</button></nav>
+<div class="title pad">
+<h1><span>Emmanuel</span> <span>Adediran</span></h1>
+<p class="lead">I research AI that finds faults in code, and ways to check what AI systems claim.</p>
+<div class="acts"><a class="btn main" href="#research">See the research</a><a class="btn alt" href="#contact">Get in touch</a></div>
+</div>
+<div class="scene" id="scene" role="img" aria-label="Illustration of Ibadan: terracotta roofs over the hills, with Mapo Hall and Cocoa House"></div>
+</header>
+<main>
+<section class="band pad" id="research">
+<div class="intro"><h2>A model’s output is a proposal. Someone must be able to verify it.</h2>
+<p class="lead soft">My work joins software engineering and machine learning: models that read code, benchmarks that test them fairly, and systems that hold back when they can’t prove an answer.</p></div>
+
+<div class="feature">
+<div><h3>BugsplorerPy finds the line most likely to break</h3>
+<p>My doctoral research built language-proficient Transformer models that predict faults in Python code. It studied attention that follows the structure of the code, dependencies between files, and ways to adapt a model without retraining all of it.</p>
+<p><a class="go" href="https://journals.ui.edu.ng/index.php/uijslictr/article/view/2026">Read the 2025 paper</a></p></div>
+<figure class="fig"><div class="hd"><span>Python code</span><span>Fault risk</span></div><ol class="code"><li><code>def mean_latency(samples):</code><i style="--r:6%"></i></li><li><code>    total = 0</code><i style="--r:9%"></i></li><li><code>    for s in samples:</code><i style="--r:18%"></i></li><li><code>        total += s.ms</code><i style="--r:24%"></i></li><li class=hot><code>    return total / len(samples)</code><i style="--r:92%"></i></li></ol>
+<figcaption>An illustration of line-level prediction, not real model output. The marked line fails when the list is empty.</figcaption></figure>
+</div>
+
+<div class="feature flip">
+<div><h3>Bytechain-KG answers only when it can prove the answer</h3>
+<p>This working paper turns a program into a knowledge graph, follows its state step by step, and replays the proof separately. If the proof doesn’t hold, the system abstains.</p>
+<p><a class="go" href="https://doi.org/10.2139/ssrn.7315789">Read the preprint</a></p></div>
+<figure class="fig"><svg id="dots" viewBox="0 0 600 300" role="img" aria-label="800 dots, one per test case: 766 filled for released answers and 34 hollow for abstentions"></svg>
+<dl class="nums"><div><dt>answers released</dt><dd>766</dd></div><div><dt>abstained</dt><dd>34</dd></div><div><dt>errors among released answers</dt><dd>0</dd></div></dl>
+<figcaption>Results on 800 cases derived from CRUXEval. The cases were aligned with development, so this shows conformance and is not a held-out evaluation.</figcaption></figure>
+</div>
+
+<ul class="pair">
+<li><h3>Hearing sarcasm</h3><p>A collaborative study of how much tone of voice adds when a model detects sarcasm, tested on the complete MUStARD corpus.</p><p><a class="go" href="https://doi.org/10.21203/rs.3.rs-10514016/v1">Read the preprint</a></p></li>
+<li><h3>Health misinformation in Nigeria</h3><p>A corpus from Nigerian social media in which every source was individually adjudicated, with models tested across datasets.</p><p><a class="go" href="https://github.com/phictor/hmd-nigeria-health-misinformation">See the code and materials</a></p></li>
+</ul>
+</section>
+
+<section class="indigo band pad" id="products">
+<div class="intro"><h2>Products I’m building</h2><p class="lead soft">I founded Bytechain Technologies to turn this kind of research into software people can use.</p></div>
+<ul class="tiles">
+<li style="--t:#ffc9ae"><svg viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path d="M0 0h400v260H0z" fill="#e8764a"/><path d="M0 190 400 120v140H0z" fill="#c4502a"/><path d="M70 60h190v170H70z" fill="#7d2a18" opacity=".35"/><path d="M58 46h190v170H58z" fill="#fff"/><path d="M76 70h70v10H76zM76 118h110v10H76zM76 190h90v10H76z" fill="#c9cfee"/><path d="M58 90h190v18H58z" fill="#ffd9c7"/><path d="M76 94h96v10H76z" fill="#c4502a"/><path d="M58 138h190v42H58z" fill="#d5e8dc"/><path d="M76 143h130v10H76zM76 164h100v10H76z" fill="#2f7a55"/><circle cx="292" cy="150" r="66" fill="#7d2a18" opacity=".35"/><circle cx="284" cy="140" r="66" fill="#1d2870"/><path d="M242 156a44 44 0 1 1 84 0" fill="none" stroke="#5963b8" stroke-width="13" stroke-linecap="round"/><path d="M242 156a44 44 0 0 1 68-51" fill="none" stroke="#ffc9ae" stroke-width="13" stroke-linecap="round"/><path d="m262 142 16 16 30-34" fill="none" stroke="#fff" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/></svg>
+<div><h3>Provenir</h3><p class="kind">Governance platform</p><p>Scores how far an AI-assisted software change can be trusted, using policy rules and a GitHub integration.</p></div></li>
+<li style="--t:#d9ecd9"><svg viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path d="M0 0h400v260H0z" fill="#ffe3b8"/><circle cx="306" cy="78" r="40" fill="#fff6e2"/><path d="M0 128Q110 84 220 122T400 108v152H0z" fill="#8fc79b"/><path d="M0 156Q200 118 400 150v110H0z" fill="#2f7a55"/><path d="M168 142 40 260h50l92-119zM194 140l-52 120h48l18-120zM220 140l24 120h52l-62-119zM246 141l104 119h50v-20l-138-98z" fill="#1f5c45"/><g fill="#5fa873"><path d="M66 218q-26-4-28-30 26 4 28 30 2-26 28-30-2 26-28 30zM166 226q-28-4-30-34 28 6 30 34 2-28 30-34-2 30-30 34zM274 222q-28-4-30-32 28 4 30 32 2-28 30-32-2 28-30 32zM366 206q-22-4-24-26 22 4 24 26 2-22 24-26-2 22-24 26z"/></g><path d="M66 26h136a14 14 0 0 1 14 14v42a14 14 0 0 1-14 14h-92l-24 22V96H66a14 14 0 0 1-14-14V40a14 14 0 0 1 14-14z" fill="#fff"/><path d="M74 46h108v9H74zM74 66h74v9H74z" fill="#1f5c45"/></svg>
+<div><h3>AgriSense</h3><p class="kind">Working prototype</p><p>A multilingual advisory assistant for smallholder farmers in West Africa, set out in a concept note.</p></div></li>
+<li style="--t:#dfe4ff"><svg viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path d="M0 0h400v260H0z" fill="#9fb0ff"/><path d="M0 170 400 90v170H0z" fill="#7f92f5"/><path d="M182 74h180v150H182z" fill="#232f86" opacity=".35"/><path d="M172 62h180v150H172z" fill="#fff"/><path d="M172 62h180v28H172z" fill="#1d2870"/><path d="M172 121h180M172 151h180M172 181h180M217 90v122M262 90v122M307 90v122" stroke="#c9cfee" stroke-width="3"/><path d="M262 121h45v30h-45z" fill="#ff9f78"/><path d="M270 168h29M226 137h27M316 198h27M226 198h27" stroke="#8d97d6" stroke-width="7"/><path d="M60 48h92l34 34v130H60z" fill="#232f86" opacity=".35" transform="translate(-4 14)"/><path d="M44 40h92l34 34v138H44z" fill="#ffe9dc"/><path d="M136 40v34h34z" fill="#e8a98a"/><path d="M62 72h54v10H62zM62 98h88v9H62zM62 118h88v9H62zM62 138h60v9H62zM62 170h88v9H62z" fill="#c4502a" opacity=".75"/><path d="M150 142h112" stroke="#171d4d" stroke-width="6" stroke-dasharray="2 13" stroke-linecap="round"/></svg>
+<div><h3>Document and spreadsheet agents</h3><p class="kind">AI agents</p><p>Agents that work with documents and spreadsheets, built on a FastAPI backend.</p></div></li>
+</ul>
+</section>
+
+<section class="band pad" id="publications">
+<div class="intro"><h2>Publications</h2><p class="lead soft">Also on <a href="https://scholar.google.com/citations?hl=en&amp;user=i-OIwjIAAAAJ">Google Scholar</a>, <a href="https://orcid.org/0000-0002-4064-4607">ORCID</a> and <a href="https://www.researchgate.net/profile/Emmanuel-Adediran-5">ResearchGate</a>.</p></div>
+<div class="tabs" role="group" aria-label="Filter publications"><button type="button" value="all" aria-pressed="true">All 22</button><button type="button" value="j" aria-pressed="false">Journal articles 10</button><button type="button" value="c" aria-pressed="false">Conference papers 2</button><button type="button" value="p" aria-pressed="false">Preprints and reports 7</button><button type="button" value="o" aria-pressed="false">Handbook and university serials 3</button></div>
+<div class="year"><h3>2026</h3><ul>
+<li data-t="j"><h4><a href="https://journals.ui.edu.ng/index.php/uijslictr/article/view/2251">Architecting Resilience: A Cloud-Native Neural Risk-Scoring System for Enhanced Campus Security and Streamlined Admissions in Nigerian Universities</a></h4><p class="type">Journal article</p><p>T. K. Ogunyinka, S. O. Akinola, <b>E. Adediran</b><br>University of Ibadan Journal of Science and Logics in ICT Research, 16(1)</p></li>
+<li data-t="j"><h4><a href="https://doi.org/10.11648/j.ijem.20261001.11">A Multi-layer Perceptron Framework for Pre-admission Disciplinary Risk Prediction in Nigerian Universities: A Fairness-aware Approach Using Synthetic Data</a></h4><p class="type">Journal article</p><p>T. K. Ogunyinka, S. O. Akinola, <b>E. Adediran</b><br>International Journal of Engineering Management, 10(1), 1–13</p></li>
+<li data-t="j"><h4><a href="https://www.ijemh.com/current-issue.php?issueid=58">The Algorithmic Double-Edged Sword: A Critical Examination of Algorithmic Fairness and Bias Mitigation in AI-Driven University Admissions</a></h4><p class="type">Journal article</p><p>T. K. Ogunyinka, S. O. Akinola, <b>E. Adediran</b><br>International Journal of Engineering, Management and Humanities, 7(2), 150–157</p></li>
+<li data-t="c"><h4><a href="https://safertea.eai-conferences.org/2026/accepted-papers/">AI-Native Technical Debt and the Verification Crisis: A Systematic Scoping Review</a></h4><p class="type">Conference paper</p><p>T. Okoya, <b>E. Adediran</b>, W. Sakpere, A. Salami<br>Accepted at EAI Safer-TEA 2026</p></li>
+<li data-t="c"><h4><a href="https://safertea.eai-conferences.org/2026/accepted-papers/">Green Software Engineering: Architectures, Measurement, and Sustainable AI</a></h4><p class="type">Conference paper</p><p>T. Okoya, <b>E. Adediran</b>, W. Sakpere, A. Salami<br>Accepted at EAI Safer-TEA 2026</p></li>
+<li data-t="p"><h4><a href="https://doi.org/10.2139/ssrn.7315789">A Checkpoint-Augmented Program Knowledge Graph for Auditable Bounded Inference and Selective Release in Code Reasoning</a></h4><p class="type">Preprint</p><p><b>E. Adediran</b><br>SSRN working paper</p></li>
+<li data-t="p"><h4><a href="https://doi.org/10.21203/rs.3.rs-10514016/v1">Acoustic-Prosodic Evidence in Multimodal Sarcasm Detection: A Controlled and Interpretable Evaluation of PEFM-CMAE on the Complete MUStARD Corpus</a></h4><p class="type">Preprint</p><p>I. Fatoki, V. B. Oyekunle, <b>E. Adediran</b><br>Research Square</p></li>
+<li data-t="o"><h4>Research and Publication Handbook</h4><p class="type">Handbook</p><p><b>E. Adediran</b><br>CTIARD</p></li>
+</ul></div>
+<div class="year"><h3>2025</h3><ul>
+<li data-t="j"><h4><a href="https://journals.ui.edu.ng/index.php/uijslictr/article/view/2026">Software Fault Prediction Using a Language-Proficient Transformer Model: An Enhanced Approach with BugsplorerPy</a></h4><p class="type">Journal article</p><p><b>E. Adediran</b>, S. O. Akinola<br>University of Ibadan Journal of Science and Logics in ICT Research, 14(1)</p></li>
+<li data-t="j"><h4><a href="https://aspjournals.net/ajset/index.php/ajset/article/view/130">An Automated Timetable Scheduler Using NSGA-II for Optimized Scheduling in Educational Institutions</a></h4><p class="type">Journal article</p><p>O. Alonge, W. Sakpere, <b>E. Adediran</b><br>Advance Journal of Science, Engineering and Technology, 10(4), 79–97</p></li>
+<li data-t="p"><h4><a href="https://doi.org/10.2139/ssrn.5269513">Enhancing Automated Trading Systems with Machine Learning: A Comparative Study of Reinforcement Learning and Supervised Learning Approaches</a></h4><p class="type">Preprint</p><p><b>E. Adediran</b>, I. Fatoki, W. Sakpere, A. Salami<br>SSRN</p></li>
+<li data-t="p"><h4><a href="https://doi.org/10.2139/ssrn.5269530">Artificial Intelligence in Nigeria: Challenges and Opportunities</a></h4><p class="type">Preprint</p><p><b>E. Adediran</b>, W. Sakpere, T. Ogunyinka<br>SSRN</p></li>
+</ul></div>
+<div class="year"><h3>2024</h3><ul>
+<li data-t="j"><h4>Analyzing the Efficiency of Web Tracking Systems in Ensuring ePrivacy Compliance: A Comparative Study</h4><p class="type">Journal article</p><p>M. Taiwo, W. Sakpere, <b>E. Adediran</b><br>International Journal of Advances in Engineering and Management, 6(4), 312–318</p></li>
+<li data-t="j"><h4><a href="https://doi.org/10.35629/5252-0604242250">Advancing Robotics: Harmonizing Designs, Concepts, and Method</a></h4><p class="type">Journal article</p><p><b>E. Adediran</b>, T. Ogunyinka, W. Sakpere<br>International Journal of Advances in Engineering and Management, 6(4), 242–250</p></li>
+<li data-t="p"><h4><a href="https://doi.org/10.2139/ssrn.5015789">Advancements in Quantum Algorithms for Solving Complex Optimization Problems</a></h4><p class="type">Preprint</p><p><b>E. Adediran</b>, I. Fatoki, T. Ogunyinka<br>SSRN</p></li>
+<li data-t="p"><h4><a href="https://doi.org/10.13140/RG.2.2.33220.23687">Optimizing Neural Network Structures Using Soft Computing Techniques</a></h4><p class="type">Preprint</p><p><b>E. Adediran</b>, T. Ogunyinka, A. Salami<br>Technical report</p></li>
+<li data-t="p"><h4><a href="https://doi.org/10.2139/ssrn.4878442">Complexity Theory; Unraveling the Fabric of Intricacy</a></h4><p class="type">Preprint</p><p><b>E. Adediran</b><br>SSRN</p></li>
+<li data-t="o"><h4><a href="https://journals.lcu.edu.ng/journals/lead-city-university-postgraduate-multidisciplinary-serials/volume/1-1/article/catalyzing-progress-in-robotic-systems-unifying-designs-concepts-and-methods">Catalyzing Progress in Robotic Systems: Unifying Designs, Concepts, and Methods</a></h4><p class="type">University serial</p><p><b>E. Adediran</b>, W. Sakpere, M. Oyinloye, T. Ogunyinka<br>Lead City University Postgraduate Multidisciplinary Serials, 1, 85–97</p></li>
+</ul></div>
+<div class="year"><h3>2023</h3><ul>
+<li data-t="j"><h4><a href="https://www.ijisrt.com/artificial-intelligence-a-computational-and-linear-programming-approach">Artificial Intelligence: A Computational and Linear Programming Approach</a></h4><p class="type">Journal article</p><p><b>E. Adediran</b>, W. Sakpere, A. Salami, T. Ogunyinka<br>International Journal of Innovative Science and Research Technology, 8(11), 184–189</p></li>
+<li data-t="j"><h4><a href="https://journals.lcu.edu.ng/journals/journal-of-capital-development-in-behavioural-sciences/volume/11-2/article/towards-eeg-based-approach-in-nigeria-challenges-and-application">Towards EEG-Based Approach in Nigeria: Challenges and Application</a></h4><p class="type">Journal article</p><p><b>E. Adediran</b>, V. Oyekunle, I. Fatoki<br>Journal of Capital Development in Behavioural Sciences, 11(2), 153–163</p></li>
+<li data-t="o"><h4><a href="https://journals.lcu.edu.ng/journals/lead-city-university-postgraduate-multidisciplinary-serials/volume/3-3/article/nigeria-educational-system-and-emerging-web-technologies-the-role-of-progressive-web-applications-challenges-and-applications">Nigeria Educational System and Emerging Web Technologies: The Role of Progressive Web Applications, Challenges and Applications</a></h4><p class="type">University serial</p><p><b>E. Adediran</b>, W. Ajayi<br>Lead City University Postgraduate Multidisciplinary Serials, 3, 88–99</p></li>
+</ul></div>
+<div class="year"><h3>2022</h3><ul>
+<li data-t="j"><h4><a href="https://doi.org/10.5281/zenodo.7442150">Emerging Technologies Involvement in E-learning: An Expository Using Progressive Web Application</a></h4><p class="type">Journal article</p><p><b>E. Adediran</b>, W. Ajayi<br>International Journal of Recent Research in Mathematics, Computer Science and Information Technology, 9(2), 18–23</p></li>
+</ul></div>
+</section>
+
+<section class="blush band pad" id="leadership">
+<h2>Leadership</h2>
+<ul class="roles">
+<li><h3>Supervising research</h3><p>I supervise doctoral and master’s candidates in research methods, experimental evaluation, implementation and thesis writing.</p></li>
+<li><h3>Directing CTIARD</h3><p>I lead the university’s Centre for Technology, Innovation and Advanced Research Development, and I’m launching its research incubator with tracks in AI and software engineering.</p></li>
+<li><h3>Editing and writing</h3><p>I’m Editor-in-Chief of the Journal of Technology Innovation and Advanced Research Development, and I’m writing a computing textbook for students across eight faculties.</p></li>
+</ul>
+</section>
+
+<section class="band pad" id="career">
+<h2>Education and career</h2>
+<ul class="degrees">
+<li><p class="when">Ongoing</p><h3>MBA</h3><p>Ahmadu Bello University, Zaria</p></li>
+<li><p class="when">2025</p><h3>PhD</h3><p>Software Engineering, Lead City University</p></li>
+<li><p class="when">2022</p><h3>MSc</h3><p>Software Engineering, Lead City University</p></li>
+<li><p class="when">2019</p><h3>BSc</h3><p>Computer Information Science, Lead City University</p></li>
+</ul>
+<div class="chart">
+<div class="axis" aria-hidden="true"><span></span><ol><li>2015</li><li>2016</li><li>2017</li><li>2018</li><li>2019</li><li>2020</li><li>2021</li><li>2022</li><li>2023</li><li>2024</li><li>2025</li><li>2026</li></ol></div>
+<h3 class="group">University</h3>
+<div class="row"><p><strong>Lecturer, Computer Science</strong><small>Lead City University, since October 2021</small></p><div class="track"><i style="--a:56.2%;--b:43.8%;--k:var(--ink)"></i></div></div>
+<div class="row"><p><strong>Director, CTIARD</strong><small>Lead City University, since 2025</small></p><div class="track"><i style="--a:83.3%;--b:16.7%;--k:var(--ink)"></i></div></div>
+<div class="row"><p><strong>Software Engineering and PGD Coordinator; Compliance Officer</strong><small>Department of Computer Science, since 2026</small></p><div class="track"><i style="--a:91.7%;--b:8.3%;--k:var(--ink)"></i></div></div>
+<h3 class="group">Industry</h3>
+<div class="row"><p><strong>Independent software developer and tutor</strong><small>Since 2017</small></p><div class="track"><i style="--a:16.7%;--b:83.3%;--k:#d8602f"></i></div></div>
+<div class="row"><p><strong>Lead Developer, web design</strong><small>EPINEC Nigeria, March 2021</small></p><div class="track"><i style="--a:51.4%;--b:0.7%;--k:#d8602f"></i></div></div>
+<div class="row"><p><strong>ICT Assistant and company representative</strong><small>City Business Computers, Anambra State salary module, 2019–2020</small></p><div class="track"><i style="--a:33.3%;--b:8.3%;--k:#d8602f"></i></div></div>
+<div class="row"><p><strong>Android Software Developer</strong><small>City Business Computers, Lagos, May–November 2018</small></p><div class="track"><i style="--a:27.7%;--b:4.9%;--k:#d8602f"></i></div></div>
+</div>
+<dl class="awards">
+<div><dt>Peer reviewer</dt><dd>Elsevier, 2024, and Springer Nature, 2024 and 2025</dd></div>
+<div><dt>AFRETEC Scholar</dt><dd>2025</dd></div>
+<div><dt>Outstanding Student of the Year</dt><dd>Computer Science, Lead City University, 2017</dd></div>
+<div><dt>Provosts and Postgraduate Studies Certificate</dt><dd>2024 and 2025</dd></div>
+<div><dt>Huawei ICT Associate training</dt><dd>Cybersecurity, 5G, cloud and intelligent computing, 2020</dd></div>
+<div><dt>Python and web design certificates</dt><dd>New Horizons, 2018–2019</dd></div>
+<div><dt>Tools I work in</dt><dd>PyTorch, Python, Java, C++, Kotlin, JavaScript, PHP and SQL</dd></div>
+</dl>
+<div class="certs">
+<h3>Elsevier Researcher Academy</h3><p class="soft">16 certificates, December 2026</p>
+<div class="cols">
+<div><h4>Ethics and publishing</h4><ul><li>Ethics</li><li>Top 10 ethics pitfalls of well-intentioned researchers</li><li>Why you can’t afford to ignore publication ethics</li><li>What is plagiarism and how to avoid it</li><li>Plagiarism: Decision making and dealing with grey zones across academic fields</li><li>Authorship: Understanding author roles and responsibilities</li><li>Detecting image manipulation: Routines, tools and limitations</li><li>Demystifying permissions</li></ul></div>
+<div><h4>AI in research</h4><ul><li>Ethical AI in research: Evaluating tools and applying best practices</li><li>Gen AI use in the research workflow</li><li>How AI is reshaping research and publishing</li><li>Using generative and agentic AI in the literature review</li></ul></div>
+<div><h4>Research methods</h4><ul><li>Research design</li><li>How to identify research gaps</li><li>How to enhance your chances of serendipitous research discovery</li><li>How to integrate sex, gender, and intersectional analysis into research</li></ul></div>
+</div>
+</div>
+</section>
+</main>
+<footer id="contact">
+<div class="in pad"><h2>Let’s work on something together</h2>
+<p class="lead">Write to me about research collaboration, supervision, training or a product idea.</p>
+<a class="mail" href="mailto:adediran.emmanuel@lcu.edu.ng">adediran.emmanuel@lcu.edu.ng</a>
+<button type="button" class="btn" id="copy">Copy address</button>
+<div class="links"><a href="https://scholar.google.com/citations?hl=en&amp;user=i-OIwjIAAAAJ">Google Scholar</a><a href="https://orcid.org/0000-0002-4064-4607">ORCID</a><a href="https://www.researchgate.net/profile/Emmanuel-Adediran-5">ResearchGate</a><a href="https://www.linkedin.com/in/emmanuel-adediran-162160100">LinkedIn</a><a href="https://github.com/phictor">GitHub</a><a href="#top">Back to top</a></div>
+<p>Department of Computer Science, Lead City University, Ibadan, Nigeria</p></div>
+<div class="roofs" id="roofs"></div>
+</footer>
+<script src="site.js"></script>
+</body>
+</html>
