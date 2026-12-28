@@ -35,12 +35,11 @@ export function useScene() {
   function film() {
     const p = motion ? passed() : 0, h = (now + p * 24) % 24, text = p > 0 && p < 1 ? clockText(h, 5) : label;
     paint(h);
-    if (clock.textContent !== text) clock.textContent = text;
+    if (clock.textContent !== text) { clock.textContent = text; clock.setAttribute('aria-label', text + '. Change the time of day'); }
   }
   function tick() {
     now = chosen < 0 ? ibadanHour() : stops[chosen][1];
     label = chosen < 0 ? clockText(now) : stops[chosen][0] + ' in Ibadan';
-    clock.setAttribute('aria-label', label + '. Change the time of day');
     film();
   }
   clock.onclick = () => { const n = stops.findIndex(s => s[1] > now + .1); chosen = n < 0 ? 0 : n; tick(); };

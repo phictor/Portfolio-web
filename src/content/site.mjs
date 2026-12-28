@@ -36,6 +36,7 @@ export const menu = [
   ['Research', 'research.html'],
   ['Teaching', 'teaching.html'],
   ['Publications', 'publications.html'],
+  ['Columns', 'columns.html'], // shown once there is a column
   ['Products', 'products.html'],
   ['Service', 'service.html'],
   ['Career', 'career.html'],

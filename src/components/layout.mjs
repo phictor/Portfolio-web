@@ -1,6 +1,9 @@
 /* The frame every page shares: head, top bar, scene, content, footer. */
 import { site, menu, profiles } from '../content/site.mjs';
+import { columns } from '../content/columns.mjs';
 import { links } from './text.mjs';
+
+const shown = menu.filter(([, url]) => url !== 'columns.html' || columns.length);
 
 const head = p => `<head>
 <meta charset="utf-8">
@@ -19,7 +22,7 @@ const topBar = p => `<a class="skip" href="#content">Skip to content</a>
 <header class="bar"><div class="pad">
 <a class="home" href="index.html">${site.name}</a>
 <button type="button" id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
-<nav id="nav" aria-label="Main">${menu.map(([text, url]) => `<a href="${url}"${url === p.file ? ' aria-current="page"' : ''}>${text}</a>`).join('')}</nav>
+<nav id="nav" aria-label="Main">${shown.map(([text, url]) => `<a href="${url}"${url === (p.part || p.file) ? ' aria-current="page"' : ''}>${text}</a>`).join('')}</nav>
 </div></header>`;
 
 export const clock = '<button type="button" id="clock" title="Change the light">Ibadan</button>';
@@ -27,7 +30,7 @@ export const clock = '<button type="button" id="clock" title="Change the light">
 /* Every page but home: the picture fills the screen and stays while the content passes over it. */
 const picturePage = p => `<div class="hero mini" id="top">
 <div class="view"><div class="scene" id="scene" data-scene="${p.scene}" aria-hidden="true"></div>${clock}</div>
-<div class="title pad"><h1>${p.title}</h1>${p.lead ? `<p class="lead">${p.lead}</p>` : ''}</div>
+<div class="title${p.long ? ' long' : ''} pad"><h1>${p.title}</h1>${p.lead ? `<p class="lead">${p.lead}</p>` : ''}</div>
 <div class="${p.tone ? p.tone + ' ' : ''}band pad" id="content">
 ${p.content}
 </div>

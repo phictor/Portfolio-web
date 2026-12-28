@@ -8,6 +8,8 @@ Personal website of Dr Emmanuel A. Adediran: plain HTML, CSS and JavaScript, wit
 |---|---|
 | `src/content/` | Facts used in more than one place: name, email, menu, profiles (`site.mjs`) and every publication (`papers.mjs`) |
 | `src/pages/` | One file per page: its title, description, picture (`scene`) and content |
+| `src/columns/` | One text file per column. How to write one is in its own README |
+| `src/services/` | Helpers for the builder, such as the formatting used in columns |
 | `src/components/` | Reusable parts: the page frame (`layout.mjs`), lists of facts, research projects, publications, product cards, the timeline |
 | `src/css/` | One style file per part. Colours are at the top of `base.css` |
 | `js/hooks/` | What moves or responds: the scene and clock, figures, filter, menu, copy button, swipe rows |
@@ -21,14 +23,15 @@ The `.html` files and `style.css` in the main folder are built from `src/`. Don'
 ## To change something
 
 1. Edit the file in `src/` (or `js/`).
-2. Run `node build.mjs`.
-3. Commit everything and push. Vercel updates the site.
+2. Run `node build.mjs` to see the result on your computer.
+3. Commit everything and push. Vercel builds the pages again and updates the site.
 
 `node build.mjs --check` tells you if a page is out of date.
 
+- **Write a column:** follow `src/columns/README.md`. Nothing to run: Vercel makes the page.
 - **Add a paper:** add an entry to `src/content/papers.mjs`. The list, the filter counts and the number on the home page follow. Give it `selected: 5` to put it under "Selected".
 - **Change the menu, email or profiles:** edit `src/content/site.mjs`. Every page follows.
 - **Add a page:** copy a file in `src/pages/`, choose a `scene` from `js/services/scenes.js`, and add it to the menu.
 - **Privacy page:** update `src/pages/privacy.mjs` before adding analytics, a form or embedded content.
 
-On Vercel, the framework preset is "Other", with no build command.
+On Vercel, `vercel.json` sets the build: `node build.mjs`, with nothing to install. If a file has a mistake, the build stops with a message and the live site stays as it was.

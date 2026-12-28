@@ -69,6 +69,19 @@ const scenes = {
     return [hills, [.16, haze(40, g(720, 236, .46, cocoaHouse()) + row(1600, 440, 34, 6, 1.3))], [.28, haze(24, hill(462, 16, 1.4, 't3'))], [.42, haze(8, hill(498, 18, 3.4, 't2')) + '<path d="M1226 448q70 16 20 34t-220 40-330 60-250 80h420q60-60 260-88t190-62-96-64z" class="road"/><path d="M1230 452q58 14 6 32t-200 42-270 62-190 74" class="dash"/>'], [.5, post(1300, 470, .5, 'c2') + post(1160, 512, .7, 'c0') + post(860, 560, 1, 'c1') + palm(1420, 440, 80) + palm(1500, 462, 62) + tree(240, 486, 60) + tree(330, 500, 46) + palm(120, 474, 60)], [.74, [980, 1120, 1290, 1460, 1580].map((x, n) => tree(x, 570 + n % 2 * 16, 84)).join('') + tree(60, 566, 90)]];
   },
 
+  /* Columns: a newspaper stand by the road, with the day's papers pegged up */
+  press: () => {
+    const paper = (x, y, k, c) => g(x, y, k, box(0, 0, 44, 58, 'w') + box(5, 6, 34, 7, c) + box(5, 18, 15, 16, 'b2') + [18, 24, 30].map(v => box(24, v, 15, 2.5, 'sh')).join('') + [40, 46, 52].map(v => box(5, v, 34, 2.5, 'sh')).join(''));
+    const inks = ['c1', 'b1', 'c2', 'c0', 'b1', 'c1', 'c2'];
+    let stand = box(1010, 336, 10, 190, 'dr') + box(1340, 336, 10, 190, 'dr') + box(1020, 346, 320, 122, 'h3') + line('M1020 358h320M1020 424h320', 2);
+    for (let n = 0; n < 6; n++) stand += paper(1030 + n * 51, 358, .98, inks[n]) + (n < 6 ? paper(1034 + n * 51, 424, .74, inks[n + 1]) : '');
+    for (let n = 0; n < 10; n++) { const x = 990 + n * 38; stand += poly([[x + (n < 5 ? 14 : 0) , 292], [x + 38 - (n < 5 ? 0 : 14), 292], [x + 38, 340], [x, 340]], n % 2 ? 'w' : 'c1') + `<path d="M${x} 340h38a19 15 0 0 1-38 0z" class="${n % 2 ? 'w' : 'c1'}"/>`; }
+    stand += box(1000, 468, 360, 14, 'c2') + box(1012, 482, 336, 52, 'w') + box(1290, 482, 58, 52, 'sh');
+    for (const [x, n] of [[1030, 4], [1100, 6], [1172, 3], [1240, 5]]) for (let v = 0; v < n; v++) stand += box(x + v % 2 * 3, 463 - v * 5, 52, 4.5, v % 2 ? 'b2' : 'w');
+    const board = box(1424, 452, 7, 86, 'dr') + box(1478, 452, 7, 86, 'dr') + box(1412, 420, 84, 76, 'b1') + box(1420, 428, 68, 12, 'c2') + [448, 458, 468, 478].map(v => box(1420, v, v === 478 ? 40 : 68, 4, 'w')).join('');
+    return [hills, [.18, g(720, 232, .46, cocoaHouse())], [.24, haze(36, row(1600, 452, 42, 8, 1.1))], [.36, haze(14, woods(468, 60, 8, 2))], [.46, hill(520, 4, 1, 't3') + '<path d="M-300 566Q600 540 1900 562V900H-300z" class="road"/><path d="M-300 596Q600 574 1900 592" class="dash"/>'], [.5, stand + board + palm(930, 420, 84)], [.8, haze(0, hill(612, 6, 2, 't2')) + tree(60, 560, 90) + tree(720, 580, 60) + tree(1580, 566, 84)]];
+  },
+
   /* Privacy: quiet woods */
   woods: () => [hills, [.24, haze(38, woods(440, 44, 14, 1))], [.42, haze(18, hill(496, 16, 2, 't2') + woods(490, 68, 14, 3))], [.7, hill(580, 12, 5, 't1') + woods(566, 104, 10, 4)]]
 };

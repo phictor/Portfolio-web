@@ -1,6 +1,7 @@
 import { clock } from '../components/layout.mjs';
 import { link } from '../components/text.mjs';
 import { papers } from '../content/papers.mjs';
+import { columns } from '../content/columns.mjs';
 
 const years = papers.map(p => p.year);
 
@@ -11,7 +12,8 @@ const doors = [
   ['products.html', 'Products and companies', 'Provenir, AI agents for documents, AgriSense, EA Hub and Bytechain.'],
   ['teaching.html', 'Teaching and supervision', 'Software engineering and AI, from first degree to doctorate.'],
   ['service.html', 'Leadership and service', 'Convener of CTIARD, journal founder and faculty service.'],
-  ['career.html', 'Education and career', 'PhD in Software Engineering, 2025. Lecturer since 2021.']
+  ['career.html', 'Education and career', 'PhD in Software Engineering, 2025. Lecturer since 2021.'],
+  ...(columns.length ? [['columns.html', 'Columns', `Latest: ${columns[0].title}`]] : [])
 ];
 
 export default {
