@@ -69,8 +69,8 @@ layers.push([.1, hill(330, 30, 1, 'h1') + hill(382, 26, 3.2, 'h2')], [.2, cocoaH
 const shift = innerWidth < 700 ? 70 : 0; // keeps both landmarks in view on phones
 const svg = (inner, h) => `<svg viewBox="${shift} 0 1600 ${h}" preserveAspectRatio="xMidYMax slice" aria-hidden="true">${inner}</svg>`;
 const scene = document.getElementById('scene');
-scene.innerHTML = layers.map(l => svg(l[1], 620)).join('');
-document.getElementById('roofs').innerHTML = svg(`<g style="--n:20%">${row(1600, 130, 84, 12, 2)}</g>` + row(1600, 210, 126, 12, 5), 300);
+if (scene) scene.innerHTML = layers.map(l => svg(l[1], 620)).join('');
+if (document.getElementById('roofs')) document.getElementById('roofs').innerHTML = svg(`<g style="--n:20%">${row(1600, 130, 84, 12, 2)}</g>` + row(1600, 210, 126, 12, 5), 300);
 
 /* Light: every colour is a function of the hour, so the picture matches the time in Ibadan. Nigeria is UTC+1 all year. */
 const $ = id => document.getElementById(id), clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v)), mix = (a, b, t) => a + (b - a) * t;
@@ -126,12 +126,13 @@ function tick() {
   say(chosen < 0 ? `${h % 12 || 12}:${m} ${h < 12 ? 'am' : 'pm'} in Ibadan` : stops[chosen][0] + ' in Ibadan');
   light(now);
 }
-clock.onclick = () => { const n = stops.findIndex(s => s[1] > now + .1); chosen = n < 0 ? 0 : n; tick(); };
+if (clock) clock.onclick = () => { const n = stops.findIndex(s => s[1] > now + .1); chosen = n < 0 ? 0 : n; tick(); };
 
 /* The layers of the city slide apart a little with the pointer and the scroll. */
-const els = [...scene.children];
+const els = scene ? [...scene.children] : [];
 let px = 0;
 function play() {
+  if (!hero) return;
   const r = hero.getBoundingClientRect(), p = clamp(-r.top / r.height);
   if (r.bottom < 0) return;
   els.forEach((e, i) => { const d = layers[i][0]; e.style.transform = `translate3d(${f(-px * d * 34)}px,${f((1 - d) * p * 90)}px,0)`; });
@@ -146,11 +147,14 @@ function reach(el) { // 0 when the figure arrives, 1 when it is done
   return clamp((H * .92 - g.top) / Math.min(g.height + H * .1, H * .6));
 }
 function figures() {
+  if (figs[0]) {
   const q = reach(figs[0]) * rows.length;
   rows.forEach((e, i) => { const v = clamp(q - i); e.querySelector('i').style.setProperty('--q', v); e.classList.toggle('now', v > 0 && v < 1); e.classList.toggle('on', v === 1); });
   const n = Math.round(reach(figs[1]) * 800), c = $('dots').children;
   for (; shown < n; shown++) c[shown].classList.add('on');
   while (shown > n) c[--shown].classList.remove('on');
+  }
+  if (!roofs) return;
   const b = roofs.getBoundingClientRect();
   if (b.top < innerHeight * 1.3) roofs.style.transform = `translateY(${f(clamp((root.scrollHeight - scrollY - innerHeight) / innerHeight) * 90)}px)`;
 }
@@ -158,14 +162,14 @@ function figures() {
 /* 800 test cases: 766 released, 34 abstained. */
 let d = '';
 for (let i = 0; i < 800; i++) { const x = i % 40 * 15 + 7.5, y = (i / 40 | 0) * 15 + 7.5; d += i < 766 ? `<circle cx="${x}" cy="${y}" r="5" fill="#9fb0ff"/>` : `<circle cx="${x}" cy="${y}" r="4.2" fill="none" stroke="#ff9f78" stroke-width="2"/>`; }
-document.getElementById('dots').innerHTML = d;
+if ($('dots')) $('dots').innerHTML = d;
 
-tick(); setInterval(tick, 20000);
+if (hero) { tick(); setInterval(tick, 20000); }
 if (cine) {
   let queued = false;
   const frame = () => { queued = false; play(); figures(); };
   const ask = () => { if (!queued) { queued = true; requestAnimationFrame(frame); } };
-  hero.addEventListener('pointermove', e => { if (e.pointerType === 'mouse') { px = e.clientX / innerWidth * 2 - 1; ask(); } });
+  hero?.addEventListener('pointermove', e => { if (e.pointerType === 'mouse') { px = e.clientX / innerWidth * 2 - 1; ask(); } });
   addEventListener('scroll', ask, { passive: true }); addEventListener('resize', ask);
   frame();
 }
@@ -181,12 +185,16 @@ const filter = b => {
   });
 };
 tabs.forEach(b => b.onclick = () => filter(b));
-filter(tabs[0]); // opens on the selection; without scripts the full list shows
+if (tabs[0]) filter(tabs[0]); // opens on the selection; without scripts the full list shows
 
 /* Rows that swipe on phones can also be moved with the arrow keys */
 const swipes = [...document.querySelectorAll('.themes, .tiles')];
 const reachable = () => swipes.forEach(e => e.scrollWidth > e.clientWidth + 2 ? e.tabIndex = 0 : e.removeAttribute('tabindex'));
 reachable(); addEventListener('resize', reachable);
+
+/* Links to sections of the old one-page site still arrive in the right place */
+const moved = { research: 'research', teaching: 'teaching', publications: 'publications', products: 'products', leadership: 'service', career: 'career' }[location.hash.slice(1)];
+if (hero && moved) location.replace(moved + '.html');
 
 /* Menu on small screens */
 const menu = $('menu'), nav = $('nav');

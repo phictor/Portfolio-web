@@ -8,9 +8,9 @@ html{scroll-behavior:smooth;scroll-padding-top:72px;-webkit-text-size-adjust:100
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Rethink Sans",system-ui,sans-serif;font-variant-ligatures:none;font-feature-settings:"liga" 0,"calt" 0;overflow-x:clip}
 h1,h2,h3,h4,p,ul,ol,dl,dd,figure,figcaption{margin:0;padding:0}ul,ol{list-style:none}
 h1,h2{font-weight:800;letter-spacing:-.02em;text-wrap:balance}
-h2{font-size:clamp(34px,4.6vw,60px);line-height:1}
-h3{font-size:clamp(22px,2.2vw,29px);line-height:1.12;letter-spacing:-.01em;font-weight:800;text-wrap:balance}
-h4{font-size:18px;line-height:1.35;text-wrap:balance}
+main>.band h1,footer h2{margin-left:0;font-size:clamp(34px,4.6vw,60px);line-height:1}
+h2{font-size:clamp(22px,2.2vw,29px);line-height:1.12;letter-spacing:-.01em;font-weight:800;text-wrap:balance}
+h3{font-size:18px;line-height:1.35;text-wrap:balance}
 p{max-width:62ch;text-wrap:pretty}
 a{color:var(--link);text-underline-offset:.2em;text-decoration-thickness:1px}a:hover{text-decoration-thickness:2px}
 button{font:inherit;color:inherit;cursor:pointer}
@@ -78,9 +78,9 @@ h1 small{font-size:.5em;letter-spacing:-.01em}.who{font-weight:800;font-size:cla
 .tabs button{min-height:44px;padding:0 18px;border-radius:99px;border:1.5px solid var(--rule);background:none;font-weight:500;font-size:16px}
 .tabs button:hover{border-color:currentColor}.tabs [aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .year{display:grid;grid-template-columns:clamp(110px,18vw,260px) minmax(0,1fr);border-top:2px solid var(--ink);padding:22px 0 34px}
-.year>h3{font-size:clamp(28px,3.6vw,46px);letter-spacing:-.025em;line-height:1;position:sticky;top:76px;align-self:start}
+.year>h2{font-size:clamp(28px,3.6vw,46px);letter-spacing:-.025em;line-height:1;position:sticky;top:76px;align-self:start}
 .year li{display:grid;grid-template-columns:minmax(0,1fr) 9em;gap:4px 28px;padding:16px 0;border-bottom:1px solid var(--rule)}.year li:first-child{padding-top:4px}.year li:last-child{border:0;padding-bottom:0}
-.year h4 a{color:inherit;text-decoration-color:var(--link)}.year h4 a:hover{color:var(--link)}
+.year h3 a{color:inherit;text-decoration-color:var(--link)}.year h3 a:hover{color:var(--link)}
 .year p{max-width:80ch;font-size:15.5px;line-height:1.45;color:var(--soft)}.year .type{font-size:15px;text-align:right}
 .year b{color:var(--ink);font-weight:700}[hidden]{display:none!important}
 
@@ -89,7 +89,7 @@ h1 small{font-size:.5em;letter-spacing:-.01em}.who{font-weight:800;font-size:cla
 /* Career */
 .degrees{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:clamp(36px,5vw,64px)}
 .degrees li{border-top:2px solid var(--ink);padding-top:18px;display:grid;gap:6px;align-content:start}
-.degrees h3{font-size:clamp(28px,3.4vw,46px);line-height:1}.degrees .when{font-weight:700;color:var(--link)}
+.degrees h2{font-size:clamp(28px,3.4vw,46px);line-height:1}.degrees .when{font-weight:700;color:var(--link)}
 .chart{margin-top:clamp(36px,5vw,64px);display:grid;gap:2px}
 .row,.axis{display:grid;grid-template-columns:minmax(0,19em) minmax(0,1fr);gap:4px 28px;align-items:center}
 .row{padding:9px 0}.row p{line-height:1.3;font-size:16px}.row small{display:block;font-size:14.5px;color:var(--soft)}
@@ -113,7 +113,7 @@ footer .in{display:grid;gap:26px;position:relative;z-index:1;justify-items:start
 @media(max-width:900px){.intro,.feature,.feature.flip{grid-template-columns:minmax(0,1fr)}.feature.flip>figure{order:0}.tiles{grid-template-columns:minmax(0,1fr)}
 .tiles li{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr)}.tiles svg{height:100%}}
 @media(max-width:640px){.degrees{grid-template-columns:repeat(2,minmax(0,1fr))}
-.pair{grid-template-columns:minmax(0,1fr)}.year{grid-template-columns:minmax(0,1fr);gap:14px}.year>h3{position:static}.year li{grid-template-columns:minmax(0,1fr)}.year .type{text-align:left}
+.pair{grid-template-columns:minmax(0,1fr)}.year{grid-template-columns:minmax(0,1fr);gap:14px}.year>h2{position:static}.year li{grid-template-columns:minmax(0,1fr)}.year .type{text-align:left}
 .row,.axis{grid-template-columns:minmax(0,1fr)}.axis>span{display:none}.axis li:nth-child(even){visibility:hidden}.axis li{white-space:nowrap}.row{padding:12px 0 6px}.track{height:18px}.code li{padding:10px 6px;gap:8px}.fig{border-radius:14px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
 
@@ -130,7 +130,7 @@ footer .in{display:grid;gap:26px;position:relative;z-index:1;justify-items:start
 
 /* Service */
 .exam{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:32px clamp(32px,6vw,96px);align-items:end}
-.exam>div{display:grid;gap:18px}.exam h2{margin-bottom:clamp(8px,1.5vw,20px)}
+.exam>div{display:grid;gap:18px}.exam h1{margin-bottom:clamp(8px,1.5vw,20px)}
 .grow{display:grid;gap:22px}.grow div{display:grid;gap:6px}.grow dt{font-size:16px}.grow dd{order:-1;font-size:clamp(34px,5vw,68px);font-weight:800;letter-spacing:-.02em;line-height:1}
 .grow div::after{content:"";height:18px;border-radius:5px;width:var(--v);background:var(--ink)}.grow div:last-child::after{background:var(--clay)}
 .duties{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(32px,6vw,96px);margin-top:clamp(28px,3.6vw,52px)}
@@ -151,7 +151,7 @@ footer .in{display:grid;gap:26px;position:relative;z-index:1;justify-items:start
 /* Research themes, project facts and results */
 .themes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px clamp(20px,2.6vw,36px);margin-top:clamp(28px,3.6vw,52px)}
 .themes>li{border-top:2px solid var(--ink);padding-top:16px;display:grid;gap:10px;align-content:start}
-.themes h3{font-size:clamp(20px,1.6vw,22px);line-height:1.2}.themes p{font-size:16px;line-height:1.5}
+.themes h2{font-size:clamp(20px,1.6vw,22px);line-height:1.2}.themes p{font-size:16px;line-height:1.5}
 .themes li li{padding:5px 0;line-height:1.35}.themes li a{font-weight:700}.themes small{display:block;font-size:14.5px;color:var(--soft)}
 summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center;gap:10px;width:fit-content}summary::-webkit-details-marker{display:none}
 summary::before{content:"";width:9px;height:9px;border:solid currentColor;border-width:0 2.5px 2.5px 0;transform:rotate(-45deg);transition:transform .2s;flex:none}[open]>summary::before{transform:rotate(45deg)}
@@ -179,3 +179,18 @@ th,td{text-align:end;padding:9px 0 9px 12px;border-top:1px solid #ffffff38;font-
 /* Short, wide screens such as a phone on its side: words left, city right */
 @media(max-height:520px) and (min-width:600px){.hero{min-height:0}.title{padding-block:18px 0}h1 span{display:inline}h1{font-size:clamp(34px,6vw,52px)}.title .lead{max-width:min(62ch,56vw)}.who{max-width:60vw}.scene{min-height:96px}.scene svg:nth-child(5){display:none}#clock{position:absolute;top:18px;right:5vw;color:var(--nav,inherit);min-height:44px}}
 .intro .lead:has(a){text-align:start}
+
+/* Home page: one link per page. Other pages: a shorter footer */
+.bar [aria-current]{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.35em}
+.doors{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 clamp(24px,3.4vw,48px);padding-block:clamp(20px,3vw,40px)}
+.doors a{display:grid;gap:4px;align-content:start;padding:18px 0 22px;color:inherit;text-decoration:none;border-top:2px solid var(--ink)}
+.doors strong{font-size:clamp(20px,1.8vw,24px);line-height:1.2;letter-spacing:-.01em;font-weight:800}.doors span{font-size:16px;line-height:1.45;color:var(--soft)}
+.doors a:hover strong{color:var(--link);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.15em}
+main>.band{padding-top:clamp(32px,4.5vw,64px)}
+.slim{padding-block:clamp(32px,4vw,52px) 24px}.slim .in{gap:12px}.slim h2{font-size:clamp(24px,2.6vw,34px)}.slim .mail{font-size:clamp(20px,2.6vw,34px)}
+@media(max-width:900px){.doors{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.doors{grid-template-columns:minmax(0,1fr)}.doors a{padding:12px 0 14px;border-top-width:1px;border-color:var(--rule)}.doors a:first-child{border:0}.legal{font-size:14.5px}}
+footer .lead{text-align:start}
+.nums:has(div:nth-child(4)){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 28px}
+.slim:has(.roofs){padding-bottom:0}.slim .roofs{height:clamp(110px,13vw,190px);margin-top:12px}
+@media(max-width:640px){.code,.code~figcaption,.fig .hd{display:none}.feature{margin-top:36px}}

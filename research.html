@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<title>Research | Emmanuel Adediran</title>
+<meta name="description" content="Research on AI-augmented software engineering, trustworthy AI, empirical software engineering and neuro-symbolic reasoning, with results and limits.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta property="og:title" content="Research | Emmanuel Adediran, PhD">
+<meta property="og:description" content="Research on AI-augmented software engineering, trustworthy AI, empirical software engineering and neuro-symbolic reasoning, with results and limits.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23232f86'/%3E%3Cpath d='M3 20 9 10h14l6 10z' fill='%23e0683c'/%3E%3Cpath d='M6 20h20v7H6z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/rethink-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="cinema.css">
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<header class="bar"><div class="pad">
+<a class="home" href="index.html">Emmanuel Adediran</a>
+<button type="button" id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Main"><a href="research.html" aria-current="page">Research</a><a href="teaching.html">Teaching</a><a href="publications.html">Publications</a><a href="products.html">Products</a><a href="service.html">Service</a><a href="career.html">Career</a><a href="#contact">Contact</a></nav>
+</div></header>
+<main>
+<section class="band pad" id="content">
+<div class="intro"><h1>Research</h1>
+<p class="lead soft">A model’s output is a proposal. Someone must be able to verify it. Four themes follow from that idea.</p></div>
+<ul class="themes">
+<li><h2>AI-augmented software engineering</h2><p>Models that read code and point to where it is likely to fail.</p><ul><li><a href="https://journals.ui.edu.ng/index.php/uijslictr/article/view/2026">BugsplorerPy</a> <small>Journal article, 2025</small></li><li><a href="https://safertea.eai-conferences.org/2026/accepted-papers/">AI-native technical debt review</a> <small>Conference paper, accepted 2026</small></li></ul></li>
+<li><h2>Trustworthy AI and agent oversight</h2><p>Ways to check changes that AI agents propose, and to test whether human review really works.</p><ul><li><a href="https://doi.org/10.21227/hw18-2e63">AssuranceMesh</a> <small>Software and data, 2026</small></li><li><a href="https://doi.org/10.21227/7r96-bx19">Auditing human oversight</a> <small>Dataset, 2026</small></li></ul></li>
+<li><h2>Empirical software engineering</h2><p>Audits of the benchmarks and test suites that software research depends on.</p><ul><li><a href="https://doi.org/10.5281/zenodo.21797810">ORACLETRUST-SE</a> <small>Software, 2026</small></li><li><a href="https://doi.org/10.5281/zenodo.22162243">RCAEval conformance audit</a> <small>Software, 2026</small></li><li><a href="https://doi.org/10.5281/zenodo.21967274">CoherencyGuard</a> <small>Software, 2026</small></li></ul></li>
+<li><h2>Neuro-symbolic reasoning</h2><p>Systems that answer questions about code only when the proof holds.</p><ul><li><a href="https://doi.org/10.2139/ssrn.7315789">Bytechain-KG</a> <small>Preprint, 2026</small></li><li><a href="https://doi.org/10.5281/zenodo.21792316">BytechainBench</a> <small>Software, 2026</small></li></ul></li>
+</ul>
+
+<div class="feature">
+<div><h2>BugsplorerPy finds the line most likely to break</h2>
+<p>My doctoral research built a Transformer model that predicts faults in Python code, line by line. By checking the riskiest 20% of the code, a developer would reach 80.1% of the defective lines.</p>
+<details class="facts"><summary>Problem, method, findings and limits</summary><dl><div><dt>Problem</dt><dd>Fault predictors built for other languages miss what is particular to Python, such as indentation, dynamic types and links between files.</dd></div><div><dt>Contribution</dt><dd>Attention that follows Python’s structure, a model of how files depend on each other, and a cheaper way to adapt a large model.</dd></div><div><dt>Evaluation</dt><dd>The Defectors dataset: 213,419 Python files from 24 systems, with both a random split and a split by time.</dd></div><div><dt>Findings</dt><dd>Better than the Bugsplorer baseline on balanced accuracy, AUROC and recall in both splits.</dd></div><div><dt>Limits</dt><dd>Python only. Code that depends on its environment, such as file operations, made up 62% of the persistent misses.</dd></div><div><dt>Status</dt><dd>Published journal article, 2025, with S. O. Akinola.</dd></div></dl></details>
+<p><a class="go" href="https://journals.ui.edu.ng/index.php/uijslictr/article/view/2026">Read the paper</a></p></div>
+<figure class="fig"><div class="hd"><span>Python code</span><span>Fault risk</span></div><ol class="code"><li><code>def mean_latency(samples):</code><i style="--r:6%"></i></li><li><code>    total = 0</code><i style="--r:9%"></i></li><li><code>    for s in samples:</code><i style="--r:18%"></i></li><li><code>        total += s.ms</code><i style="--r:24%"></i></li><li class=hot><code>    return total / len(samples)</code><i style="--r:92%"></i></li></ol>
+<table><caption>Published results, split by time</caption><thead><tr><th scope="col">Measure</th><th scope="col">BugsplorerPy</th><th scope="col">Bugsplorer</th></tr></thead><tbody><tr><th scope="row">Balanced accuracy</th><td>81.4%</td><td>78.4%</td></tr><tr><th scope="row">AUROC</th><td>0.882</td><td>0.841</td></tr><tr><th scope="row">Recall at 20% of lines</th><td>80.1%</td><td>75.4%</td></tr></tbody></table>
+<figcaption>The code is an illustration, not real model output. The marked line fails when the list is empty.</figcaption></figure>
+</div>
+
+<div class="feature flip">
+<div><h2>Bytechain-KG answers only when it can prove the answer</h2>
+<p>It turns a program into a knowledge graph, follows its state step by step, and replays the proof separately. If the proof doesn’t hold, the system abstains.</p>
+<details class="facts"><summary>Problem, method, findings and limits</summary><dl><div><dt>Problem</dt><dd>Language models give confident answers about code with no way to check them.</dd></div><div><dt>Contribution</dt><dd>A program knowledge graph with checkpoints, proof rules and a decision to answer or abstain.</dd></div><div><dt>Evaluation</dt><dd>800 cases derived from CRUXEval, plus 614 BytechainBench records.</dd></div><div><dt>Findings</dt><dd>766 answers released with no recorded error, and 34 abstentions.</dd></div><div><dt>Limits</dt><dd>The 800 cases were aligned with development, so this shows conformance. It is not a held-out evaluation.</dd></div><div><dt>Status</dt><dd>Preprint, 2026. Source code and benchmark are public.</dd></div></dl></details>
+<p class="go2"><a class="go" href="https://doi.org/10.2139/ssrn.7315789">Read the preprint</a> <a class="go" href="https://doi.org/10.5281/zenodo.21792316">Get the code and benchmark</a></p></div>
+<figure class="fig"><svg id="dots" viewBox="0 0 600 300" role="img" aria-label="800 dots, one per test case: 766 filled for released answers and 34 hollow for abstentions"></svg>
+<dl class="nums"><div><dt>answers released</dt><dd>766</dd></div><div><dt>abstained</dt><dd>34</dd></div><div><dt>errors among released answers</dt><dd>0</dd></div></dl></figure>
+</div>
+
+<div class="feature">
+<div><h2>AssuranceMesh checks what an AI agent is allowed to change</h2>
+<p>When an AI agent proposes a change to a codebase, AssuranceMesh ties it to who authorised it, which files it may touch and the exact content approved.</p>
+<details class="facts"><summary>Problem, method, findings and limits</summary><dl><div><dt>Problem</dt><dd>Teams can’t easily prove that an agent’s change is the one that was authorised.</dd></div><div><dt>Contribution</dt><dd>A working reference protocol that links permission, agent identity, file scope and release evidence.</dd></div><div><dt>Evaluation</dt><dd>33 protocol and adversarial tests, and 896 SWE-bench Lite patches from three agent systems across 12 repositories.</dd></div><div><dt>Findings</dt><dd>The tests cover 94.2% of the statements in the code.</dd></div><div><dt>Limits</dt><dd>It checks authority and origin. It doesn’t show that a change is correct.</dd></div><div><dt>Status</dt><dd>Public software and data, 2026. The manuscript isn’t published yet.</dd></div></dl></details>
+<p><a class="go" href="https://doi.org/10.21227/hw18-2e63">See the software and data</a></p></div>
+<figure class="fig"><dl class="nums"><div><dt>agent patches studied</dt><dd>896</dd></div><div><dt>repositories</dt><dd>12</dd></div><div><dt>protocol and adversarial tests</dt><dd>33</dd></div><div><dt>statement coverage</dt><dd>94.2%</dd></div></dl></figure>
+</div>
+
+<h2 class="inter">Interdisciplinary research</h2>
+<ul class="trio">
+<li><h3>Hearing sarcasm</h3><p>How much tone of voice adds when a model detects sarcasm. <a href="https://doi.org/10.21203/rs.3.rs-10514016/v1">Preprint, 2026</a></p></li>
+<li><h3>Health misinformation in Nigeria</h3><p>A social media corpus in which every source was individually checked. <a href="https://github.com/phictor/hmd-nigeria-health-misinformation">Code and materials</a></p></li>
+<li><h3>Brain signals</h3><p>A reproducible benchmark that decodes imagined movement from the EEG of 109 people. <a href="https://doi.org/10.5281/zenodo.22758082">Analysis code, 2026</a></p></li>
+</ul>
+</section>
+</main>
+<footer id="contact" class="slim">
+<div class="in pad"><h2>Let’s work on something together</h2>
+<p class="lead">Write to me about research collaboration, supervision, training or a product idea.</p>
+<a class="mail" href="mailto:adediran.emmanuel@lcu.edu.ng">adediran.emmanuel@lcu.edu.ng</a>
+<button type="button" class="btn" id="copy" aria-live="polite">Copy address</button>
+<div class="links"><a href="https://scholar.google.com/citations?hl=en&amp;user=i-OIwjIAAAAJ">Google Scholar</a><a href="https://orcid.org/0000-0002-4064-4607">ORCID</a><a href="https://www.researchgate.net/profile/Emmanuel-Adediran-5">ResearchGate</a><a href="https://www.linkedin.com/in/emmanuel-adediran-162160100">LinkedIn</a><a href="https://github.com/phictor">GitHub</a><a href="#top">Back to top</a></div>
+<p class="legal"><span>Dr Emmanuel Adebowale Adediran, Department of Software Engineering, Lead City University, Ibadan, Nigeria</span> <span>Convener, Centre for Technology, Innovation and Advanced Research Development (CTIARD)</span> <span>© 2026 Emmanuel Adediran</span> <a href="privacy.html">Privacy, terms and accessibility</a></p></div>
+</footer>
+<script src="site.js"></script>
+</body>
+</html>
