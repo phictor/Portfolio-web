@@ -15,3 +15,5 @@ To add a paper, copy an `<li data-t="...">` in `publications.html` and edit it. 
 The menu and footer are repeated in every page, so a change to either must be made in all seven.
 
 To put it online, import this repository at vercel.com/new and choose the framework preset "Other". Every push then updates the site.
+
+The four papers under "Selected" are copies at the top of `publications.html`, in the order they should appear.

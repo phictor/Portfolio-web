@@ -179,8 +179,9 @@ const tabs = [...document.querySelectorAll('.tabs button')];
 const filter = b => {
   tabs.forEach(t => t.setAttribute('aria-pressed', t === b));
   document.querySelectorAll('.year').forEach(y => {
+    if ((y.id === 'selected') !== (b.value === 's')) { y.hidden = true; return; }
     let any = false;
-    y.querySelectorAll('li').forEach(li => { li.hidden = b.value === 's' ? !('s' in li.dataset) : b.value !== 'all' && li.dataset.t !== b.value; any ||= !li.hidden; });
+    y.querySelectorAll('li').forEach(li => { li.hidden = !['s', 'all'].includes(b.value) && li.dataset.t !== b.value; any ||= !li.hidden; });
     y.hidden = !any;
   });
 };
