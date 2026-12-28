@@ -1,4 +1,5 @@
 import { columnList, article } from '../components/columns.mjs';
+import { column } from '../content/site.mjs';
 import { columns } from '../content/columns.mjs';
 
 const look = { scene: 'press' };
@@ -7,9 +8,9 @@ const look = { scene: 'press' };
 export default columns.length ? [
   {
     ...look,
-    title: 'Columns',
-    description: 'Columns by Emmanuel Adediran.',
-    lead: 'Shorter pieces, written for any reader.',
+    title: column.name,
+    description: `${column.about} By Emmanuel Adediran.`,
+    lead: column.about,
     content: columnList(columns)
   },
   ...columns.map(c => ({

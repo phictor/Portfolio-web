@@ -4,17 +4,28 @@ import { escape, plain, markdown } from '../services/markdown.mjs';
 
 const folder = new URL('../columns/', import.meta.url);
 
+/* Splits a file into its title, date and summary, and the column itself.
+   Blank lines between them, and a series name above the title, are fine. */
+function split(text) {
+  const lines = text.replace(/^\uFEFF/, '').replace(/\r/g, '').split('\n'), about = {};
+  let n = 0;
+  for (; n < lines.length; n++) {
+    const found = lines[n].match(/^\W*(title|date|summary)\W*:\W*?\s*(.*)$/i);
+    if (found) about[found[1].toLowerCase()] = found[2].trim();
+    else if (about.title && lines[n].trim() && !/^write here\.?$/i.test(lines[n].trim())) break;
+  }
+  return [about, lines.slice(n).join('\n').trim()];
+}
+
 function read(name) {
   const stop = problem => { throw new Error(`src/columns/${name}: ${problem}`); };
-  const [top, ...rest] = readFileSync(new URL(encodeURIComponent(name), folder), 'utf8').replace(/^\uFEFF/, '').replace(/\r/g, '').trim().split(/\n[ \t]*\n/);
-  const about = Object.fromEntries(top.split('\n').map(l => l.match(/^\s*(\w+)\s*:\s*(.*)$/)).filter(Boolean).map(m => [m[1].toLowerCase(), m[2].trim()]));
-  const body = rest.join('\n\n').trim();
+  const [about, body] = split(readFileSync(new URL(encodeURIComponent(name), folder), 'utf8'));
   if (!about.title) stop('add a line at the top that starts with "title:"');
   const dmy = /^(\d{1,2})[/.-](\d{1,2})[/.-](\d{4})$/.exec(about.date); // 15/1/2027: the day comes first
   const date = new Date(dmy ? Date.UTC(dmy[3], dmy[2] - 1, dmy[1]) : /^\d{4}-\d\d-\d\d$/.test(about.date) ? about.date : `${(about.date || '').replace(/(\d)(st|nd|rd|th)\b/, '$1')} UTC`);
   if (!about.date || isNaN(date)) stop('add a date at the top, such as "date: 15 January 2027"');
-  if (!body) stop('leave a blank line after the top lines, then write the column');
-  const slug = name.slice(0, -3).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+  if (!body) stop('write the column below the title, date and summary');
+  const slug = (/^my-column/i.test(name) ? about.title : name.slice(0, -3)).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
   if (!slug) stop('use letters or numbers in the file name');
   const words = plain(body), first = plain(body.split(/\n\s*\n/).find(p => !p.startsWith('#')) || '');
   return {

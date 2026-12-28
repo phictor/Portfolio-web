@@ -476,6 +476,8 @@ td:nth-child(2) { font-weight:800; font-size:22px }
 .article ol { list-style:decimal }
 .article li::marker { color:var(--clay); font-weight:700 }
 .article blockquote { margin-block:6px; font-size:1.2em; line-height:1.45; font-weight:600 }
+.article hr { border:0; border-top:2px solid var(--ink); max-width:80px; margin:14px 0 0 max(0px,calc(50% - 340px)) }
+.article hr~p { font-size:16px; line-height:1.55 }
 .after { display:grid; gap:22px }
 .mini .band:has(.article) { gap:clamp(24px,4svh,48px) }
 .after .columns h2 { font-size:20px }

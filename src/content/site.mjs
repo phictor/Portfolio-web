@@ -31,6 +31,12 @@ export const site = {
   } // for search engines
 };
 
+/* The name of the column and what it is about. */
+export const column = {
+  name: 'The Adediran Perspective',
+  about: 'A weekly column examining technology, education, research and contemporary society.'
+};
+
 /* The menu, in order: [text, address]. */
 export const menu = [
   ['Research', 'research.html'],

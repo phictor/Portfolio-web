@@ -2,11 +2,11 @@
 
 Each file here is one column. Save it and the site publishes it within about a minute.
 
-**[Start a new column](https://github.com/phictor/Portfolio-web/new/main/src/columns?filename=my-column.md&value=title%3A%20%0Adate%3A%20%0Asummary%3A%20%0A%0AWrite%20here.)**
+**[Start a new column](https://github.com/phictor/Portfolio-web/new/main/src/columns?filename=my-column.md&value=title%3A%20%0Adate%3A%20%0Asummary%3A%20%0A%0A)**
 
 1. Name the file after the column, ending in `.md`, such as `who-checks-the-code.md`. The name becomes the web address, so don't change it later.
-2. Fill in the top lines, leave one blank line, then write.
-3. Press "Commit changes".
+2. Fill in the title, date and summary, then write below them.
+3. Press "Commit changes" and choose **Commit directly to the main branch**. If you choose a new branch, the column waits until its pull request is merged.
 
 ```
 title: Who checks the code?
@@ -25,6 +25,6 @@ A paragraph with **bold**, *italics* and [a link](https://example.com).
 > A quotation
 ```
 
-Leave a blank line between paragraphs. To correct a column, open its file and press the pencil. To take one down, delete its file.
+Leave a blank line between paragraphs. A short line on its own with no full stop also becomes a heading, and `---` draws a dividing line. To correct a column, open its file and press the pencil. To take one down, delete its file.
 
 This repository is public, so anyone can read a file here, and its old versions, once you save it. Keep drafts somewhere else.
