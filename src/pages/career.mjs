@@ -40,6 +40,7 @@ const more = [
 export default {
   title: 'Education and career',
   description: 'Degrees, university and industry roles, honours and professional development.',
+  lead: 'From building apps and websites to a PhD in Software Engineering, and lecturing at Lead City University since 2021.',
   scene: 'road',
   content: [degrees(studies), timeline(roles), facts(more, 'awards')].join('\n')
 };

@@ -1,0 +1,24 @@
+/* Teaching: figures at a glance, and groups of courses that open */
+.glance { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px 28px }
+.glance div { display:grid; gap:2px; align-content:start }
+.glance dt { order:2; font-size:16px; line-height:1.4; color:var(--soft) }
+.glance dd { font-size:clamp(20px,2vw,26px); font-weight:800; line-height:1.15; letter-spacing:-.01em }
+.groups details { border-top:1px solid color-mix(in srgb,var(--ink) 28%,transparent) }
+.groups details:first-child { border-top:0 }
+.groups summary { width:100%; align-items:start; gap:16px; padding:16px 0; font-weight:400 }
+.groups details:first-child summary { padding-top:0 }
+.groups summary::before { margin-top:8px }
+.groups summary>span { display:grid; gap:3px; line-height:1.45 }
+.groups strong { font-size:19px; line-height:1.25; font-weight:800 }
+.groups summary:hover strong { text-decoration:underline; text-underline-offset:.2em }
+.groups small { font-size:15px; color:var(--soft) }
+.codes,.more { padding-left:25px }
+.codes { padding-bottom:20px }
+.codes div { display:grid; grid-template-columns:7.6em minmax(0,1fr); gap:4px 16px; padding:6px 0; line-height:1.4 }
+.codes dt { font-weight:700 }
+.more { display:grid; gap:10px; padding-bottom:22px }
+
+@media (max-width:640px) {
+  .codes,.more { padding-left:0 }
+  .codes div { font-size:16px; grid-template-columns:6.9em minmax(0,1fr); gap:4px 10px }
+}

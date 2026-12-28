@@ -1,6 +1,7 @@
 import { clock } from '../components/layout.mjs';
 import { link } from '../components/text.mjs';
 import { papers } from '../content/papers.mjs';
+import { courseCount } from '../content/courses.mjs';
 import { columns } from '../content/columns.mjs';
 
 const years = papers.map(p => p.year);
@@ -10,7 +11,7 @@ const doors = [
   ['research.html', 'Research', 'BugsplorerPy achieved 80.1% defect recall within the highest-risk 20% of code lines in a time-based evaluation.'],
   ['publications.html', 'Publications', `${papers.length} scholarly outputs across journal articles, conference papers, preprints and research publications, ${Math.min(...years)}–${Math.max(...years)}.`],
   ['products.html', 'Products and companies', 'Provenir, AI agents for documents, AgriSense, EA Hub and Bytechain.'],
-  ['teaching.html', 'Teaching and supervision', 'Software engineering and AI, from first degree to doctorate.'],
+  ['teaching.html', 'Teaching and supervision', `${courseCount} undergraduate and postgraduate course codes across computing, with sample laboratory exercises.`],
   ['service.html', 'Leadership and service', 'Convener of CTIARD, journal founder and faculty service.'],
   ['career.html', 'Education and career', 'PhD in Software Engineering, 2025. Lecturer since 2021.'],
   ...(columns.length ? [['columns.html', 'Columns', `Latest: ${columns[0].title}`]] : [])

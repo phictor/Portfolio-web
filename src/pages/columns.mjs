@@ -9,6 +9,7 @@ export default columns.length ? [
     ...look,
     title: 'Columns',
     description: 'Columns by Emmanuel Adediran.',
+    lead: 'Shorter pieces, written for any reader.',
     content: columnList(columns)
   },
   ...columns.map(c => ({

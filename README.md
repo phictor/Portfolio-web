@@ -6,7 +6,7 @@ Personal website of Dr Emmanuel A. Adediran: plain HTML, CSS and JavaScript, wit
 
 | Folder | What it holds |
 |---|---|
-| `src/content/` | Facts used in more than one place: name, email, menu, profiles (`site.mjs`) and every publication (`papers.mjs`) |
+| `src/content/` | Facts used in more than one place: name, email, menu, profiles (`site.mjs`) every publication (`papers.mjs`) and every course (`courses.mjs`) |
 | `src/pages/` | One file per page: its title, description, picture (`scene`) and content |
 | `src/columns/` | One text file per column. How to write one is in its own README |
 | `src/services/` | Helpers for the builder, such as the formatting used in columns |
@@ -30,6 +30,7 @@ The `.html` files and `style.css` in the main folder are built from `src/`. Don'
 
 - **Write a column:** follow `src/columns/README.md`. Nothing to run: Vercel makes the page.
 - **Add a paper:** add an entry to `src/content/papers.mjs`. The list, the filter counts and the number on the home page follow. Give it `selected: 5` to put it under "Selected".
+- **Add a course:** add its code and title to a group in `src/content/courses.mjs`. The counts follow.
 - **Change the menu, email or profiles:** edit `src/content/site.mjs`. Every page follows.
 - **Add a page:** copy a file in `src/pages/`, choose a `scene` from `js/services/scenes.js`, and add it to the menu.
 - **Privacy page:** update `src/pages/privacy.mjs` before adding analytics, a form or embedded content.
