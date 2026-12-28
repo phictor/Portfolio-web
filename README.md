@@ -13,6 +13,7 @@ Personal website of Dr Emmanuel A. Adediran: plain HTML, CSS and JavaScript, wit
 | `js/hooks/` | What moves or responds: the scene and clock, figures, filter, menu, copy button, swipe rows |
 | `js/services/` | What the hooks rely on: the drawing kit and pictures, the light for each hour, the time in Ibadan, page helpers |
 | `js/site.js` | Starts the hooks |
+| `downloads/` | Files visitors can download. The lab sheet is printed to PDF from `src/downloads/labs.html` |
 | `fonts/` | Rethink Sans, served from this site, with its licence |
 
 The `.html` files and `style.css` in the main folder are built from `src/`. Don't edit them by hand.

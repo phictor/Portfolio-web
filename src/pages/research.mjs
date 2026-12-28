@@ -40,12 +40,12 @@ const areas = [
 const projects = [
   {
     title: 'BugsplorerPy finds the line most likely to break',
-    text: 'My doctoral research built a Transformer model that predicts faults in Python code, line by line. By checking the riskiest 20% of the code, a developer would reach 80.1% of the defective lines.',
+    text: 'My doctoral research built a Transformer model that predicts faults in Python code, line by line. In a time-based evaluation, it achieved 80.1% defect recall within the highest-risk 20% of code lines.',
     facts: [
       ['Problem', 'Fault predictors built for other languages miss what is particular to Python, such as indentation, dynamic types and links between files.'],
       ['Contribution', 'Attention that follows Python’s structure, a model of how files depend on each other, and a cheaper way to adapt a large model.'],
       ['Evaluation', 'The Defectors dataset: 213,419 Python files from 24 systems, with both a random split and a split by time.'],
-      ['Findings', 'Better than the Bugsplorer baseline on balanced accuracy, AUROC and recall in both splits.'],
+      ['Findings', 'Better than the Bugsplorer baseline on balanced accuracy, AUROC and recall in both splits. Recall at 20% of lines was 80.1% in the split by time and 72.2% in the random split.'],
       ['Limits', 'Python only. Code that depends on its environment, such as file operations, made up 62% of the persistent misses.'],
       ['Status', 'Published journal article, 2025, with S. O. Akinola.']
     ],
@@ -96,7 +96,6 @@ const projects = [
       ['Problem', 'Teams can’t easily prove that an agent’s change is the one that was authorised.'],
       ['Contribution', 'A working reference protocol that links permission, agent identity, file scope and release evidence.'],
       ['Evaluation', '33 protocol and adversarial tests, and 896 SWE-bench Lite patches from three agent systems across 12 repositories. The tests cover 94.2% of the statements in the code.'],
-      ['Findings', 'To follow when the manuscript is published.'],
       ['Limits', 'It checks authority and origin. It doesn’t show that a change is correct.'],
       ['Status', 'Public software and data, 2026. The manuscript isn’t published yet.']
     ],

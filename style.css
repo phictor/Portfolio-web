@@ -369,24 +369,13 @@ td:nth-child(2) { font-weight:800; font-size:22px }
   .mini .band>.tiles { background:none; border-radius:0; margin-inline:-12px; padding:0 18px 14px }
 }
 
-/* A short story beside bars that compare totals */
-.exam { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.25fr); gap:32px clamp(32px,6vw,96px); align-items:end }
-.exam>div { display:grid; gap:18px }
-.grow { display:grid; gap:22px }
+/* Bars that compare totals */
+.grow { display:grid; gap:18px; margin-top:8px }
 .grow div { display:grid; gap:6px }
 .grow dt { font-size:16px }
-.grow dd { order:-1; font-size:clamp(34px,5vw,68px); font-weight:800; letter-spacing:-.02em; line-height:1 }
-.grow div::after { content:""; height:18px; border-radius:5px; width:var(--v); background:var(--ink) }
+.grow dd { order:-1; font-size:clamp(30px,3.4vw,46px); font-weight:800; letter-spacing:-.02em; line-height:1 }
+.grow div::after { content:""; height:14px; border-radius:5px; width:var(--v); background:var(--ink) }
 .grow div:last-child::after { background:var(--clay) }
-.mini .exam { align-items:start }
-
-@media (max-width:900px) {
-  .exam { grid-template-columns:minmax(0,1fr) }
-}
-
-@media (max-width:640px) {
-  .exam { gap:22px }
-}
 
 /* Career: degrees, timeline and honours */
 .degrees { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:24px; margin-top:clamp(36px,5vw,64px) }
@@ -423,13 +412,25 @@ td:nth-child(2) { font-weight:800; font-size:22px }
   .axis li:nth-child(even) { visibility:hidden }
 }
 
-/* Plain sections, such as the privacy page */
+/* Plain sections: teaching, service and privacy */
 .doc { padding-block:28px clamp(72px,10vw,130px); padding-top:28px }
 .doc section { border-top:2px solid var(--ink); margin-top:clamp(40px,5vw,64px); padding-top:22px; display:grid; grid-template-columns:minmax(0,1fr) minmax(0,2fr); gap:18px clamp(32px,6vw,96px) }
 .doc section>div { display:grid; gap:14px }
 .doc h2 { font-size:clamp(24px,2.6vw,34px); line-height:1.12 }
 .doc section:first-of-type { margin-top:28px }
+.doc>section:first-child { margin-top:0; border-top:0; padding-top:0 }
+.doc .duties { grid-template-columns:minmax(0,1fr); margin-top:0 }
+.doc .duties div { padding:12px 0 }
+.doc .duties div:first-child { border-top:0; padding-top:0 }
+.ticks { display:grid; gap:6px }
+.ticks li { padding-left:20px; text-indent:-20px; line-height:1.45 }
+.ticks li::before { content:""; display:inline-block; width:8px; height:8px; margin-right:12px; border-radius:2px; background:var(--clay) }
 
 @media (max-width:760px) {
   .doc section { grid-template-columns:minmax(0,1fr) }
+}
+
+@media (max-width:640px) {
+  .doc { padding-block:0 }
+  .doc section { margin-top:28px; padding-top:16px; gap:10px }
 }

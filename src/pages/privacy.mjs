@@ -1,4 +1,4 @@
-import { doc } from '../components/doc.mjs';
+import { doc, updatedOn } from '../components/doc.mjs';
 
 const updated = '28 December 2026';
 
@@ -45,5 +45,5 @@ export default {
   title: 'Privacy, terms and accessibility',
   description: 'How Emmanuel Adediran’s website handles privacy, cookies, copyright and accessibility.',
   scene: 'woods',
-  content: doc(updated, sections)
+  content: doc(sections, updatedOn(updated))
 };

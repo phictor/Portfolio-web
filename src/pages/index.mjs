@@ -6,8 +6,8 @@ const years = papers.map(p => p.year);
 
 /* One link for each page: [address, title, text]. */
 const doors = [
-  ['research.html', 'Research', 'BugsplorerPy finds 80.1% of the defective lines by checking the riskiest 20% of the code.'],
-  ['publications.html', 'Publications', `${papers.length} publications, from ${Math.min(...years)} to ${Math.max(...years)}.`],
+  ['research.html', 'Research', 'BugsplorerPy achieved 80.1% defect recall within the highest-risk 20% of code lines in a time-based evaluation.'],
+  ['publications.html', 'Publications', `${papers.length} scholarly outputs across journal articles, conference papers, preprints and research publications, ${Math.min(...years)}–${Math.max(...years)}.`],
   ['products.html', 'Products and companies', 'Provenir, AI agents for documents, AgriSense, EA Hub and Bytechain.'],
   ['teaching.html', 'Teaching and supervision', 'Software engineering and AI, from first degree to doctorate.'],
   ['service.html', 'Leadership and service', 'Convener of CTIARD, journal founder and faculty service.'],

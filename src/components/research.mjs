@@ -6,7 +6,7 @@ export const themes = items => list(items.map(t => `<li><h2>${t.title}</h2><p>${
 export const feature = (p, i) => `<div class="feature${i % 2 ? ' flip' : ''}">
 <div><h2>${p.title}</h2>
 <p>${p.text}</p>
-<details class="facts"><summary>Problem, method, findings and limits</summary>${facts(p.facts)}</details>
+<details class="facts"><summary>${p.facts.some(f => f[0] === 'Findings') ? 'Problem, method, findings and limits' : 'Problem, method and limits'}</summary>${facts(p.facts)}</details>
 <p${p.links.length > 1 ? ' class="actions"' : ''}>${links(p.links, ' ', 'go')}</p></div>
 <figure class="fig">${p.figure}</figure>
 </div>`;

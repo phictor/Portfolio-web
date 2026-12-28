@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head><meta charset="utf-8"><title>Sample laboratory exercises in software engineering</title>
+<style>
+@font-face { font-family:"Rethink Sans"; font-weight:400 800; src:url(../../fonts/rethink-sans.woff2) format("woff2") }
+@page { size:A4; margin:18mm 18mm 16mm }
+* { box-sizing:border-box }
+body { margin:0; font:10.6pt/1.5 "Rethink Sans",sans-serif; color:#171d4d }
+h1 { font-size:25pt; line-height:1.05; letter-spacing:-.02em; margin:0 0 8pt; max-width:12em }
+h2 { font-size:15pt; line-height:1.2; margin:0 0 4pt }
+h3 { font-size:10.6pt; margin:9pt 0 1pt }
+p,ul,ol { margin:0 0 4pt } ul,ol { padding-left:15pt }
+section { border-top:1.5pt solid #171d4d; padding-top:9pt; margin-top:15pt; break-inside:avoid }
+code { font:9.6pt ui-monospace,Menlo,Consolas,monospace }
+table { border-collapse:collapse; width:100% } th,td { text-align:left; vertical-align:top; padding:4pt 8pt 4pt 0; border-top:.6pt solid #b9bfe0 }
+td:last-child,th:last-child { text-align:right; padding-right:0 }
+.end { margin-top:15pt; font-size:9.4pt; color:#4a5079 }
+</style></head><body>
+<h1>Sample laboratory exercises in software engineering</h1>
+<p>Dr Emmanuel Adediran, Department of Software Engineering, Lead City University, Ibadan</p>
+<p>You need Python 3.9 or later and the starter file, <code>labs.py</code>. There is nothing to install. Run it first with <code>python labs.py</code>.</p>
+
+<section><h2>1. Find the faulty line</h2>
+<p><b>Aim:</b> show a fault with a test before you repair it.</p>
+<h3>Tasks</h3>
+<ol><li>Read <code>mean_latency</code>. Write down, before running anything, which line you think can fail and why.</li>
+<li>Write three tests: a normal list, a list with one value, and an empty list.</li>
+<li>Run them. Record which test fails and the exact error.</li>
+<li>Decide what the function should do with an empty list, and write one sentence to justify it. Then repair the function.</li></ol>
+<h3>Hand in</h3><p>The tests, the output before and after the repair, and your sentence.</p></section>
+
+<section><h2>2. Does the split change the answer?</h2>
+<p><b>Aim:</b> see how the way you divide data affects a fault-prediction result.</p>
+<p>The data are made up. Each line of code has a nesting depth, a number of calls, and a mark that says whether it was faulty. The oldest lines come first.</p>
+<h3>Tasks</h3>
+<ol><li>Run the experiment with the random split and record the recall in the riskiest 20% of lines.</li>
+<li>Write <code>time_split</code>: train on the oldest 80% and test on the newest 20%. Run it again.</li>
+<li>Repeat both for seeds 1 to 10 in <code>make_lines</code>. Report the average and the range for each split.</li>
+<li>Read <code>make_lines</code> and explain the difference. Which split is closer to how a team would use the tool on tomorrow’s code?</li></ol>
+<h3>Hand in</h3><p>Your function, a table of the 20 results, and a paragraph of explanation.</p></section>
+
+<section><h2>3. Make a result repeatable</h2>
+<p><b>Aim:</b> give a classmate everything they need to get your exact number.</p>
+<h3>Tasks</h3>
+<ol><li>Run <code>noisy_experiment</code> five times and record the results.</li>
+<li>Find every source of chance in it, and change the function so that the same input always gives the same answer.</li>
+<li>Write a README of no more than one page: the Python version, the command, the expected number and how long it takes.</li>
+<li>Exchange work with a classmate. Follow their README without asking them anything, and note every point where you got stuck.</li></ol>
+<h3>Hand in</h3><p>Your code, your README, and your notes on your classmate’s README.</p></section>
+
+<section><h2>Suggested marking for each exercise</h2>
+<table><tr><th>What is marked</th><th>What good work shows</th><th>Marks</th></tr>
+<tr><td>It runs</td><td>The marker gets the same result with the command given</td><td>6</td></tr>
+<tr><td>Evidence</td><td>Every claim points to a test, a number or an output</td><td>6</td></tr>
+<tr><td>Explanation</td><td>The reasoning is the student’s own, and says what is still uncertain</td><td>5</td></tr>
+<tr><td>Clarity</td><td>Names, layout and writing are easy to follow</td><td>3</td></tr></table></section>
+<p class="end">Questions: adediran.emmanuel@lcu.edu.ng</p>
+</body></html>

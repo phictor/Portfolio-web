@@ -1,29 +1,52 @@
-import { facts } from '../components/text.mjs';
+import { doc } from '../components/doc.mjs';
 import { growth } from '../components/growth.mjs';
 
-const exams = {
-  title: 'Running exams for a department that grew about sixfold',
-  text: 'I was Assistant Examination Officer in 2021 and Examination Officer from 2022 until I handed over in September 2026.',
-  bars: [
-    ['Students in 2021', '300+', 300],
-    ['Students at handover, September 2026', '1,850', 1850]
+/* In order of professional significance. */
+const sections = [
+  [
+    'Research leadership',
+    'I became Convener of the university’s Centre for Technology, Innovation and Advanced Research Development (CTIARD) in May 2025, with the approval of the university council. I’m launching its research incubator, with tracks in AI and software engineering.'
+  ],
+  [
+    'Editorial leadership',
+    'I founded the Journal of Technology Innovation and Advanced Research Development (JTIARD), CTIARD’s journal, and I’m its Editor-in-Chief.',
+    'I was also a pioneering Associate Editor of Bridges, now the faculty journal.'
+  ],
+  [
+    'Academic programme coordination',
+    'Since 2026 I’ve been PGD Coordinator for the board of computing departments: Computer Science, Software Engineering, Cybersecurity and Information Technology.',
+    'I coordinated Software Engineering before it became a department of its own.'
+  ],
+  [
+    'Institutional compliance',
+    'I’m Compliance Officer for the same four computing programmes. I was also a key member of the department’s 2022 accreditation exercise.'
+  ],
+  [
+    'Examination administration',
+    'I was Assistant Examination Officer in 2021 and Examination Officer from 2022 until I handed over in September 2026. The department grew about sixfold in that time.',
+    { html: growth([
+      ['Students in 2021', '300+', 300],
+      ['Students at handover, September 2026', '1,850', 1850]
+    ]) }
+  ],
+  [
+    'Scholarly peer review',
+    'Reviewer for Elsevier, 2024, and Springer Nature, 2024 and 2025.',
+    'I served on the faculty conference committees in 2022, 2024 and 2026, reviewed papers and chaired a session.'
+  ],
+  [
+    'Professional memberships',
+    'Nigeria Computer Society (NCS), IEEE, and the Internet Society Nigeria Chapter.'
+  ],
+  [
+    'Public lecture',
+    'AI adoption, for the Lagos State Records and Archives Bureau (LASRAB), 2026.'
   ]
-};
-
-const duties = [
-  ['CTIARD', 'Convener of the university’s Centre for Technology, Innovation and Advanced Research Development. I’m launching its research incubator.'],
-  ['Journals', 'Founder and Editor-in-Chief of JTIARD, the Journal of Technology Innovation and Advanced Research Development. Pioneering Associate Editor of Bridges, now the faculty journal.'],
-  ['Faculty', 'Served on the faculty conference committees in 2022, 2024 and 2026, reviewed papers and chaired a session.'],
-  ['Compliance', 'Compliance Officer for Computer Science, Software Engineering, Cybersecurity and Information Technology.'],
-  ['Peer review', 'Reviewer for Elsevier, 2024, and Springer Nature, 2024 and 2025.'],
-  ['Public lecture', 'AI adoption, for the Lagos State Records and Archives Bureau (LASRAB), 2026.'],
-  ['Memberships', 'Nigeria Computer Society (NCS), IEEE, and the Internet Society Nigeria Chapter.'],
-  ['Programmes', 'Coordinated Software Engineering before it became a department of its own.']
 ];
 
 export default {
   title: 'Leadership and service',
-  description: 'CTIARD, examinations, journals, faculty committees, compliance, peer review and memberships.',
+  description: 'Research leadership at CTIARD, journal editing, programme coordination, compliance, examinations, peer review and memberships.',
   scene: 'hall',
-  content: growth(exams) + '\n' + facts(duties, 'duties')
+  content: doc(sections)
 };

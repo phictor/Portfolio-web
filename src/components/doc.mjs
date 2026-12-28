@@ -1,5 +1,10 @@
-/* A page of plain sections, such as the privacy page. */
-export const doc = (updated, sections) => `<div class="doc">
-<p class="soft">Last updated ${updated}</p>
-${sections.map(([title, ...text]) => `<section><h2>${title}</h2><div>${text.map(t => `<p>${t}</p>`).join('')}</div></section>`).join('\n')}
+/* Plain sections, title on one side and content on the other: [title, ...content].
+   A plain string becomes a paragraph; use { html } for a list, link row or figure. */
+export const sections = list => list.map(([title, ...content]) => `<section><h2>${title}</h2><div>${content.map(c => c.html || `<p>${c}</p>`).join('')}</div></section>`).join('\n');
+
+/* A page made only of sections. */
+export const doc = (list, top = '') => `<div class="doc">
+${top}${sections(list)}
 </div>`;
+
+export const updatedOn = date => `<p class="soft">Last updated ${date}</p>\n`;
