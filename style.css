@@ -133,3 +133,15 @@ footer .in{display:grid;gap:26px;position:relative;z-index:1;justify-items:start
 /* Justified paragraphs, hyphenated so narrow columns don't open wide gaps */
 .intro .lead,.feature>div>p,.fig figcaption,.pair p,.tiles p:not(.kind),.roles p,.doc section p,footer .lead{text-align:justify;text-wrap:wrap;-webkit-hyphens:auto;hyphens:auto;hyphenate-limit-chars:7 3 3}
 .doc section p:has(a[href^=mailto]){text-align:start;-webkit-hyphens:none;hyphens:none}
+
+/* Service */
+.service{margin-top:clamp(56px,7vw,100px)}
+.exam{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:32px clamp(32px,6vw,96px);align-items:end}
+.exam>div{display:grid;gap:18px}.exam h2{margin-bottom:clamp(8px,1.5vw,20px)}
+.grow{display:grid;gap:22px}.grow div{display:grid;gap:6px}.grow dt{font-size:16px}.grow dd{order:-1;font-size:clamp(34px,5vw,68px);font-weight:800;letter-spacing:-.02em;line-height:1}
+.grow div::after{content:"";height:18px;border-radius:5px;width:var(--v);background:var(--ink)}.grow div:last-child::after{background:var(--clay)}
+.duties{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(32px,6vw,96px);margin-top:clamp(40px,5vw,72px)}
+.duties div{border-top:1px solid color-mix(in srgb,var(--ink) 28%,transparent);padding:16px 0 22px;display:grid;grid-template-columns:minmax(0,9.5em) minmax(0,1fr);gap:4px 20px}
+.duties dt{font-weight:800;line-height:1.4}.duties dd{line-height:1.5;text-wrap:pretty}
+@media(max-width:900px){.exam,.duties{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){.duties div{grid-template-columns:minmax(0,1fr)}}
