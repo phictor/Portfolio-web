@@ -6,7 +6,7 @@ Personal website of Dr Emmanuel A. Adediran. Plain HTML, CSS and JavaScript, wit
 - `research.html`, `teaching.html`, `publications.html`, `products.html`, `service.html`, `career.html`: one page per section
 - `style.css`: colours, type and layout (colours are at the top)
 - `cinema.css`: motion for the research figures (off for visitors who reduce motion)
-- `site.js`: the picture on each page (`scenes`, chosen by `data-scene` in the page), its time-of-day light, the menu, and the publications filter
+- `site.js`: the picture on each page (`scenes`, chosen by `data-scene` in the page), its time-of-day light (scrolling plays one whole day), the menu, and the publications filter
 - `privacy.html`: privacy, cookies, terms, copyright and accessibility. Update it before adding analytics, a form, or embedded content
 - `fonts/`: Rethink Sans, served from this site, with its licence
 

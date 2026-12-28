@@ -146,7 +146,7 @@ const scene = document.getElementById('scene');
 if (scene) layers.push(...(scenes[scene.dataset.scene] || scenes.city)());
 
 const small = innerWidth < 641, near = small && !!scene?.dataset.scene; // phones: keep both landmarks in view, or move in on the other pictures
-const svg = (inner, h, close) => `<svg viewBox="${close ? '500 0 1130' : (small ? 70 : 0) + ' 0 1600'} ${h}" preserveAspectRatio="xMidYMax slice" aria-hidden="true">${inner}</svg>`;
+const svg = (inner, h, close) => `<svg viewBox="${close ? '620 0 1130' : (small ? 70 : 0) + ' 0 1600'} ${h}" preserveAspectRatio="xMidYMax slice" aria-hidden="true">${inner}</svg>`;
 if (scene) scene.innerHTML = layers.map(l => svg(l[1], 620, near)).join('');
 if (document.getElementById('roofs')) document.getElementById('roofs').innerHTML = svg(`<g style="--n:20%">${row(1600, 130, 84, 12, 2)}</g>` + row(1600, 210, 126, 12, 5), 300);
 
@@ -192,7 +192,7 @@ function light(hour) {
     set('nav', `rgb(${ink(sky[0])})`); set('hi', `rgb(${text})`); set('btn', text === NAVY ? '#fff' : '#171d4d');
     hero.dataset.time = t < .5 ? a : b;
   }
-  const orb = (id, s, x0, x1, r) => { const u = s * Math.PI; $(id).setAttribute('transform', `translate(${f(mix(x0, x1, s))} ${f(470 - Math.sin(u) * r * (near ? .6 : 1))})`); };
+  const orb = (id, s, x0, x1, r) => { const u = s * Math.PI; $(id).setAttribute('transform', `translate(${f(mix(x0, x1, s))} ${f(470 - Math.sin(u) * r)})`); };
   orb('sun', clamp((h - 5.2) / 13.6), 740, 1240, 330);
   orb('moon', clamp(((h + 24 - 18.6) % 24) / 11), 960, 1330, 340);
 }
@@ -206,12 +206,12 @@ function tick() {
   say(chosen < 0 ? `${h % 12 || 12}:${m} ${h < 12 ? 'am' : 'pm'} in Ibadan` : stops[chosen][0] + ' in Ibadan');
   if (cine) film(); else light(now);
 }
-/* The film: scrolling moves the hour on. A whole day passes on the home page, half a day on the others. At the top it is the real time again. */
+/* The film: scrolling moves the hour on by one whole day. On the home page the city holds still until the day has passed; on the others it lasts the length of the page. */
+const passed = () => { const end = root.scrollHeight - innerHeight; return clamp(scrollY / Math.max(1, mini ? end : Math.min(end, hero.parentElement.offsetHeight - hero.offsetHeight))); };
 function film() {
-  const far = Math.max(1, Math.min(hero.offsetHeight, root.scrollHeight - innerHeight)), p = clamp(scrollY / far);
-  const h = (now + p * (mini ? 12 : 24)) % 24, m = Math.floor(h * 60);
+  const p = passed(), h = (now + p * 24) % 24, m = Math.floor(h * 60);
   light(h);
-  if (p > 0) clock.textContent = `${(m / 60 | 0) % 12 || 12}:${String(m % 60 - m % 5).padStart(2, '0')} ${m < 720 ? 'am' : 'pm'} in Ibadan`;
+  if (p > 0 && p < 1) clock.textContent = `${(m / 60 | 0) % 12 || 12}:${String(m % 60 - m % 5).padStart(2, '0')} ${m < 720 ? 'am' : 'pm'} in Ibadan`;
   else if (clock.textContent !== label) clock.textContent = label;
 }
 if (clock) clock.onclick = () => { const n = stops.findIndex(s => s[1] > now + .1); chosen = n < 0 ? 0 : n; tick(); };
@@ -221,10 +221,10 @@ const els = scene ? [...scene.children] : [];
 let px = 0;
 function play() {
   if (!hero) return;
-  const p = clamp(scrollY / hero.offsetHeight);
+  const p = Math.sin(passed() * Math.PI);
   if (hero.getBoundingClientRect().bottom < 0) return;
   film();
-  els.forEach((e, i) => { const d = layers[i][0]; e.style.transform = `translate3d(${f(-px * d * 34)}px,${f((1 - d) * p * 90)}px,0)`; });
+  els.forEach((e, i) => { const d = layers[i][0]; e.style.transform = `translate3d(${f(-px * d * 34)}px,${f((1 - d) * p * 36)}px,0)`; });
 }
 
 /* Research figures: the scan and the 800 answers follow the scroll. */
@@ -255,10 +255,9 @@ if ($('dots')) $('dots').innerHTML = d;
 
 if (hero) { tick(); setInterval(tick, 20000); }
 if (cine) {
-  /* On the home page the city stays put while the links slide over it. */
+  /* On the home page the city stays put until the day has passed. */
   const pin = () => { if (hero && !mini) hero.style.top = Math.min(56, innerHeight - hero.offsetHeight) + 'px'; };
   pin(); addEventListener('resize', pin);
-  hero?.addEventListener('focusin', e => { if (!mini && scrollY > 0 && e.target.matches(':focus-visible')) scrollTo(0, 0); });
   let queued = false;
   const frame = () => { queued = false; play(); figures(); };
   const ask = () => { if (!queued) { queued = true; requestAnimationFrame(frame); } };
