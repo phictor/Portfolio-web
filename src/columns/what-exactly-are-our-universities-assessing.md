@@ -2,7 +2,7 @@ The Adediran Perspective
 
 Title: What Exactly Are Our Universities Assessing?
 
-Date: 29 December 2026
+Date: 7 December 2026
 
 Summary: The growing use of generative artificial intelligence in higher education exposes a longstanding weakness in academic assessment. Universities must reconsider the evidence upon which they award marks, certify competence and confer degrees.
 Write here.
