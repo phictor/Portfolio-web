@@ -129,3 +129,7 @@ footer .in{display:grid;gap:26px;position:relative;z-index:1;justify-items:start
 .doc section>div{display:grid;gap:14px}.doc h2{font-size:clamp(24px,2.6vw,34px);line-height:1.12}
 .back{display:inline-flex;align-items:center;min-height:44px;font-weight:700}
 @media(max-width:760px){.doc section{grid-template-columns:minmax(0,1fr)}}
+
+/* Justified paragraphs, hyphenated so narrow columns don't open wide gaps */
+.intro .lead,.feature>div>p,.fig figcaption,.pair p,.tiles p:not(.kind),.roles p,.doc section p,footer .lead{text-align:justify;text-wrap:wrap;-webkit-hyphens:auto;hyphens:auto;hyphenate-limit-chars:7 3 3}
+.doc section p:has(a[href^=mailto]){text-align:start;-webkit-hyphens:none;hyphens:none}
