@@ -1,0 +1,37 @@
+/* Paints used by the drawings in js/services. --n is haze by distance */
+.c0,.c1,.c2,.c3,.c4,.c5,.w,.t1,.t2,.t3,.rg,.dr,.b1,.b2,.road,.path { fill:color-mix(in srgb,color-mix(in srgb,var(--f),var(--haze) var(--n,0%)),var(--dark) var(--d)) }
+.c0 { --f:#d9602f }
+.c1 { --f:#c4502a }
+.c2 { --f:#e67f49 }
+.c3 { --f:#b04325 }
+.c4 { --f:#cf6d40 }
+.c5 { --f:#9c3a25 }
+.w { --f:var(--w) }
+.t1 { --f:#1f5c45 }
+.t2 { --f:#2f7a55 }
+.t3 { --f:#5fa873 }
+.rg { --f:#ffc7a6 }
+.dr { --f:#7d3a26 }
+.sh { fill:var(--dark); opacity:.24 }
+.win { fill:var(--win) }
+.lit { fill:var(--lit) }
+.ln { stroke:#6d2415; stroke-opacity:.32; fill:none }
+.h1 { fill:color-mix(in srgb,var(--haze),var(--s3) 30%) }
+.h2 { fill:color-mix(in srgb,var(--haze),#4d58b8 28%) }
+.h3 { fill:color-mix(in srgb,var(--haze),#232f86 48%) }
+.orb { fill:var(--orb) }
+.glow { fill:var(--orb); opacity:.18 }
+.star { fill:#fff; opacity:var(--star) }
+.cloud { fill:var(--cloud); opacity:.75 }
+.bird { stroke:var(--hi); fill:none; stroke-width:3; stroke-linecap:round }
+.b1 { --f:#3a49ad }
+.b2 { --f:#8c9cf2 }
+.road { --f:#565d8c }
+.path { --f:#f3d3b4 }
+.dash { fill:none; stroke:#fff3ea; stroke-width:4; stroke-dasharray:22 18; opacity:.8 }
+.sea { fill:color-mix(in srgb,var(--haze),var(--s1) 45%) }
+.wave { stroke:var(--orb); opacity:.4; stroke-linecap:round }
+.ln2 { stroke:color-mix(in srgb,#fff3ea,var(--dark) var(--d)); fill:none }
+.ln3 { stroke:#232f86; opacity:.45; fill:none }
+.net { stroke:var(--hi); opacity:.4; fill:none }
+.node { fill:#e67f49; stroke:var(--hi); stroke-width:2.5 }

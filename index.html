@@ -1,4 +1,5 @@
 <!DOCTYPE html>
+<!-- Built from src/pages. Edit there, then run: node build.mjs -->
 <html lang="en-GB">
 <head>
 <meta charset="utf-8">
@@ -11,11 +12,22 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23232f86'/%3E%3Cpath d='M3 20 9 10h14l6 10z' fill='%23e0683c'/%3E%3Cpath d='M6 20h20v7H6z' fill='%23fff'/%3E%3C/svg%3E">
 <link rel="preload" href="fonts/rethink-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
-<link rel="stylesheet" href="cinema.css">
+<link rel="modulepreload" href="js/services/draw.js">
+<link rel="modulepreload" href="js/services/light.js">
+<link rel="modulepreload" href="js/services/page.js">
+<link rel="modulepreload" href="js/services/scenes.js">
+<link rel="modulepreload" href="js/services/time.js">
+<link rel="modulepreload" href="js/hooks/use-copy.js">
+<link rel="modulepreload" href="js/hooks/use-figures.js">
+<link rel="modulepreload" href="js/hooks/use-filter.js">
+<link rel="modulepreload" href="js/hooks/use-menu.js">
+<link rel="modulepreload" href="js/hooks/use-old-links.js">
+<link rel="modulepreload" href="js/hooks/use-scene.js">
+<link rel="modulepreload" href="js/hooks/use-swipe.js">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Emmanuel Adebowale Adediran","honorificPrefix":"Dr","jobTitle":["Lecturer","Convener, CTIARD"],"worksFor":{"@type":"CollegeOrUniversity","name":"Lead City University"},"sameAs":["https://scholar.google.com/citations?user=i-OIwjIAAAAJ","https://orcid.org/0000-0002-4064-4607","https://www.researchgate.net/profile/Emmanuel-Adediran-5","https://www.linkedin.com/in/emmanuel-adediran-162160100","https://github.com/phictor"]}</script>
 </head>
 <body>
-<a class="skip" href="#more">Skip to content</a>
+<a class="skip" href="#content">Skip to content</a>
 <header class="bar"><div class="pad">
 <a class="home" href="index.html">Emmanuel Adediran</a>
 <button type="button" id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
@@ -23,7 +35,7 @@
 </div></header>
 <main>
 <div class="film">
-<div class="hero" id="top" data-time="day">
+<div class="hero" id="top">
 <div class="title pad">
 <h1><span>Emmanuel</span> <span>Adediran, <small>PhD</small></span></h1>
 <p class="who">Software Engineering Researcher · Lecturer · Technology Entrepreneur</p>
@@ -33,7 +45,7 @@
 <div class="scene" id="scene" role="img" aria-label="Illustration of Ibadan: terracotta roofs over the hills, with Mapo Hall and Cocoa House"></div>
 </div>
 </div>
-<nav class="doors pad" id="more" aria-label="Sections">
+<nav class="doors pad" id="content" aria-label="Sections">
 <a href="research.html"><strong>Research</strong><span>BugsplorerPy finds 80.1% of the defective lines by checking the riskiest 20% of the code.</span></a>
 <a href="publications.html"><strong>Publications</strong><span>22 publications, from 2022 to 2026.</span></a>
 <a href="products.html"><strong>Products and companies</strong><span>Provenir, AI agents for documents, AgriSense, EA Hub and Bytechain.</span></a>
@@ -42,7 +54,7 @@
 <a href="career.html"><strong>Education and career</strong><span>PhD in Software Engineering, 2025. Lecturer since 2021.</span></a>
 </nav>
 </main>
-<footer id="contact" class="slim">
+<footer id="contact">
 <div class="in pad"><h2>Let’s work on something together</h2>
 <p class="lead">Write to me about research collaboration, supervision, training or a product idea.</p>
 <a class="mail" href="mailto:adediran.emmanuel@lcu.edu.ng">adediran.emmanuel@lcu.edu.ng</a>
@@ -51,6 +63,6 @@
 <p class="legal"><span>Dr Emmanuel Adebowale Adediran, Department of Software Engineering, Lead City University, Ibadan, Nigeria</span> <span>Convener, Centre for Technology, Innovation and Advanced Research Development (CTIARD)</span> <span>© 2026 Emmanuel Adediran</span> <a href="privacy.html">Privacy, terms and accessibility</a></p></div>
 <div class="roofs" id="roofs"></div>
 </footer>
-<script src="site.js"></script>
+<script type="module" src="js/site.js"></script>
 </body>
 </html>

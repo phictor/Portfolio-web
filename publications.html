@@ -1,4 +1,5 @@
 <!DOCTYPE html>
+<!-- Built from src/pages. Edit there, then run: node build.mjs -->
 <html lang="en-GB">
 <head>
 <meta charset="utf-8">
@@ -10,7 +11,18 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23232f86'/%3E%3Cpath d='M3 20 9 10h14l6 10z' fill='%23e0683c'/%3E%3Cpath d='M6 20h20v7H6z' fill='%23fff'/%3E%3C/svg%3E">
 <link rel="preload" href="fonts/rethink-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
-<link rel="stylesheet" href="cinema.css">
+<link rel="modulepreload" href="js/services/draw.js">
+<link rel="modulepreload" href="js/services/light.js">
+<link rel="modulepreload" href="js/services/page.js">
+<link rel="modulepreload" href="js/services/scenes.js">
+<link rel="modulepreload" href="js/services/time.js">
+<link rel="modulepreload" href="js/hooks/use-copy.js">
+<link rel="modulepreload" href="js/hooks/use-figures.js">
+<link rel="modulepreload" href="js/hooks/use-filter.js">
+<link rel="modulepreload" href="js/hooks/use-menu.js">
+<link rel="modulepreload" href="js/hooks/use-old-links.js">
+<link rel="modulepreload" href="js/hooks/use-scene.js">
+<link rel="modulepreload" href="js/hooks/use-swipe.js">
 </head>
 <body>
 <a class="skip" href="#content">Skip to content</a>
@@ -20,10 +32,10 @@
 <nav id="nav" aria-label="Main"><a href="research.html">Research</a><a href="teaching.html">Teaching</a><a href="publications.html" aria-current="page">Publications</a><a href="products.html">Products</a><a href="service.html">Service</a><a href="career.html">Career</a><a href="#contact">Contact</a></nav>
 </div></header>
 <main>
-<div class="hero mini" id="top" data-time="day">
+<div class="hero mini" id="top">
 <div class="view"><div class="scene" id="scene" data-scene="books" aria-hidden="true"></div><button type="button" id="clock" title="Change the light">Ibadan</button></div>
 <div class="title pad"><h1>Publications</h1><p class="lead">Also on <a href="https://scholar.google.com/citations?hl=en&amp;user=i-OIwjIAAAAJ">Google Scholar</a>, <a href="https://orcid.org/0000-0002-4064-4607">ORCID</a> and <a href="https://www.researchgate.net/profile/Emmanuel-Adediran-5">ResearchGate</a>.</p></div>
-<section class="band pad" id="content">
+<div class="band pad" id="content">
 <div class="list">
 <div class="tabs" role="group" aria-label="Filter publications"><button type="button" value="s" aria-pressed="false">Selected 4</button><button type="button" value="all" aria-pressed="true">All 22</button><button type="button" value="j" aria-pressed="false">Journal articles 10</button><button type="button" value="c" aria-pressed="false">Conference papers 2</button><button type="button" value="p" aria-pressed="false">Preprints and reports 7</button><button type="button" value="o" aria-pressed="false">Handbook and university serials 3</button></div>
 <div class="year" id="selected"><h2>Selected</h2><ul>
@@ -65,10 +77,10 @@
 <li data-t="j"><h3><a href="https://doi.org/10.5281/zenodo.7442150">Emerging Technologies Involvement in E-learning: An Expository Using Progressive Web Application</a></h3><p class="type">Journal article</p><p><b>E. Adediran</b>, W. Ajayi<br>International Journal of Recent Research in Mathematics, Computer Science and Information Technology, 9(2), 18–23</p></li>
 </ul></div>
 </div>
-</section>
+</div>
 </div>
 </main>
-<footer id="contact" class="slim">
+<footer id="contact">
 <div class="in pad"><h2>Let’s work on something together</h2>
 <p class="lead">Write to me about research collaboration, supervision, training or a product idea.</p>
 <a class="mail" href="mailto:adediran.emmanuel@lcu.edu.ng">adediran.emmanuel@lcu.edu.ng</a>
@@ -76,6 +88,6 @@
 <div class="links"><a href="https://scholar.google.com/citations?hl=en&amp;user=i-OIwjIAAAAJ">Google Scholar</a><a href="https://orcid.org/0000-0002-4064-4607">ORCID</a><a href="https://www.researchgate.net/profile/Emmanuel-Adediran-5">ResearchGate</a><a href="https://www.linkedin.com/in/emmanuel-adediran-162160100">LinkedIn</a><a href="https://github.com/phictor">GitHub</a><a href="#top">Back to top</a></div>
 <p class="legal"><span>Dr Emmanuel Adebowale Adediran, Department of Software Engineering, Lead City University, Ibadan, Nigeria</span> <span>Convener, Centre for Technology, Innovation and Advanced Research Development (CTIARD)</span> <span>© 2026 Emmanuel Adediran</span> <a href="privacy.html">Privacy, terms and accessibility</a></p></div>
 </footer>
-<script src="site.js"></script>
+<script type="module" src="js/site.js"></script>
 </body>
 </html>

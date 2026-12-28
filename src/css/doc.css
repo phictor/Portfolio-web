@@ -1,0 +1,10 @@
+/* Plain sections, such as the privacy page */
+.doc { padding-block:28px clamp(72px,10vw,130px); padding-top:28px }
+.doc section { border-top:2px solid var(--ink); margin-top:clamp(40px,5vw,64px); padding-top:22px; display:grid; grid-template-columns:minmax(0,1fr) minmax(0,2fr); gap:18px clamp(32px,6vw,96px) }
+.doc section>div { display:grid; gap:14px }
+.doc h2 { font-size:clamp(24px,2.6vw,34px); line-height:1.12 }
+.doc section:first-of-type { margin-top:28px }
+
+@media (max-width:760px) {
+  .doc section { grid-template-columns:minmax(0,1fr) }
+}

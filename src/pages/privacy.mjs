@@ -1,0 +1,49 @@
+import { doc } from '../components/doc.mjs';
+
+const updated = '28 December 2026';
+
+/* Each section: its title, then its paragraphs. */
+const sections = [
+  [
+    'Who runs this site',
+    'This is the personal website of Dr Emmanuel Adebowale Adediran, Department of Software Engineering, Lead City University, Ibadan, Nigeria. I’m also Convener of the university’s Centre for Technology, Innovation and Advanced Research Development (CTIARD).',
+    'For anything on this page, write to <a href="mailto:adediran.emmanuel@lcu.edu.ng">adediran.emmanuel@lcu.edu.ng</a>.'
+  ],
+  [
+    'Your privacy',
+    'This site has no contact form, account, newsletter, advert or analytics, and it doesn’t load anything from other companies while you read it.',
+    'The company that hosts the site may record technical details of each visit, such as your IP address, browser and the time, to deliver the pages and keep them secure. Its own privacy policy covers that.',
+    'If you email me, I receive your address and whatever you write. I use it to reply and to deal with what you asked about. I don’t sell it or add you to a mailing list. My email is provided by Lead City University.',
+    'You can ask me what I hold about you, or ask me to correct or delete it. If you’re in Nigeria and unhappy with my answer, you can complain to the Nigeria Data Protection Commission. Elsewhere, you can contact your own data protection authority.'
+  ],
+  [
+    'Cookies',
+    'This site sets no cookies and stores nothing in your browser, so there’s no consent banner to click.'
+  ],
+  [
+    'Links to other sites',
+    'Papers, profiles and code open on other sites, such as Google Scholar, ORCID and journal pages. Those sites have their own privacy and cookie policies.'
+  ],
+  [
+    'Using this site',
+    'The site is for general information about my work. I try to keep it accurate, but details can go out of date. If something is wrong, tell me and I’ll look into it.',
+    'Research results are described with their limits. The pages linked beside each result are the full record. Products marked as prototypes aren’t offered for sale here, and nothing on this site is an offer or a contract.'
+  ],
+  [
+    'Copyright',
+    'The text, page design and illustrations are © 2026 Emmanuel Adediran. You’re welcome to link to the site and to quote short passages with credit. Published papers belong to their authors or publishers, under the terms on each paper’s page.',
+    'The illustrations were drawn for this site, with no stock photos. The typeface is Rethink Sans, used under the <a href="fonts/OFL.txt">SIL Open Font License</a>. Product and company names belong to their owners.'
+  ],
+  [
+    'Accessibility',
+    'The site is designed to work with a keyboard, a screen reader and enlarged text. If your device is set to reduce motion, the opening scene stays still.',
+    'If any part is hard to use, write to <a href="mailto:adediran.emmanuel@lcu.edu.ng">adediran.emmanuel@lcu.edu.ng</a> and I’ll send you the information another way.'
+  ]
+];
+
+export default {
+  title: 'Privacy, terms and accessibility',
+  description: 'How Emmanuel Adediran’s website handles privacy, cookies, copyright and accessibility.',
+  scene: 'woods',
+  content: doc(updated, sections)
+};

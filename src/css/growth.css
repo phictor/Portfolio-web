@@ -1,0 +1,18 @@
+/* A short story beside bars that compare totals */
+.exam { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.25fr); gap:32px clamp(32px,6vw,96px); align-items:end }
+.exam>div { display:grid; gap:18px }
+.grow { display:grid; gap:22px }
+.grow div { display:grid; gap:6px }
+.grow dt { font-size:16px }
+.grow dd { order:-1; font-size:clamp(34px,5vw,68px); font-weight:800; letter-spacing:-.02em; line-height:1 }
+.grow div::after { content:""; height:18px; border-radius:5px; width:var(--v); background:var(--ink) }
+.grow div:last-child::after { background:var(--clay) }
+.mini .exam { align-items:start }
+
+@media (max-width:900px) {
+  .exam { grid-template-columns:minmax(0,1fr) }
+}
+
+@media (max-width:640px) {
+  .exam { gap:22px }
+}

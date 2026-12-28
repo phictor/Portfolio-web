@@ -1,0 +1,52 @@
+/* Details that appear on every page. */
+export const site = {
+  name: 'Emmanuel Adediran',
+  email: 'adediran.emmanuel@lcu.edu.ng',
+  legal: [
+    'Dr Emmanuel Adebowale Adediran, Department of Software Engineering, Lead City University, Ibadan, Nigeria',
+    'Convener, Centre for Technology, Innovation and Advanced Research Development (CTIARD)',
+    '© 2026 Emmanuel Adediran'
+  ],
+  icon: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23232f86'/%3E%3Cpath d='M3 20 9 10h14l6 10z' fill='%23e0683c'/%3E%3Cpath d='M6 20h20v7H6z' fill='%23fff'/%3E%3C/svg%3E",
+  person: {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Emmanuel Adebowale Adediran",
+    "honorificPrefix": "Dr",
+    "jobTitle": [
+      "Lecturer",
+      "Convener, CTIARD"
+    ],
+    "worksFor": {
+      "@type": "CollegeOrUniversity",
+      "name": "Lead City University"
+    },
+    "sameAs": [
+      "https://scholar.google.com/citations?user=i-OIwjIAAAAJ",
+      "https://orcid.org/0000-0002-4064-4607",
+      "https://www.researchgate.net/profile/Emmanuel-Adediran-5",
+      "https://www.linkedin.com/in/emmanuel-adediran-162160100",
+      "https://github.com/phictor"
+    ]
+  } // for search engines
+};
+
+/* The menu, in order: [text, address]. */
+export const menu = [
+  ['Research', 'research.html'],
+  ['Teaching', 'teaching.html'],
+  ['Publications', 'publications.html'],
+  ['Products', 'products.html'],
+  ['Service', 'service.html'],
+  ['Career', 'career.html'],
+  ['Contact', '#contact']
+];
+
+/* Profiles on other sites: [name, address]. */
+export const profiles = [
+  ['Google Scholar', 'https://scholar.google.com/citations?hl=en&amp;user=i-OIwjIAAAAJ'],
+  ['ORCID', 'https://orcid.org/0000-0002-4064-4607'],
+  ['ResearchGate', 'https://www.researchgate.net/profile/Emmanuel-Adediran-5'],
+  ['LinkedIn', 'https://www.linkedin.com/in/emmanuel-adediran-162160100'],
+  ['GitHub', 'https://github.com/phictor']
+];

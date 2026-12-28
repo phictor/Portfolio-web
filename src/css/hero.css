@@ -1,0 +1,65 @@
+/* The picture behind each page, its title, the clock and the film */
+.hero { --s1:#86adff; --s2:#cfdcff; --s3:#ffe7d8; --hi:#171d4d; --haze:#c3cffa; --dark:#232f86; --d:0%; --orb:#fffaf0; --w:#fff3ea; --win:#39408a; --lit:#39408a; --star:0; --cloud:#fff; position:relative; display:flex; flex-direction:column; min-height:min(calc(100svh - 56px),860px); overflow:clip; isolation:isolate; color:var(--hi); background:linear-gradient(var(--s1),var(--s2) 52%,var(--s3) 82%) }
+#clock { background:none; border:1.5px solid currentColor; border-radius:99px; min-height:52px; padding:0 20px; font-weight:500; font-size:15px; white-space:nowrap; font-variant-numeric:tabular-nums }
+#clock:hover { background:color-mix(in srgb,currentColor 12%,transparent) }
+.title { position:relative; z-index:2; padding-block:clamp(16px,4vh,52px) 0; display:grid; gap:clamp(16px,2.6vh,26px); justify-items:start; pointer-events:none }
+.title>* { pointer-events:auto }
+h1 span { display:block }
+h1 small { font-size:.5em; letter-spacing:-.01em }
+.who { font-weight:800; font-size:clamp(17px,1.7vw,22px); line-height:1.35 }
+.title .lead { max-width:62ch; font-weight:500; font-size:clamp(17px,1.45vw,20px) }
+.acts { display:flex; flex-wrap:wrap; gap:12px }
+.scene { flex:1; min-height:clamp(170px,30svh,380px); position:relative; margin-top:0; pointer-events:none }
+.scene svg { position:absolute; inset:0; width:100%; height:100%; overflow:visible; will-change:transform }
+.mini { --view:calc(100svh - 56px); display:block; min-height:0; background:none }
+.view { position:sticky; top:56px; height:var(--view); margin-bottom:calc(-1*var(--view)); overflow:clip; background:linear-gradient(var(--s1),var(--s2) 58%,var(--s3) 90%) }
+.mini .scene { position:absolute; inset:0; min-height:0 }
+.mini .scene svg { top:auto; bottom:0; height:min(100%,max(48vw,min(88vw,460px))) }
+.mini .title { min-height:calc(88svh - 56px); align-content:start; padding-block:clamp(24px,5svh,64px) 0; gap:14px }
+.mini h1 { font-size:clamp(38px,5.4vw,76px); line-height:1; letter-spacing:-.02em; margin:0; max-width:16em }
+.mini .title .lead { max-width:44ch; font-size:clamp(18px,1.6vw,22px) }
+.mini .title a { color:inherit }
+.mini .band { position:relative; z-index:1; pointer-events:none; background:none; display:grid; grid-template-columns:minmax(0,1120px); justify-content:center; gap:clamp(72px,20svh,190px); padding-block:0 clamp(110px,34svh,320px) }
+.mini .band>* { pointer-events:auto; margin-top:0; background:var(--bg); color:var(--ink); border-radius:24px; padding:clamp(20px,3.4vw,48px) }
+.mini .blush>* { background:var(--blush) }
+.mini #clock { position:absolute; top:18px; right:max(5vw,18px,calc(50vw - 640px)); min-height:44px; background:var(--s1); color:var(--nav,inherit) }
+.cine .film::after { content:""; display:block; height:110svh }
+.film .hero { min-height:calc(100svh - 56px) }
+.cine .film .hero { position:sticky; top:56px }
+
+@media (min-width:901px) {
+  #clock { position:absolute; top:18px; right:max(5vw,18px,calc(50vw - 640px)); color:var(--nav,inherit); min-height:44px }
+}
+
+@media (max-width:640px) {
+  .acts { gap:10px }
+  .acts .btn,#clock { min-height:46px; padding:0 18px; font-size:16px }
+  .mini .band { padding-inline:12px }
+  .mini .band>* { border-radius:18px; padding:20px 18px }
+}
+
+@media (max-height:520px) and (min-width:600px) {
+  .hero { min-height:0 }
+  .title { padding-block:18px 0 }
+  h1 span { display:inline }
+  .title .lead { max-width:min(62ch,56vw) }
+  .who { max-width:60vw }
+  .scene { min-height:96px }
+  .film .scene svg:nth-child(5) { display:none }
+  #clock { position:absolute; top:18px; right:5vw; color:var(--nav,inherit); min-height:44px }
+}
+
+@media (min-width:641px) {
+  .mini .title>* { max-width:min(44ch,56vw) }
+  .mini h1 { max-width:min(16em,60vw) }
+}
+
+@media (max-width:900px) {
+  .mini .title { min-height:calc(100svh - 56px - 34px) }
+  .mini .scene svg { height:min(100%,max(48vw,60svh)) }
+  .mini #clock { top:auto; bottom:46px; right:auto; left:max(5vw,18px); padding:0 16px; font-size:15px }
+}
+
+@media (max-height:520px) {
+  .film .title a[href="#contact"] { background:var(--s2) }
+}
