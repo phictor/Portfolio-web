@@ -145,3 +145,5 @@ footer .in{display:grid;gap:26px;position:relative;z-index:1;justify-items:start
 .duties dt{font-weight:800;line-height:1.4}.duties dd{line-height:1.5;text-wrap:pretty}
 @media(max-width:900px){.exam,.duties{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:480px){.duties div{grid-template-columns:minmax(0,1fr)}}
+.firms{margin-top:clamp(48px,6vw,80px)}.firms .kind{font-weight:700;color:var(--soft)}
+@media(max-width:640px){.firms{gap:28px}}
