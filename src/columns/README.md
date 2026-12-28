@@ -25,6 +25,6 @@ A paragraph with **bold**, *italics* and [a link](https://example.com).
 > A quotation
 ```
 
-Leave a blank line between paragraphs. A short line on its own with no full stop also becomes a heading, and `---` draws a dividing line. To correct a column, open its file and press the pencil. To take one down, delete its file.
+Leave a blank line between paragraphs. A short line on its own with no full stop also becomes a heading (if a heading ends in a question mark, put `## ` in front of it), and `---` draws a dividing line. To correct a column, open its file and press the pencil. To take one down, delete its file.
 
 This repository is public, so anyone can read a file here, and its old versions, once you save it. Keep drafts somewhere else.

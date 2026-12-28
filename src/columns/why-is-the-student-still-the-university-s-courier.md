@@ -75,7 +75,7 @@ An assessment confined to departmental expenditure or internal processing time c
 
 A more comprehensive evaluation would produce a rather different conclusion.
 
-What should a digital university remember?
+## What should a digital university remember?
 
 In teaching software engineering, one encounters the familiar principle that the design of a system should reflect the relationships between the entities and processes it represents.
 
@@ -159,4 +159,4 @@ The student came to the university to acquire knowledge. It should hardly be his
 
 Emmanuel Adediran, PhD, is a software engineering researcher, lecturer and technology entrepreneur with interests in intelligent systems, software reliability, digital transformation and higher education.
 
-The Adediran Perspective is a weekly column examining technology, education, research, institutional development and contemporary society. The views expressed are personal
+The Adediran Perspective is a weekly column examining technology, education, research, institutional development and contemporary society. The views expressed are personal.

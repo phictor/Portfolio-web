@@ -25,7 +25,7 @@ function read(name) {
   const date = new Date(dmy ? Date.UTC(dmy[3], dmy[2] - 1, dmy[1]) : /^\d{4}-\d\d-\d\d$/.test(about.date) ? about.date : `${(about.date || '').replace(/(\d)(st|nd|rd|th)\b/, '$1')} UTC`);
   if (!about.date || isNaN(date)) stop('add a date at the top, such as "date: 15 January 2027"');
   if (!body) stop('write the column below the title, date and summary');
-  const slug = (/^my-column/i.test(name) ? about.title : name.slice(0, -3)).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+  const slug = (/^my-column/i.test(name) ? about.title : name.slice(0, -3)).replace(/['’]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
   if (!slug) stop('use letters or numbers in the file name');
   const words = plain(body), first = plain(body.split(/\n\s*\n/).find(p => !p.startsWith('#')) || '');
   return {
