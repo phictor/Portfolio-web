@@ -4,7 +4,7 @@ Title: Why Is the Student Still the University’s Courier?
 
 Date: 14 December 2026
 
-Summary: Nigerian universities have invested considerably in digital platforms, electronic payment systems and automated administrative processes. Yet students frequently remain responsible for transferring information between offices within the same institution. The persistence of this practice raises fundamental questions about what universities understand by digital transformation and whose convenience their technological investments are intended to serve.
+Summary: Universities have gone digital, yet students still carry papers from office to office to prove what the university already knows.
 
 
 Consider the experience of a student who has successfully paid the prescribed university fees through an institution’s designated electronic payment platform. The transaction is acknowledged, a receipt is generated, and the student’s bank account is debited accordingly.
