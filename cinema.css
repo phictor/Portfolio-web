@@ -1,0 +1,25 @@
+/* Scroll film: only active when site.js adds .cine to <html> (motion allowed). Without it the page is the original, static one. */
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+.btn.main{color:var(--btn,var(--s1))!important}
+.hero nav{color:var(--nav,var(--hi))}
+.lines{display:none}
+.cine .stage{height:480vh;height:480svh}
+.cine .hero{position:sticky;top:0;height:100vh;height:100svh;min-height:0}
+.cine .scene{transform-origin:50% 100%;will-change:transform}
+.cine .lines{color:var(--line);display:block;position:absolute;z-index:2;inset:84px 0 auto;pointer-events:none}
+.lines p{position:absolute;top:0;max-width:15ch;font-size:clamp(38px,5.4vw,78px);font-weight:800;line-height:.98;letter-spacing:-.025em;text-wrap:balance;opacity:0}
+.cine .code i::before{transform:scaleX(var(--q,0));transform-origin:0 50%}
+.cine .code li{transition:background .25s,color .25s}
+.cine .code .now{background:#ffffff1c}
+.cine .code .hot:not(.on){background:none;color:#fff}.cine .code .hot:not(.on) i{background:#ffffff24}
+.cine .code .hot.now{background:#ffffff1c}.cine .code .hot.on{background:#fff}
+.cine #dots circle{opacity:.16}.cine #dots .on{opacity:1}
+.cine .roofs{will-change:transform}
+@media(min-width:901px) and (min-height:640px){
+.cine .pin{height:230vh;margin-top:clamp(24px,4vw,60px)}
+.cine .pin>.feature{position:sticky;top:0;min-height:100vh;margin:0;align-content:center}
+}
+@media(max-width:640px){.cine .stage{height:400vh;height:400svh}.cine .lines{inset-block-start:176px}.cine .scene{min-height:0}}
+@media(min-width:641px) and (max-width:860px){.hero nav{gap:0 16px;font-size:15px}.hero nav a,#clock{flex:none}#clock{padding:0 12px;font-size:14px}}
+@media(min-width:641px) and (max-width:719px){.hero nav{gap:0 9px;font-size:14px}#clock{padding:0 10px;font-size:13px}}
+@media(max-width:374px){.code{font-size:10.5px}.code li{grid-template-columns:minmax(0,1fr) 36px;padding-inline:4px}}

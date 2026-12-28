@@ -1,4 +1,5 @@
 /* Colours: indigo (adire cloth), clay (Ibadan roofs), blush (evening sky) */
+@font-face{font-family:"Rethink Sans";font-weight:400 800;font-display:swap;src:url(fonts/rethink-sans.woff2) format("woff2")}
 :root{color-scheme:light dark;
 --bg:light-dark(#fff,#0f1438);--ink:light-dark(#171d4d,#eef0ff);--soft:light-dark(#4a5079,#b9c0ea);--rule:light-dark(#d3d7ee,#343c7a);
 --link:light-dark(#a83c14,#ff9f78);--clay:#c4502a;--blush:light-dark(#ffe9dc,#1a2054);--panel:light-dark(#232f86,#1f2a7a)}
@@ -9,12 +10,12 @@ h1,h2,h3,h4,p,ul,ol,dl,dd,figure,figcaption{margin:0;padding:0}ul,ol{list-style:
 h1,h2{font-weight:800;letter-spacing:-.02em;text-wrap:balance}
 h2{font-size:clamp(38px,6vw,76px);line-height:.98}
 h3{font-size:clamp(24px,2.6vw,34px);line-height:1.12;letter-spacing:-.01em;font-weight:800;text-wrap:balance}
-h4{font-size:18px;line-height:1.35}
+h4{font-size:18px;line-height:1.35;text-wrap:balance}
 p{max-width:62ch;text-wrap:pretty}
 a{color:var(--link);text-underline-offset:.2em;text-decoration-thickness:1px}a:hover{text-decoration-thickness:2px}
 button{font:inherit;color:inherit;cursor:pointer}
 :focus-visible{outline:3px solid currentColor;outline-offset:3px;border-radius:2px}
-.skip{position:absolute;left:-999px;z-index:9}.skip:focus{left:16px;top:8px;background:#fff;color:#171d4d;padding:12px}
+.skip{position:absolute;left:-999px;top:8px;z-index:9;background:#fff;color:#171d4d;padding:12px}.skip:focus{left:16px}
 .pad{padding-inline:max(5vw,18px,calc(50vw - 640px))}
 .band{padding-block:clamp(72px,10vw,150px)}
 .soft{color:var(--soft)}.lead{font-size:clamp(19px,1.8vw,23px);line-height:1.45;max-width:46ch}
@@ -111,6 +112,7 @@ footer{position:relative;overflow:clip;color:#fff;background:linear-gradient(#0a
 footer .in{display:grid;gap:26px;position:relative;z-index:1;justify-items:start}
 .mail{font-size:clamp(20px,4.9vw,64px);font-weight:800;letter-spacing:-.02em;line-height:1.05;text-decoration-thickness:.05em}
 .links{display:flex;flex-wrap:wrap;gap:0 28px;font-weight:500}.links a{min-height:44px;display:flex;align-items:center}
+.legal{display:flex;flex-wrap:wrap;gap:4px 28px;max-width:none;font-size:15.5px;align-items:center}.legal a{min-height:44px;display:flex;align-items:center}
 #copy{background:#fff;color:#171d4d}
 .roofs{position:relative;height:clamp(200px,24vw,340px);margin-top:24px;--haze:#2a2f78;--dark:#0b1040;--d:52%;--w:#fff3ea;--win:#171b52;--lit:#ffcf7a}
 
@@ -120,3 +122,10 @@ footer .in{display:grid;gap:26px;position:relative;z-index:1;justify-items:start
 .tiles li,.pair,.roles{grid-template-columns:minmax(0,1fr)}.year{grid-template-columns:minmax(0,1fr);gap:14px}.year>h3{position:static}.year li{grid-template-columns:minmax(0,1fr)}.year .type{text-align:left}
 .row,.axis{grid-template-columns:minmax(0,1fr)}.axis>span{display:none}.axis li:nth-child(even){visibility:hidden}.axis li{white-space:nowrap}.row{padding:12px 0 6px}.track{height:18px}.code li{padding:10px 6px;gap:8px}.fig{border-radius:14px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+
+/* Privacy, terms and accessibility page */
+.doc{padding-block:28px clamp(72px,10vw,130px)}.doc h1{font-size:clamp(38px,6vw,76px);line-height:1;margin:clamp(36px,6vw,72px) 0 20px}
+.doc section{border-top:2px solid var(--ink);margin-top:clamp(40px,5vw,64px);padding-top:22px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:18px clamp(32px,6vw,96px)}
+.doc section>div{display:grid;gap:14px}.doc h2{font-size:clamp(24px,2.6vw,34px);line-height:1.12}
+.back{display:inline-flex;align-items:center;min-height:44px;font-weight:700}
+@media(max-width:760px){.doc section{grid-template-columns:minmax(0,1fr)}}

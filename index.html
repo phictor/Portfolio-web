@@ -3,49 +3,52 @@
 <head>
 <meta charset="utf-8">
 <title>Emmanuel Adediran</title>
-<meta name="claude:search" content="Personal portfolio website of a software engineering researcher and AI product builder in Ibadan, Nigeria. Shows research, products, a filterable publications list, leadership roles, a career timeline and contact details. Opens on an illustrated skyline of terracotta roofs whose light follows the local time.">
+<meta name="claude:search" content="Personal portfolio website of a software engineering researcher and AI product builder in Ibadan, Nigeria. Shows research, products, a filterable publications list, leadership roles, a career timeline and contact details. Opens on an illustrated skyline of terracotta roofs that plays through a full day, from sunrise to night, as the reader scrolls.">
 <meta name="description" content="Dr Emmanuel A. Adediran is a software engineering researcher at Lead City University, Ibadan, working on AI that finds faults in code and reasoning that can be checked.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta property="og:title" content="Dr Emmanuel A. Adediran">
 <meta property="og:description" content="Software engineering researcher and AI product builder in Ibadan, Nigeria.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23232f86'/%3E%3Cpath d='M3 20 9 10h14l6 10z' fill='%23e0683c'/%3E%3Cpath d='M6 20h20v7H6z' fill='%23fff'/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rethink+Sans:wght@400;500;700;800&display=swap">
+<link rel="preload" href="fonts/rethink-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="cinema.css">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Emmanuel Adebowale Adediran","honorificPrefix":"Dr","jobTitle":"Director, CTIARD","worksFor":{"@type":"CollegeOrUniversity","name":"Lead City University"},"sameAs":["https://scholar.google.com/citations?user=i-OIwjIAAAAJ","https://orcid.org/0000-0002-4064-4607","https://www.researchgate.net/profile/Emmanuel-Adediran-5","https://www.linkedin.com/in/emmanuel-adediran-162160100","https://github.com/phictor"]}</script>
 </head>
 <body>
 <a class="skip" href="#research">Skip to content</a>
-<header class="hero" id="top" data-time="day">
+<div class="stage" id="top">
+<header class="hero" id="hero" data-time="day">
 <nav class="pad" aria-label="Main"><a href="#research">Research</a><a href="#products">Products</a><a href="#publications">Publications</a><a href="#leadership">Leadership</a><a href="#career">Career</a><a href="#contact">Contact</a><button type="button" id="clock" title="Change the light">Ibadan</button></nav>
 <div class="title pad">
 <h1><span>Emmanuel</span> <span>Adediran</span></h1>
 <p class="lead">I research AI that finds faults in code, and ways to check what AI systems claim.</p>
 <div class="acts"><a class="btn main" href="#research">See the research</a><a class="btn alt" href="#contact">Get in touch</a></div>
 </div>
+<div class="lines pad" aria-hidden="true"><p>Models that read code.</p><p>Benchmarks that test them fairly.</p><p>Systems that hold back when they can’t prove an answer.</p></div>
 <div class="scene" id="scene" role="img" aria-label="Illustration of Ibadan: terracotta roofs over the hills, with Mapo Hall and Cocoa House"></div>
 </header>
+</div>
 <main>
 <section class="band pad" id="research">
 <div class="intro"><h2>A model’s output is a proposal. Someone must be able to verify it.</h2>
 <p class="lead soft">My work joins software engineering and machine learning: models that read code, benchmarks that test them fairly, and systems that hold back when they can’t prove an answer.</p></div>
 
-<div class="feature">
+<div class="pin"><div class="feature">
 <div><h3>BugsplorerPy finds the line most likely to break</h3>
 <p>My doctoral research built language-proficient Transformer models that predict faults in Python code. It studied attention that follows the structure of the code, dependencies between files, and ways to adapt a model without retraining all of it.</p>
 <p><a class="go" href="https://journals.ui.edu.ng/index.php/uijslictr/article/view/2026">Read the 2025 paper</a></p></div>
 <figure class="fig"><div class="hd"><span>Python code</span><span>Fault risk</span></div><ol class="code"><li><code>def mean_latency(samples):</code><i style="--r:6%"></i></li><li><code>    total = 0</code><i style="--r:9%"></i></li><li><code>    for s in samples:</code><i style="--r:18%"></i></li><li><code>        total += s.ms</code><i style="--r:24%"></i></li><li class=hot><code>    return total / len(samples)</code><i style="--r:92%"></i></li></ol>
 <figcaption>An illustration of line-level prediction, not real model output. The marked line fails when the list is empty.</figcaption></figure>
-</div>
+</div></div>
 
-<div class="feature flip">
+<div class="pin"><div class="feature flip">
 <div><h3>Bytechain-KG answers only when it can prove the answer</h3>
 <p>This working paper turns a program into a knowledge graph, follows its state step by step, and replays the proof separately. If the proof doesn’t hold, the system abstains.</p>
 <p><a class="go" href="https://doi.org/10.2139/ssrn.7315789">Read the preprint</a></p></div>
 <figure class="fig"><svg id="dots" viewBox="0 0 600 300" role="img" aria-label="800 dots, one per test case: 766 filled for released answers and 34 hollow for abstentions"></svg>
 <dl class="nums"><div><dt>answers released</dt><dd>766</dd></div><div><dt>abstained</dt><dd>34</dd></div><div><dt>errors among released answers</dt><dd>0</dd></div></dl>
 <figcaption>Results on 800 cases derived from CRUXEval. The cases were aligned with development, so this shows conformance and is not a held-out evaluation.</figcaption></figure>
-</div>
+</div></div>
 
 <ul class="pair">
 <li><h3>Hearing sarcasm</h3><p>A collaborative study of how much tone of voice adds when a model detects sarcasm, tested on the complete MUStARD corpus.</p><p><a class="go" href="https://doi.org/10.21203/rs.3.rs-10514016/v1">Read the preprint</a></p></li>
@@ -154,9 +157,9 @@
 <div class="in pad"><h2>Let’s work on something together</h2>
 <p class="lead">Write to me about research collaboration, supervision, training or a product idea.</p>
 <a class="mail" href="mailto:adediran.emmanuel@lcu.edu.ng">adediran.emmanuel@lcu.edu.ng</a>
-<button type="button" class="btn" id="copy">Copy address</button>
+<button type="button" class="btn" id="copy" aria-live="polite">Copy address</button>
 <div class="links"><a href="https://scholar.google.com/citations?hl=en&amp;user=i-OIwjIAAAAJ">Google Scholar</a><a href="https://orcid.org/0000-0002-4064-4607">ORCID</a><a href="https://www.researchgate.net/profile/Emmanuel-Adediran-5">ResearchGate</a><a href="https://www.linkedin.com/in/emmanuel-adediran-162160100">LinkedIn</a><a href="https://github.com/phictor">GitHub</a><a href="#top">Back to top</a></div>
-<p>Department of Computer Science, Lead City University, Ibadan, Nigeria</p></div>
+<p class="legal"><span>Dr Emmanuel Adebowale Adediran, Department of Computer Science, Lead City University, Ibadan, Nigeria</span> <span>© 2026 Emmanuel Adediran</span> <a href="privacy.html">Privacy, terms and accessibility</a></p></div>
 <div class="roofs" id="roofs"></div>
 </footer>
 <script src="site.js"></script>

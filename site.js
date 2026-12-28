@@ -61,7 +61,7 @@ function mapoHall() {
 const layers = [];
 let sky = '';
 for (let i = 0; i < 90; i++) sky += `<circle cx="${f(rnd() * 1700 - 50)}" cy="${f(rnd() * 760 - 480)}" r="${f(.8 + rnd() * 1.7)}" class="star"/>`;
-sky += '<circle cx="930" cy="226" r="128" class="glow"/><circle cx="930" cy="226" r="82" class="orb"/>';
+for (const id of ['sun', 'moon']) sky += `<g id="${id}"><circle r="${id === 'sun' ? 128 : 84}" class="glow"/><circle r="${id === 'sun' ? 82 : 50}" class="orb"/></g>`;
 layers.push([.02, sky], [.05, cloud(1230, 96, 58) + cloud(720, 128, 34) + '<path d="M1262 176q12-13 22 0q10-13 22 0M1322 150q9-10 17 0q8-10 17 0M1306 206q8-9 15 0q7-9 15 0" class="bird"/>']);
 layers.push([.1, hill(330, 30, 1, 'h1') + hill(382, 26, 3.2, 'h2')], [.2, cocoaHouse()], [.26, mapoHall()]);
 [[404, 48, 12, .4, 46], [444, 66, 14, 2.2, 28], [500, 94, 16, 4, 12], [570, 136, 14, 1, 0]].forEach(([y, w, a, p, n], i) => layers.push([.34 + i * .16, `<g style="--n:${n}%">${row(1600, y, w, a, p)}</g>`]));
@@ -72,32 +72,116 @@ const scene = document.getElementById('scene');
 scene.innerHTML = layers.map(l => svg(l[1], 620)).join('');
 document.getElementById('roofs').innerHTML = svg(`<g style="--n:20%">${row(1600, 130, 84, 12, 2)}</g>` + row(1600, 210, 126, 12, 5), 300);
 
-/* Light: Nigeria is UTC+1 all year. The button steps through the day. */
-const hero = document.getElementById('top'), clock = document.getElementById('clock'), order = ['dawn', 'day', 'dusk', 'night'];
-let chosen = null;
-function tick() {
-  const now = new Date();
-  const h = +new Intl.DateTimeFormat('en-GB', { hour: '2-digit', hourCycle: 'h23', timeZone: 'Africa/Lagos' }).format(now);
-  hero.dataset.time = chosen || (h < 5 || h >= 19 ? 'night' : h < 8 ? 'dawn' : h < 17 ? 'day' : 'dusk');
-  clock.textContent = chosen ? { dawn: 'Dawn', day: 'Daytime', dusk: 'Dusk', night: 'Night' }[chosen] + ' in Ibadan' : new Intl.DateTimeFormat('en-GB', { hour: 'numeric', minute: '2-digit', hour12: true, timeZone: 'Africa/Lagos' }).format(now) + ' in Ibadan';
+/* Light: every colour is a function of the hour, so scrolling can play a whole day. Nigeria is UTC+1 all year. */
+const $ = id => document.getElementById(id), clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v)), mix = (a, b, t) => a + (b - a) * t;
+const root = document.documentElement, stage = $('top'), hero = $('hero'), clock = $('clock');
+const cine = !matchMedia('(prefers-reduced-motion: reduce)').matches;
+root.classList.toggle('cine', cine);
+const names = ['s1', 's2', 's3', 'haze', 'dark', 'orb', 'win', 'lit', 'cloud'];
+const looks = {
+  dawn: ['#a9b0ff', '#ffd3cf', '#ffedcb', '#f1c3cf', '#232f86', '#fff4d6', '#39408a', '#39408a', '#ffece4', 0, 0],
+  day: ['#86adff', '#cfdcff', '#ffe7d8', '#c3cffa', '#232f86', '#fffaf0', '#39408a', '#39408a', '#ffffff', 0, 0],
+  dusk: ['#232a86', '#a8427f', '#ffa25e', '#b9568a', '#3b1d63', '#ffe6ad', '#4a2a6b', '#ffd88c', '#d97796', 34, 0],
+  night: ['#080c2c', '#161d58', '#3b3a88', '#2a2f78', '#0b1040', '#f1efff', '#171b52', '#ffcf7a', '#2b3274', 58, 1]
+};
+const keys = [[0, 'night'], [4.6, 'night'], [6, 'dawn'], [7.2, 'dawn'], [8.6, 'day'], [16.2, 'day'], [17.8, 'dusk'], [18.7, 'dusk'], [20, 'night'], [24, 'night']];
+const rgb = c => [1, 3, 5].map(i => parseInt(c.slice(i, i + 2), 16));
+const lum = c => c.map(v => (v /= 255) <= .04045 ? v / 12.92 : ((v + .055) / 1.055) ** 2.4).reduce((s, v, i) => s + v * [.2126, .7152, .0722][i], 0);
+const ratio = (a, b) => { const x = lum(a) + .05, y = lum(b) + .05; return x > y ? x / y : y / x; };
+const NAVY = rgb('#171d4d'), WHITE = [255, 255, 255];
+const ink = sky => ratio(NAVY, sky) > ratio(WHITE, sky) ? NAVY : WHITE; // whichever reads better on this sky
+/* The two sky colours behind the menu and the title. */
+function skies(h) {
+  const i = keys.findIndex((k, n) => h < keys[n + 1][0]), [h0, a] = keys[i], [h1, b] = keys[i + 1], t = a === b ? 0 : Math.round((h - h0) / (h1 - h0) * 40) / 40;
+  return ['0', '1'].map(n => rgb(looks[a][n]).map((v, m) => Math.round(mix(v, rgb(looks[b][n])[m], t))));
 }
-clock.onclick = () => { chosen = order[(order.indexOf(hero.dataset.time) + 1) % 4]; tick(); };
-tick(); setInterval(tick, 20000);
+/* At rest, step past the few minutes of sunrise and sunset when neither ink is readable (WCAG 4.5:1). */
+const clear = ([a, b]) => ink(a) === ink(b) && ratio(ink(a), a) >= 4.6 && ratio(ink(b), b) >= 4.6;
+function readable(h) {
+  for (let n = 0; n < 40 && !clear(skies(h)); n++) h = (h + .05) % 24;
+  return h;
+}
+let lit = '';
+function light(hour, rest) {
+  const raw = (hour % 24 + 24) % 24, h = rest ? readable(raw) : raw, i = keys.findIndex((k, n) => h < keys[n + 1][0]);
+  const [h0, a] = keys[i], [h1, b] = keys[i + 1], t = a === b ? 0 : Math.round((h - h0) / (h1 - h0) * 40) / 40;
+  if (lit !== (lit = a + b + t)) {
+    const A = looks[a], B = looks[b], set = (k, v) => hero.style.setProperty('--' + k, v), sky = [];
+    names.forEach((k, n) => { const x = rgb(A[n]), y = rgb(B[n]), c = x.map((v, m) => Math.round(mix(v, y[m], t))); if (n < 2) sky.push(c); set(k, `rgb(${c})`); });
+    set('d', mix(A[9], B[9], t) + '%'); set('star', mix(A[10], B[10], t));
+    const nav = ink(sky[0]), text = ink(sky[1]);
+    set('nav', `rgb(${nav})`); set('line', `rgb(${ink(sky[0].map((v, m) => (v + sky[1][m]) / 2))})`); set('hi', `rgb(${text})`); set('btn', text === NAVY ? '#fff' : '#171d4d');
+    hero.dataset.time = t < .5 ? a : b;
+  }
+  const orb = (id, s, x0, x1, r) => { const u = s * Math.PI; $(id).setAttribute('transform', `translate(${f(mix(x0, x1, s))} ${f(470 - Math.sin(u) * r)})`); };
+  orb('sun', clamp((h - 5.2) / 13.6), 740, 1240, 330);
+  orb('moon', clamp(((h + 24 - 18.6) % 24) / 11), 960, 1330, 340);
+}
+const label = h => { const m = Math.round((h % 24) * 6) % 144, H = m / 6 | 0; return `${H % 12 || 12}:${m % 6}0 ${H < 12 ? 'am' : 'pm'} in Ibadan`; };
+const stops = [['Dawn', 6.4], ['Daytime', 12], ['Dusk', 18.2], ['Night', 22]];
+let chosen = -1, film = 0, now = 12;
+const say = t => { clock.textContent = t; clock.setAttribute('aria-label', t + '. Change the time of day'); };
+function tick() {
+  const [h, m] = new Intl.DateTimeFormat('en-GB', { hour: '2-digit', minute: '2-digit', hourCycle: 'h23', timeZone: 'Africa/Lagos' }).format(new Date()).split(':');
+  now = chosen < 0 ? +h + m / 60 : stops[chosen][1];
+  if (film < .02) say(chosen < 0 ? `${h % 12 || 12}:${m} ${h < 12 ? 'am' : 'pm'} in Ibadan` : stops[chosen][0] + ' in Ibadan');
+  play();
+}
+clock.onclick = () => { const h = (now + film * 24) % 24, n = stops.findIndex(s => s[1] > h + .1); chosen = n < 0 ? 0 : n; if (film >= .02) scrollTo({ top: stage.offsetTop }); tick(); };
 
-/* Depth: layers drift with the pointer and the scroll. */
-if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
-  const els = [...scene.children];
-  let px = 0, queued = false;
-  const move = () => { queued = false; const s = Math.min(scrollY, innerHeight); els.forEach((e, i) => { const d = layers[i][0]; e.style.transform = `translate3d(${f(-px * d * 34)}px,${f(s * (1 - d / .82) * .3)}px,0)`; }); };
-  const ask = () => { if (!queued) { queued = true; requestAnimationFrame(move); } };
-  hero.addEventListener('pointermove', e => { if (e.pointerType === 'mouse') { px = e.clientX / innerWidth * 2 - 1; ask(); } });
-  addEventListener('scroll', ask, { passive: true });
+/* Film: the first screen stays still while the scroll moves the clock, the camera and three lines of text. */
+const els = [...scene.children], title = hero.querySelector('.title'), lines = [...hero.querySelectorAll('.lines p')];
+const cuts = [[.2, .4], [.45, .65], [.7, 1.2]], drop = { .34: 8, .5: 22, .66: 52, .82: 125 };
+let px = 0;
+function play() {
+  if (!cine) return light(now, true);
+  const r = stage.getBoundingClientRect(), p = clamp(-r.top / (r.height - innerHeight));
+  if (r.bottom < 0) return;
+  film = clamp((p - .03) / .94);
+  light(now + film * 24, film < .02);
+  if (film >= .02) say(label(now + film * 24));
+  const out = clamp((p - .06) / .1);
+  title.style.opacity = 1 - out; title.style.transform = `translateY(${f(-out * 50)}px)`; title.style.visibility = out === 1 ? 'hidden' : '';
+  lines.forEach((e, i) => { const [a, b] = cuts[i], s = clamp((p - a) / .05), z = clamp((p - b + .05) / .05); e.style.opacity = s * (1 - z); e.style.transform = `translateY(${f((1 - s) * 46 - z * 46)}px)`; });
+  const w = scene.clientWidth, k = Math.max(w / 1600, scene.clientHeight / 620);
+  scene.style.transform = `scale(${1 + p * .24})`;
+  els.forEach((e, i) => { const d = layers[i][0]; e.style.transform = `translate3d(${f(-px * d * 34 - (i === 1 ? p * 150 * k : 0))}px,${f((drop[d.toFixed(2).replace(/^0|0$/g, "")] || 0) * p * k)}px,0)`; });
+}
+
+/* Research figures: the scan and the 800 answers follow the scroll. */
+const rows = [...document.querySelectorAll('.code li')], pins = [...document.querySelectorAll('.pin')];
+const roofs = $('roofs');
+let shown = 0;
+function reach(pin) { // 0 when the figure arrives, 1 when it is done
+  const r = pin.getBoundingClientRect(), H = innerHeight;
+  if (r.height > H * 1.6) return clamp((-r.top + H * .15) / (r.height - H) / .85);
+  const g = pin.querySelector('figure').getBoundingClientRect();
+  return clamp((H * .92 - g.top) / Math.min(g.height + H * .1, H * .72));
+}
+function figures() {
+  const q = reach(pins[0]) * rows.length;
+  rows.forEach((e, i) => { const v = clamp(q - i); e.querySelector('i').style.setProperty('--q', v); e.classList.toggle('now', v > 0 && v < 1); e.classList.toggle('on', v === 1); });
+  const n = Math.round(reach(pins[1]) * 800), c = $('dots').children;
+  for (; shown < n; shown++) c[shown].classList.add('on');
+  while (shown > n) c[--shown].classList.remove('on');
+  const b = roofs.getBoundingClientRect();
+  if (b.top < innerHeight * 1.3) roofs.style.transform = `translateY(${f(clamp((root.scrollHeight - scrollY - innerHeight) / innerHeight) * 90)}px)`;
 }
 
 /* 800 test cases: 766 released, 34 abstained. */
 let d = '';
 for (let i = 0; i < 800; i++) { const x = i % 40 * 15 + 7.5, y = (i / 40 | 0) * 15 + 7.5; d += i < 766 ? `<circle cx="${x}" cy="${y}" r="5" fill="#9fb0ff"/>` : `<circle cx="${x}" cy="${y}" r="4.2" fill="none" stroke="#ff9f78" stroke-width="2"/>`; }
 document.getElementById('dots').innerHTML = d;
+
+tick(); setInterval(tick, 20000);
+if (cine) {
+  let queued = false;
+  const frame = () => { queued = false; play(); figures(); };
+  const ask = () => { if (!queued) { queued = true; requestAnimationFrame(frame); } };
+  hero.addEventListener('pointermove', e => { if (e.pointerType === 'mouse') { px = e.clientX / innerWidth * 2 - 1; ask(); } });
+  addEventListener('scroll', ask, { passive: true }); addEventListener('resize', ask);
+  frame();
+}
 
 /* Publication filter */
 const tabs = [...document.querySelectorAll('.tabs button')];
