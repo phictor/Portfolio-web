@@ -190,3 +190,11 @@ main>.band{padding-top:clamp(32px,4.5vw,64px)}
 .slim:has(.roofs){padding-bottom:0}.slim .roofs{height:clamp(110px,13vw,190px);margin-top:12px}
 @media(max-width:640px){.code,.code~figcaption,.fig .hd{display:none}.feature{margin-top:36px}}
 .fig .note{font-size:16px;line-height:1.5;color:#fff;border-top:1px solid #ffffff38;padding-top:14px}
+
+/* Pages other than home: a short strip of the same city behind the title */
+.mini{min-height:0;background:linear-gradient(var(--s1),var(--s2) 72%,var(--s3))}
+.mini .title{padding-block:clamp(24px,3.4vw,48px) 0;gap:12px}.mini h1{font-size:clamp(34px,4.6vw,60px);line-height:1;letter-spacing:-.02em;margin:0;max-width:16em}
+.mini .title .lead{max-width:52ch}.mini a{color:inherit}
+.mini .scene{flex:none;margin-bottom:clamp(-36px,-2.6vw,-8px);height:clamp(104px,13vw,190px);min-height:0;margin-top:clamp(36px,4vw,60px)}
+.doc{padding-top:28px}.mini+.band>:first-child{margin-top:0}.mini+.band .exam{align-items:start}
+@media(min-width:641px){.mini .scene svg:nth-child(5){display:none}.mini .title>*{max-width:min(52ch,54vw)}.mini h1{max-width:min(16em,60vw)}}

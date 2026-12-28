@@ -12,7 +12,7 @@ Personal website of Dr Emmanuel A. Adediran. Plain HTML, CSS and JavaScript, wit
 
 To add a paper, copy an `<li data-t="...">` in `publications.html` and edit it. `data-t` is `j` (journal), `c` (conference), `p` (preprint) or `o` (other). Update the counts on the filter buttons and on the home page too.
 
-The menu and footer are repeated in every page, so a change to either must be made in all seven.
+The menu and footer are repeated in every page, so a change to either must be made in all eight.
 
 To put it online, import this repository at vercel.com/new and choose the framework preset "Other". Every push then updates the site.
 

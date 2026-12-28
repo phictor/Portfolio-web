@@ -119,7 +119,7 @@ function light(hour) {
 }
 const stops = [['Dawn', 6.4], ['Daytime', 12], ['Dusk', 18.2], ['Night', 22]];
 let chosen = -1, now = 12;
-const say = t => { clock.textContent = t; clock.setAttribute('aria-label', t + '. Change the time of day'); };
+const say = t => { if (!clock) return; clock.textContent = t; clock.setAttribute('aria-label', t + '. Change the time of day'); };
 function tick() {
   const [h, m] = new Intl.DateTimeFormat('en-GB', { hour: '2-digit', minute: '2-digit', hourCycle: 'h23', timeZone: 'Africa/Lagos' }).format(new Date()).split(':');
   now = chosen < 0 ? +h + m / 60 : stops[chosen][1];
@@ -195,7 +195,7 @@ reachable(); addEventListener('resize', reachable);
 
 /* Links to sections of the old one-page site still arrive in the right place */
 const moved = { research: 'research', teaching: 'teaching', publications: 'publications', products: 'products', leadership: 'service', career: 'career' }[location.hash.slice(1)];
-if (hero && moved) location.replace(moved + '.html');
+if (clock && moved) location.replace(moved + '.html');
 
 /* Menu on small screens */
 const menu = $('menu'), nav = $('nav');
