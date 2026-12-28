@@ -3,90 +3,106 @@
 <head>
 <meta charset="utf-8">
 <title>Emmanuel Adediran</title>
-<meta name="claude:search" content="Personal portfolio website of a software engineering researcher and AI product builder in Ibadan, Nigeria. Shows research, products, a filterable publications list, leadership roles, service, a career timeline and contact details. Opens on an illustrated skyline of terracotta roofs that plays through a full day, from sunrise to night, as the reader scrolls.">
-<meta name="description" content="Dr Emmanuel A. Adediran is a software engineering researcher at Lead City University, Ibadan, working on AI that finds faults in code and reasoning that can be checked.">
+<meta name="claude:search" content="Personal portfolio website of a software engineering researcher, lecturer and technology entrepreneur in Ibadan, Nigeria. Shows research themes with results and limits, teaching, a filterable publications list, products, service, a career timeline and contact details, under an illustrated skyline lit by the hour in Ibadan.">
+<meta name="description" content="Emmanuel Adediran, PhD, is a software engineering researcher, lecturer and technology entrepreneur in Ibadan, Nigeria, working on the reliability of AI-assisted software engineering.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta property="og:title" content="Dr Emmanuel A. Adediran">
-<meta property="og:description" content="Software engineering researcher and AI product builder in Ibadan, Nigeria.">
+<meta property="og:title" content="Emmanuel Adediran, PhD">
+<meta property="og:description" content="Software Engineering Researcher, Lecturer and Technology Entrepreneur in Ibadan, Nigeria.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23232f86'/%3E%3Cpath d='M3 20 9 10h14l6 10z' fill='%23e0683c'/%3E%3Cpath d='M6 20h20v7H6z' fill='%23fff'/%3E%3C/svg%3E">
 <link rel="preload" href="fonts/rethink-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="cinema.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Emmanuel Adebowale Adediran","honorificPrefix":"Dr","jobTitle":"Convener, CTIARD","worksFor":{"@type":"CollegeOrUniversity","name":"Lead City University"},"sameAs":["https://scholar.google.com/citations?user=i-OIwjIAAAAJ","https://orcid.org/0000-0002-4064-4607","https://www.researchgate.net/profile/Emmanuel-Adediran-5","https://www.linkedin.com/in/emmanuel-adediran-162160100","https://github.com/phictor"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Emmanuel Adebowale Adediran","honorificPrefix":"Dr","jobTitle":["Lecturer","Convener, CTIARD"],"worksFor":{"@type":"CollegeOrUniversity","name":"Lead City University"},"sameAs":["https://scholar.google.com/citations?user=i-OIwjIAAAAJ","https://orcid.org/0000-0002-4064-4607","https://www.researchgate.net/profile/Emmanuel-Adediran-5","https://www.linkedin.com/in/emmanuel-adediran-162160100","https://github.com/phictor"]}</script>
 </head>
 <body>
 <a class="skip" href="#research">Skip to content</a>
-<div class="stage" id="top">
-<header class="hero" id="hero" data-time="day">
-<nav class="pad" aria-label="Main"><a href="#research">Research</a><a href="#products">Products</a><a href="#publications">Publications</a><a href="#leadership">Leadership</a><a href="#service">Service</a><a href="#career">Career</a><a href="#contact">Contact</a><button type="button" id="clock" title="Change the light">Ibadan</button></nav>
-<div class="title pad">
-<h1><span>Emmanuel</span> <span>Adediran</span></h1>
-<p class="lead">I research AI that finds faults in code, and ways to check what AI systems claim.</p>
-<div class="acts"><a class="btn main" href="#research">See the research</a><a class="btn alt" href="#contact">Get in touch</a></div>
-</div>
-<div class="lines pad" aria-hidden="true"><p>Models that read code.</p><p>Benchmarks that test them fairly.</p><p>Systems that hold back when they can’t prove an answer.</p></div>
-<div class="scene" id="scene" role="img" aria-label="Illustration of Ibadan: terracotta roofs over the hills, with Mapo Hall and Cocoa House"></div>
-</header>
-</div>
+<header class="bar"><div class="pad">
+<a class="home" href="#top">Emmanuel Adediran</a>
+<button type="button" id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Main"><a href="#research">Research</a><a href="#teaching">Teaching</a><a href="#publications">Publications</a><a href="#products">Products</a><a href="#leadership">Service</a><a href="#career">Career</a><a href="#contact">Contact</a></nav>
+</div></header>
 <main>
+<div class="hero" id="top" data-time="day">
+<div class="title pad">
+<h1><span>Emmanuel</span> <span>Adediran, <small>PhD</small></span></h1>
+<p class="who">Software Engineering Researcher · Lecturer · Technology Entrepreneur</p>
+<p class="lead">I investigate the reliability of AI-assisted software engineering, with particular interests in software fault prediction, automated code verification, trustworthy AI and the evaluation of intelligent systems.</p>
+<div class="acts"><a class="btn main" href="#research">See the research</a><a class="btn alt" href="#contact">Get in touch</a><button type="button" id="clock" title="Change the light">Ibadan</button></div>
+</div>
+<div class="scene" id="scene" role="img" aria-label="Illustration of Ibadan: terracotta roofs over the hills, with Mapo Hall and Cocoa House"></div>
+</div>
 <section class="band pad" id="research">
-<div class="intro"><h2>A model’s output is a proposal. Someone must be able to verify it.</h2>
-<p class="lead soft">My work joins software engineering and machine learning: models that read code, benchmarks that test them fairly, and systems that hold back when they can’t prove an answer.</p></div>
+<div class="intro"><h2>Research</h2>
+<p class="lead soft">A model’s output is a proposal. Someone must be able to verify it. Four themes follow from that idea.</p></div>
+<ul class="themes">
+<li><h3>AI-augmented software engineering</h3><p>Models that read code and point to where it is likely to fail.</p><ul><li><a href="https://journals.ui.edu.ng/index.php/uijslictr/article/view/2026">BugsplorerPy</a> <small>Journal article, 2025</small></li><li><a href="https://safertea.eai-conferences.org/2026/accepted-papers/">AI-native technical debt review</a> <small>Conference paper, accepted 2026</small></li></ul></li>
+<li><h3>Trustworthy AI and agent oversight</h3><p>Ways to check changes that AI agents propose, and to test whether human review really works.</p><ul><li><a href="https://doi.org/10.21227/hw18-2e63">AssuranceMesh</a> <small>Software and data, 2026</small></li><li><a href="https://doi.org/10.21227/7r96-bx19">Auditing human oversight</a> <small>Dataset, 2026</small></li></ul></li>
+<li><h3>Empirical software engineering</h3><p>Audits of the benchmarks and test suites that software research depends on.</p><ul><li><a href="https://doi.org/10.5281/zenodo.21797810">ORACLETRUST-SE</a> <small>Software, 2026</small></li><li><a href="https://doi.org/10.5281/zenodo.22162243">RCAEval conformance audit</a> <small>Software, 2026</small></li><li><a href="https://doi.org/10.5281/zenodo.21967274">CoherencyGuard</a> <small>Software, 2026</small></li></ul></li>
+<li><h3>Neuro-symbolic reasoning</h3><p>Systems that answer questions about code only when the proof holds.</p><ul><li><a href="https://doi.org/10.2139/ssrn.7315789">Bytechain-KG</a> <small>Preprint, 2026</small></li><li><a href="https://doi.org/10.5281/zenodo.21792316">BytechainBench</a> <small>Software, 2026</small></li></ul></li>
+</ul>
 
-<div class="pin"><div class="feature">
+<div class="feature">
 <div><h3>BugsplorerPy finds the line most likely to break</h3>
-<p>My doctoral research built language-proficient Transformer models that predict faults in Python code. It studied attention that follows the structure of the code, dependencies between files, and ways to adapt a model without retraining all of it.</p>
-<p><a class="go" href="https://journals.ui.edu.ng/index.php/uijslictr/article/view/2026">Read the 2025 paper</a></p></div>
+<p>My doctoral research built a Transformer model that predicts faults in Python code, line by line. By checking the riskiest 20% of the code, a developer would reach 80.1% of the defective lines.</p>
+<details class="facts"><summary>Problem, method, findings and limits</summary><dl><div><dt>Problem</dt><dd>Fault predictors built for other languages miss what is particular to Python, such as indentation, dynamic types and links between files.</dd></div><div><dt>Contribution</dt><dd>Attention that follows Python’s structure, a model of how files depend on each other, and a cheaper way to adapt a large model.</dd></div><div><dt>Evaluation</dt><dd>The Defectors dataset: 213,419 Python files from 24 systems, with both a random split and a split by time.</dd></div><div><dt>Findings</dt><dd>Better than the Bugsplorer baseline on balanced accuracy, AUROC and recall in both splits.</dd></div><div><dt>Limits</dt><dd>Python only. Code that depends on its environment, such as file operations, made up 62% of the persistent misses.</dd></div><div><dt>Status</dt><dd>Published journal article, 2025, with S. O. Akinola.</dd></div></dl></details>
+<p><a class="go" href="https://journals.ui.edu.ng/index.php/uijslictr/article/view/2026">Read the paper</a></p></div>
 <figure class="fig"><div class="hd"><span>Python code</span><span>Fault risk</span></div><ol class="code"><li><code>def mean_latency(samples):</code><i style="--r:6%"></i></li><li><code>    total = 0</code><i style="--r:9%"></i></li><li><code>    for s in samples:</code><i style="--r:18%"></i></li><li><code>        total += s.ms</code><i style="--r:24%"></i></li><li class=hot><code>    return total / len(samples)</code><i style="--r:92%"></i></li></ol>
-<figcaption>An illustration of line-level prediction, not real model output. The marked line fails when the list is empty.</figcaption></figure>
-</div></div>
+<table><caption>Published results, split by time</caption><thead><tr><th scope="col">Measure</th><th scope="col">BugsplorerPy</th><th scope="col">Bugsplorer</th></tr></thead><tbody><tr><th scope="row">Balanced accuracy</th><td>81.4%</td><td>78.4%</td></tr><tr><th scope="row">AUROC</th><td>0.882</td><td>0.841</td></tr><tr><th scope="row">Recall at 20% of lines</th><td>80.1%</td><td>75.4%</td></tr></tbody></table>
+<figcaption>The code is an illustration, not real model output. The marked line fails when the list is empty.</figcaption></figure>
+</div>
 
-<div class="pin"><div class="feature flip">
+<div class="feature flip">
 <div><h3>Bytechain-KG answers only when it can prove the answer</h3>
-<p>This working paper turns a program into a knowledge graph, follows its state step by step, and replays the proof separately. If the proof doesn’t hold, the system abstains.</p>
-<p><a class="go" href="https://doi.org/10.2139/ssrn.7315789">Read the preprint</a></p></div>
+<p>It turns a program into a knowledge graph, follows its state step by step, and replays the proof separately. If the proof doesn’t hold, the system abstains.</p>
+<details class="facts"><summary>Problem, method, findings and limits</summary><dl><div><dt>Problem</dt><dd>Language models give confident answers about code with no way to check them.</dd></div><div><dt>Contribution</dt><dd>A program knowledge graph with checkpoints, proof rules and a decision to answer or abstain.</dd></div><div><dt>Evaluation</dt><dd>800 cases derived from CRUXEval, plus 614 BytechainBench records.</dd></div><div><dt>Findings</dt><dd>766 answers released with no recorded error, and 34 abstentions.</dd></div><div><dt>Limits</dt><dd>The 800 cases were aligned with development, so this shows conformance. It is not a held-out evaluation.</dd></div><div><dt>Status</dt><dd>Preprint, 2026. Source code and benchmark are public.</dd></div></dl></details>
+<p class="go2"><a class="go" href="https://doi.org/10.2139/ssrn.7315789">Read the preprint</a> <a class="go" href="https://doi.org/10.5281/zenodo.21792316">Get the code and benchmark</a></p></div>
 <figure class="fig"><svg id="dots" viewBox="0 0 600 300" role="img" aria-label="800 dots, one per test case: 766 filled for released answers and 34 hollow for abstentions"></svg>
-<dl class="nums"><div><dt>answers released</dt><dd>766</dd></div><div><dt>abstained</dt><dd>34</dd></div><div><dt>errors among released answers</dt><dd>0</dd></div></dl>
-<figcaption>Results on 800 cases derived from CRUXEval. The cases were aligned with development, so this shows conformance and is not a held-out evaluation.</figcaption></figure>
-</div></div>
+<dl class="nums"><div><dt>answers released</dt><dd>766</dd></div><div><dt>abstained</dt><dd>34</dd></div><div><dt>errors among released answers</dt><dd>0</dd></div></dl></figure>
+</div>
 
-<ul class="pair">
-<li><h3>Hearing sarcasm</h3><p>A collaborative study of how much tone of voice adds when a model detects sarcasm, tested on the complete MUStARD corpus.</p><p><a class="go" href="https://doi.org/10.21203/rs.3.rs-10514016/v1">Read the preprint</a></p></li>
-<li><h3>Health misinformation in Nigeria</h3><p>A corpus from Nigerian social media in which every source was individually adjudicated, with models tested across datasets.</p><p><a class="go" href="https://github.com/phictor/hmd-nigeria-health-misinformation">See the code and materials</a></p></li>
+<div class="feature">
+<div><h3>AssuranceMesh checks what an AI agent is allowed to change</h3>
+<p>When an AI agent proposes a change to a codebase, AssuranceMesh ties it to who authorised it, which files it may touch and the exact content approved.</p>
+<details class="facts"><summary>Problem, method, findings and limits</summary><dl><div><dt>Problem</dt><dd>Teams can’t easily prove that an agent’s change is the one that was authorised.</dd></div><div><dt>Contribution</dt><dd>A working reference protocol that links permission, agent identity, file scope and release evidence.</dd></div><div><dt>Evaluation</dt><dd>33 protocol and adversarial tests, and 896 SWE-bench Lite patches from three agent systems across 12 repositories.</dd></div><div><dt>Findings</dt><dd>The tests cover 94.2% of the statements in the code.</dd></div><div><dt>Limits</dt><dd>It checks authority and origin. It doesn’t show that a change is correct.</dd></div><div><dt>Status</dt><dd>Public software and data, 2026. The manuscript isn’t published yet.</dd></div></dl></details>
+<p><a class="go" href="https://doi.org/10.21227/hw18-2e63">See the software and data</a></p></div>
+<figure class="fig"><dl class="nums"><div><dt>agent patches studied</dt><dd>896</dd></div><div><dt>repositories</dt><dd>12</dd></div><div><dt>protocol and adversarial tests</dt><dd>33</dd></div><div><dt>statement coverage</dt><dd>94.2%</dd></div></dl></figure>
+</div>
+
+<h3 class="inter">Interdisciplinary research</h3>
+<ul class="trio">
+<li><h4>Hearing sarcasm</h4><p>How much tone of voice adds when a model detects sarcasm. <a href="https://doi.org/10.21203/rs.3.rs-10514016/v1">Preprint, 2026</a></p></li>
+<li><h4>Health misinformation in Nigeria</h4><p>A social media corpus in which every source was individually checked. <a href="https://github.com/phictor/hmd-nigeria-health-misinformation">Code and materials</a></p></li>
+<li><h4>Brain signals</h4><p>A reproducible benchmark that decodes imagined movement from the EEG of 109 people. <a href="https://doi.org/10.5281/zenodo.22758082">Analysis code, 2026</a></p></li>
 </ul>
 </section>
 
-<section class="indigo band pad" id="products">
-<div class="intro"><h2>Products I’m building</h2><p class="lead soft">I’m the founder of EA Hub and Bytechain Technologies, and I turn this kind of research into software people can use.</p></div>
-<ul class="tiles">
-<li style="--t:#ffc9ae"><svg viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path d="M0 0h400v260H0z" fill="#e8764a"/><path d="M0 190 400 120v140H0z" fill="#c4502a"/><path d="M70 60h190v170H70z" fill="#7d2a18" opacity=".35"/><path d="M58 46h190v170H58z" fill="#fff"/><path d="M76 70h70v10H76zM76 118h110v10H76zM76 190h90v10H76z" fill="#c9cfee"/><path d="M58 90h190v18H58z" fill="#ffd9c7"/><path d="M76 94h96v10H76z" fill="#c4502a"/><path d="M58 138h190v42H58z" fill="#d5e8dc"/><path d="M76 143h130v10H76zM76 164h100v10H76z" fill="#2f7a55"/><circle cx="292" cy="150" r="66" fill="#7d2a18" opacity=".35"/><circle cx="284" cy="140" r="66" fill="#1d2870"/><path d="M242 156a44 44 0 1 1 84 0" fill="none" stroke="#5963b8" stroke-width="13" stroke-linecap="round"/><path d="M242 156a44 44 0 0 1 68-51" fill="none" stroke="#ffc9ae" stroke-width="13" stroke-linecap="round"/><path d="m262 142 16 16 30-34" fill="none" stroke="#fff" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/></svg>
-<div><h3>Provenir</h3><p class="kind">Governance platform</p><p>Scores how far an AI-assisted software change can be trusted, using policy rules and a GitHub integration.</p></div></li>
-<li style="--t:#d9ecd9"><svg viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path d="M0 0h400v260H0z" fill="#ffe3b8"/><circle cx="306" cy="78" r="40" fill="#fff6e2"/><path d="M0 128Q110 84 220 122T400 108v152H0z" fill="#8fc79b"/><path d="M0 156Q200 118 400 150v110H0z" fill="#2f7a55"/><path d="M168 142 40 260h50l92-119zM194 140l-52 120h48l18-120zM220 140l24 120h52l-62-119zM246 141l104 119h50v-20l-138-98z" fill="#1f5c45"/><g fill="#5fa873"><path d="M66 218q-26-4-28-30 26 4 28 30 2-26 28-30-2 26-28 30zM166 226q-28-4-30-34 28 6 30 34 2-28 30-34-2 30-30 34zM274 222q-28-4-30-32 28 4 30 32 2-28 30-32-2 28-30 32zM366 206q-22-4-24-26 22 4 24 26 2-22 24-26-2 22-24 26z"/></g><path d="M66 26h136a14 14 0 0 1 14 14v42a14 14 0 0 1-14 14h-92l-24 22V96H66a14 14 0 0 1-14-14V40a14 14 0 0 1 14-14z" fill="#fff"/><path d="M74 46h108v9H74zM74 66h74v9H74z" fill="#1f5c45"/></svg>
-<div><h3>AgriSense</h3><p class="kind">Working prototype</p><p>A multilingual advisory assistant for smallholder farmers in West Africa, set out in a concept note.</p></div></li>
-<li style="--t:#dfe4ff"><svg viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path d="M0 0h400v260H0z" fill="#9fb0ff"/><path d="M0 170 400 90v170H0z" fill="#7f92f5"/><path d="M182 74h180v150H182z" fill="#232f86" opacity=".35"/><path d="M172 62h180v150H172z" fill="#fff"/><path d="M172 62h180v28H172z" fill="#1d2870"/><path d="M172 121h180M172 151h180M172 181h180M217 90v122M262 90v122M307 90v122" stroke="#c9cfee" stroke-width="3"/><path d="M262 121h45v30h-45z" fill="#ff9f78"/><path d="M270 168h29M226 137h27M316 198h27M226 198h27" stroke="#8d97d6" stroke-width="7"/><path d="M60 48h92l34 34v130H60z" fill="#232f86" opacity=".35" transform="translate(-4 14)"/><path d="M44 40h92l34 34v138H44z" fill="#ffe9dc"/><path d="M136 40v34h34z" fill="#e8a98a"/><path d="M62 72h54v10H62zM62 98h88v9H62zM62 118h88v9H62zM62 138h60v9H62zM62 170h88v9H62z" fill="#c4502a" opacity=".75"/><path d="M150 142h112" stroke="#171d4d" stroke-width="6" stroke-dasharray="2 13" stroke-linecap="round"/></svg>
-<div><h3>Document and spreadsheet agents</h3><p class="kind">AI agents</p><p>Agents that work with documents and spreadsheets, built on a FastAPI backend.</p></div></li>
-</ul>
-<ul class="pair firms" aria-label="Companies I founded">
-<li><h3>EA Hub</h3><p class="kind">Founder and CEO, since 2016</p><p>A software company limited by shares.</p></li>
-<li><h3>Bytechain Technologies</h3><p class="kind">Founder</p><p>Turns my research on code and AI into software people can use.</p></li>
-</ul>
+<section class="blush band pad" id="teaching">
+<div class="intro"><h2>Teaching and supervision</h2><p class="lead soft">I want students to build software, test it, and show that someone else can repeat the result.</p></div>
+<dl class="duties">
+<div><dt>Courses</dt><dd>Software engineering, machine learning, algorithms, computer systems, computational methods and mobile development, for undergraduates and postgraduates.</dd></div>
+<div><dt>Postgraduate</dt><dd>PGD Coordinator for the board of computing departments: Computer Science, Software Engineering, Cybersecurity and Information Technology.</dd></div>
+<div><dt>Supervision</dt><dd>Doctoral and master’s candidates, in research methods, experimental evaluation, implementation and thesis writing.</dd></div>
+<div><dt>Laboratories</dt><dd>I design software lab exercises and demonstrations that students can run again for themselves.</dd></div>
+<div><dt>Curriculum</dt><dd>Coursework, examinations and marking rubrics. Key member of the department’s 2022 accreditation exercise.</dd></div>
+<div><dt>Teaching materials</dt><dd>I’m writing a computing textbook for students across eight faculties.</dd></div>
+</dl>
 </section>
 
 <section class="band pad" id="publications">
 <div class="intro"><h2>Publications</h2><p class="lead soft">Also on <a href="https://scholar.google.com/citations?hl=en&amp;user=i-OIwjIAAAAJ">Google Scholar</a>, <a href="https://orcid.org/0000-0002-4064-4607">ORCID</a> and <a href="https://www.researchgate.net/profile/Emmanuel-Adediran-5">ResearchGate</a>.</p></div>
-<div class="tabs" role="group" aria-label="Filter publications"><button type="button" value="all" aria-pressed="true">All 22</button><button type="button" value="j" aria-pressed="false">Journal articles 10</button><button type="button" value="c" aria-pressed="false">Conference papers 2</button><button type="button" value="p" aria-pressed="false">Preprints and reports 7</button><button type="button" value="o" aria-pressed="false">Handbook and university serials 3</button></div>
+<div class="tabs" role="group" aria-label="Filter publications"><button type="button" value="s" aria-pressed="false">Selected 4</button><button type="button" value="all" aria-pressed="true">All 22</button><button type="button" value="j" aria-pressed="false">Journal articles 10</button><button type="button" value="c" aria-pressed="false">Conference papers 2</button><button type="button" value="p" aria-pressed="false">Preprints and reports 7</button><button type="button" value="o" aria-pressed="false">Handbook and university serials 3</button></div>
 <div class="year"><h3>2026</h3><ul>
 <li data-t="j"><h4><a href="https://journals.ui.edu.ng/index.php/uijslictr/article/view/2251">Architecting Resilience: A Cloud-Native Neural Risk-Scoring System for Enhanced Campus Security and Streamlined Admissions in Nigerian Universities</a></h4><p class="type">Journal article</p><p>T. K. Ogunyinka, S. O. Akinola, <b>E. Adediran</b><br>University of Ibadan Journal of Science and Logics in ICT Research, 16(1)</p></li>
-<li data-t="j"><h4><a href="https://doi.org/10.11648/j.ijem.20261001.11">A Multi-layer Perceptron Framework for Pre-admission Disciplinary Risk Prediction in Nigerian Universities: A Fairness-aware Approach Using Synthetic Data</a></h4><p class="type">Journal article</p><p>T. K. Ogunyinka, S. O. Akinola, <b>E. Adediran</b><br>International Journal of Engineering Management, 10(1), 1–13</p></li>
+<li data-s data-t="j"><h4><a href="https://doi.org/10.11648/j.ijem.20261001.11">A Multi-layer Perceptron Framework for Pre-admission Disciplinary Risk Prediction in Nigerian Universities: A Fairness-aware Approach Using Synthetic Data</a></h4><p class="type">Journal article</p><p>T. K. Ogunyinka, S. O. Akinola, <b>E. Adediran</b><br>International Journal of Engineering Management, 10(1), 1–13</p></li>
 <li data-t="j"><h4><a href="https://www.ijemh.com/current-issue.php?issueid=58">The Algorithmic Double-Edged Sword: A Critical Examination of Algorithmic Fairness and Bias Mitigation in AI-Driven University Admissions</a></h4><p class="type">Journal article</p><p>T. K. Ogunyinka, S. O. Akinola, <b>E. Adediran</b><br>International Journal of Engineering, Management and Humanities, 7(2), 150–157</p></li>
-<li data-t="c"><h4><a href="https://safertea.eai-conferences.org/2026/accepted-papers/">AI-Native Technical Debt and the Verification Crisis: A Systematic Scoping Review</a></h4><p class="type">Conference paper</p><p>T. Okoya, <b>E. Adediran</b>, W. Sakpere, A. Salami<br>Accepted at EAI Safer-TEA 2026</p></li>
+<li data-s data-t="c"><h4><a href="https://safertea.eai-conferences.org/2026/accepted-papers/">AI-Native Technical Debt and the Verification Crisis: A Systematic Scoping Review</a></h4><p class="type">Conference paper</p><p>T. Okoya, <b>E. Adediran</b>, W. Sakpere, A. Salami<br>Accepted at EAI Safer-TEA 2026</p></li>
 <li data-t="c"><h4><a href="https://safertea.eai-conferences.org/2026/accepted-papers/">Green Software Engineering: Architectures, Measurement, and Sustainable AI</a></h4><p class="type">Conference paper</p><p>T. Okoya, <b>E. Adediran</b>, W. Sakpere, A. Salami<br>Accepted at EAI Safer-TEA 2026</p></li>
-<li data-t="p"><h4><a href="https://doi.org/10.2139/ssrn.7315789">A Checkpoint-Augmented Program Knowledge Graph for Auditable Bounded Inference and Selective Release in Code Reasoning</a></h4><p class="type">Preprint</p><p><b>E. Adediran</b><br>SSRN working paper</p></li>
+<li data-s data-t="p"><h4><a href="https://doi.org/10.2139/ssrn.7315789">A Checkpoint-Augmented Program Knowledge Graph for Auditable Bounded Inference and Selective Release in Code Reasoning</a></h4><p class="type">Preprint</p><p><b>E. Adediran</b><br>SSRN working paper</p></li>
 <li data-t="p"><h4><a href="https://doi.org/10.21203/rs.3.rs-10514016/v1">Acoustic-Prosodic Evidence in Multimodal Sarcasm Detection: A Controlled and Interpretable Evaluation of PEFM-CMAE on the Complete MUStARD Corpus</a></h4><p class="type">Preprint</p><p>I. Fatoki, V. B. Oyekunle, <b>E. Adediran</b><br>Research Square</p></li>
 <li data-t="o"><h4>Research and Publication Handbook</h4><p class="type">Handbook</p><p><b>E. Adediran</b><br>CTIARD</p></li>
 </ul></div>
 <div class="year"><h3>2025</h3><ul>
-<li data-t="j"><h4><a href="https://journals.ui.edu.ng/index.php/uijslictr/article/view/2026">Software Fault Prediction Using a Language-Proficient Transformer Model: An Enhanced Approach with BugsplorerPy</a></h4><p class="type">Journal article</p><p><b>E. Adediran</b>, S. O. Akinola<br>University of Ibadan Journal of Science and Logics in ICT Research, 14(1)</p></li>
+<li data-s data-t="j"><h4><a href="https://journals.ui.edu.ng/index.php/uijslictr/article/view/2026">Software Fault Prediction Using a Language-Proficient Transformer Model: An Enhanced Approach with BugsplorerPy</a></h4><p class="type">Journal article</p><p><b>E. Adediran</b>, S. O. Akinola<br>University of Ibadan Journal of Science and Logics in ICT Research, 14(1)</p></li>
 <li data-t="j"><h4><a href="https://aspjournals.net/ajset/index.php/ajset/article/view/130">An Automated Timetable Scheduler Using NSGA-II for Optimized Scheduling in Educational Institutions</a></h4><p class="type">Journal article</p><p>O. Alonge, W. Sakpere, <b>E. Adediran</b><br>Advance Journal of Science, Engineering and Technology, 10(4), 79–97</p></li>
 <li data-t="p"><h4><a href="https://doi.org/10.2139/ssrn.5269513">Enhancing Automated Trading Systems with Machine Learning: A Comparative Study of Reinforcement Learning and Supervised Learning Approaches</a></h4><p class="type">Preprint</p><p><b>E. Adediran</b>, I. Fatoki, W. Sakpere, A. Salami<br>SSRN</p></li>
 <li data-t="p"><h4><a href="https://doi.org/10.2139/ssrn.5269530">Artificial Intelligence in Nigeria: Challenges and Opportunities</a></h4><p class="type">Preprint</p><p><b>E. Adediran</b>, W. Sakpere, T. Ogunyinka<br>SSRN</p></li>
@@ -109,28 +125,36 @@
 </ul></div>
 </section>
 
-<section class="blush band pad" id="leadership">
-<h2>Leadership</h2>
-<ul class="roles">
-<li><h3>Supervising research</h3><p>I supervise doctoral and master’s candidates in research methods, experimental evaluation, implementation and thesis writing.</p></li>
-<li><h3>Convening CTIARD</h3><p>I’m Convener of the university’s Centre for Technology, Innovation and Advanced Research Development, and I’m launching its research incubator with tracks in AI and software engineering.</p></li>
-<li><h3>Editing and writing</h3><p>I founded CTIARD’s Journal of Technology Innovation and Advanced Research Development (JTIARD) and serve as its pioneering Editor-in-Chief.</p><p>I’m also writing a computing textbook for students across eight faculties.</p></li>
+<section class="indigo band pad" id="products">
+<div class="intro"><h2>Products and companies</h2><p class="lead soft">I’m the founder of EA Hub and Bytechain Technologies, and I turn this kind of research into software people can use.</p></div>
+<ul class="tiles">
+<li style="--t:#ffc9ae"><svg viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path d="M0 0h400v260H0z" fill="#e8764a"/><path d="M0 190 400 120v140H0z" fill="#c4502a"/><path d="M70 60h190v170H70z" fill="#7d2a18" opacity=".35"/><path d="M58 46h190v170H58z" fill="#fff"/><path d="M76 70h70v10H76zM76 118h110v10H76zM76 190h90v10H76z" fill="#c9cfee"/><path d="M58 90h190v18H58z" fill="#ffd9c7"/><path d="M76 94h96v10H76z" fill="#c4502a"/><path d="M58 138h190v42H58z" fill="#d5e8dc"/><path d="M76 143h130v10H76zM76 164h100v10H76z" fill="#2f7a55"/><circle cx="292" cy="150" r="66" fill="#7d2a18" opacity=".35"/><circle cx="284" cy="140" r="66" fill="#1d2870"/><path d="M242 156a44 44 0 1 1 84 0" fill="none" stroke="#5963b8" stroke-width="13" stroke-linecap="round"/><path d="M242 156a44 44 0 0 1 68-51" fill="none" stroke="#ffc9ae" stroke-width="13" stroke-linecap="round"/><path d="m262 142 16 16 30-34" fill="none" stroke="#fff" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/></svg>
+<div><h3>Provenir</h3><p class="kind">Prototype</p><p>Scores how far an AI-assisted software change can be trusted.</p><dl><div><dt>For</dt><dd>Software teams that use AI to write code</dd></div><div><dt>Built with</dt><dd>Policy rules and a GitHub integration</dd></div><div><dt>My part</dt><dd>Founder and developer</dd></div></dl></div></li>
+<li style="--t:#dfe4ff"><svg viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path d="M0 0h400v260H0z" fill="#9fb0ff"/><path d="M0 170 400 90v170H0z" fill="#7f92f5"/><path d="M182 74h180v150H182z" fill="#232f86" opacity=".35"/><path d="M172 62h180v150H172z" fill="#fff"/><path d="M172 62h180v28H172z" fill="#1d2870"/><path d="M172 121h180M172 151h180M172 181h180M217 90v122M262 90v122M307 90v122" stroke="#c9cfee" stroke-width="3"/><path d="M262 121h45v30h-45z" fill="#ff9f78"/><path d="M270 168h29M226 137h27M316 198h27M226 198h27" stroke="#8d97d6" stroke-width="7"/><path d="M60 48h92l34 34v130H60z" fill="#232f86" opacity=".35" transform="translate(-4 14)"/><path d="M44 40h92l34 34v138H44z" fill="#ffe9dc"/><path d="M136 40v34h34z" fill="#e8a98a"/><path d="M62 72h54v10H62zM62 98h88v9H62zM62 118h88v9H62zM62 138h60v9H62zM62 170h88v9H62z" fill="#c4502a" opacity=".75"/><path d="M150 142h112" stroke="#171d4d" stroke-width="6" stroke-dasharray="2 13" stroke-linecap="round"/></svg>
+<div><h3>Document and spreadsheet agents</h3><p class="kind">Prototype</p><p>AI agents that work through documents and spreadsheets.</p><dl><div><dt>Built with</dt><dd>A FastAPI backend</dd></div><div><dt>My part</dt><dd>Founder and developer</dd></div></dl></div></li>
+<li style="--t:#d9ecd9"><svg viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path d="M0 0h400v260H0z" fill="#ffe3b8"/><circle cx="306" cy="78" r="40" fill="#fff6e2"/><path d="M0 128Q110 84 220 122T400 108v152H0z" fill="#8fc79b"/><path d="M0 156Q200 118 400 150v110H0z" fill="#2f7a55"/><path d="M168 142 40 260h50l92-119zM194 140l-52 120h48l18-120zM220 140l24 120h52l-62-119zM246 141l104 119h50v-20l-138-98z" fill="#1f5c45"/><g fill="#5fa873"><path d="M66 218q-26-4-28-30 26 4 28 30 2-26 28-30-2 26-28 30zM166 226q-28-4-30-34 28 6 30 34 2-28 30-34-2 30-30 34zM274 222q-28-4-30-32 28 4 30 32 2-28 30-32-2 28-30 32zM366 206q-22-4-24-26 22 4 24 26 2-22 24-26-2 22-24 26z"/></g><path d="M66 26h136a14 14 0 0 1 14 14v42a14 14 0 0 1-14 14h-92l-24 22V96H66a14 14 0 0 1-14-14V40a14 14 0 0 1 14-14z" fill="#fff"/><path d="M74 46h108v9H74zM74 66h74v9H74z" fill="#1f5c45"/></svg>
+<div><h3>AgriSense</h3><p class="kind">Concept</p><p>A farming adviser that works in several languages.</p><dl><div><dt>For</dt><dd>Smallholder farmers in West Africa</dd></div><div><dt>Stage</dt><dd>Set out in a concept note</dd></div></dl></div></li>
 </ul>
-<div class="service" id="service">
-<div class="exam"><div><h2>Service</h2><h3>Running exams for a department that grew about sixfold</h3>
+<ul class="pair firms" aria-label="Companies I founded">
+<li><h3>EA Hub</h3><p class="kind">Founder and CEO</p><p>Founded in 2016. A software company, now limited by shares.</p></li>
+<li><h3>Bytechain Technologies</h3><p class="kind">Founder</p><p>Turns my research on code and AI into software people can use.</p></li>
+</ul>
+</section>
+
+<section class="band pad" id="leadership">
+<div class="exam"><div><h2>Leadership and service</h2><h3>Running exams for a department that grew about sixfold</h3>
 <p>I was Assistant Examination Officer in 2021 and Examination Officer from 2022 until I handed over in September 2026.</p></div>
 <figure><dl class="grow"><div style="--v:16.2%"><dt>Students in 2021</dt><dd>300+</dd></div><div style="--v:100%"><dt>Students at handover, September 2026</dt><dd>1,850</dd></div></dl></figure></div>
-<dl class="duties">
-<div><dt>Faculty service</dt><dd>Faculty conference: media and publicity committee in 2022 and 2024, then logistics and the scientific research team in 2026. I was among those given an award for work well done, for logistics. I also peer reviewed papers and chaired a session on behalf of a senior colleague.</dd></div>
-<div><dt>Accreditation</dt><dd>Key member of the department’s 2022 accreditation exercise, which led to the departments that exist today.</dd></div>
-<div><dt>PGD coordination</dt><dd>PGD Coordinator for the board of computing departments. I also coordinated Software Engineering briefly, before it became a department of its own.</dd></div>
-<div><dt>Compliance</dt><dd>Compliance Officer for the board of computing departments: Computer Science, Software Engineering, Cybersecurity and Information Technology.</dd></div>
-<div><dt>Bridges journal</dt><dd>Pioneering Associate Editor. It’s now the faculty journal, and I still review for it informally.</dd></div>
-<div><dt>Public lecture</dt><dd>Gave a lecture on AI adoption to the Lagos State Records and Archives Bureau (LASRAB) in 2026.</dd></div>
-<div><dt>PhD class</dt><dd>General Class Representative. I worked to keep the class united and left a succession plan in place.</dd></div>
+<dl class="duties" id="service">
+<div><dt>CTIARD</dt><dd>Convener of the university’s Centre for Technology, Innovation and Advanced Research Development. I’m launching its research incubator.</dd></div>
+<div><dt>Journals</dt><dd>Founder and Editor-in-Chief of JTIARD, the Journal of Technology Innovation and Advanced Research Development. Pioneering Associate Editor of Bridges, now the faculty journal.</dd></div>
+<div><dt>Faculty</dt><dd>Served on the faculty conference committees in 2022, 2024 and 2026, reviewed papers and chaired a session.</dd></div>
+<div><dt>Compliance</dt><dd>Compliance Officer for Computer Science, Software Engineering, Cybersecurity and Information Technology.</dd></div>
+<div><dt>Peer review</dt><dd>Reviewer for Elsevier, 2024, and Springer Nature, 2024 and 2025.</dd></div>
+<div><dt>Public lecture</dt><dd>AI adoption, for the Lagos State Records and Archives Bureau (LASRAB), 2026.</dd></div>
 <div><dt>Memberships</dt><dd>Nigeria Computer Society (NCS), IEEE, and the Internet Society Nigeria Chapter.</dd></div>
+<div><dt>Programmes</dt><dd>Coordinated Software Engineering before it became a department of its own.</dd></div>
 </dl>
-</div>
 </section>
 
 <section class="band pad" id="career">
@@ -149,29 +173,19 @@
 <div class="row"><p><strong>Convener, CTIARD</strong><small>Approved by the university council, since May 2025</small></p><div class="track"><i style="--a:86.1%;--b:13.9%;--k:var(--ink)"></i></div></div>
 <div class="row"><p><strong>PGD Coordinator and Compliance Officer</strong><small>Board of computing departments, since 2026</small></p><div class="track"><i style="--a:91.7%;--b:8.3%;--k:var(--ink)"></i></div></div>
 <h3 class="group">Industry</h3>
-<div class="row"><p><strong>Founder and CEO, EA Hub</strong><small>Software company limited by shares, since September 2016</small></p><div class="track"><i style="--a:13.9%;--b:86.1%;--k:#d8602f"></i></div></div>
+<div class="row"><p><strong>Founder and CEO, EA Hub</strong><small>Since September 2016</small></p><div class="track"><i style="--a:13.9%;--b:86.1%;--k:#d8602f"></i></div></div>
 <div class="row"><p><strong>Independent software developer</strong><small>Since 2017</small></p><div class="track"><i style="--a:16.7%;--b:83.3%;--k:#d8602f"></i></div></div>
+<details class="early"><summary>Earlier roles, 2018 to 2021</summary>
 <div class="row"><p><strong>Lead Developer, web design</strong><small>EPINEC Nigeria, March 2021</small></p><div class="track"><i style="--a:51.4%;--b:0.7%;--k:#d8602f"></i></div></div>
 <div class="row"><p><strong>ICT Assistant and company representative</strong><small>City Business Computers, Anambra State salary module, 2019–2020</small></p><div class="track"><i style="--a:33.3%;--b:8.3%;--k:#d8602f"></i></div></div>
 <div class="row"><p><strong>Android Software Developer</strong><small>City Business Computers, Lagos, May–November 2018</small></p><div class="track"><i style="--a:27.7%;--b:4.9%;--k:#d8602f"></i></div></div>
+</details>
 </div>
 <dl class="awards">
-<div><dt>Peer reviewer</dt><dd>Elsevier, 2024, and Springer Nature, 2024 and 2025</dd></div>
-<div><dt>AFRETEC Scholar</dt><dd>2025</dd></div>
-<div><dt>Outstanding Student of the Year</dt><dd>Computer Science, Lead City University, 2017</dd></div>
-<div><dt>Provosts and Postgraduate Studies Certificate</dt><dd>2024 and 2025</dd></div>
-<div><dt>Huawei ICT Associate training</dt><dd>Cybersecurity, 5G, cloud and intelligent computing, 2020</dd></div>
-<div><dt>Python and web design certificates</dt><dd>New Horizons, 2018–2019</dd></div>
-<div><dt>Tools I work in</dt><dd>PyTorch, Python, Java, C++, Kotlin, JavaScript, PHP and SQL</dd></div>
+<div><dt>Selected honours</dt><dd>AFRETEC Scholar, 2025. Outstanding Student of the Year, Computer Science, Lead City University, 2017.</dd></div>
+<div><dt>Professional development</dt><dd>16 Elsevier Researcher Academy certificates in publication ethics, AI in research and research methods, 2026. Committee of Provosts and Postgraduate Studies Certificate, 2024 and 2025. Huawei ICT Associate training, 2020.</dd></div>
+<div><dt>Tools I work in</dt><dd>PyTorch, Python, Java, C++, Kotlin, JavaScript, PHP and SQL.</dd></div>
 </dl>
-<div class="certs">
-<h3>Elsevier Researcher Academy</h3><p class="soft">16 certificates, December 2026</p>
-<div class="cols">
-<div><h4>Ethics and publishing</h4><ul><li>Ethics</li><li>Top 10 ethics pitfalls of well-intentioned researchers</li><li>Why you can’t afford to ignore publication ethics</li><li>What is plagiarism and how to avoid it</li><li>Plagiarism: Decision making and dealing with grey zones across academic fields</li><li>Authorship: Understanding author roles and responsibilities</li><li>Detecting image manipulation: Routines, tools and limitations</li><li>Demystifying permissions</li></ul></div>
-<div><h4>AI in research</h4><ul><li>Ethical AI in research: Evaluating tools and applying best practices</li><li>Gen AI use in the research workflow</li><li>How AI is reshaping research and publishing</li><li>Using generative and agentic AI in the literature review</li></ul></div>
-<div><h4>Research methods</h4><ul><li>Research design</li><li>How to identify research gaps</li><li>How to enhance your chances of serendipitous research discovery</li><li>How to integrate sex, gender, and intersectional analysis into research</li></ul></div>
-</div>
-</div>
 </section>
 </main>
 <footer id="contact">

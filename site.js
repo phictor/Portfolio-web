@@ -72,9 +72,9 @@ const scene = document.getElementById('scene');
 scene.innerHTML = layers.map(l => svg(l[1], 620)).join('');
 document.getElementById('roofs').innerHTML = svg(`<g style="--n:20%">${row(1600, 130, 84, 12, 2)}</g>` + row(1600, 210, 126, 12, 5), 300);
 
-/* Light: every colour is a function of the hour, so scrolling can play a whole day. Nigeria is UTC+1 all year. */
+/* Light: every colour is a function of the hour, so the picture matches the time in Ibadan. Nigeria is UTC+1 all year. */
 const $ = id => document.getElementById(id), clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v)), mix = (a, b, t) => a + (b - a) * t;
-const root = document.documentElement, stage = $('top'), hero = $('hero'), clock = $('clock');
+const root = document.documentElement, hero = $('top'), clock = $('clock');
 const cine = !matchMedia('(prefers-reduced-motion: reduce)').matches;
 root.classList.toggle('cine', cine);
 const names = ['s1', 's2', 's3', 'haze', 'dark', 'orb', 'win', 'lit', 'cloud'];
@@ -102,66 +102,53 @@ function readable(h) {
   return h;
 }
 let lit = '';
-function light(hour, rest) {
-  const raw = (hour % 24 + 24) % 24, h = rest ? readable(raw) : raw, i = keys.findIndex((k, n) => h < keys[n + 1][0]);
+function light(hour) {
+  const h = readable(hour), i = keys.findIndex((k, n) => h < keys[n + 1][0]);
   const [h0, a] = keys[i], [h1, b] = keys[i + 1], t = a === b ? 0 : Math.round((h - h0) / (h1 - h0) * 40) / 40;
   if (lit !== (lit = a + b + t)) {
     const A = looks[a], B = looks[b], set = (k, v) => hero.style.setProperty('--' + k, v), sky = [];
     names.forEach((k, n) => { const x = rgb(A[n]), y = rgb(B[n]), c = x.map((v, m) => Math.round(mix(v, y[m], t))); if (n < 2) sky.push(c); set(k, `rgb(${c})`); });
     set('d', mix(A[9], B[9], t) + '%'); set('star', mix(A[10], B[10], t));
-    const nav = ink(sky[0]), text = ink(sky[1]);
-    set('nav', `rgb(${nav})`); set('line', `rgb(${ink(sky[0].map((v, m) => (v + sky[1][m]) / 2))})`); set('hi', `rgb(${text})`); set('btn', text === NAVY ? '#fff' : '#171d4d');
+    const text = ink(sky[1]);
+    set('nav', `rgb(${ink(sky[0])})`); set('hi', `rgb(${text})`); set('btn', text === NAVY ? '#fff' : '#171d4d');
     hero.dataset.time = t < .5 ? a : b;
   }
   const orb = (id, s, x0, x1, r) => { const u = s * Math.PI; $(id).setAttribute('transform', `translate(${f(mix(x0, x1, s))} ${f(470 - Math.sin(u) * r)})`); };
   orb('sun', clamp((h - 5.2) / 13.6), 740, 1240, 330);
   orb('moon', clamp(((h + 24 - 18.6) % 24) / 11), 960, 1330, 340);
 }
-const label = h => { const m = Math.round((h % 24) * 6) % 144, H = m / 6 | 0; return `${H % 12 || 12}:${m % 6}0 ${H < 12 ? 'am' : 'pm'} in Ibadan`; };
 const stops = [['Dawn', 6.4], ['Daytime', 12], ['Dusk', 18.2], ['Night', 22]];
-let chosen = -1, film = 0, now = 12;
+let chosen = -1, now = 12;
 const say = t => { clock.textContent = t; clock.setAttribute('aria-label', t + '. Change the time of day'); };
 function tick() {
   const [h, m] = new Intl.DateTimeFormat('en-GB', { hour: '2-digit', minute: '2-digit', hourCycle: 'h23', timeZone: 'Africa/Lagos' }).format(new Date()).split(':');
   now = chosen < 0 ? +h + m / 60 : stops[chosen][1];
-  if (film < .02) say(chosen < 0 ? `${h % 12 || 12}:${m} ${h < 12 ? 'am' : 'pm'} in Ibadan` : stops[chosen][0] + ' in Ibadan');
-  play();
+  say(chosen < 0 ? `${h % 12 || 12}:${m} ${h < 12 ? 'am' : 'pm'} in Ibadan` : stops[chosen][0] + ' in Ibadan');
+  light(now);
 }
-clock.onclick = () => { const h = (now + film * 24) % 24, n = stops.findIndex(s => s[1] > h + .1); chosen = n < 0 ? 0 : n; if (film >= .02) scrollTo({ top: stage.offsetTop }); tick(); };
+clock.onclick = () => { const n = stops.findIndex(s => s[1] > now + .1); chosen = n < 0 ? 0 : n; tick(); };
 
-/* Film: the first screen stays still while the scroll moves the clock, the camera and three lines of text. */
-const els = [...scene.children], title = hero.querySelector('.title'), lines = [...hero.querySelectorAll('.lines p')];
-const cuts = [[.2, .4], [.45, .65], [.7, 1.2]], drop = { .34: 8, .5: 22, .66: 52, .82: 125 };
+/* The layers of the city slide apart a little with the pointer and the scroll. */
+const els = [...scene.children];
 let px = 0;
 function play() {
-  if (!cine) return light(now, true);
-  const r = stage.getBoundingClientRect(), p = clamp(-r.top / (r.height - innerHeight));
+  const r = hero.getBoundingClientRect(), p = clamp(-r.top / r.height);
   if (r.bottom < 0) return;
-  film = clamp((p - .03) / .94);
-  light(now + film * 24, film < .02);
-  if (film >= .02) say(label(now + film * 24));
-  const out = clamp((p - .06) / .1);
-  title.style.opacity = 1 - out; title.style.transform = `translateY(${f(-out * 50)}px)`; title.style.visibility = out === 1 ? 'hidden' : '';
-  lines.forEach((e, i) => { const [a, b] = cuts[i], s = clamp((p - a) / .05), z = clamp((p - b + .05) / .05); e.style.opacity = s * (1 - z); e.style.transform = `translateY(${f((1 - s) * 46 - z * 46)}px)`; });
-  const w = scene.clientWidth, k = Math.max(w / 1600, scene.clientHeight / 620);
-  scene.style.transform = `scale(${1 + p * .24})`;
-  els.forEach((e, i) => { const d = layers[i][0]; e.style.transform = `translate3d(${f(-px * d * 34 - (i === 1 ? p * 150 * k : 0))}px,${f((drop[d.toFixed(2).replace(/^0|0$/g, "")] || 0) * p * k)}px,0)`; });
+  els.forEach((e, i) => { const d = layers[i][0]; e.style.transform = `translate3d(${f(-px * d * 34)}px,${f((1 - d) * p * 90)}px,0)`; });
 }
 
 /* Research figures: the scan and the 800 answers follow the scroll. */
-const rows = [...document.querySelectorAll('.code li')], pins = [...document.querySelectorAll('.pin')];
+const rows = [...document.querySelectorAll('.code li')], figs = [document.querySelector('.code'), $('dots')];
 const roofs = $('roofs');
 let shown = 0;
-function reach(pin) { // 0 when the figure arrives, 1 when it is done
-  const r = pin.getBoundingClientRect(), H = innerHeight;
-  if (r.height > H * 1.6) return clamp((-r.top + H * .15) / (r.height - H) / .85);
-  const g = pin.querySelector('figure').getBoundingClientRect();
-  return clamp((H * .92 - g.top) / Math.min(g.height + H * .1, H * .72));
+function reach(el) { // 0 when the figure arrives, 1 when it is done
+  const g = el.getBoundingClientRect(), H = innerHeight;
+  return clamp((H * .92 - g.top) / Math.min(g.height + H * .1, H * .6));
 }
 function figures() {
-  const q = reach(pins[0]) * rows.length;
+  const q = reach(figs[0]) * rows.length;
   rows.forEach((e, i) => { const v = clamp(q - i); e.querySelector('i').style.setProperty('--q', v); e.classList.toggle('now', v > 0 && v < 1); e.classList.toggle('on', v === 1); });
-  const n = Math.round(reach(pins[1]) * 800), c = $('dots').children;
+  const n = Math.round(reach(figs[1]) * 800), c = $('dots').children;
   for (; shown < n; shown++) c[shown].classList.add('on');
   while (shown > n) c[--shown].classList.remove('on');
   const b = roofs.getBoundingClientRect();
@@ -185,14 +172,29 @@ if (cine) {
 
 /* Publication filter */
 const tabs = [...document.querySelectorAll('.tabs button')];
-tabs.forEach(b => b.onclick = () => {
+const filter = b => {
   tabs.forEach(t => t.setAttribute('aria-pressed', t === b));
   document.querySelectorAll('.year').forEach(y => {
     let any = false;
-    y.querySelectorAll('li').forEach(li => { li.hidden = b.value !== 'all' && li.dataset.t !== b.value; any ||= !li.hidden; });
+    y.querySelectorAll('li').forEach(li => { li.hidden = b.value === 's' ? !('s' in li.dataset) : b.value !== 'all' && li.dataset.t !== b.value; any ||= !li.hidden; });
     y.hidden = !any;
   });
-});
+};
+tabs.forEach(b => b.onclick = () => filter(b));
+filter(tabs[0]); // opens on the selection; without scripts the full list shows
+
+/* Rows that swipe on phones can also be moved with the arrow keys */
+const swipes = [...document.querySelectorAll('.themes, .tiles')];
+const reachable = () => swipes.forEach(e => e.scrollWidth > e.clientWidth + 2 ? e.tabIndex = 0 : e.removeAttribute('tabindex'));
+reachable(); addEventListener('resize', reachable);
+
+/* Menu on small screens */
+const menu = $('menu'), nav = $('nav');
+const open = v => { menu.setAttribute('aria-expanded', v); nav.classList.toggle('open', v); };
+menu.onclick = () => open(menu.getAttribute('aria-expanded') !== 'true');
+nav.onclick = e => { if (e.target.closest('a')) open(false); };
+addEventListener('keydown', e => { if (e.key === 'Escape' && nav.classList.contains('open')) { open(false); menu.focus(); } });
+addEventListener('click', e => { if (!e.target.closest('.bar')) open(false); });
 
 const copy = document.getElementById('copy');
 copy.onclick = async () => {

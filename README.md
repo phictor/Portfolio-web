@@ -4,8 +4,8 @@ Personal website of Dr Emmanuel A. Adediran. Plain HTML, CSS and JavaScript, wit
 
 - `index.html`: all the text and links
 - `style.css`: colours, type and layout (colours are at the top)
-- `cinema.css`: the scroll film on the opening screen and research figures (off for visitors who reduce motion)
-- `site.js`: the Ibadan skyline, its time-of-day light, the scroll film, and the publications filter
+- `cinema.css`: motion for the research figures (off for visitors who reduce motion)
+- `site.js`: the Ibadan skyline, its time-of-day light, the menu, and the publications filter
 - `privacy.html`: privacy, cookies, terms, copyright and accessibility. Update it before adding analytics, a form, or embedded content
 - `fonts/`: Rethink Sans, served from this site, with its licence
 
