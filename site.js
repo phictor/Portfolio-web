@@ -75,6 +75,7 @@ if (document.getElementById('roofs')) document.getElementById('roofs').innerHTML
 /* Light: every colour is a function of the hour, so the picture matches the time in Ibadan. Nigeria is UTC+1 all year. */
 const $ = id => document.getElementById(id), clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v)), mix = (a, b, t) => a + (b - a) * t;
 const root = document.documentElement, hero = $('top'), clock = $('clock');
+const mini = !!hero && hero.classList.contains('mini');
 const cine = !matchMedia('(prefers-reduced-motion: reduce)').matches;
 root.classList.toggle('cine', cine);
 const names = ['s1', 's2', 's3', 'haze', 'dark', 'orb', 'win', 'lit', 'cloud'];
@@ -119,12 +120,21 @@ function light(hour) {
 }
 const stops = [['Dawn', 6.4], ['Daytime', 12], ['Dusk', 18.2], ['Night', 22]];
 let chosen = -1, now = 12;
-const say = t => { if (!clock) return; clock.textContent = t; clock.setAttribute('aria-label', t + '. Change the time of day'); };
+let label = '';
+const say = t => { label = clock.textContent = t; clock.setAttribute('aria-label', t + '. Change the time of day'); };
 function tick() {
   const [h, m] = new Intl.DateTimeFormat('en-GB', { hour: '2-digit', minute: '2-digit', hourCycle: 'h23', timeZone: 'Africa/Lagos' }).format(new Date()).split(':');
   now = chosen < 0 ? +h + m / 60 : stops[chosen][1];
   say(chosen < 0 ? `${h % 12 || 12}:${m} ${h < 12 ? 'am' : 'pm'} in Ibadan` : stops[chosen][0] + ' in Ibadan');
-  light(now);
+  if (cine) film(); else light(now);
+}
+/* The film: scrolling moves the hour on. A whole day passes on the home page, half a day on the others. At the top it is the real time again. */
+function film() {
+  const far = Math.max(1, Math.min(hero.offsetHeight, root.scrollHeight - innerHeight)), p = clamp(scrollY / far);
+  const h = (now + p * (mini ? 12 : 24)) % 24, m = Math.floor(h * 60);
+  light(h);
+  if (p > 0) clock.textContent = `${(m / 60 | 0) % 12 || 12}:${String(m % 60 - m % 5).padStart(2, '0')} ${m < 720 ? 'am' : 'pm'} in Ibadan`;
+  else if (clock.textContent !== label) clock.textContent = label;
 }
 if (clock) clock.onclick = () => { const n = stops.findIndex(s => s[1] > now + .1); chosen = n < 0 ? 0 : n; tick(); };
 
@@ -133,8 +143,9 @@ const els = scene ? [...scene.children] : [];
 let px = 0;
 function play() {
   if (!hero) return;
-  const r = hero.getBoundingClientRect(), p = clamp(-r.top / r.height);
-  if (r.bottom < 0) return;
+  const p = clamp(scrollY / hero.offsetHeight);
+  if (hero.getBoundingClientRect().bottom < 0) return;
+  film();
   els.forEach((e, i) => { const d = layers[i][0]; e.style.transform = `translate3d(${f(-px * d * 34)}px,${f((1 - d) * p * 90)}px,0)`; });
 }
 
@@ -166,6 +177,10 @@ if ($('dots')) $('dots').innerHTML = d;
 
 if (hero) { tick(); setInterval(tick, 20000); }
 if (cine) {
+  /* On the home page the city stays put while the links slide over it. */
+  const pin = () => { if (hero && !mini) hero.style.top = Math.min(56, innerHeight - hero.offsetHeight) + 'px'; };
+  pin(); addEventListener('resize', pin);
+  hero?.addEventListener('focusin', e => { if (!mini && scrollY > 0 && e.target.matches(':focus-visible')) scrollTo(0, 0); });
   let queued = false;
   const frame = () => { queued = false; play(); figures(); };
   const ask = () => { if (!queued) { queued = true; requestAnimationFrame(frame); } };
@@ -195,7 +210,7 @@ reachable(); addEventListener('resize', reachable);
 
 /* Links to sections of the old one-page site still arrive in the right place */
 const moved = { research: 'research', teaching: 'teaching', publications: 'publications', products: 'products', leadership: 'service', career: 'career' }[location.hash.slice(1)];
-if (clock && moved) location.replace(moved + '.html');
+if (hero && !mini && moved) location.replace(moved + '.html');
 
 /* Menu on small screens */
 const menu = $('menu'), nav = $('nav');

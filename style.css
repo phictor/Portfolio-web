@@ -198,3 +198,8 @@ main>.band{padding-top:clamp(32px,4.5vw,64px)}
 .mini .scene{flex:none;margin-bottom:clamp(-36px,-2.6vw,-8px);height:clamp(104px,13vw,190px);min-height:0;margin-top:clamp(36px,4vw,60px)}
 .doc{padding-top:28px}.mini+.band>:first-child{margin-top:0}.mini+.band .exam{align-items:start}
 @media(min-width:641px){.mini .scene svg:nth-child(5){display:none}.mini .title>*{max-width:min(52ch,54vw)}.mini h1{max-width:min(16em,60vw)}}
+.doors{position:relative;z-index:1;background:var(--bg)}
+.cine .hero:not(.mini){position:sticky;top:56px}
+#clock{font-variant-numeric:tabular-nums}
+@media(max-width:900px){.mini #clock{position:absolute;z-index:3;top:auto;bottom:10px;right:max(5vw,18px);min-height:44px;padding:0 16px;font-size:15px;background:var(--s1);color:var(--nav,inherit)}}
+.mini #clock{background:var(--s1)}
