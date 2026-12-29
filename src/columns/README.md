@@ -28,3 +28,8 @@ A paragraph with **bold**, *italics* and [a link](https://example.com).
 Leave a blank line between paragraphs. A short line on its own with no full stop also becomes a heading (if a heading ends in a question mark, put `## ` in front of it), and `---` draws a dividing line. To correct a column, open its file and press the pencil. To take one down, delete its file.
 
 This repository is public, so anyone can read a file here, and its old versions, once you save it. Keep drafts somewhere else.
+
+## Sources and retrospective columns
+
+- Put `## Sources` on its own line near the end, then a list of links. The site folds everything after it under "Sources and limits".
+- If a column is written later than the date it carries, add a line such as `prepared: December 2026` at the top. The site then says so on the page and lists the column under "Retrospective columns".

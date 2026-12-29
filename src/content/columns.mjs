@@ -10,7 +10,7 @@ function split(text) {
   const lines = text.replace(/^\uFEFF/, '').replace(/\r/g, '').split('\n'), about = {};
   let n = 0;
   for (; n < lines.length; n++) {
-    const found = lines[n].match(/^\W*(title|date|summary)\W*:\W*?\s*(.*)$/i);
+    const found = lines[n].match(/^\W*(title|date|prepared|summary)\W*:\W*?\s*(.*)$/i);
     if (found) about[found[1].toLowerCase()] = found[2].trim();
     else if (about.title && lines[n].trim() && !/^write here\.?$/i.test(lines[n].trim())) break;
   }
@@ -27,7 +27,8 @@ function read(name) {
   if (!body) stop('write the column below the title, date and summary');
   const slug = (/^my-column/i.test(name) ? about.title : name.slice(0, -3)).replace(/['’]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
   if (!slug) stop('use letters or numbers in the file name');
-  const words = plain(body), first = plain(body.split(/\n\s*\n/).find(p => !p.startsWith('#')) || '');
+  const [text, notes] = body.split(/^## Sources\s*$/m); // the sources fold away under the column
+  const words = plain(text), first = plain(text.split(/\n\s*\n/).find(p => !p.startsWith('#')) || '');
   return {
     file: `column-${slug}.html`,
     title: escape(about.title),
@@ -36,11 +37,16 @@ function read(name) {
     iso: date.toISOString().slice(0, 10),
     date: date.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }),
     minutes: Math.max(1, Math.round(words.split(/\s+/).length / 220)),
-    body: markdown(body)
+    prepared: escape(about.prepared || ''), // set when a column argues from an earlier date than it was written
+    body: markdown(text.trim()),
+    sources: notes ? markdown(notes.trim()) : ''
   };
 }
 
-export const columns = readdirSync(folder).filter(f => /\.md$/i.test(f) && f !== 'README.md').map(read).sort((a, b) => b.time - a.time || a.file.localeCompare(b.file));
+const all = readdirSync(folder).filter(f => /\.md$/i.test(f) && f !== 'README.md').map(read).sort((a, b) => b.time - a.time || a.file.localeCompare(b.file));
 
-const twice = columns.find((c, i) => columns.findIndex(d => d.file === c.file) !== i);
+const twice = all.find((c, i) => all.findIndex(d => d.file === c.file) !== i);
 if (twice) throw new Error(`Two files in src/columns make the same address, ${twice.file}. Rename one.`);
+
+export const columns = all.filter(c => !c.prepared);
+export const retrospective = all.filter(c => c.prepared);
