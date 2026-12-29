@@ -1,6 +1,6 @@
 import { columnList, months, article } from '../components/columns.mjs';
 import { column } from '../content/site.mjs';
-import { columns, retrospective } from '../content/columns.mjs';
+import { columns, earlier } from '../content/columns.mjs';
 
 const look = { scene: 'press' };
 
@@ -14,12 +14,12 @@ export default columns.length ? [
     title: column.name,
     description: `${column.about} By Emmanuel Adediran.`,
     lead: column.about,
-    content: `${columnList(columns)}${retrospective.length ? `
-<section class="retro"><h2>Retrospective columns</h2>
-<p>Each one is set on a Monday in 2024 and argues only from what was known that day. They were prepared in ${retrospective[0].prepared}. Open a month to read them.</p>
-${months(retrospective)}</section>` : ''}`
+    content: `${columnList(columns)}${earlier.length ? `
+<section class="earlier"><h2>Earlier columns</h2>
+<p>Open a month to read them.</p>
+${months(earlier)}</section>` : ''}`
   },
-  ...[columns, retrospective].flatMap(set => set.map(c => ({
+  ...[columns, earlier].flatMap(set => set.map(c => ({
     ...look,
     file: c.file,
     part: 'columns.html',

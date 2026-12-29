@@ -2,8 +2,6 @@ Title: For School Fees, With Love
 
 Date: 1 July 2024
 
-Prepared: December 2026
-
 Summary: A few words on a bank transfer can change how much a migrant sends home. Families deserve a better way to say what money is for.
 
 Three words in the space reserved for a bank transfer reference can set off a negotiation across two continents. For school fees.

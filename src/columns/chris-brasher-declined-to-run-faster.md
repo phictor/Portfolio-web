@@ -2,8 +2,6 @@ Title: Chris Brasher Declined to Run Faster
 
 Date: 13 May 2024
 
-Prepared: December 2026
-
 Summary: Seventy years after the four-minute mile, a small disagreement on the first lap shows when an expert should be free to say no.
 
 Roger Bannister was anxious that the man in front of him was running too slowly. He called out for more speed. Chris Brasher, who was there for the express purpose of helping Bannister, ignored him.

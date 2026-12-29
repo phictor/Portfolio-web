@@ -2,8 +2,6 @@ Title: The Computer Has Only One Witness
 
 Date: 8 January 2024
 
-Prepared: December 2026
-
 Summary: One wrong entry can appear on a receipt, a screen and an audit report. The Post Office cases show why three copies are still one witness.
 
 A single transaction can give evidence against you several times.

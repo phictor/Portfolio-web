@@ -2,8 +2,6 @@ Title: The Hour That Costs a Career
 
 Date: 22 January 2024
 
-Prepared: December 2026
-
 Summary: Two employees can work equally long weeks and have very different prospects. What matters is who can give up a particular hour at short notice.
 
 There is an hour in the working day whose value would be extremely difficult to establish from a payslip. It begins when a meeting scheduled to close at four is allowed to continue.

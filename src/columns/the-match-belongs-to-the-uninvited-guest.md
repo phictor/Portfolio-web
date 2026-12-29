@@ -2,8 +2,6 @@ Title: The Match Belongs to the Uninvited Guest
 
 Date: 15 January 2024
 
-Prepared: December 2026
-
 Summary: A football tournament’s future depends partly on people who would never buy a ticket. They need ordinary group matches on ordinary television.
 
 The most interesting person in a room full of Nigerians watching the Africa Cup of Nations is the one who came in to collect a phone charger.

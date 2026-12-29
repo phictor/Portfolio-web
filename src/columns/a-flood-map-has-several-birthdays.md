@@ -2,8 +2,6 @@ Title: A Flood Map Has Several Birthdays
 
 Date: 15 April 2024
 
-Prepared: December 2026
-
 Summary: Free radar images can show where floodwater has spread. Cyclone Idai shows why every claim on a map needs its own date.
 
 The two shades of blue on a map of Mozambique issued in March 2019 have a significance easily missed by anyone in a hurry. The lighter blue belonged to Saturday. The brighter blue belonged to Tuesday.

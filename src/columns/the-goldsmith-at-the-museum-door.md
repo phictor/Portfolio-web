@@ -2,8 +2,6 @@ Title: The Goldsmith at the Museum Door
 
 Date: 1 April 2024
 
-Prepared: December 2026
-
 Summary: Asante regalia are returning to Kumasi. British designers once studied them for inspiration. What will Ghana’s goldsmiths be able to learn now?
 
 A goldsmith visiting a museum has a perfectly respectable reason for wanting to see the back of a necklace.

@@ -2,8 +2,6 @@ Title: Who Gets Credit for Changing the Question?
 
 Date: 11 March 2024
 
-Prepared: December 2026
-
 Summary: A paper can name every contributor and still hide the decisive idea. Researchers should record why they changed course, and who persuaded them.
 
 In August 1967 Jocelyn Bell took a piece of paper to her supervisor. The two scientists considered the possibility that the odd signal on it was electrical interference. They carried on with the survey.

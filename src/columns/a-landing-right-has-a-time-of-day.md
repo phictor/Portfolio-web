@@ -2,8 +2,6 @@ Title: A Landing Right Has a Time of Day
 
 Date: 5 August 2024
 
-Prepared: December 2026
-
 Summary: A Lagos to London flight depends on journeys that never appear on its ticket. The hour of a landing right matters as much as the airport.
 
 One minute before midnight is an exacting appointment to give an aeroplane. It was the departure time from Lagos in a summer timetable for Air Peace published by the aviation schedules service AeroRoutes in May. The corresponding arrival at London Gatwick was 6.40 the following morning.

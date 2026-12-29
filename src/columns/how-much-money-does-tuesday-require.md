@@ -2,8 +2,6 @@ Title: How Much Money Does Tuesday Require?
 
 Date: 20 May 2024
 
-Prepared: December 2026
-
 Summary: A cheap month of cooking gas can still be out of reach on the morning the cylinder runs out. Clean cooking plans should count that payment.
 
 Suppose a family spends ₦1,000 a day on fuel for cooking. A salesman arrives with a stove, free of charge, and a cylinder of gas which he undertakes to replace for ₦24,000 as often as necessary. For the sake of an unusually straightforward calculation, let us grant him his claim that a cylinder will last exactly thirty days.

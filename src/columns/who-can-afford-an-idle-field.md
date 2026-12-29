@@ -2,8 +2,6 @@ Title: Who Can Afford an Idle Field?
 
 Date: 17 June 2024
 
-Prepared: December 2026
-
 Summary: Leaving a field to rest can be a farmer’s best investment. Evidence from Ghana and Benin shows it depends on being sure of getting it back.
 
 One of the more expensive things a farmer can do for a piece of land is to leave it alone. There is the crop forgone, of course. There may also be the small matter of losing the land.

@@ -10,7 +10,7 @@ function split(text) {
   const lines = text.replace(/^\uFEFF/, '').replace(/\r/g, '').split('\n'), about = {};
   let n = 0;
   for (; n < lines.length; n++) {
-    const found = lines[n].match(/^\W*(title|date|prepared|summary)\W*:\W*?\s*(.*)$/i);
+    const found = lines[n].match(/^\W*(title|date|summary)\W*:\W*?\s*(.*)$/i);
     if (found) about[found[1].toLowerCase()] = found[2].trim();
     else if (about.title && lines[n].trim() && !/^write here\.?$/i.test(lines[n].trim())) break;
   }
@@ -37,7 +37,6 @@ function read(name) {
     iso: date.toISOString().slice(0, 10),
     date: date.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }),
     minutes: Math.max(1, Math.round(words.split(/\s+/).length / 220)),
-    prepared: escape(about.prepared || ''), // set when a column argues from an earlier date than it was written
     body: markdown(text.trim()),
     sources: notes ? markdown(notes.trim()) : ''
   };
@@ -48,5 +47,7 @@ const all = readdirSync(folder).filter(f => /\.md$/i.test(f) && f !== 'README.md
 const twice = all.find((c, i) => all.findIndex(d => d.file === c.file) !== i);
 if (twice) throw new Error(`Two files in src/columns make the same address, ${twice.file}. Rename one.`);
 
-export const columns = all.filter(c => !c.prepared);
-export const retrospective = all.filter(c => c.prepared);
+// The newest year is listed in full; earlier years fold away by month.
+const year = all[0]?.iso.slice(0, 4);
+export const columns = all.filter(c => c.iso.startsWith(year));
+export const earlier = all.filter(c => !c.iso.startsWith(year));

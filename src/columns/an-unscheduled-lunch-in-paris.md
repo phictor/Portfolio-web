@@ -2,8 +2,6 @@ Title: An Unscheduled Lunch in Paris
 
 Date: 26 August 2024
 
-Prepared: December 2026
-
 Summary: Paris made special arrangements for Paralympic spectators. The harder test is when a wheelchair user decides to go somewhere else.
 
 The most expensive words in a conversation between friends in Paris this week could be an invitation to stay for lunch.

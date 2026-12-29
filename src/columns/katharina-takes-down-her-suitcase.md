@@ -2,8 +2,6 @@ Title: Katharina Takes Down Her Suitcase
 
 Date: 27 May 2024
 
-Prepared: December 2026
-
 Summary: In Jenny Erpenbeck’s Kairos, a dead man’s papers arrive in two boxes. His former lover’s suitcase asks who gets to frame the story.
 
 The suitcase has been in the room all along. That is the detail I find most troubling in the opening pages of *Kairos*, the novel by Jenny Erpenbeck which won the International Booker Prize last Tuesday in Michael Hofmann’s English translation.

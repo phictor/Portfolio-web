@@ -2,8 +2,6 @@ Title: The Dot Beneath the Letter
 
 Date: 26 February 2024
 
-Prepared: December 2026
-
 Summary: The spelling that helps a clerk find a name quickly is a poor choice for a certificate. Software should keep the name its owner gave.
 
 In the author’s name at the head of a paper on restoring missing marks to Yorùbá text, there is a handsome collection of them. The researcher signs himself Iroro Fred Ọ̀nọ̀mẹ Orife. One could make a useful practical examination in computer science out of asking a candidate to get that name intact from a registration form to a printed conference badge.

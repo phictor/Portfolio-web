@@ -7,7 +7,7 @@ export const columnList = columns => `<ol class="columns">
 ${columns.map(c => `<li><h2>${link(c.title, c.file)}</h2><p>${c.summary}</p><p class="soft">${when(c)}</p></li>`).join('\n')}
 </ol>`;
 
-/* Retrospective columns, folded by month. */
+/* Earlier columns, folded by month. */
 export const months = columns => {
   const by = new Map();
   for (const c of columns) { const month = c.date.replace(/^\d+ /, ''); by.set(month, [...(by.get(month) || []), c]); }
@@ -16,7 +16,7 @@ export const months = columns => {
 
 /* One column, with a way to reply and the next few to read. */
 export const article = (c, others) => `<article class="article">
-<p class="soft">${column.name} · ${when(c)}</p>${c.prepared ? `\n<p class="set"><strong>Retrospective column.</strong> Prepared in ${c.prepared}. It argues from what was known on ${c.date}.</p>` : ''}
+<p class="soft">${column.name} · ${when(c)}</p>
 ${c.body}${c.sources ? `\n<details class="sources"><summary>Sources and limits</summary><div>${c.sources}</div></details>` : ''}
 </article>
 <div class="after"><p>${link('Reply by email', `mailto:${site.email}?subject=${encodeURIComponent(`Re: ${c.title.replace(/&(amp|lt|gt|quot);/g, (_, n) => ({ amp: '&', lt: '<', gt: '>', quot: '"' })[n])}`)}`, 'go')}</p>

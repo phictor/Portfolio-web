@@ -2,8 +2,6 @@ Title: The Photograph Missing from the Moon
 
 Date: 4 March 2024
 
-Prepared: December 2026
-
 Summary: Four cameras reached the Moon and missed the landing they were sent to photograph. Research funders should plan for the moment that comes once.
 
 Four cameras went to the Moon to watch the dust move. They took pictures on the way there. They took pictures several days after arrival. The interval missing from this expensive album is the one in which the spacecraft landed.

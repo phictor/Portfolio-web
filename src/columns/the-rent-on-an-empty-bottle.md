@@ -2,8 +2,6 @@ Title: The Rent on an Empty Bottle
 
 Date: 22 April 2024
 
-Prepared: December 2026
-
 Summary: A returnable bottle takes up space between drinks. The shopkeeper’s crowded storeroom explains why reuse succeeds or fails.
 
 A full bottle pays its way on a shopkeeper’s shelf. The empty one at the back of the shop is a tenant whose rent nobody has quite agreed to meet.

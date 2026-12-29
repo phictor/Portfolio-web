@@ -2,8 +2,6 @@ Title: Every Game Needs a Last Day
 
 Date: 10 June 2024
 
-Prepared: December 2026
-
 Summary: Two video games met very different ends. Before buying software, ask the seller to switch off its computers and show what still works.
 
 The first appointment in the diary of a software project ought to be a rehearsal for its funeral. Give the developers a morning to show what their customers will still be able to do on the day the firm closes down. By lunchtime a surprising number of arguments about the meaning of the word ‘buy’ should have been settled.

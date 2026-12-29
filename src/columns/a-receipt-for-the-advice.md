@@ -2,8 +2,6 @@ Title: A Receipt for the Advice
 
 Date: 19 February 2024
 
-Prepared: December 2026
-
 Summary: Air Canada’s chatbot gave a bereaved traveller the wrong advice. Customers should be able to keep the words that persuaded them to buy.
 
 One of the more consequential acts in Jake Moffatt’s purchase of two airline tickets was taking a picture of the screen.

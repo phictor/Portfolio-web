@@ -2,8 +2,6 @@ Title: The Overdraft Goes Round the Cape
 
 Date: 29 January 2024
 
-Prepared: December 2026
-
 Summary: A longer shipping route can leave a supplier short of cash long after deliveries return to normal. The payment clause decides who carries it.
 
 Provided you have enough money, you can arrange to receive a consignment every Friday from a ship that takes six weeks to get to you. You can do precisely the same with ships that take eight weeks. Your customers, on the evidence of their Friday deliveries, might never know the difference.

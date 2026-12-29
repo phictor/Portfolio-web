@@ -2,8 +2,6 @@ Title: A Sigh Inside the Polling Station
 
 Date: 8 July 2024
 
-Prepared: December 2026
-
 Summary: An overheard vote at a British election shows the difference between helping someone vote and protecting their freedom to change their mind.
 
 Somebody in the queue sighed. That was the extent of the interference with one voter’s choice at the British general election of 2019. There is no suggestion that anybody tampered with a ballot paper. An elector left the polling station with a distinct impression of what a stranger thought of the choice.
