@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<!-- Built from src/pages. Edit there, then run: node build.mjs -->
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<title>A Quiet Year for the Last Second | Emmanuel Adediran</title>
+<meta name="description" content="No extra second will be added to the end of 2024. The people who gave us that news in July could teach anyone who sets a midnight deadline.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta property="og:title" content="A Quiet Year for the Last Second | Emmanuel Adediran, PhD">
+<meta property="og:description" content="No extra second will be added to the end of 2024. The people who gave us that news in July could teach anyone who sets a midnight deadline.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23232f86'/%3E%3Cpath d='M3 20 9 10h14l6 10z' fill='%23e0683c'/%3E%3Cpath d='M6 20h20v7H6z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/rethink-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<link rel="modulepreload" href="js/services/draw.js">
+<link rel="modulepreload" href="js/services/light.js">
+<link rel="modulepreload" href="js/services/page.js">
+<link rel="modulepreload" href="js/services/scenes.js">
+<link rel="modulepreload" href="js/services/time.js">
+<link rel="modulepreload" href="js/hooks/use-copy.js">
+<link rel="modulepreload" href="js/hooks/use-figures.js">
+<link rel="modulepreload" href="js/hooks/use-filter.js">
+<link rel="modulepreload" href="js/hooks/use-menu.js">
+<link rel="modulepreload" href="js/hooks/use-old-links.js">
+<link rel="modulepreload" href="js/hooks/use-scene.js">
+<link rel="modulepreload" href="js/hooks/use-swipe.js">
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<header class="bar"><div class="pad">
+<a class="home" href="index.html">Emmanuel Adediran</a>
+<button type="button" id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Main"><a href="research.html">Research</a><a href="teaching.html">Teaching</a><a href="publications.html">Publications</a><a href="columns.html" aria-current="page">Columns</a><a href="products.html">Products</a><a href="service.html">Service</a><a href="career.html">Career</a><a href="#contact">Contact</a></nav>
+</div></header>
+<main>
+<div class="hero mini" id="top">
+<div class="view"><div class="scene" id="scene" data-scene="press" aria-hidden="true"></div><button type="button" id="clock" title="Change the light">Ibadan</button></div>
+<div class="title long pad"><h1>A Quiet Year for the Last Second</h1></div>
+<div class="band pad" id="content">
+<article class="article">
+<p class="soft">The Adediran Perspective · <time datetime="2024-12-30">30 December 2024</time> · <span>4 min read</span></p>
+<p>On 4 July, in Paris, the International Earth Rotation and Reference Systems Service announced that nothing unusual would happen to the last minute of December. Bulletin C, number 68, is a document of exemplary brevity. It gives us nearly six months’ notice that we shall have the usual sixty seconds in which to finish the year.</p>
+<p>There are people to whom this will come as something of a disappointment. A man who has put off writing a report until the evening of 31 December is in no position to be fastidious about the size of an extension.</p>
+<p>At the end of 2016 there was an extra second. On the international time scale known as UTC, a clock equipped to display the occasion could proceed from 23:59:59 to 23:59:60 before admitting that it was the first of January. A software engineer who had spent a useful afternoon making sure that nobody could enter 60 in the box marked seconds had some thinking to do.</p>
+<p>The difficulty arises from an embarrassment of excellent clocks. For the regulation of daily life we have an interest in the rotation of the Earth. For the precise measurement of intervals we have the services of atomic clocks. The Earth is a somewhat irregular timekeeper. Left to themselves, the two arrangements will disagree.</p>
+<p>Under the present convention, the people who watch the Earth arrange for an adjustment to UTC when the difference between it and the time scale based on the planet’s rotation is expected to approach nine-tenths of a second. The adjustment itself is a whole second. It is one of the charms of this arrangement that so much scientific effort goes into observing a fraction of a second in order to justify the occasional publication of a minute with sixty-one of them.</p>
+<p>In November 2016 Google explained how it intended to manage the approaching difficulty on its time servers. It would slow the clocks very slightly over the ten hours before the leap second and the ten hours after it. By spreading the adjustment over twenty hours it could spare its computers the experience of a highly unusual midnight.</p>
+<p>This is an ingenious expedient. It also means that, for a while, two conscientious organisations taking great pains to supply the correct time can give you different answers. One has elected to observe the exceptional second. The other has elected to pay for it in instalments.</p>
+<p>At Cloudflare, a company that provides internet infrastructure, the turn of that year produced an interesting piece of evidence about the uses of a clock. Part of its software measured how long it took to obtain an answer from another computer. In the circumstances surrounding the adjustment, a reading taken at the end of an enquiry could be earlier than the reading taken at the beginning.</p>
+<p>The software had acquired a supplier capable of answering a question before it was asked.</p>
+<p>In the company’s subsequent account, a negative interval found its way into a calculation used in choosing between services. Some requests failed. There is much to admire in a technical report which allows a reader to follow a difficulty in the rotation of the Earth all the way down to the particular assumption made by a programmer.</p>
+<p>Most of us know enough about clocks to avoid the mistake in a different setting. Suppose a sports official adjusts the stadium clock at half-time on discovering it is two minutes slow. Nobody expects the referee to take two minutes off the second half. The referee has a watch on which to measure the duration of play. The stadium clock is free to resume its duties to people anxious about the last bus home.</p>
+<p>In computing there is a useful instrument called a monotonic clock. Its great virtue for measuring an interval is that it will not go backwards when somebody corrects the time of day. In August 2017 the team responsible for the Go programming language announced a change that allowed its ordinary time facilities to carry this additional reading. A programmer could obtain some of the advantages of the referee’s watch without having to remember to ask for one.</p>
+<p>I would extend a little of that courtesy to the people who write the terms on which we do business online. Suppose an application is due at midnight. At two minutes to twelve the applicant is invited to enter a code which, according to the message on the screen, will be valid for five minutes.</p>
+<p>A competent engineer can arrange for both clocks to work impeccably. At one minute past twelve the code is still valid and the application is late. Whether the unfortunate applicant should have been allowed to rely on the more generous of the two promises is a matter on which a faster computer is unlikely to be of much assistance.</p>
+<p>There is a sensible argument for relieving civil time of some of the trouble involved in following the Earth quite so closely. In 2022 the General Conference on Weights and Measures decided that the maximum permitted difference between the two measures of time should be increased by 2035 at the latest. That decision leaves some interesting work for the people who must agree on the new allowance.</p>
+<p>Even a complete victory for the atomic clock would leave our applicant with a grievance. Somebody still has to decide what the five minutes were for, and whether it is decent to offer them to a person who has only two left.</p>
+<p>I like the manners of the people in Paris. They considered how much time they could give us at the end of December, arrived at a decision and took the trouble to tell us in July.</p>
+<hr>
+<p>The Adediran Perspective is a weekly column exploring technology, education, governance, research and contemporary society. The opinions expressed are personal.</p>
+<details class="sources"><summary>Sources and limits</summary><div><ul><li><a href="https://datacenter.iers.org/data/html/bulletinc-068.html">International Earth Rotation and Reference Systems Service · Bulletin C 68</a>, 4 July 2024. The decision concerning December 2024.</li><li><a href="https://www.bipm.org/en/cgpm-2022/resolution-4">General Conference on Weights and Measures · Resolution 4</a>, November 2022. UTC, UT1, the existing threshold and the decision for 2035.</li><li><a href="https://search.itu.int/history/HistoryDigitalCollectionDocLibrary/1.43.48.en.104.pdf#page=13">ITU · Radio Regulations, volume 4</a>, 2016 edition. Placement of an additional second and its notation.</li><li><a href="https://nvlpubs.nist.gov/nistpubs/ir/2017/NIST.IR.8167-01.pdf#page=4">NIST · Time and Frequency Bulletin</a>, January 2017. Record of the leap second on 31 December 2016.</li><li><a href="https://www.rfc-editor.org/pdfrfc/rfc3339.txt.pdf#page=10">Internet Engineering Task Force · RFC 3339</a>, July 2002. Internet timestamps and the exceptional seconds field.</li><li><a href="https://cloud.google.com/blog/products/gcp/making-every-leap-second-count-with-our-new-public-ntp-servers">Google · Making every leap second count</a>, 30 November 2016. The original twenty-hour adjustment for that December.</li><li><a href="https://blog.cloudflare.com/how-and-why-the-leap-second-affected-cloudflare-dns/">Cloudflare · How the leap second affected DNS</a>, 1 January 2017. The timing fault, its consequences and the repair.</li><li><a href="https://go.dev/blog/go1.9">The Go team · Go 1.9 is released</a>, 24 August 2017. Tracking monotonic time for elapsed durations.</li></ul>
+<p>The example of a deadline is hypothetical. Google’s twenty-hour schedule describes 2016. No later convention or decision about the future of UTC is assumed.</p></div></details>
+</article>
+<div class="after"><p><a class="go" href="mailto:adediran.emmanuel@lcu.edu.ng?subject=Re%3A%20A%20Quiet%20Year%20for%20the%20Last%20Second">Reply by email</a></p>
+<h2>More columns</h2>
+<ol class="columns">
+<li><h2><a href="column-mrs-burnetts-sister-in-law-built-a-house.html">Mrs Burnett’s Sister-in-Law Built a House</a></h2><p>A Peckham woman could build her house because her sister-in-law minded the children. That shift deserves a place in Jimmy Carter’s legacy.</p><p class="soft"><time datetime="2025-01-06">6 January 2025</time> · <span>4 min read</span></p></li>
+<li><h2><a href="column-there-is-a-receipt-in-the-envelope.html">There Is a Receipt in the Envelope</a></h2><p>A Christmas present can oblige someone to keep a thing they dislike. The kindest part of the gift may be the receipt.</p><p class="soft"><time datetime="2024-12-23">23 December 2024</time> · <span>5 min read</span></p></li>
+<li><h2><a href="column-a-draw-still-has-to-be-played.html">A Draw Still Has to Be Played</a></h2><p>Gukesh won the world title from a position he expected to draw. A computer can tell us what a position is worth, but not what it costs to defend.</p><p class="soft"><time datetime="2024-12-16">16 December 2024</time> · <span>4 min read</span></p></li>
+</ol>
+<p><a class="go" href="columns.html">All columns</a></p></div>
+</div>
+</div>
+</main>
+<footer id="contact">
+<div class="in pad"><h2>Let’s work on something together</h2>
+<p class="lead">Write to me about research collaboration, supervision, training or a product idea.</p>
+<a class="mail" href="mailto:adediran.emmanuel@lcu.edu.ng">adediran.emmanuel@lcu.edu.ng</a>
+<button type="button" class="btn" id="copy" aria-live="polite">Copy address</button>
+<div class="links"><a href="https://scholar.google.com/citations?hl=en&amp;user=i-OIwjIAAAAJ">Google Scholar</a><a href="https://orcid.org/0000-0002-4064-4607">ORCID</a><a href="https://www.researchgate.net/profile/Emmanuel-Adediran-5">ResearchGate</a><a href="https://www.linkedin.com/in/emmanuel-adediran-162160100">LinkedIn</a><a href="https://github.com/phictor">GitHub</a><a href="#top">Back to top</a></div>
+<p class="legal"><span>Dr Emmanuel Adebowale Adediran, Department of Software Engineering, Lead City University, Ibadan, Nigeria</span> <span>Convener, Centre for Technology, Innovation and Advanced Research Development (CTIARD)</span> <span>© 2026 Emmanuel Adediran</span> <a href="privacy.html">Privacy, terms and accessibility</a></p></div>
+</footer>
+<script type="module" src="js/site.js"></script>
+</body>
+</html>

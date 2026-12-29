@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<!-- Built from src/pages. Edit there, then run: node build.mjs -->
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<title>What Remains After the Applause | Emmanuel Adediran</title>
+<meta name="description" content="Mathematicians are rewriting the proof of Fermat’s Last Theorem for a computer that takes nothing for granted. Explaining the obvious pays.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta property="og:title" content="What Remains After the Applause | Emmanuel Adediran, PhD">
+<meta property="og:description" content="Mathematicians are rewriting the proof of Fermat’s Last Theorem for a computer that takes nothing for granted. Explaining the obvious pays.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23232f86'/%3E%3Cpath d='M3 20 9 10h14l6 10z' fill='%23e0683c'/%3E%3Cpath d='M6 20h20v7H6z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/rethink-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<link rel="modulepreload" href="js/services/draw.js">
+<link rel="modulepreload" href="js/services/light.js">
+<link rel="modulepreload" href="js/services/page.js">
+<link rel="modulepreload" href="js/services/scenes.js">
+<link rel="modulepreload" href="js/services/time.js">
+<link rel="modulepreload" href="js/hooks/use-copy.js">
+<link rel="modulepreload" href="js/hooks/use-figures.js">
+<link rel="modulepreload" href="js/hooks/use-filter.js">
+<link rel="modulepreload" href="js/hooks/use-menu.js">
+<link rel="modulepreload" href="js/hooks/use-old-links.js">
+<link rel="modulepreload" href="js/hooks/use-scene.js">
+<link rel="modulepreload" href="js/hooks/use-swipe.js">
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<header class="bar"><div class="pad">
+<a class="home" href="index.html">Emmanuel Adediran</a>
+<button type="button" id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Main"><a href="research.html">Research</a><a href="teaching.html">Teaching</a><a href="publications.html">Publications</a><a href="columns.html" aria-current="page">Columns</a><a href="products.html">Products</a><a href="service.html">Service</a><a href="career.html">Career</a><a href="#contact">Contact</a></nav>
+</div></header>
+<main>
+<div class="hero mini" id="top">
+<div class="view"><div class="scene" id="scene" data-scene="press" aria-hidden="true"></div><button type="button" id="clock" title="Change the light">Ibadan</button></div>
+<div class="title long pad"><h1>What Remains After the Applause</h1></div>
+<div class="band pad" id="content">
+<article class="article">
+<p class="soft">The Adediran Perspective · <time datetime="2025-06-23">23 June 2025</time> · <span>4 min read</span></p>
+<p>One of the most expensive sentences in a mathematics lecture is ‘The rest is clear’. Its author can deliver it in a second. Members of the audience have been known to spend the weekend establishing the precise extent of their agreement.</p>
+<p>Thirty-two years ago today, at the Isaac Newton Institute in Cambridge, Andrew Wiles brought a series of lectures to an end with the announcement of a proof of Fermat’s Last Theorem. The applause was considerable. The demand for details was equally great and had larger consequences. A gap emerged in the argument. Wiles and his former student Richard Taylor eventually resolved the difficulty, and the <em>Annals of Mathematics</em> published two papers in 1995.</p>
+<p>The theorem itself has an almost offensive simplicity. One can find whole numbers greater than zero for which the sum of the squares of two gives the square of the third. Three, four and five will do nicely. Replace the square throughout by a cube, or by any higher whole power, and the search for such a trio will occupy you for ever.</p>
+<p>There is now an undertaking, described last year by the mathematician Kevin Buzzard, to establish the theorem in a computer system called Lean. A taxpayer acquainted with the events of 1995 might reasonably enquire how many times he is expected to pay for the solution of the same problem.</p>
+<p>One answer is that we have acquired a reader with poor manners. A computer checking a formal proof will interrupt a distinguished mathematician over a detail that nobody in a lecture theatre would dream of mentioning. There are circumstances in which this reader is worth a considerable fee.</p>
+<p>Take the harmless observation that the square of a number is at least as large as the number itself. Try it on the first few positive integers. Try it next on a half. The square of a half is a quarter. An audience that has spent the previous hour discussing whole numbers will have supplied the missing qualification without a second thought. Twenty pages later a reader consulting the observation for a different purpose could have an unpleasant afternoon.</p>
+<p>The pleasure of working with a good colleague is precisely that so much can be left unsaid. Shared knowledge allows a mathematician to give an account of a beautiful idea in the short interval between lunch and the arrival of an afternoon train. A lecturer who made every assumption explicit would soon be addressing the furniture.</p>
+<p>There is a difficulty when an argument travels far enough from the company in which it was first made. The shared understanding thins out. The statement on page 43 of a paper becomes a convenient starting point for a researcher in another field. It may be years before somebody tries to establish exactly how much of the preceding forty-two pages has to accompany it on the journey.</p>
+<p>The mathematicians building a library for Lean are engaged in a demanding form of packing for such journeys. A result has to arrive with a sufficiently exact account of its requirements for somebody else to be able to use it without the original author being present. The machine can check that the steps leading to the conclusion are licensed by the rules it has been given.</p>
+<p>There is an impressive precedent for the expenditure of effort on this scale. Thomas Hales’s solution of the Kepler conjecture, concerning how densely equal balls can be packed in ordinary space, relied on extensive computer calculations. The referees spent years examining the work and found themselves unable to give every part of it the attention they would have liked. The <em>Annals</em> published Hales’s paper in 2005. In 2017 a large team published a formally checked proof of the conjecture.</p>
+<p>To somebody already nervous about the original calculations, the introduction of further computer programs may sound like an academic form of mischief. Part of the answer is that the central business of checking a sequence of permitted steps can be entrusted to a much smaller program than the machinery employed in discovering them. That leaves us with an interesting job for a human reader.</p>
+<p>Suppose our formal statement about squares is confined to positive integers. Every step goes through. The green light comes on. If the author who commissioned the work wanted an assurance about the dimensions of a piece of cloth measured in metres, that author is entitled to feel very poorly served. We have proved, with exemplary care, something slightly different from what was required.</p>
+<p>This is where I would put some of the money available for computer-assisted mathematics in a university. Pay a second researcher to read the formal statement beside the ordinary account and explain, in language a colleague can understand, why the two say the same thing. Give particular attention to the assumptions that disappeared in conversation because everybody in the room knew them already.</p>
+<p>There is little economic sense in doing this for every paper. Some results will be used once, by the person who obtained them, and enjoy an entirely respectable retirement. The greatest return may come from attending to the modest propositions that turn up everywhere and have long since ceased to excite anybody’s professional curiosity.</p>
+<p>The audience in Cambridge that June had the great good fortune to hear something that almost nobody in the world knew. The peculiar advantage of the new reader is its willingness to put up a hand and ask about something that everybody knows.</p>
+<hr>
+<p>The Adediran Perspective is a weekly column exploring technology, education, governance, research and contemporary society. The opinions expressed are personal.</p>
+<details class="sources"><summary>Sources and limits</summary><div><ul><li><a href="https://plus.maths.org/very-old-problem-turns-30">Plus Mathematics · A very old problem turns thirty</a>, 23 June 2023. Cambridge announcement, subsequent difficulty and collaboration with Richard Taylor.</li><li><a href="https://annals.math.princeton.edu/1995/141-3/p01">Annals of Mathematics · Wiles on Fermat’s Last Theorem</a>, 1995. Publication of Wiles’s paper in volume 141.</li><li><a href="https://annals.math.princeton.edu/1995/141-3/p02">Annals of Mathematics · Richard Taylor and Andrew Wiles</a>, 1995. The companion paper in the same issue.</li><li><a href="https://leanprover-community.github.io/blog/posts/FLT-announcement/">Kevin Buzzard · The Fermat’s Last Theorem Project</a>, 30 April 2024. The statement of the theorem and the proposed formalisation in Lean.</li><li><a href="https://www.quantamagazine.org/building-the-mathematical-library-of-the-future-20201001/">Quanta · Building the Mathematical Library of the Future</a>, 1 October 2020. How users of Lean develop and reuse a mathematical library.</li><li><a href="https://annals.math.princeton.edu/2005/162-3/p01">Annals of Mathematics · A proof of the Kepler conjecture</a>, 2005. The original Hales publication in volume 162.</li><li><a href="https://www.cambridge.org/core/journals/forum-of-mathematics-pi/article/formal-proof-of-the-kepler-conjecture/78FBD5E1A3D1BCCB8E0D5B0C463C9FBC">Forum of Mathematics, Pi · A formal proof of the Kepler conjecture</a>, 29 May 2017. Publication of the collaborative verification project.</li><li><a href="https://www.cambridge.org/core/blog/2017/06/12/proving-the-kepler-conjecture/">Cambridge University Press · Proving the Kepler conjecture</a>, 12 June 2017. Scale of the referees’ task and the role of smaller proof checkers.</li></ul>
+<p>The continuing Lean project is described by its stated aim without assuming it will succeed.</p></div></details>
+</article>
+<div class="after"><p><a class="go" href="mailto:adediran.emmanuel@lcu.edu.ng?subject=Re%3A%20What%20Remains%20After%20the%20Applause">Reply by email</a></p>
+<h2>More columns</h2>
+<ol class="columns">
+<li><h2><a href="column-a-ships-last-owner-needs-its-history.html">A Ship’s Last Owner Needs Its History</a></h2><p>A ship changes hands many times before somebody is paid to break it up. A new convention gives that last worker a claim on the ship’s records.</p><p class="soft"><time datetime="2025-06-30">30 June 2025</time> · <span>4 min read</span></p></li>
+<li><h2><a href="column-give-the-opposition-a-tuesday.html">Give the Opposition a Tuesday</a></h2><p>A government can win every vote and still face real opposition. Give the minority one day a month to choose what everybody must vote on.</p><p class="soft"><time datetime="2025-06-16">16 June 2025</time> · <span>4 min read</span></p></li>
+<li><h2><a href="column-the-fish-nobody-wanted-at-noon.html">The Fish Nobody Wanted at Noon</a></h2><p>In West Africa the same small fish can feed a family or a fish farm. Before we call it waste, we should ask what time of day it became waste.</p><p class="soft"><time datetime="2025-06-09">9 June 2025</time> · <span>4 min read</span></p></li>
+</ol>
+<p><a class="go" href="columns.html">All columns</a></p></div>
+</div>
+</div>
+</main>
+<footer id="contact">
+<div class="in pad"><h2>Let’s work on something together</h2>
+<p class="lead">Write to me about research collaboration, supervision, training or a product idea.</p>
+<a class="mail" href="mailto:adediran.emmanuel@lcu.edu.ng">adediran.emmanuel@lcu.edu.ng</a>
+<button type="button" class="btn" id="copy" aria-live="polite">Copy address</button>
+<div class="links"><a href="https://scholar.google.com/citations?hl=en&amp;user=i-OIwjIAAAAJ">Google Scholar</a><a href="https://orcid.org/0000-0002-4064-4607">ORCID</a><a href="https://www.researchgate.net/profile/Emmanuel-Adediran-5">ResearchGate</a><a href="https://www.linkedin.com/in/emmanuel-adediran-162160100">LinkedIn</a><a href="https://github.com/phictor">GitHub</a><a href="#top">Back to top</a></div>
+<p class="legal"><span>Dr Emmanuel Adebowale Adediran, Department of Software Engineering, Lead City University, Ibadan, Nigeria</span> <span>Convener, Centre for Technology, Innovation and Advanced Research Development (CTIARD)</span> <span>© 2026 Emmanuel Adediran</span> <a href="privacy.html">Privacy, terms and accessibility</a></p></div>
+</footer>
+<script type="module" src="js/site.js"></script>
+</body>
+</html>

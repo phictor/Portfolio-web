@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<!-- Built from src/pages. Edit there, then run: node build.mjs -->
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<title>The Picture the Machine Never Saw | Emmanuel Adediran</title>
+<meta name="description" content="A dozen black and white squares are enough to explore an idea behind this year’s physics Nobel, and to see a machine ‘remember’ something it was never shown.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta property="og:title" content="The Picture the Machine Never Saw | Emmanuel Adediran, PhD">
+<meta property="og:description" content="A dozen black and white squares are enough to explore an idea behind this year’s physics Nobel, and to see a machine ‘remember’ something it was never shown.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23232f86'/%3E%3Cpath d='M3 20 9 10h14l6 10z' fill='%23e0683c'/%3E%3Cpath d='M6 20h20v7H6z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/rethink-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<link rel="modulepreload" href="js/services/draw.js">
+<link rel="modulepreload" href="js/services/light.js">
+<link rel="modulepreload" href="js/services/page.js">
+<link rel="modulepreload" href="js/services/scenes.js">
+<link rel="modulepreload" href="js/services/time.js">
+<link rel="modulepreload" href="js/hooks/use-copy.js">
+<link rel="modulepreload" href="js/hooks/use-figures.js">
+<link rel="modulepreload" href="js/hooks/use-filter.js">
+<link rel="modulepreload" href="js/hooks/use-menu.js">
+<link rel="modulepreload" href="js/hooks/use-old-links.js">
+<link rel="modulepreload" href="js/hooks/use-scene.js">
+<link rel="modulepreload" href="js/hooks/use-swipe.js">
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<header class="bar"><div class="pad">
+<a class="home" href="index.html">Emmanuel Adediran</a>
+<button type="button" id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Main"><a href="research.html">Research</a><a href="teaching.html">Teaching</a><a href="publications.html">Publications</a><a href="columns.html" aria-current="page">Columns</a><a href="products.html">Products</a><a href="service.html">Service</a><a href="career.html">Career</a><a href="#contact">Contact</a></nav>
+</div></header>
+<main>
+<div class="hero mini" id="top">
+<div class="view"><div class="scene" id="scene" data-scene="press" aria-hidden="true"></div><button type="button" id="clock" title="Change the light">Ibadan</button></div>
+<div class="title long pad"><h1>The Picture the Machine Never Saw</h1></div>
+<div class="band pad" id="content">
+<article class="article">
+<p class="soft">The Adediran Perspective · <time datetime="2024-10-14">14 October 2024</time> · <span>4 min read</span></p>
+<p>Give a machine three pictures to remember. Test it on each in turn and it remembers them perfectly. Now show it a fourth, which it has never seen in its life. It remembers that one perfectly too.</p>
+<p>Among the pleasures of last Tuesday’s announcement of the Nobel Prize in Physics is the opportunity to explain this odd behaviour on a kitchen table. Find a sheet of paper and draw twelve squares in three rows of four. A modest amount of arithmetic will be required. We shall be finished well before the kettle needs boiling a second time.</p>
+<p>The prize goes to John Hopfield and Geoffrey Hinton for work that helped make learning in artificial neural networks possible. Hopfield, a physicist, published a paper in 1982 on the ability of a collection of simple elements to perform certain computations together. Hinton, with David Ackley and Terrence Sejnowski, subsequently described a way of teaching a related sort of network called a Boltzmann machine. For our purposes we can stay with a simple version of Hopfield’s idea.</p>
+<p>The useful trick is to recover a whole picture from a damaged one. A conventional way of looking up a photograph is to supply its name or its location in a file. Here we would like to supply the surviving portion of a face and have the rest of the photograph fall into place.</p>
+<p>Faces involve a discouraging number of squares. In the first of our three pictures colour the leftmost column black and leave everything else white. In the second picture move the black stripe one column to the right. Move it once more for the third. The fourth column stays white throughout.</p>
+<p>Our machine is going to remember one limited fact about each pair of squares. How often do they agree in colour? Each agreement earns the pair one point. Each disagreement costs it one. Add up the points over the three pictures. Two squares in the same column always agree and finish with three points. A square in the first column and one in the second disagree twice and agree once, leaving them with a score of minus one.</p>
+<p>We can now put the original pictures away. The machine keeps the scores.</p>
+<p>To inspect a picture, let each square consult the other eleven about what colour it should be. A neighbour with a positive score votes for its own colour, with as many votes as the score allows. A negative score means a vote for the opposite colour, again in proportion to the size of the score. Take the squares one at a time, adopting the winning colour at each turn. Keep going until a complete round produces no change.</p>
+<p>Each of our three pictures survives this examination intact. The interesting thing happens when we hand the machine a blank sheet.</p>
+<p>Pick a square in the first column. Its two companions in that column cast six votes between them for white. The six squares in the second and third columns each have a score of minus one with our square. Being white themselves, they cast six votes for black. So far, a draw.</p>
+<p>There remain the three squares in the last column. Each agreed twice with our square during training and disagreed once. They deliver three votes for white. The first square stays white. Exactly the same reasoning applies to every square in the first three columns. In the last column the vote for white is unanimous.</p>
+<p>Try putting a single black mark in that last column. It will be rubbed out by the voting procedure. The machine will repair a small blemish in a picture we never taught it.</p>
+<p>Physicists have known about this sort of mischief for decades. In 1985 Daniel Amit, Hanoch Gutfreund and Haim Sompolinsky analysed the circumstances in which mixtures of stored patterns could persist. An attraction of the physics is that one can assign a quantity called energy to an arrangement of squares. Under the rule we have used, every change of colour lowers that energy. There are only finitely many arrangements. Sooner or later the machine must settle down.</p>
+<p>That is a fine thing to be able to prove about a computer program. Consider the distance between what we have proved and what the customer thought he was buying.</p>
+<p>It would be reckless to suggest that the apparatus on our kitchen table explains why a modern conversational system sometimes supplies the name of a scholarly article that nobody can find. The machines are different. Even in this little example a competent designer could keep a separate list of the original pictures and reject the impostor. For some applications it would be absurd to go to the trouble of reconstructing a picture when one could keep the original.</p>
+<p>Yet there is an intellectual habit worth carrying from the older machinery into the present. Whenever somebody demonstrates an impressive act of reconstruction, ask what evidence of the original was retained separately from the means of reconstruction. A historian trying to recover a damaged photograph may welcome a convincing suggestion about the missing part. A historian trying to establish who was present at a meeting will want to know precisely where the damage begins.</p>
+<p>Our blank picture has the distinct advantage of looking suspicious. Had we chosen faces for the experiment, we might by now be wondering where we had met the gentleman.</p>
+<hr>
+<p>The Adediran Perspective is a weekly column exploring technology, education, governance, research and contemporary society. The opinions expressed are personal.</p>
+<details class="sources"><summary>Sources and limits</summary><div><ul><li><a href="https://research.princeton.edu/news/princeton%E2%80%99s-john-hopfield-receives-nobel-prize-physics">Princeton University · John Hopfield receives Nobel Prize in Physics</a>, 8 October 2024. The award and Hopfield’s background in physics.</li><li><a href="https://www.utoronto.ca/news/geoffrey-hinton-wins-nobel-prize">University of Toronto · Geoffrey Hinton wins Nobel Prize in Physics</a>, 8 October 2024. The joint award and Hinton’s role in machine learning.</li><li><a href="https://www.nobelprize.org/uploads/2024/09/advanced-physicsprize2024.pdf#page=6">Royal Swedish Academy of Sciences · Scientific background to the physics prize</a>, 8 October 2024. Pairwise weights, updates, energy and the relation to statistical physics.</li><li><a href="https://pubmed.ncbi.nlm.nih.gov/6953413/">PNAS · Neural networks and physical systems</a>, April 1982. Hopfield’s paper on collective computation and associative memory.</li><li><a href="https://www.cs.toronto.edu/~fritz/absps/cogscibm.pdf#page=1">Cognitive Science · A Learning Algorithm for Boltzmann Machines</a>, 1985. Ackley, Hinton and Sejnowski’s learning method.</li><li><a href="https://www.scholarpedia.org/article/Hopfield_network">Scholarpedia · John Hopfield on the Hopfield network</a>, May 2007. Local minima and the distinction between forms of the network.</li><li><a href="https://journals.aps.org/pra/abstract/10.1103/PhysRevA.32.1007">Physical Review A · Spin-glass models of neural networks</a>, 1 August 1985. Amit, Gutfreund and Sompolinsky’s analysis of mixtures.</li><li><a href="https://journals.aps.org/pre/abstract/10.1103/PhysRevE.57.R3739">Physical Review E · Mixed states in a neural network model</a>, 1 April 1998. Subsequent research on mixed states and stability.</li></ul>
+<p>The arithmetic has been checked for the specified patterns only and gives no estimate of error rates in other networks.</p></div></details>
+</article>
+<div class="after"><p><a class="go" href="mailto:adediran.emmanuel@lcu.edu.ng?subject=Re%3A%20The%20Picture%20the%20Machine%20Never%20Saw">Reply by email</a></p>
+<h2>More columns</h2>
+<ol class="columns">
+<li><h2><a href="column-a-household-has-no-mouth.html">A Household Has No Mouth</a></h2><p>A family can sit well above the poverty line while its youngest child eats almost nothing but rice. Household registers will not find that child.</p><p class="soft"><time datetime="2024-10-21">21 October 2024</time> · <span>4 min read</span></p></li>
+<li><h2><a href="column-the-missing-noun-in-the-presidents-arithmetic.html">The Missing Noun in the President’s Arithmetic</a></h2><p>The President said the debt service ratio fell from 97 to 68 per cent. Before we argue about it, we should ask: 68 per cent of what?</p><p class="soft"><time datetime="2024-10-07">7 October 2024</time> · <span>4 min read</span></p></li>
+<li><h2><a href="column-who-may-sing-in-the-first-person.html">Who May Sing in the First Person?</a></h2><p>The hardest word in our restored anthem is ‘we’. Two girls from the same street find out what it means when the state bursary form arrives.</p><p class="soft"><time datetime="2024-09-30">30 September 2024</time> · <span>4 min read</span></p></li>
+</ol>
+<p><a class="go" href="columns.html">All columns</a></p></div>
+</div>
+</div>
+</main>
+<footer id="contact">
+<div class="in pad"><h2>Let’s work on something together</h2>
+<p class="lead">Write to me about research collaboration, supervision, training or a product idea.</p>
+<a class="mail" href="mailto:adediran.emmanuel@lcu.edu.ng">adediran.emmanuel@lcu.edu.ng</a>
+<button type="button" class="btn" id="copy" aria-live="polite">Copy address</button>
+<div class="links"><a href="https://scholar.google.com/citations?hl=en&amp;user=i-OIwjIAAAAJ">Google Scholar</a><a href="https://orcid.org/0000-0002-4064-4607">ORCID</a><a href="https://www.researchgate.net/profile/Emmanuel-Adediran-5">ResearchGate</a><a href="https://www.linkedin.com/in/emmanuel-adediran-162160100">LinkedIn</a><a href="https://github.com/phictor">GitHub</a><a href="#top">Back to top</a></div>
+<p class="legal"><span>Dr Emmanuel Adebowale Adediran, Department of Software Engineering, Lead City University, Ibadan, Nigeria</span> <span>Convener, Centre for Technology, Innovation and Advanced Research Development (CTIARD)</span> <span>© 2026 Emmanuel Adediran</span> <a href="privacy.html">Privacy, terms and accessibility</a></p></div>
+</footer>
+<script type="module" src="js/site.js"></script>
+</body>
+</html>
