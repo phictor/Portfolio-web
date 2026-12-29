@@ -30,6 +30,10 @@ A research group could begin modestly. Whenever it alters a study in a way that 
 
 For the reader of our imaginary software paper, the most illuminating fact may be that an item could sit its examination twice. The person who spotted this reduced the reported accuracy of a promising product, occasioned extra work and delayed the publication of a good result. An exceptionally efficient laboratory might have got the paper out before she had time to look at the directories.
 
+⸻
+
+The Adediran Perspective is a weekly column exploring technology, education, governance, research and contemporary society. The opinions expressed are personal.
+
 ## Sources
 
 - [Antony Hewish · Pulsars and High Density Physics](https://www.nobelprize.org/uploads/2018/06/hewish-lecture.pdf#page=1), 12 December 1974. Bell’s work on the telescope, the August observation and the November recording.

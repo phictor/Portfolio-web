@@ -34,6 +34,10 @@ There are limits even to what partners should share. A confidential source who t
 
 I suspect a good many of us would pay a little more for a newspaper if we knew what the extra money bought. In this case it would buy something very easy to describe. On the first quiet morning after a splendid investigation, when the editor is looking for a new story, somebody at the paper would still be on duty for the old one.
 
+⸻
+
+The Adediran Perspective is a weekly column exploring technology, education, governance, research and contemporary society. The opinions expressed are personal.
+
 ## Sources
 
 - [Committee to Protect Journalists · John Otis on Manuel Calloquispe](https://cpj.org/2023/08/perus-manuel-calloquispe-faces-threats-and-assaults-to-expose-environmental-damage-from-illegal-amazon-mining/), 23 August 2023. Location, employment, threats at home and the journalist’s decision to stay.

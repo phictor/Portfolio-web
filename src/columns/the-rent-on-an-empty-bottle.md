@@ -34,6 +34,10 @@ In some places the answer may be discouraging. Washing takes water and energy. A
 
 A bottle can bear the word ‘returnable’ for the whole of its brief existence and go to the dump after one drink. Its better fortune may depend on a very ordinary commercial courtesy. On Friday morning, as agreed, somebody comes to fetch it.
 
+⸻
+
+The Adediran Perspective is a weekly column exploring technology, education, governance, research and contemporary society. The opinions expressed are personal.
+
 ## Sources
 
 - [Environment and Climate Change Canada · Ottawa talks](https://www.canada.ca/en/environment-climate-change/news/2024/04/canada-brings-the-world-together-in-pursuit-of-an-ambitious-global-deal-to-end-plastic-pollution.html), 18 April 2024. Canada announced the fourth round for 23–29 April.

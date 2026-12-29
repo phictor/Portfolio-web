@@ -36,6 +36,10 @@ There will still be good reasons to press for Heathrow. For some travellers it w
 
 I would reserve a little of the applause for the official who comes home from London having secured an apparently trifling concession of forty minutes. Somewhere in Enugu a family may be able to set one more place for dinner.
 
+⸻
+
+The Adediran Perspective is a weekly column exploring technology, education, governance, research and contemporary society. The opinions expressed are personal.
+
 ## Sources
 
 - [AeroRoutes · Summer timetable for Air Peace](https://www.aeroroutes.com/eng/240503-p4jun24lgw), 3 May 2024. Scheduled Lagos departure and Gatwick arrival.

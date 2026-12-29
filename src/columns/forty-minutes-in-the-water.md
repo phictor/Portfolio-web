@@ -34,6 +34,10 @@ Then let the public see, by school, how many children offered a first visit were
 
 For the next few days Paris will have the attention of a world exquisitely sensitive to minute differences in sporting performance. There is an opportunity to retain a little of that precision next year, on a wet Wednesday morning, when the coach is late and the children have yet to get their feet wet.
 
+⸻
+
+The Adediran Perspective is a weekly column exploring technology, education, governance, research and contemporary society. The opinions expressed are personal.
+
 ## Sources
 
 - [French Ministry of Education · Bulletin officiel 9](https://www.education.gouv.fr/sites/default/files/document/BOENJS_9_1424767.pdf-325467.pdf), 3 March 2022. Guidance on lesson duration, frequency and repeated primary-school instruction.

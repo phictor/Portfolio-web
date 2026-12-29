@@ -38,6 +38,10 @@ For the new year, I would set our sound collections a small examination. Give a 
 
 If she finds the record, ask her to stay for the other side. She may be the last person who can tell us what it was called.
 
+⸻
+
+The Adediran Perspective is a weekly column exploring technology, education, governance, research and contemporary society. The opinions expressed are personal.
+
 ## Sources
 
 - [Duke Law · Public Domain Day 2024](https://cspd.law.duke.edu/publicdomainday/2024), 1 January 2024. US release years and the cartoon example.

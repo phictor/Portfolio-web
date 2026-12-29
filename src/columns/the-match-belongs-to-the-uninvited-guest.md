@@ -38,6 +38,10 @@ There would be some merit in asking viewers, after the final, which team they fo
 
 For the moment, the organisers have a useful ally in almost every sitting room. He has seen a tackle he considers disgraceful and is insisting on a replay. His telephone, fully charged by now, is in another room.
 
+⸻
+
+The Adediran Perspective is a weekly column exploring technology, education, governance, research and contemporary society. The opinions expressed are personal.
+
 ## Sources
 
 - [CAF · Agreement with New World TV](https://www.cafonline.com/news/caf-concludes-historic-media-rights-agreement-with-new-world-tv-for-caf-s-free-to-air-and-pay-tv-english-and-local-languages-media-rights-for-sub-saharan-territories/), 3 December 2023. Territory, languages and both classes of broadcast rights.

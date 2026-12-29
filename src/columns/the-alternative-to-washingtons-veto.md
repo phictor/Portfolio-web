@@ -34,6 +34,10 @@ When the Assembly discussed the new procedure in 2022, the Philippines warned th
 
 I would give pride of place in the record of each debate to the least restrictive course the permanent member could have taken and its stated reasons for rejecting it. Where no reason emerges, leave the space blank. A government enjoying an exceptional privilege should occasionally have to endure the sight of a perfectly ordinary alternative printed beside its name.
 
+⸻
+
+The Adediran Perspective is a weekly column exploring technology, education, governance, research and contemporary society. The opinions expressed are personal.
+
 ## Sources
 
 - [UN Security Council · Meeting S/PV.9609](https://www.un.org/unispal/sites/default/files/2024/05/n2410590.pdf), 18 April 2024. Algeria’s proposal, the roll call and Robert Wood’s public explanation.

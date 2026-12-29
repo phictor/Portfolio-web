@@ -32,6 +32,10 @@ It would be absurd to expect a singer to carry the commercial hopes of a contine
 
 The customer, meanwhile, has returned to the shop. This time there is no difficulty about which part of it to visit. There is a name on a slip of paper, copied with some care to get the spelling right. It says Nobantu Vilakazi.
 
+⸻
+
+The Adediran Perspective is a weekly column exploring technology, education, governance, research and contemporary society. The opinions expressed are personal.
+
 ## Sources
 
 - [Recording Academy · Tyla wins the inaugural award](https://qa.grammy.com/news/tyla-wins-first-best-african-music-performance-award-2024-grammys), 4 February 2024. Winning song, ceremony and other nominated performances.

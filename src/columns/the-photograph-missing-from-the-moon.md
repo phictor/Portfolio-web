@@ -40,6 +40,10 @@ What commends the account of Odysseus to me is that the ambition announced on 2 
 
 Somewhere on the Moon there is now a patch of ground that four cameras were sent to watch being disturbed. Another spacecraft may one day land there and take excellent pictures. It will have brought its own dust.
 
+⸻
+
+The Adediran Perspective is a weekly column exploring technology, education, governance, research and contemporary society. The opinions expressed are personal.
+
 ## Sources
 
 - [NASA Langley · Four cameras for lunar descent](https://www.nasa.gov/missions/artemis/clps/tiny-nasa-cameras-to-picture-interaction-between-lander-moons-surface/), 2 February 2024. Pre-flight purpose, overlapping images and the importance of disturbed dust.

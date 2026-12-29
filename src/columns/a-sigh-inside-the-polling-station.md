@@ -32,6 +32,10 @@ The right worth defending is the opportunity to dismiss the assistant. Offer all
 
 Britain has spent the weekend examining the remarkable things its electorate did on Thursday. Constituencies can be coloured in, swings calculated and governments dismissed. There ought to be an interval in the production of all this public knowledge when even the person standing closest to the voter has absolutely no idea what is going on.
 
+⸻
+
+The Adediran Perspective is a weekly column exploring technology, education, governance, research and contemporary society. The opinions expressed are personal.
+
 ## Sources
 
 - [RNIB · Turned Out research](https://www.rnib.org.uk/news/voting-still-not-accessible-for-blind-and-partially-sight-people-finds-rnib-research/), 13 October 2020. The overheard vote, respondent proportions and limits of the template.

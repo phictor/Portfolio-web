@@ -34,6 +34,10 @@ Try a small experiment with Erpenbeck’s opening. Leave Hans alive for another 
 
 We should have exactly the same papers. I doubt that we should have anything like the same book.
 
+⸻
+
+The Adediran Perspective is a weekly column exploring technology, education, governance, research and contemporary society. The opinions expressed are personal.
+
 ## Sources
 
 - [Booker Prize Foundation · Kairos wins the International Booker Prize](https://thebookerprizes.com/media-centre/press-releases/kairos-wins-the-international-booker-prize-2024), 21 May 2024. Announcement, date, author and translator.

@@ -32,6 +32,10 @@ The customer should be able to save a copy locally without supplying an email ad
 
 For the software team there is an incidental advantage. Put the answer in a form that the customer can bring back tomorrow and it becomes a little easier to decide which questions the machine may safely answer today. I would be interested to sit in on the meeting at which an airline, content to let a sentence persuade a passenger to spend money, has to explain why it feels uneasy about putting its name to a copy.
 
+⸻
+
+The Adediran Perspective is a weekly column exploring technology, education, governance, research and contemporary society. The opinions expressed are personal.
+
 ## Sources
 
 - [British Columbia Civil Resolution Tribunal · Moffatt v Air Canada, 2024 BCCRT 149](https://www.thesedonaconference.org/sites/default/files/meeting_paper/Moffet%20v%20AirCanada.pdf#page=1), 14 February 2024. Decision, paragraphs 15–32 and orders, including reliance, conflicting advice, the missing tariff and damages.

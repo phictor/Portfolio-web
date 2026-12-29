@@ -38,6 +38,10 @@ Senegal’s institutions have difficult matters to resolve. Their decisions will
 
 A democracy asks a great deal of people when it asks them to give their time freely. It ought at least to tell them when.
 
+⸻
+
+The Adediran Perspective is a weekly column exploring technology, education, governance, research and contemporary society. The opinions expressed are personal.
+
 ## Sources
 
 - [Senegal · Decree 2023-2283](https://www.archives.sn/docs/decrets/decret-2023-2283-convocation-corps-electoral-election-presidentielle-senegal-2024), 29 November 2023. The published decree convenes domestic and overseas voters for 25 February.

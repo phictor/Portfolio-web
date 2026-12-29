@@ -36,6 +36,10 @@ A firm trying this out should be curious about the occasions on which the sender
 
 As for the neighbour who advanced the fees last Thursday, a national account of financial flows has little occasion to mention her. She may be the only person in this transaction who got the money to school on time.
 
+⸻
+
+The Adediran Perspective is a weekly column exploring technology, education, governance, research and contemporary society. The opinions expressed are personal.
+
 ## Sources
 
 - [World Bank · Remittances slowed in 2023](https://blogs.worldbank.org/en/peoplemove/remittances-slowed-in-2023---we-need-to-take-note), 26 June 2024. Recorded flows, estimated growth and the role of exchange rates.

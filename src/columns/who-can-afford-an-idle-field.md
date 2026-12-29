@@ -36,6 +36,10 @@ Before paying for a programme to restore exhausted fields, I would spend some ti
 
 In the judgement delivered that afternoon there may have been instructions for the treatment of every acre in the village.
 
+⸻
+
+The Adediran Perspective is a weekly column exploring technology, education, governance, research and contemporary society. The opinions expressed are personal.
+
 ## Sources
 
 - [Journal of Political Economy · The Profits of Power](https://www.journals.uchicago.edu/doi/10.1086/595561), December 2008. Political influence, tenure security and investment in fertility in Akwapim.

@@ -38,6 +38,10 @@ What interests me is the slightly better quality of the decision available to th
 
 Google might win this examination by a comfortable margin. It would be a more interesting victory if the other fellow had been allowed to see the whole paper.
 
+⸻
+
+The Adediran Perspective is a weekly column exploring technology, education, governance, research and contemporary society. The opinions expressed are personal.
+
 ## Sources
 
 - [US District Court · United States v Google, opinion](https://www.ebglaw.com/assets/htmldocuments/noindex/U.S.A.%20%20v.%20Google%20Case%20No.%2020-cv-05671%20%20August%205%202024%20-%20Memorandum%20Opinion%20by%20Hon.%20Amit%20P.%20Mehta.pdf#page=8), 5 August 2024. Judge Mehta’s findings on markets, distribution agreements and liability.

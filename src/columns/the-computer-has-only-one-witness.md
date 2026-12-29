@@ -42,6 +42,10 @@ A citizen need know nothing of databases to appreciate the principle. If three p
 
 A computer can perform the same feat of multiplication in the time it takes to press Print.
 
+⸻
+
+The Adediran Perspective is a weekly column exploring technology, education, governance, research and contemporary society. The opinions expressed are personal.
+
 ## Sources
 
 - [ITV · Mr Bates vs the Post Office, episode one](https://www.itv.com/presscentre/ep1weekweek-01-2024-sat-30-dec-fri-05-jan/mr-bates-vs-post-office), 1 January 2024. Broadcast date and dramatised subject.

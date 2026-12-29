@@ -38,6 +38,10 @@ For African institutions negotiating similar arrangements, there is a useful exe
 
 A century and a half ago, a museum in London recognised that a goldsmith could continue to teach people long after his death. It would be a fine piece of historical justice if, on this occasion, an apprentice in Kumasi could choose the lesson.
 
+⸻
+
+The Adediran Perspective is a weekly column exploring technology, education, governance, research and contemporary society. The opinions expressed are personal.
+
 ## Sources
 
 - [Manhyia Palace Museum, V&A and British Museum · Joint announcement](https://www.britishmuseum.org/sites/default/files/2024-01/Asante_regalia_to_be_displayed_in_Ghana_for_first_time_in_150_years.pdf), 25 January 2024. The exhibition plan, jubilee, negotiations and varied acquisition histories.

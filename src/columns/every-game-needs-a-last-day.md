@@ -32,6 +32,10 @@ Where a supplier does promise an enduring product, a demonstration would be good
 
 Software demonstrations are agreeable occasions. The salesman knows the route, the equipment has been chosen with care and the customer is encouraged to imagine a long and prosperous association. It would be a pity to waste so favourable an opportunity to see how the equipment behaves in the salesman’s absence.
 
+⸻
+
+The Adediran Perspective is a weekly column exploring technology, education, governance, research and contemporary society. The opinions expressed are personal.
+
 ## Sources
 
 - [Ubisoft · An update on The Crew](https://www.ubisoft.com/en-gb/game/the-crew/the-crew-2/news-updates/3u0la29yUBGBzYlwKp5QMZ), 14 December 2023. Launch date, withdrawal timetable, server and licensing constraints.

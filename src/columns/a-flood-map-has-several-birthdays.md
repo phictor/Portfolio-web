@@ -30,6 +30,10 @@ For that reason I would put the date beside the particular claim the recipient i
 
 African public agencies have good reason to invest in the skills required to interpret the streams of observations available to them. They have an equally good reason to pay attention to what happens when an observation leaves the office. A satellite can make a second pass over a district at great expense. A message about the district can make its hundredth pass around a group of telephones for almost nothing. Each time it arrives, it looks new.
 
+⸻
+
+The Adediran Perspective is a weekly column exploring technology, education, governance, research and contemporary society. The opinions expressed are personal.
+
 ## Sources
 
 - [ESA · Mapping the Idai floods](https://www.esa.int/ESA_Multimedia/Images/2019/03/Copernicus_Sentinel-1_maps_floods_from_Idai), 20 March 2019. Two colours distinguish observations on 16 and 19 March near Beira.

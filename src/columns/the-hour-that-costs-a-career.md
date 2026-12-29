@@ -40,6 +40,10 @@ An office wishing to try this could begin with tomorrow’s diary. At four, the 
 
 That is a useful measure of what we mean by flexibility. For once, the awkward conversation about leaving at four falls to the person with the authority to end the meeting.
 
+⸻
+
+The Adediran Perspective is a weekly column exploring technology, education, governance, research and contemporary society. The opinions expressed are personal.
+
 ## Sources
 
 - [Royal Swedish Academy · Economics prize](https://www.nobelprize.org/uploads/2023/10/press-economicsciencesprize2023.pdf), 9 October 2023. Goldin’s award and her labour market research.

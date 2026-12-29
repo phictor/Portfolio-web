@@ -32,6 +32,10 @@ I would make a modest provision in the research budget for the observations most
 
 There is a pleasure in giving one’s full attention to an event whose next local appearance may lie beyond one’s lifetime. Science has a more eccentric pleasure to offer. Somewhere in an American garden, a small machine may already have secured the most illuminating passage in a study of Monday’s eclipse. It was recorded on Saturday, when the Sun was doing exactly what was expected of it.
 
+⸻
+
+The Adediran Perspective is a weekly column exploring technology, education, governance, research and contemporary society. The opinions expressed are personal.
+
 ## Sources
 
 - [Southern Illinois University · Listening to nature](https://news.siu.edu/2024/02/021224-siu-prof-leads-citizen-science-project-to-listen-to-nature-during-eclipse.php), 12 February 2024. Pease describes the hundred instruments, five days of recording and cricket hypothesis.

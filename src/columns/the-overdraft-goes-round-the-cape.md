@@ -38,6 +38,10 @@ The price of credit would at least have had to declare itself. As matters stand 
 
 I suspect the most revealing document in the file will be the purchase order that survives the crisis entirely unaltered. Its author can say, with perfect accuracy, that the factory has asked for no extension of credit. Payment is still due on delivery. Delivery has moved two weeks further away.
 
+⸻
+
+The Adediran Perspective is a weekly column exploring technology, education, governance, research and contemporary society. The opinions expressed are personal.
+
 ## Sources
 
 - [Maersk · Red Sea operations, update 07](https://www.maersk.com/news/articles/2023/12/15/maersk-operations-through-red-sea-gulf-of-aden), 5 January 2024. The dated entry sets out the diversion policy.

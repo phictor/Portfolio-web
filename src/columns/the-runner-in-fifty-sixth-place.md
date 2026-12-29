@@ -34,6 +34,10 @@ For Paris I shall be curious to see where Gabriyesos is at thirty kilometres, as
 
 Did he know he was having such a good morning?
 
+⸻
+
+The Adediran Perspective is a weekly column exploring technology, education, governance, research and contemporary society. The opinions expressed are personal.
+
 ## Sources
 
 - [World Athletics · Tokyo Games men’s marathon race analysis](https://worldathletics.org/download/competition?filename=AT-MAR-M-f--1--.RS5.pdf&path=%5Cpdf%5C7132391%5C&updatedOn=08%2F08%2F2021+00%3A50%3A22&urlslug=marathon---Race+Analysis#page=1), 8 August 2021. Positions and cumulative times for bib 1731, including the two five-kilometre intervals.

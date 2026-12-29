@@ -36,6 +36,10 @@ Still, there is a practical advantage in beginning the accounts now. A newly ele
 
 It may turn out that the President and the chairman of the Governors’ Forum both have grounds for satisfaction. The citizen entitled to be most pleased would be the one who could walk into that second meeting carrying a copy of the first list.
 
+⸻
+
+The Adediran Perspective is a weekly column exploring technology, education, governance, research and contemporary society. The opinions expressed are personal.
+
 ## Sources
 
 - [State House · President’s response](https://statehouse.gov.ng/president-tinubu-welcomes-supreme-court-judgement-affirming-constitutional-rights-of-local-government/), 11 July 2024. Tinubu linked the ruling to citizens’ ability to demand local services.

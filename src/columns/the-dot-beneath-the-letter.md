@@ -32,6 +32,10 @@ I would therefore conduct the examination in the presence of an ordinary printer
 
 There is one person in this exercise who ought to have a very easy time of it. Having spelt a name once, its bearer should be free to spend the rest of the conference discussing the paper.
 
+⸻
+
+The Adediran Perspective is a weekly column exploring technology, education, governance, research and contemporary society. The opinions expressed are personal.
+
 ## Sources
 
 - [Interspeech · Orife on automatic diacritic restoration](https://www.isca-archive.org/interspeech_2018/orife18_interspeech.pdf#page=1), 2 September 2018. Author’s printed name, vowels, tone, ambiguity and translation approach, using the conference opening date.

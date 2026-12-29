@@ -34,6 +34,10 @@ Bannister had another engagement that summer. In Vancouver he raced the Australi
 
 It is easy to admire his judgement in knowing when to pass Landy. I find myself at least as impressed by his good fortune at Oxford in having chosen, to run just ahead of him, a friend prepared to let him worry for the rest of the lap.
 
+⸻
+
+The Adediran Perspective is a weekly column exploring technology, education, governance, research and contemporary society. The opinions expressed are personal.
+
 ## Sources
 
 - [World Athletics · Seventy years since Bannister’s mile](https://www.worldathletics.org/en/heritage/news/roger-bannister-sub-four-minute-mile-70-years), 6 May 2024. Bannister’s recollection of the instruction to Brasher, training partners, coach and time.

@@ -34,6 +34,10 @@ There will be occasions on which the safest answer is to wait. Someone still bea
 
 When the cables are repaired, the engineers will be able to tell us how far out to sea they had to go. I hope somebody in the banking industry will be able to say how long our two fellow citizens were left looking at one another across twelve inches of Formica.
 
+⸻
+
+The Adediran Perspective is a weekly column exploring technology, education, governance, research and contemporary society. The opinions expressed are personal.
+
 ## Sources
 
 - [Nairametrics · Nigerian banks and telecoms affected](https://nairametrics.com/2024/03/14/undersea-cable-damage-causes-internet-outage-in-nigeria-telcos-banks-hit/), 14 March 2024. Contemporaneous reports of difficulties with transactions.

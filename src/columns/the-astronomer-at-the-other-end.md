@@ -38,6 +38,10 @@ A university paying for a conference might in turn reconsider the report it asks
 
 There is a further possibility, easily missed in the anxiety to show what our traveller brought home. The astronomer at the other end of the microphone may have gone back to his own laboratory and changed a setting.
 
+⸻
+
+The Adediran Perspective is a weekly column exploring technology, education, governance, research and contemporary society. The opinions expressed are personal.
+
 ## Sources
 
 - [South African Radio Astronomy Observatory · Assembly opens](https://www.sarao.ac.za/news/iau-xxxii-general-assembly-commences-in-cape-town/), 7 August 2024. First African venue and the open-access announcement.

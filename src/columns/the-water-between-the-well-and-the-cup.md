@@ -32,6 +32,10 @@ Last month the World Health Organization issued guidance for small water supplie
 
 A family that can draw water when it needs it has acquired a small freedom seldom mentioned at commissioning ceremonies. It can empty the bucket, wash it thoroughly and leave it upside down.
 
+⸻
+
+The Adediran Perspective is a weekly column exploring technology, education, governance, research and contemporary society. The opinions expressed are personal.
+
 ## Sources
 
 - [African Journal of Medicine and Medical Sciences · Drinking water in Ibadan](https://pubmed.ncbi.nlm.nih.gov/19205581/), June 2007. Oloruntoba and Sridhar’s source and household samples, storage findings and seasonal variation.

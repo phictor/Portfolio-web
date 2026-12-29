@@ -34,6 +34,10 @@ There is a further obligation to the people whose work made the apparent recover
 
 The definitive news of a recovery may arrive inconspicuously. On Monday morning somebody produces a creased piece of paper bearing Friday’s date. The person behind the counter can find the record, honour the promise and give the paper back.
 
+⸻
+
+The Adediran Perspective is a weekly column exploring technology, education, governance, research and contemporary society. The opinions expressed are personal.
+
 ## Sources
 
 - [Northern Ireland Department of Health · Service update](https://www.health-ni.gov.uk/news/global-it-outage-health-service-update), 21 July 2024. Separate restoration times for the care record, interfaces and rostering.

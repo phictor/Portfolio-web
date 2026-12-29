@@ -38,6 +38,10 @@ A useful commission for disabled residents after the Games would be to take a fe
 
 As for the friends at the window, I hope they find a way into the restaurant. I hope, too, that one of them remembers a better place round the corner and that, after a short and quite unnecessary argument, they all go there instead.
 
+⸻
+
+The Adediran Perspective is a weekly column exploring technology, education, governance, research and contemporary society. The opinions expressed are personal.
+
 ## Sources
 
 - [International Paralympic Committee · Paris dates](https://www.paralympic.org/news/paris-2024-olympic-and-paralympic-games-dates-confirmed), 7 February 2018. Opening date of the Paralympics.

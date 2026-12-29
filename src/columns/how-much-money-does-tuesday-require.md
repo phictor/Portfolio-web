@@ -32,6 +32,10 @@ A useful experiment for a town with a dependable supply would be to offer compar
 
 There is a mildly comic inversion in the arrangements we are content to contemplate. In Paris, experienced financiers consider how best to spread the cost of equipment over the years in which it will earn a return. In the kitchen, the woman offered the equipment may be expected to finance a month’s production of meals before breakfast on Tuesday.
 
+⸻
+
+The Adediran Perspective is a weekly column exploring technology, education, governance, research and contemporary society. The opinions expressed are personal.
+
 ## Sources
 
 - [International Energy Agency · Paris summit financial pledges](https://www.iea.org/news/landmark-summit-mobilises-22-billion-to-make-2024-a-turning-point-for-clean-cooking-access-in-africa), 14 May 2024. US$2.2 billion announced in pledges from governments and businesses.

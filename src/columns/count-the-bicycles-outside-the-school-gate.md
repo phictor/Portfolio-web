@@ -34,6 +34,10 @@ Finding these families will cost money that could have bought additional bicycle
 
 There is a lovely peculiarity about the attendance register. On her first morning at school a girl acquires, along with her place in class, the administrative privilege of being missed. We ought to be able to miss her a little earlier.
 
+⸻
+
+The Adediran Perspective is a weekly column exploring technology, education, governance, research and contemporary society. The opinions expressed are personal.
+
 ## Sources
 
 - [UN General Assembly · World Bicycle Day address](https://www.un.org/pga/73/2019/06/03/world-bicycle-day/), 3 June 2019. Designation of 3 June by resolution 72/272.
