@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<!-- Built from src/pages. Edit there, then run: node build.mjs -->
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<title>DeepSeek and the Price of Knowing How | Emmanuel Adediran</title>
+<meta name="description" content="The most instructive line in DeepSeek’s account of its training costs lists what was left out. A rival, a university and a government should read it differently.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta property="og:title" content="DeepSeek and the Price of Knowing How | Emmanuel Adediran, PhD">
+<meta property="og:description" content="The most instructive line in DeepSeek’s account of its training costs lists what was left out. A rival, a university and a government should read it differently.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23232f86'/%3E%3Cpath d='M3 20 9 10h14l6 10z' fill='%23e0683c'/%3E%3Cpath d='M6 20h20v7H6z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/rethink-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<link rel="modulepreload" href="js/services/draw.js">
+<link rel="modulepreload" href="js/services/light.js">
+<link rel="modulepreload" href="js/services/page.js">
+<link rel="modulepreload" href="js/services/scenes.js">
+<link rel="modulepreload" href="js/services/time.js">
+<link rel="modulepreload" href="js/hooks/use-copy.js">
+<link rel="modulepreload" href="js/hooks/use-figures.js">
+<link rel="modulepreload" href="js/hooks/use-filter.js">
+<link rel="modulepreload" href="js/hooks/use-menu.js">
+<link rel="modulepreload" href="js/hooks/use-old-links.js">
+<link rel="modulepreload" href="js/hooks/use-scene.js">
+<link rel="modulepreload" href="js/hooks/use-swipe.js">
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<header class="bar"><div class="pad">
+<a class="home" href="index.html">Emmanuel Adediran</a>
+<button type="button" id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Main"><a href="research.html">Research</a><a href="teaching.html">Teaching</a><a href="publications.html">Publications</a><a href="columns.html" aria-current="page">Columns</a><a href="products.html">Products</a><a href="service.html">Service</a><a href="career.html">Career</a><a href="#contact">Contact</a></nav>
+</div></header>
+<main>
+<div class="hero mini" id="top">
+<div class="view"><div class="scene" id="scene" data-scene="press" aria-hidden="true"></div><button type="button" id="clock" title="Change the light">Ibadan</button></div>
+<div class="title long pad"><h1>DeepSeek and the Price of Knowing How</h1></div>
+<div class="band pad" id="content">
+<article class="article">
+<p class="soft">The Adediran Perspective · <time datetime="2025-02-03">3 February 2025</time> · <span>4 min read</span></p>
+<p>Two million seven hundred and eighty-eight thousand, multiplied by two, gives five million five hundred and seventy-six thousand. An agreeable feature of the most disputed piece of arithmetic in artificial intelligence is that almost everyone can do it.</p>
+<p>The first number is the total time, in processor hours, that the Chinese company DeepSeek reports using to train its V3 model. The second is an assumed rental charge in dollars for an hour on one of the processors. The answer, $5.576 million, appears in a technical report the company published in December. It has acquired a more interesting life since the release of another model, R1, on 20 January.</p>
+<p>A reader anxious to establish what it cost to develop R1 can safely put the calculator away. The figure belongs to V3. Even for V3, the authors are explicit about what they have left out. Among the exclusions are earlier research and experiments in which the team varied parts of the design to see what difference they made.</p>
+<p>This is a respectable way of presenting a result. If a colleague tells me how long a computer takes to sort a million records by a method she has devised, it would be exceptionally tiresome of me to insist that she add the three years she spent devising it. If she offers to devise another method for my department, I shall have an urgent interest in those three years.</p>
+<p>The difficulty with the international argument over DeepSeek is that both conversations are going on at once.</p>
+<p>A company deciding whether it has sufficient capital to compete with the best laboratories in the world must pay a great deal of attention to the cost of finding out what works. In a study published last year, researchers at Epoch AI and their colleagues took great trouble to distinguish the expense of a successful training run from the wider costs of development, including the people doing the research. Even the apparently straightforward business of putting a price on computer time depends on the assumptions made about equipment and how it is used.</p>
+<p>Dario Amodei, who runs the competing American company Anthropic, has offered his own interpretation of DeepSeek’s achievement. Broadly, he sees the improvement in efficiency as consistent with a longer history of substantial gains in what can be accomplished for a given expenditure. He has a commercial interest in the debate and a good argument. A more efficient use of expensive equipment could give a company with a great deal of equipment a powerful incentive to undertake an even larger experiment.</p>
+<p>For a university with less money there is a different calculation. Some of the expense that DeepSeek excluded from its estimate may never have to be incurred by the university at all. A competently written account of a successful design can save another researcher the trouble of trying a dozen plausible alternatives. The saving arises precisely because somebody else has already spent the money.</p>
+<p>The R1 paper offers an interesting illustration of how research can travel. Alongside the larger system, the team released six smaller models based on the Qwen and Llama families. These were trained using material generated by the more capable system, a practice known as distillation. Meta had itself drawn attention to the possibilities of distillation when it released Llama 3.1 last July. The list of people whose previous expenditure one might reasonably include in the cost of a new model can get very long indeed.</p>
+<p>None of this establishes that a small laboratory could reproduce the original achievement from the published papers. A list of ingredients has an unfortunate habit of omitting the point at which the cook lowers the heat. And a method that works well enough on one collection of material may be inadequate on another.</p>
+<p>Suppose a Nigerian research group undertakes to build a system for searching a large collection of poorly scanned local newspapers. After several months it discovers that the most expensive improvement to its software makes scarcely any difference to the retrieval of personal names. A much cheaper change in the preparation of the pages makes a large difference. Under what circumstances would a second university be willing to take the first group’s word for it?</p>
+<p>I should want to see some representative pages, the questions the researchers asked and a record of the failures on which they based their decision. I would be most interested in the limits of the finding. A newspaper printed in narrow columns on paper that has deteriorated in storage may be a very different proposition from a bound volume of court decisions.</p>
+<p>There is a case here for a modest change in the way public research is bought. When a grant pays for substantial computer time, reserve a little money for an account of the most expensive idea the investigators abandoned and the evidence that persuaded them to stop. Give another group enough time to examine that evidence. A compulsory diary of every disappointment would be a dreadful addition to academic life. One well-documented disappointment could be worth the entire grant.</p>
+<p>We are accustomed to asking how many publications a country has obtained for its research expenditure. It would be interesting to know how much of the next round of expenditure those publications have rendered unnecessary. The accounts of the first laboratory are a poor place to look for that dividend.</p>
+<hr>
+<p>The Adediran Perspective is a weekly column exploring technology, education, governance, research and contemporary society. The opinions expressed are personal.</p>
+<details class="sources"><summary>Sources and limits</summary><div><ul><li><a href="https://arxiv.org/abs/2412.19437v1">DeepSeek · V3 Technical Report, first version</a>, 27 December 2024. Processor hours, the rental assumption, training costs and exclusions.</li><li><a href="https://api-docs.deepseek.com/news/news250120/">DeepSeek · R1 release</a>, 20 January 2025. The separate release of R1 and terms for using outputs.</li><li><a href="https://arxiv.org/abs/2501.12948v1">DeepSeek · R1 research report, first version</a>, 22 January 2025. Six distilled models and their Qwen and Llama foundations.</li><li><a href="https://darioamodei.com/post/on-deepseek-and-export-controls">Dario Amodei · On DeepSeek and Export Controls</a>, January 2025. A competitor’s account of efficiency trends and incentives to scale up.</li><li><a href="https://arxiv.org/pdf/2405.21015#page=1">Cottier and colleagues · The rising costs of training frontier AI models</a>, 31 May 2024. The study’s development cost categories and estimation methods.</li><li><a href="https://epoch.ai/publications/how-much-does-it-cost-to-train-frontier-ai-models">Epoch AI · How much does it cost to train frontier AI models?</a>, 3 June 2024. Distinction between the cost of a run and that of developing a model.</li><li><a href="https://ai.meta.com/blog/meta-llama-3-1">Meta · Introducing Llama 3.1</a>, 23 July 2024. Model distillation among the uses envisaged by the publisher.</li><li><a href="https://ai.meta.com/research/publications/the-llama-3-herd-of-models/">Meta · The Llama 3 Herd of Models</a>, 23 July 2024. The family of models and underlying technical work.</li></ul>
+<p>The reports do not establish DeepSeek’s total expenditure or the cost another laboratory would incur to reproduce its results.</p></div></details>
+</article>
+<div class="after"><p><a class="go" href="mailto:adediran.emmanuel@lcu.edu.ng?subject=Re%3A%20DeepSeek%20and%20the%20Price%20of%20Knowing%20How">Reply by email</a></p>
+<h2>More columns</h2>
+<ol class="columns">
+<li><h2><a href="column-somebody-at-the-table-knew-the-chorus.html">Somebody at the Table Knew the Chorus</a></h2><p>Before Tems won a Grammy with Love Me JeJe, a friend remembered an old tune in the studio. Songs survive in the people who know when to join in.</p><p class="soft"><time datetime="2025-02-10">10 February 2025</time> · <span>4 min read</span></p></li>
+<li><h2><a href="column-a-herd-needs-a-return-ticket.html">A Herd Needs a Return Ticket</a></h2><p>Three Sahel countries leave ECOWAS on Wednesday. A herd that crosses the border this season needs to know the rules for the journey home.</p><p class="soft"><time datetime="2025-01-27">27 January 2025</time> · <span>4 min read</span></p></li>
+<li><h2><a href="column-spare-a-thought-for-number-twelve.html">Spare a Thought for Number Twelve</a></h2><p>In a rotating savings club, somebody has to take the last turn. What that member gets for waiting a year is something a bank may struggle to sell.</p><p class="soft"><time datetime="2025-01-20">20 January 2025</time> · <span>4 min read</span></p></li>
+</ol>
+<p><a class="go" href="columns.html">All columns</a></p></div>
+</div>
+</div>
+</main>
+<footer id="contact">
+<div class="in pad"><h2>Let’s work on something together</h2>
+<p class="lead">Write to me about research collaboration, supervision, training or a product idea.</p>
+<a class="mail" href="mailto:adediran.emmanuel@lcu.edu.ng">adediran.emmanuel@lcu.edu.ng</a>
+<button type="button" class="btn" id="copy" aria-live="polite">Copy address</button>
+<div class="links"><a href="https://scholar.google.com/citations?hl=en&amp;user=i-OIwjIAAAAJ">Google Scholar</a><a href="https://orcid.org/0000-0002-4064-4607">ORCID</a><a href="https://www.researchgate.net/profile/Emmanuel-Adediran-5">ResearchGate</a><a href="https://www.linkedin.com/in/emmanuel-adediran-162160100">LinkedIn</a><a href="https://github.com/phictor">GitHub</a><a href="#top">Back to top</a></div>
+<p class="legal"><span>Dr Emmanuel Adebowale Adediran, Department of Software Engineering, Lead City University, Ibadan, Nigeria</span> <span>Convener, Centre for Technology, Innovation and Advanced Research Development (CTIARD)</span> <span>© 2026 Emmanuel Adediran</span> <a href="privacy.html">Privacy, terms and accessibility</a></p></div>
+</footer>
+<script type="module" src="js/site.js"></script>
+</body>
+</html>
