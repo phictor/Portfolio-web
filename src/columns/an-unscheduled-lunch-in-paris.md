@@ -6,9 +6,9 @@ Summary: Paris made special arrangements for Paralympic spectators. The harder t
 
 The most expensive words in a conversation between friends in Paris this week could be an invitation to stay for lunch.
 
-Imagine that, later this week, the friends have just watched a morning of wheelchair rugby. One knows a little restaurant a few streets away. There is a table in the window. If they leave now, they can get there before the rush. The proper subjects for discussion at this point are the quality of the food and the state of somebody’s finances.
+Imagine that, later this week, the friends have just watched a morning of wheelchair rugby. One knows a little restaurant a few streets away. A table is free in the window. If they leave now, they can get there before the rush. The proper subjects for discussion at this point are the quality of the food and the state of somebody’s finances.
 
-One of the party, who uses a wheelchair, has already arranged transport home. She has a decision to make about giving it up. The friend recommending the restaurant has a very clear memory of the food, a fairly reliable recollection of the prices and absolutely no idea whether there is a step at the door.
+One of the party, who uses a wheelchair, has already arranged transport home. She has a decision to make about giving it up. The friend recommending the restaurant has a clear memory of the food, a fairly reliable recollection of the prices and no idea whether there is a step at the door.
 
 A visitor to the Paralympic Games, which open on Wednesday, can find detailed advice on reaching the Arena Champ de Mars, where the rugby will be played. The City of Paris has published an accessibility map and information about a dedicated shuttle service from several railway stations for disabled spectators and their companions. Much ingenuity has gone into making an appointment between a spectator and a sporting event possible.
 
@@ -18,25 +18,25 @@ In a report filmed earlier this month, the Associated Press followed Ndieme Lame
 
 The observation deserves a little more attention than its apparent simplicity invites. A passenger who has learnt from experience to allow for the possibility of a second bus pays a penalty even on mornings when the first ramp works perfectly. She leaves home earlier. If she is punctual every day for a year, a survey of late arrivals at her place of work will discover nothing whatever about this expense.
 
-We are accustomed to valuing the time people lose on the journeys they undertake. Consider the difficulty of valuing an engagement that has ceased to be offered. After two or three unsuccessful attempts at lunch the thoughtful friend starts arranging meetings long in advance, in familiar places, with a dependable way home. There is kindness in this. There is also a quiet contraction of the city.
+We are accustomed to valuing the time people lose on the journeys they undertake. An engagement that has ceased to be offered is difficult to value. After two or three unsuccessful attempts at lunch the thoughtful friend starts arranging meetings long in advance, in familiar places, with a dependable way home. This is kind. It is also a quiet contraction of the city.
 
-In 2017 the Guardian published a revealing series of maps of underground railways. The exercise involved removing from the ordinary passenger’s map the stations unavailable to somebody using a wheelchair. Familiar cities acquired a new geography. There were further distinctions to be made even among the surviving stations, depending on whether a passenger could get from platform to train independently.
+In 2017 the Guardian published a revealing series of maps of underground railways. The exercise involved removing from the ordinary passenger’s map the stations unavailable to somebody using a wheelchair. Familiar cities acquired a new geography. Further distinctions had to be made even among the surviving stations, depending on whether a passenger could get from platform to train independently.
 
 I should like to see a version of that exercise in which the map changes with the amount of notice a traveller can give. Begin with a week. Bring it down to a day, then to an hour. Finish with the interval between a waiter catching your eye through a window and your deciding to go in.
 
-There is a powerful case for doing first what the organisers in Paris have done. A major competition brings unusually large numbers of people to a limited number of destinations at known times. A shuttle can be organised around those facts. A city with an old underground railway could spend a considerable sum adapting a single station while leaving passengers unable to get out at the other end. A reliable specialised service may give people years of useful travel while civil engineers are still examining drawings.
+The case is powerful for doing first what the organisers in Paris have done. A major competition brings unusually large numbers of people to a limited number of destinations at known times. A shuttle can be organised around those facts. A city with an old underground railway could spend a large sum adapting a single station while leaving passengers unable to get out at the other end. A reliable specialised service may give people years of useful travel while civil engineers are still examining drawings.
 
-Nor is there anything particularly liberating about uncertainty. Plenty of people would gladly book assistance in advance for the assurance of having somebody there. The trouble begins when the person who most needs that assurance is also the person who must pay most dearly for a change of plan.
+Nor is uncertainty liberating. Plenty of people would gladly book assistance in advance for the assurance of having somebody there. The trouble begins when the person who most needs that assurance is also the person who must pay most dearly for a change of plan.
 
-One of the more interesting undertakings by the Paris authorities is an effort to improve access across whole neighbourhoods. The city’s description of the project in May included shops and schools alongside transport and public services. Its merits will depend to a surprising extent on the humblest premises in the neighbourhood.
+The Paris authorities are also making an effort to improve access across whole neighbourhoods. The city’s description of the project in May included shops and schools alongside transport and public services. Its merits will depend to a surprising extent on the humblest premises in the neighbourhood.
 
-Consider a street with an accessible restaurant. A grant becomes available to adapt the one next door. A public official anxious to spread the benefits may reasonably point to another district with no accessible restaurant at all. I would ordinarily be on the official’s side. But the second restaurant offers a benefit that a map recording the presence of a service in each district will miss entirely.
+Think of a street with an accessible restaurant. A grant becomes available to adapt the one next door. A public official anxious to spread the benefits may point to another district with no accessible restaurant at all. I would ordinarily be on the official’s side. But the second restaurant offers a benefit that a map recording the presence of a service in each district will miss.
 
-If the first proprietor doubles his prices, serves a poor meal or treats a customer rudely, she can take her custom elsewhere. The second door gives her some influence over what goes on behind the first. A city can supply a disabled citizen with one of everything and still leave her at the mercy of a remarkable number of local monopolies.
+If the first proprietor doubles his prices, serves a poor meal or treats a customer rudely, she can take her custom elsewhere. The second door gives her some influence over what goes on behind the first. A city can supply a disabled citizen with one of everything and still leave her at the mercy of a number of local monopolies.
 
 A useful commission for disabled residents after the Games would be to take a few ordinary outings at public expense and change their plans halfway through. Pay the participants for the work. Ask where a change was possible, what help had to be negotiated and how much extra it cost. Include the places they passed without going in.
 
-As for the friends at the window, I hope they find a way into the restaurant. I hope, too, that one of them remembers a better place round the corner and that, after a short and quite unnecessary argument, they all go there instead.
+As for the friends at the window, I hope they find a way into the restaurant. I hope, too, that one of them remembers a better place round the corner and that, after a short and unnecessary argument, they all go there instead.
 
 ⸻
 

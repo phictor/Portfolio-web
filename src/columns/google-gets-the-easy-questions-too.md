@@ -4,7 +4,7 @@ Date: 12 August 2024
 
 Summary: A search engine tried only after Google fails gets only the hard questions. Last week’s American judgment is a reason to compare them fairly.
 
-There is an unkind way of examining a candidate. Allow a rival to sit the paper first. Mark it. Then invite the second man into the room to attempt, in the time remaining, the questions the first man got wrong.
+A candidate can be examined unkindly. Allow a rival to sit the paper first. Mark it. Then invite the second man into the room to attempt, in the time remaining, the questions the first man got wrong.
 
 If you have ever turned to another search engine in exasperation after an unsuccessful encounter with Google, you may have conducted a small version of this examination. I doubt that many of us, having finally located the address of a restaurant on the first attempt, feel a professional obligation to establish how quickly three other search engines could have done it.
 
@@ -14,15 +14,15 @@ The United States government prevailed on important claims concerning general se
 
 A default is one of the more civilised inventions of computing. Somewhere, somebody has had the good sense to choose a size of type so that I can begin writing a letter before deciding how large the letters ought to be. A telephone on which the owner had to express an informed preference about every setting before making a call would be a public nuisance.
 
-The commercial attraction of making a decision on somebody else’s behalf increases appreciably when it recurs several times a day. The British Competition and Markets Authority, in its 2020 study of online platforms, found that a search engine’s position as the default strongly influenced its use. The possibility of changing a setting survives quite happily alongside a valuable business in arranging its initial position.
+The commercial attraction of making a decision on somebody else’s behalf increases appreciably when it recurs several times a day. The British Competition and Markets Authority, in its 2020 study of online platforms, found that a search engine’s position as the default strongly influenced its use. The possibility of changing a setting survives happily alongside a valuable business in arranging its initial position.
 
-There is a respectable objection to the argument about my two candidates. People know that they have given the second search engine a difficult question. If it succeeds, they may be disproportionately impressed. Indeed, an obscure subject on which the favourite performs badly may be the very place for an enterprising competitor to begin.
+The argument about my two candidates meets a respectable objection. People know that they have given the second search engine a difficult question. If it succeeds, they may be disproportionately impressed. An obscure subject on which the favourite performs badly may be the place for an enterprising competitor to begin.
 
-I hope it succeeds. But consider what the user has learnt, even on that happy occasion. The newcomer is good at finding an obscure report from a parliamentary committee. The user may now have a specialist to consult for such documents. It is a long leap from there to entrusting it with the next hundred searches, many of which will be for ordinary things.
+I hope it succeeds. But consider what the user has learnt, even on that happy occasion. The newcomer is good at finding an obscure report from a parliamentary committee. The user may now have a specialist to consult for such documents. From there it is a long leap to entrusting it with the next hundred searches, many of which will be for ordinary things.
 
 A competitor can acquire a reputation for rescuing the occasional difficult enquiry without ever getting the opportunity to demonstrate that it could be relied upon to do the daily work. We ought to be careful about interpreting a subsequent decision to stay with Google as the considered verdict of a person who has tried both services on comparable terms.
 
-One remedy much favoured in discussions of software competition is to present the owner of a new device with a choice of providers. There is an agreeable democratic simplicity to the arrangement, at least until somebody has to decide who gets on the ballot paper.
+One remedy much favoured in discussions of software competition is to present the owner of a new device with a choice of providers. The arrangement has a democratic simplicity, at least until somebody has to decide who gets on the ballot paper.
 
 Michael Ostrovsky, an economist at Stanford, studied auctions for places on the screen offered to Android users in Europe. He showed how changing what a bidder pays for, from an appearance on the screen to an installation, can alter the sort of firm likely to win a place. A firm adept at making money from each user it acquires has an advantage under the latter arrangement. Even the preliminary business of arranging a free choice can be a profitable branch of applied economics.
 
@@ -32,9 +32,9 @@ In December 2014 Mozilla described a useful facility in Firefox. Alongside chang
 
 A browser could invite a willing user to try a different search engine for a morning. The offer should say who will receive the enquiries and allow the user to end the visit immediately. At lunchtime the familiar arrangement would return, unless the visitor had liked the service well enough to stay. Sending copies of a private enquiry to several companies for the sake of an interesting comparison strikes me as an extravagant use of other people’s privacy.
 
-A morning is a short acquaintance. Somebody trying an unfamiliar service might be especially critical of minor inconveniences or unusually tolerant of them. Some people would decline the invitation for the excellent reason that they are busy. I would resist any attempt to use the resulting figures as a definitive ranking of search engines.
+A morning is a short acquaintance. Somebody trying an unfamiliar service might be unusually critical of minor inconveniences or tolerant of them. Some people would decline the invitation for the excellent reason that they are busy. I would resist any attempt to use the resulting figures as a definitive ranking of search engines.
 
-What interests me is the slightly better quality of the decision available to the individual. A rival will have been asked for the opening hours of a shop, the spelling of a name and a page the reader visited yesterday and neglected to save. Much of the value of a good search engine consists in the uneventful dispatch of such business.
+I care more about the slightly better decision available to the individual. A rival will have been asked for the opening hours of a shop, the spelling of a name and a page the reader visited yesterday and neglected to save. Much of the value of a good search engine consists in the uneventful dispatch of such business.
 
 Google might win this examination by a comfortable margin. It would be a more interesting victory if the other fellow had been allowed to see the whole paper.
 

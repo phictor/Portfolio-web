@@ -4,33 +4,33 @@ Date: 1 January 2024
 
 Summary: A song can be lost twice: once when the last singer dies, and again when a good recording sits under a description nobody can search.
 
-Five thousand eight hundred and sixty-eight sides. There is a melancholy precision to the unit in which the Library of Congress described a piece of work it undertook in 2022. A side is what you get when you put a record on a turntable and resist the temptation to turn it over.
+Five thousand eight hundred and sixty-eight sides. The Library of Congress used a unit of melancholy precision to describe a piece of work it undertook in 2022. A side is what you get when you put a record on a turntable and resist the temptation to turn it over.
 
 The library had identified that many sides from the Victor Talking Machine Company for an initial set of downloads. They had been recorded in the United States, published between 1900 and 1922 and drawn from collections in the library’s custody. A change in American copyright had made the undertaking possible. Somebody still had to decide which records would be in it.
 
-Today another year’s worth of sound recordings enters the public domain in the United States. Much of the fun will be had with a mouse. *Steamboat Willie*, the 1928 cartoon featuring Mickey and Minnie, comes out of copyright in the United States along with a great deal else published that year. Sound recordings have travelled under different rules. This morning it is the turn of those first published in 1923.
+Today another year’s worth of sound recordings enters the public domain in the United States. Much of the fun will be had with a mouse. *Steamboat Willie*, the 1928 cartoon featuring Mickey and Minnie, comes out of copyright in the United States along with much else published that year. Sound recordings have travelled under different rules. This morning it is the turn of those first published in 1923.
 
-I would spend a little of the holiday with Bessie Smith. Her recording of Down-Hearted Blues belongs to that year. It was important enough to figure in the first selections for the American National Recording Registry. One can reasonably expect people who make a living explaining the history of recorded music to keep finding their way back to her.
+I would spend a little of the holiday with Bessie Smith. Her recording of Down-Hearted Blues belongs to that year. It was important enough to figure in the first selections for the American National Recording Registry. We can expect people who make a living explaining the history of recorded music to keep finding their way back to her.
 
 My concern is for the singer whose name we would have to know before we could begin to look for her.
 
-There are two ways for a song to disappear. The last person who remembers how to sing it can die. Alternatively, a recording can survive in excellent condition under a description that defeats every reasonable attempt by an interested listener to find it. A register of losses could easily miss the second tragedy. The record, after all, is still there.
+A song can disappear in two ways. The last person who remembers how to sing it can die. Alternatively, a recording can survive in excellent condition under a description that defeats every reasonable attempt by an interested listener to find it. A register of losses could easily miss the second tragedy. The record is still there.
 
 Imagine that a woman in Ibadan remembers a refrain her father used to sing. She has heard it often enough to reproduce the tune with some confidence. She knows the town he came from and can place the song somewhere in the years before her elder brother was born. She has no idea who recorded it. A search form invites her to supply the artist, title and year.
 
-The archive may know a great deal. It may have the name under which the company marketed the band, the number assigned to the recording and the exact date on which a particular performance took place. To someone tracing a musician’s career, these are riches. The daughter has arrived with a perfectly good description of the music in a vocabulary the catalogue does not speak.
+The archive may know much. It may have the name under which the company marketed the band, the number assigned to the recording and the exact date on which a particular performance took place. To someone tracing a musician’s career, these are riches. The daughter has arrived with a good description of the music in a vocabulary the catalogue does not speak.
 
 The history of the American National Jukebox illustrates how much has to happen between possession and discovery. In 2011 the Library of Congress, working with Sony Music Entertainment under licence, made more than 10,000 historic recordings available to hear online. The service let a visitor listen long before the expiry of rights in many of the recordings. Later came the work of making selected files available to take away. The library’s Citizen DJ project has gone a step further, offering samples for people to experiment with in music of their own.
 
 Listening, keeping a copy and making something else with it are different pleasures. A single announcement that a collection has been digitised tells us little about which of them a visitor will enjoy.
 
-There is a good argument for attending to the physical recording first. A library with money for one transfer engineer and a queue of deteriorating material would be foolish to divert the engineer to an elaborate exercise in public consultation. An imperfectly described recording can be described again. The opportunity to rescue a damaged original may be brief.
+The physical recording has a good claim to be attended to first. A library with money for one transfer engineer and a queue of deteriorating material would be foolish to divert the engineer to an elaborate exercise in public consultation. An imperfectly described recording can be described again. The opportunity to rescue a damaged original may be brief.
 
 The difficulty is that the people who could supply the missing description are ageing too. A retired broadcaster might identify a voice in a few seconds. A surviving member of a band might explain why the name on the label belongs to a man who took no part in the performance. Each year we postpone asking them, the cost of finding out rises. Eventually a cheap question becomes an expensive research project.
 
 I would give a small part of an archive’s acquisition budget to acquiring descriptions while the people who can give them are still within reach. Invite listeners to bring the names by which they knew a tune, the first words they remember and the occasions on which it was played. Pay for the time of those who can hear distinctions that escape the cataloguer. With permission, keep a short recording of a contributor pronouncing a name.
 
-A recollection deserves a date and a source. It may be mistaken. Two musicians may disagree about who played on a particular afternoon, and a family’s account of a composition may be decidedly partial. An honest catalogue can preserve the disagreement alongside the original entry. There is no obligation to settle a quarrel before allowing a reader to discover that it exists.
+A recollection deserves a date and a source. It may be mistaken. Two musicians may disagree about who played on a particular afternoon, and a family’s account of a composition may be decidedly partial. An honest catalogue can preserve the disagreement alongside the original entry. Nobody has to settle a quarrel before allowing a reader to discover that it exists.
 
 Nor does an invitation to help identify a recording amount to consent to circulate it. A family willing to name a voice on a private tape may have excellent reasons for wanting the tape kept private. A useful archive should be capable of remembering the terms on which it was trusted.
 

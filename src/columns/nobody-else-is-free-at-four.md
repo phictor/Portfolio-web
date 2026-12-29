@@ -22,19 +22,19 @@ Adults with excellent qualifications and responsible jobs are familiar with the 
 
 A common rule gives everybody an excuse. One may look up from the table without having to make a small public declaration of loneliness. The benefit, if there is one, may accrue to the child who would have left the phone at home anyway.
 
-This is a more uncertain defence of a restriction than it may sound. A child can be excluded from a conversation with great efficiency in the complete absence of electronic assistance. For a pupil who dreads the lunch hour, a telephone may be the route to a friend at another school and the only agreeable society available until four o’clock. The fact that everybody is looking up can be very bad news indeed.
+This is a more uncertain defence of a restriction than it may sound. A child can be excluded from a conversation with great efficiency in the complete absence of electronic assistance. For a pupil who dreads the lunch hour, a telephone may be the route to a friend at another school and the only friendly company available until four o’clock. The fact that everybody is looking up can be very bad news.
 
 Here the enthusiasts for a return to a more sociable childhood owe us a little detail about the childhood they propose to supply. A school which closes its library at lunchtime, offers nowhere quiet to sit and reserves its playing field for a talented minority has a certain nerve confiscating the remaining amusements of the less athletic.
 
-There is a separate argument about concentration during lessons. In an earlier study of schools in four English cities, Louis-Philippe Beland and Richard Murphy compared examination performance around the introduction of restrictions. They estimated gains concentrated among pupils with the lowest prior attainment. The design, the period studied and the outcome differ from those of the Birmingham team’s recent enquiry. The two papers cannot sensibly be made to fight a duel to settle what should happen at lunchtime.
+Concentration during lessons is a separate argument. In an earlier study of schools in four English cities, Louis-Philippe Beland and Richard Murphy compared examination performance around the introduction of restrictions. They estimated gains concentrated among pupils with the lowest prior attainment. The design, the period studied and the outcome differ from those of the Birmingham team’s recent enquiry. The two papers cannot sensibly be made to fight a duel to settle what should happen at lunchtime.
 
 English government guidance encourages schools to prevent phone use throughout the day. UNESCO’s latest count puts restrictions of one sort or another in the laws or policies of 79 education systems. There should be ample opportunity to learn what becomes of the hours between lessons under different arrangements.
 
-A school considering a change might give its least sociable pupils an unusually large say in the experiment. Ask privately, before and afterwards, whether there was somebody they wanted to spend the break with and whether they could do so. Ask, too, whether those who wanted to be alone had somewhere to go without attracting attention. Keep a separate account of the staff time spent settling disputes over telephones. A good deal of adult attention can disappear into the enforcement of a rule intended to release children’s attention.
+A school considering a change might give its least sociable pupils an unusually large say in the experiment. Ask privately, before and afterwards, whether there was somebody they wanted to spend the break with and whether they could do so. Ask, too, whether those who wanted to be alone had somewhere to go without attracting attention. Keep a separate account of the staff time spent settling disputes over telephones. Much adult attention can disappear into the enforcement of a rule intended to release children’s attention.
 
 It would be a curious result if the most useful purchase turned out to be an extra set of library keys. That possibility deserves as fair a trial as the cupboard.
 
-An anxious parent studying a weekly screen report can be forgiven for wanting a smaller number. There is a pleasure available in childhood, however, that no sum of individually reclaimed minutes can quite reproduce. It begins when the bell goes and the person you were hoping to see has been waiting for the bell as well.
+An anxious parent studying a weekly screen report can be forgiven for wanting a smaller number. Childhood offers one pleasure, however, that no sum of individually reclaimed minutes can reproduce. It begins when the bell goes and the person you were hoping to see has been waiting for the bell as well.
 
 ⸻
 

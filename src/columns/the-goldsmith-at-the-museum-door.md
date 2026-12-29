@@ -4,7 +4,7 @@ Date: 1 April 2024
 
 Summary: Asante regalia are returning to Kumasi. British designers once studied them for inspiration. What will Ghana’s goldsmiths be able to learn now?
 
-A goldsmith visiting a museum has a perfectly respectable reason for wanting to see the back of a necklace.
+A goldsmith visiting a museum has a respectable reason for wanting to see the back of a necklace.
 
 The front may tell us something about the taste of the person who commissioned it. Turn it over and a different intelligence comes into view. How did the maker conceal a joint, distribute the weight or arrange for a damaged section to be replaced? The distinction matters to anyone who earns a living by making beautiful things that have to survive being worn.
 
@@ -12,11 +12,11 @@ I hope somebody will remember that goldsmith when the exhibition of Asante royal
 
 In January the Manhyia Palace Museum, the Victoria and Albert Museum and the British Museum announced an agreement under which 32 objects held in London are to go on display in Ghana. The occasion is the silver jubilee of the Asantehene, Otumfuo Osei Tutu II. It is also 150 years since British troops sacked Kumasi.
 
-The choice of a verb to describe the journey has occasioned some difficulty. From Ghana, one can speak quite naturally of the objects coming home. For the two British institutions the transaction is a loan. The initial term is three years. There is something intimate about the injury involved in being given a date by which one must surrender possession again.
+The choice of a verb to describe the journey has occasioned some difficulty. From Ghana, one can speak naturally of the objects coming home. For the two British institutions the transaction is a loan. The initial term is three years. It is an intimate injury to be given a date by which one must surrender possession again.
 
 A second transaction helps us appreciate the difference. On 5 February the Fowler Museum at the University of California, Los Angeles, handed seven objects to the Asantehene in Ghana, permanently. According to the museum, four had been looted in the attack on Kumasi. The other three formed part of an indemnity exacted afterwards. An ornamental chair and an elephant tail whisk were among the possessions restored to the kingdom.
 
-The collections have different histories and the institutions operate under different laws. Tristram Hunt, director of the V&A, has made a persuasive case for what can be achieved through a renewable loan while restrictions on permanent transfers remain in place. There is a price to insisting that every dispute about ownership be resolved before anybody in Kumasi can see the objects. The people who pay it include elderly Ghanaians who have already waited most of a lifetime.
+The collections have different histories and the institutions operate under different laws. Tristram Hunt, director of the V&A, has made a persuasive case for what can be achieved through a renewable loan while restrictions on permanent transfers remain in place. We pay a price for insisting that every dispute about ownership be resolved before anybody in Kumasi can see the objects. The people who pay it include elderly Ghanaians who have already waited most of a lifetime.
 
 Still, it was another passage in Hunt’s account in the Observer that caught my attention. In 1874 the South Kensington Museum, as the V&A was then known, acquired thirteen pieces of Asante court regalia. The museum put them on display so that British designers could study the techniques of the Asante goldsmiths and find inspiration for their own work.
 
@@ -26,11 +26,11 @@ We can put a price on a quantity of gold. With sufficient patience, historians m
 
 That difficulty in valuation has consequences. It is relatively easy to conduct a negotiation around a list of things. Each has a description, a collection number and a location. The opportunities to acquire knowledge that travelled with the objects have no entries in the inventory.
 
-Consider what an exhibition designed partly around the interests of practising craftspeople might involve. A small number of pieces, selected with local makers and the appropriate custodians of the regalia, could be photographed from several angles during preparation for display. A conservator could explain which marks belong to the original workmanship and which result from subsequent repairs. Apprentices could try to reproduce a particular fastening in an inexpensive metal, then bring their attempts back for discussion.
+Think what an exhibition designed partly around the interests of practising craftspeople might involve. A small number of pieces, selected with local makers and the appropriate custodians of the regalia, could be photographed from several angles during preparation for display. A conservator could explain which marks belong to the original workmanship and which result from subsequent repairs. Apprentices could try to reproduce a particular fastening in an inexpensive metal, then bring their attempts back for discussion.
 
 A skilled maker may have something to teach the conservator. What appears in a catalogue as a decorative feature might have a practical purpose immediately apparent to somebody who has spent years solving a similar problem. I should like to see museums credit such contributions by name and pay for them as they would pay for any other expert opinion.
 
-There are good reasons to limit access. Certain objects carry obligations that a visiting scholar or an ambitious designer has no authority to set aside. A fragile piece may scarcely tolerate the journey. And the idea that everything held sacred by one community should become freely available as raw material for somebody else’s business deserves suspicion in this instance.
+Access may need limiting for good reasons. Certain objects carry obligations that a visiting scholar or an ambitious designer has no authority to set aside. A fragile piece may scarcely tolerate the journey. And the idea that everything held sacred by one community should become freely available as raw material for somebody else’s business deserves suspicion in this instance.
 
 Those considerations strengthen the case for placing decisions about access in the hands of people entitled to make them in Kumasi. The freedom to decline an invitation to share knowledge is itself a substantial part of what was lost.
 

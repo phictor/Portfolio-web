@@ -8,7 +8,7 @@ Among the papers worth putting on the table when the next round of West African 
 
 It belongs to a decision taken in Abuja in October 1998. Under the arrangement, a herder intending to cross a national frontier in search of seasonal grazing could obtain an ECOWAS International Transhumance Certificate. The particulars include the composition of the herd, its intended route, the border posts to be used and the destination. The authorities of the receiving country have duties at both entry and exit.
 
-Those last two words deserve some attention this week. A great deal can happen to a frontier between a man’s departure from home and his return.
+Those last two words deserve some attention this week. Much can happen to a frontier between a man’s departure from home and his return.
 
 On Wednesday, Burkina Faso, Mali and Niger are due to cease to be members of the Economic Community of West African States. The heads of government meeting in Abuja in December set aside the six months from 29 January to 29 July as a period of transition. They left room for further mediation. The three departing countries, for their part, indicated that citizens of ECOWAS countries would continue to enjoy visa-free entry.
 
@@ -16,7 +16,7 @@ This is welcome news for a passenger with a bag and a bus fare. Much of the econ
 
 In parts of the Sahel the place where an animal can be fed at one time of year may be some distance from the place where it can be fed at another. Movement makes it possible to use pasture that would sustain few animals if they had to remain there all year. To call this activity wandering is to overlook the amount of knowledge required to arrive at a particular place when it has something to offer.
 
-Nor is a journey to pasture quite the same transaction as a journey to market. An OECD study of more than 42,000 recorded livestock movements between 2013 and 2017 found well-established commercial routes across West Africa and identified Nigeria as an important destination. It is easy to understand why a Nigerian buyer should take an interest in the terms on which a seller can bring cattle across the border. The market figures tell us much less about the journeys that made it possible to rear those animals in the first place.
+Nor is a journey to pasture the same transaction as a journey to market. An OECD study of more than 42,000 recorded livestock movements between 2013 and 2017 found well-established commercial routes across West Africa and identified Nigeria as an important destination. A Nigerian buyer has every reason to take an interest in the terms on which a seller can bring cattle across the border. The market figures tell us much less about the journeys that made it possible to rear those animals in the first place.
 
 A seasonal movement presents an awkward problem for a negotiator. Suppose a group has left home with the agreement of the authorities on both sides. Two months later, on the way back, it encounters a new requirement for a document that can be obtained only in the district of origin. An official who courteously directs the applicant to the proper office has just explained that in order to get home he must first go home.
 
@@ -24,15 +24,15 @@ I have invented the difficulty. I would like to know which official has been giv
 
 A reasonable interim undertaking would be to specify how journeys already begun may be completed, including the recognition of documents issued before a change of rules. There must be provision for a route to become unsafe or a watering point to fail. A couple of telephone numbers, held by people authorised to agree a diversion with their counterparts and the communities affected, might be of greater immediate use than a further declaration of enduring friendship.
 
-It is worth looking closely at who else has a claim on that conversation. A farmer who has planted a field beside an agreed passage has made a calculation about the movements of other people’s animals. An unannounced diversion can destroy the basis of that calculation in an afternoon. If a herder is free to depart before a claim for damage can be heard, the farmer has acquired a powerful interest in preventing any departure at all.
+We should look closely at who else has a claim on that conversation. A farmer who has planted a field beside an agreed passage has made a calculation about the movements of other people’s animals. An unannounced diversion can destroy the basis of that calculation in an afternoon. If a herder is free to depart before a claim for damage can be heard, the farmer has acquired a powerful interest in preventing any departure at all.
 
 The authors of the 1998 decision understood something of the difficulty. Articles 17 and 18 provide for an arbitration commission with representatives of farmers and herders, alongside technical and local officials. The existence of an article in a regional instrument is painfully weak evidence that a farmer can obtain a hearing in time to save a crop. It does tell us that the negotiators once considered a procedure for settling a quarrel in a field a proper subject of international relations.
 
-There is a good case for letting neighbouring communities settle such matters themselves. A distant official may know less than a child in the village about the condition of the nearest well. Yet even a settlement satisfactory to everybody present can come to grief if the person liable to make a payment has crossed into a jurisdiction in which nobody recognises the settlement. This is where the people in suits earn their travelling allowances.
+Neighbouring communities have a good case for being left to settle such matters themselves. A distant official may know less than a child in the village about the condition of the nearest well. Yet even a settlement satisfactory to everybody present can come to grief if the person liable to make a payment has crossed into a jurisdiction in which nobody recognises the settlement. This is where the people in suits earn their travelling allowances.
 
 I would ask the governments entering the transition to choose a few routes and follow an imaginary journey to its conclusion in the company of those who actually make it. At each change of authority, let the officials identify the person who can honour an earlier agreement and the means by which a complaint can follow a traveller home. A meeting of this kind could usefully end in an argument over a place name on a map.
 
-A diplomat can agree to come back to Abuja on 29 July. He would be very ill advised to make a similar undertaking on behalf of the grass.
+A diplomat can agree to come back to Abuja on 29 July. He would be ill advised to make a similar undertaking on behalf of the grass.
 
 ⸻
 

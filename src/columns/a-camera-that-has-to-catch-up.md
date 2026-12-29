@@ -6,11 +6,11 @@ Summary: The makers of Flow could put a virtual camera anywhere. Their most inte
 
 Gints Zilbalodis tried walking about with a telephone to record the sort of movement he wanted for the camera in his animated film *Flow*. The results were insufficiently precise. He settled on a more laborious method of controlling the camera by computer, then took great trouble to put some of the imprecision back.
 
-The Latvian director has just won the Academy Award for best animated feature. An audience disposed to draw lessons from the adventures of a cat obliged by a flood to share a boat with several other animals will find plenty to say about cooperation. There is another creature aboard whose behaviour deserves a little attention. Imperceptibly, the camera has acquired a body.
+The Latvian director has just won the Academy Award for best animated feature. An audience disposed to draw lessons from the adventures of a cat obliged by a flood to share a boat with several other animals will find plenty to say about cooperation. Another creature aboard deserves a little attention. Imperceptibly, the camera has acquired a body.
 
 In a conversation with Joe Fordham of Cartoon Brew in December, Zilbalodis described how he specified successive positions for his camera, a procedure animators call keyframing. Over the resulting movement he could lay the small disturbances associated with a camera held by somebody standing still, walking or running. He wanted the impression of an operator trying to keep up with events and occasionally failing to anticipate them.
 
-An actual camera operator might reasonably expect extra pay for a day spent following an uncooperative cat through a flood. A virtual one enjoys extraordinary privileges. The computer can be told in advance where every paw will land. It can arrange to be waiting there, at precisely the right height, with the light falling agreeably across the whiskers. It can do it again for the next paw.
+An actual camera operator might expect extra pay for a day spent following an uncooperative cat through a flood. A virtual one enjoys privileges no human operator has. The computer can be told in advance where every paw will land. It can arrange to be waiting there, at precisely the right height and in a good light. It can do it again for the next paw.
 
 After a while one might begin to suspect the cat of having rehearsed.
 
@@ -22,17 +22,17 @@ Imagine two ways of showing a dog entering a room where a cat is asleep. In the 
 
 The second sequence, in this imaginary example, concedes a small intellectual advantage to the animal. The viewer depends upon its interpretation of the room. A film without dialogue has found a means of letting a cat tell us something.
 
-There is a related pleasure in the account Zilbalodis gave at Cannes last May of how he worked out the film. He dispensed with drawn storyboards, constructing a three-dimensional environment and exploring it with his characters and camera. He had a script. Indeed he told Fordham that the demands of financing had required one and that it went through many drafts. When the time came to work out the movement of the film, he proceeded from memory.
+The account Zilbalodis gave at Cannes last May of how he worked out the film gives a related pleasure. He dispensed with drawn storyboards, constructing a three-dimensional environment and exploring it with his characters and camera. He had a script. He told Fordham that the demands of financing had required one and that it went through many drafts. When the time came to work out the movement of the film, he proceeded from memory.
 
-One can imagine the consternation this last detail might cause at a meeting of people who had paid for the script. Yet an author can know perfectly well that a cat must get into a boat and still have a good afternoon’s work ahead discovering where to stand to see it happen. The ability to wander about inside a provisional version of a scene makes room for a kind of knowledge difficult to acquire by writing a more detailed description of the boat.
+One can imagine the consternation this last detail might cause at a meeting of people who had paid for the script. Yet an author can know that a cat must get into a boat and still have a good afternoon’s work ahead discovering where to stand to see it happen. The ability to wander about inside a provisional version of a scene makes room for a kind of knowledge difficult to acquire by writing a more detailed description of the boat.
 
-There is no special virtue in making a camera shake. The mannerisms of an eyewitness can be acquired by anybody with the appropriate software. Indeed, a calculated stumble may be an effective way of persuading an audience that something highly contrived happened spontaneously. The more accomplished the imitation becomes, the less confidence one ought to place in the familiar visual signs of an unscripted event.
+Making a camera shake has no special virtue. The mannerisms of an eyewitness can be acquired by anybody with the appropriate software. A calculated stumble may be an effective way of persuading an audience that something highly contrived happened spontaneously. The more accomplished the imitation becomes, the less confidence one ought to place in the familiar visual signs of an unscripted event.
 
 Nor would one wish to deprive animation of its magnificent liberty to go where a human operator could never follow. Part of the interest of a moving image is the opportunity to occupy, briefly and without personal inconvenience, a position from which one would otherwise fall to one’s death.
 
-What I find suggestive about *Flow* is the care devoted to deciding when to surrender that liberty. Much discussion of creative software concerns the distance between an artist’s intention and its execution. We admire a tool that shortens the interval. Here is an instance of an artist using a great deal of technical control to lengthen the interval between something happening and our being able to get a good look at it.
+What I find suggestive about *Flow* is the care devoted to deciding when to surrender that liberty. Much discussion of creative software concerns the distance between an artist’s intention and its execution. We admire a tool that shortens the interval. Here is an instance of an artist using technical control to lengthen the interval between something happening and our being able to get a good look at it.
 
-For the occupants of the boat, a great deal depends on attending to the behaviour of creatures whose intentions they cannot readily establish. The spectator has been given much the same employment. Somewhere in the forest an animal has noticed something. For a fraction of a second the most sophisticated piece of equipment in the neighbourhood must wait for the cat.
+For the occupants of the boat, much depends on attending to the behaviour of creatures whose intentions they cannot readily establish. The spectator has been given much the same employment. Somewhere in the forest an animal has noticed something. For a fraction of a second the most sophisticated piece of equipment in the neighbourhood must wait for the cat.
 
 ⸻
 

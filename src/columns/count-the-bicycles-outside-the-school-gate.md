@@ -12,19 +12,19 @@ In rural Zambia, researchers working with World Bicycle Relief went to a hundred
 
 About a year after distribution, the researchers reported a striking saving in travelling time, averaging 35 minutes each way. The girls attended more regularly. They were less likely to report being whistled at or teased on the journey. There was no clear evidence of an effect on dropping out of school.
 
-It would take a rather austere economist to be disappointed with the recovery of more than an hour of a child’s day. A curious difficulty arises, however, if a minister reads these results with a view to bringing more girls into secondary school. Every girl in the experiment had already succeeded in getting herself to school under fairly arduous conditions.
+It would take an austere economist to be disappointed with the recovery of more than an hour of a child’s day. A curious difficulty arises, however, if a minister reads these results with a view to bringing more girls into secondary school. Every girl in the experiment had already succeeded in getting herself to school under fairly arduous conditions.
 
 For a different view of the matter, consider some work by Karthik Muralidharan and Nishith Prakash in the Indian state of Bihar. A programme there offered girls help to get a bicycle on continuing to secondary school. The economists drew on a large household survey, comparing the experience of girls with that of boys and making a further comparison with neighbouring Jharkhand. They found a substantial increase in girls’ enrolment at the appropriate age, concentrated in villages where the nearest secondary school was relatively distant.
 
 Households could enter the survey even if their daughters had yet to enter secondary school. That small advantage in the choice of a front door is worth dwelling on.
 
-The Indian comparison depends on assumptions about what would have happened in the two states without the scheme. The Zambian experiment has the virtue of random allocation. They concern children of different ages in different countries. Trying to establish which country got the better bargain out of a bicycle would be a poor use of either study. Taken together, though, they illustrate the influence of the point at which an investigator joins a child’s journey.
+The Indian comparison depends on assumptions about what would have happened in the two states without the scheme. The Zambian experiment has the virtue of random allocation. They concern children of different ages in different countries. Trying to establish which country got the better bargain out of a bicycle would be a poor use of either study. Side by side they illustrate the influence of the point at which an investigator joins a child’s journey.
 
-Imagine a district with enough money to buy fifty bicycles. A conscientious official visits the secondary school, obtains a list of pupils who travel furthest and works down it in order of distance. There is much to recommend the procedure. It is intelligible, relatively cheap and open to inspection. Parents know whom to hold responsible if the chairman’s daughter, who lives next door, appears at the head of the queue.
+Imagine a district with enough money to buy fifty bicycles. A conscientious official visits the secondary school, obtains a list of pupils who travel furthest and works down it in order of distance. The procedure has much to recommend it. It is intelligible, relatively cheap and open to inspection. Parents know whom to hold responsible if the chairman’s daughter, who lives next door, appears at the head of the queue.
 
 Now suppose a family at the far end of the district must decide in July whether to meet the cost of a uniform and books. They know that the return journey on foot would bring their daughter home after dark on some days. They have heard that bicycles will be available in October to some of the girls who start in September. To compete for transport, they must first behave as though they can manage without it.
 
-A district concerned with the transition to secondary education could offer a proportion of the machines before families take that decision. Begin with the final classes of the surrounding primary schools and make further enquiries in settlements that send few children even that far. Where equally eligible applicants outnumber the bicycles, a public draw has rather more to commend it than a private interview about the seriousness of a parent’s intentions.
+A district concerned with the transition to secondary education could offer a proportion of the machines before families take that decision. Begin with the final classes of the surrounding primary schools and make further enquiries in settlements that send few children even that far. Where equally eligible applicants outnumber the bicycles, a public draw has more to commend it than a private interview about the seriousness of a parent’s intentions.
 
 The offer should be good for a working bicycle. In Zambia the arrangements included training a mechanic for each school and providing a starter stock of spare parts. That detail might deserve more attention from prospective benefactors than the colour in which their names will be painted on the frame.
 
@@ -32,7 +32,7 @@ Some parents will have excellent reasons to decline. Work led by Gina Porter in 
 
 Finding these families will cost money that could have bought additional bicycles. Where enrolment is already high and the pressing problem is exhaustion among pupils making the journey, the head teacher’s list may well be the right one. A minister should be prepared to say which difficulty the money is intended to relieve.
 
-There is a lovely peculiarity about the attendance register. On her first morning at school a girl acquires, along with her place in class, the administrative privilege of being missed. We ought to be able to miss her a little earlier.
+The attendance register has a lovely peculiarity. On her first morning at school a girl acquires, along with her place in class, the administrative privilege of being missed. We ought to be able to miss her a little earlier.
 
 ⸻
 

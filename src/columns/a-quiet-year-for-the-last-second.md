@@ -6,15 +6,15 @@ Summary: No extra second will be added to the end of 2024. The people who gave u
 
 On 4 July, in Paris, the International Earth Rotation and Reference Systems Service announced that nothing unusual would happen to the last minute of December. Bulletin C, number 68, is a document of exemplary brevity. It gives us nearly six months’ notice that we shall have the usual sixty seconds in which to finish the year.
 
-There are people to whom this will come as something of a disappointment. A man who has put off writing a report until the evening of 31 December is in no position to be fastidious about the size of an extension.
+Some people will be disappointed. A man who has put off writing a report until the evening of 31 December is in no position to be fastidious about the size of an extension.
 
 At the end of 2016 there was an extra second. On the international time scale known as UTC, a clock equipped to display the occasion could proceed from 23:59:59 to 23:59:60 before admitting that it was the first of January. A software engineer who had spent a useful afternoon making sure that nobody could enter 60 in the box marked seconds had some thinking to do.
 
-The difficulty arises from an embarrassment of excellent clocks. For the regulation of daily life we have an interest in the rotation of the Earth. For the precise measurement of intervals we have the services of atomic clocks. The Earth is a somewhat irregular timekeeper. Left to themselves, the two arrangements will disagree.
+The difficulty comes from an embarrassment of excellent clocks. For the regulation of daily life we have an interest in the rotation of the Earth. For the precise measurement of intervals we have the services of atomic clocks. The Earth is a somewhat irregular timekeeper. Left to themselves, the two arrangements will disagree.
 
-Under the present convention, the people who watch the Earth arrange for an adjustment to UTC when the difference between it and the time scale based on the planet’s rotation is expected to approach nine-tenths of a second. The adjustment itself is a whole second. It is one of the charms of this arrangement that so much scientific effort goes into observing a fraction of a second in order to justify the occasional publication of a minute with sixty-one of them.
+Under the present convention, the people who watch the Earth arrange for an adjustment to UTC when the difference between it and the time scale based on the planet’s rotation is expected to approach nine-tenths of a second. The adjustment itself is a whole second. I enjoy the fact that so much scientific effort goes into observing a fraction of a second in order to justify the occasional publication of a minute with sixty-one of them.
 
-In November 2016 Google explained how it intended to manage the approaching difficulty on its time servers. It would slow the clocks very slightly over the ten hours before the leap second and the ten hours after it. By spreading the adjustment over twenty hours it could spare its computers the experience of a highly unusual midnight.
+In November 2016 Google explained how it intended to manage the approaching difficulty on its time servers. It would slow the clocks slightly over the ten hours before the leap second and the ten hours after it. By spreading the adjustment over twenty hours it could spare its computers the experience of a unusual midnight.
 
 This is an ingenious expedient. It also means that, for a while, two conscientious organisations taking great pains to supply the correct time can give you different answers. One has elected to observe the exceptional second. The other has elected to pay for it in instalments.
 
@@ -22,17 +22,17 @@ At Cloudflare, a company that provides internet infrastructure, the turn of that
 
 The software had acquired a supplier capable of answering a question before it was asked.
 
-In the company’s subsequent account, a negative interval found its way into a calculation used in choosing between services. Some requests failed. There is much to admire in a technical report which allows a reader to follow a difficulty in the rotation of the Earth all the way down to the particular assumption made by a programmer.
+In the company’s subsequent account, a negative interval found its way into a calculation used in choosing between services. Some requests failed. I admire a technical report which allows a reader to follow a difficulty in the rotation of the Earth all the way down to the particular assumption made by a programmer.
 
 Most of us know enough about clocks to avoid the mistake in a different setting. Suppose a sports official adjusts the stadium clock at half-time on discovering it is two minutes slow. Nobody expects the referee to take two minutes off the second half. The referee has a watch on which to measure the duration of play. The stadium clock is free to resume its duties to people anxious about the last bus home.
 
 In computing there is a useful instrument called a monotonic clock. Its great virtue for measuring an interval is that it will not go backwards when somebody corrects the time of day. In August 2017 the team responsible for the Go programming language announced a change that allowed its ordinary time facilities to carry this additional reading. A programmer could obtain some of the advantages of the referee’s watch without having to remember to ask for one.
 
-I would extend a little of that courtesy to the people who write the terms on which we do business online. Suppose an application is due at midnight. At two minutes to twelve the applicant is invited to enter a code which, according to the message on the screen, will be valid for five minutes.
+I would extend a little of that courtesy to the people who write the terms on which we do business online. Say an application is due at midnight. At two minutes to twelve the applicant is invited to enter a code which, according to the message on the screen, will be valid for five minutes.
 
 A competent engineer can arrange for both clocks to work impeccably. At one minute past twelve the code is still valid and the application is late. Whether the unfortunate applicant should have been allowed to rely on the more generous of the two promises is a matter on which a faster computer is unlikely to be of much assistance.
 
-There is a sensible argument for relieving civil time of some of the trouble involved in following the Earth quite so closely. In 2022 the General Conference on Weights and Measures decided that the maximum permitted difference between the two measures of time should be increased by 2035 at the latest. That decision leaves some interesting work for the people who must agree on the new allowance.
+Civil time could sensibly be relieved of some of the trouble of following the Earth so closely. In 2022 the General Conference on Weights and Measures decided that the maximum permitted difference between the two measures of time should be increased by 2035 at the latest. That decision leaves some interesting work for the people who must agree on the new allowance.
 
 Even a complete victory for the atomic clock would leave our applicant with a grievance. Somebody still has to decide what the five minutes were for, and whether it is decent to offer them to a person who has only two left.
 

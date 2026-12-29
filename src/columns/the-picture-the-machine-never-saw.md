@@ -28,7 +28,7 @@ There remain the three squares in the last column. Each agreed twice with our sq
 
 Try putting a single black mark in that last column. It will be rubbed out by the voting procedure. The machine will repair a small blemish in a picture we never taught it.
 
-Physicists have known about this sort of mischief for decades. In 1985 Daniel Amit, Hanoch Gutfreund and Haim Sompolinsky analysed the circumstances in which mixtures of stored patterns could persist. An attraction of the physics is that one can assign a quantity called energy to an arrangement of squares. Under the rule we have used, every change of colour lowers that energy. There are only finitely many arrangements. Sooner or later the machine must settle down.
+Physicists have known about this sort of mischief for decades. In 1985 Daniel Amit, Hanoch Gutfreund and Haim Sompolinsky analysed the circumstances in which mixtures of stored patterns could persist. An attraction of the physics is that one can assign a quantity called energy to an arrangement of squares. Under the rule we have used, every change of colour lowers that energy. The number of arrangements is finite. Sooner or later the machine must settle down.
 
 That is a fine thing to be able to prove about a computer program. Consider the distance between what we have proved and what the customer thought he was buying.
 

@@ -4,21 +4,21 @@ Date: 12 May 2025
 
 Summary: Skype has retired. The hardest contacts to move are the ones who fell silent, and a kind farewell would let both people decide whether to be found.
 
-Of all the people one might have wished to reach on Skype, the most troublesome case is the person one last spoke to in 2017, on perfectly good terms.
+Of all the people one might have wished to reach on Skype, the most troublesome case is the person one last spoke to in 2017, on good terms.
 
 Somebody in daily contact will have helped to settle the question of where to talk next. A family with a regular Sunday appointment can devote the last five minutes of a call to making alternative arrangements. The man who translated a document for you eight years ago and would be delighted to hear how the matter turned out is unlikely to be sitting by his computer awaiting instructions.
 
-Microsoft retired Skype last Monday. The company gave notice in February, invited users to move to the free version of Microsoft Teams and offered those who preferred to leave an opportunity to export their contacts, chats and call history. During the changeover a person on one service could reach somebody still using the other. As arrangements for a removal go, these were quite considerate.
+Microsoft retired Skype last Monday. The company gave notice in February, invited users to move to the free version of Microsoft Teams and offered those who preferred to leave an opportunity to export their contacts, chats and call history. During the changeover a person on one service could reach somebody still using the other. As arrangements for a removal go, these were considerate.
 
-The difficulty with moving a conversation is that the furniture belongs to two households.
+Moving a conversation is difficult because the furniture belongs to two households.
 
-Imagine opening a file containing the names of 300 former correspondents. Beside one name is an accurate record of an address which, in its day, would have put you in touch with its owner in a matter of seconds. The two of you had no reason to exchange telephone numbers. Neither has ever known where the other lives. Your record may be complete in every particular and quite useless for the purpose for which you kept it.
+Imagine opening a file containing the names of 300 former correspondents. Beside one name is an accurate record of an address which, in its day, would have put you in touch with its owner in a matter of seconds. The two of you had no reason to exchange telephone numbers. Neither has ever known where the other lives. Your record may be complete in every particular and useless for the purpose for which you kept it.
 
-It seems an odd complaint to make about a service whose great attraction was precisely that an acquaintance could call without knowing where one lived. There are people to whom I would cheerfully offer an hour of professional advice and to whom I would be most reluctant to give a personal telephone number. The opportunity to be available on limited terms is one of the civilities of electronic communication.
+It seems an odd complaint to make about a service whose great attraction was precisely that an acquaintance could call without knowing where one lived. To some people I would cheerfully offer an hour of professional advice while being most reluctant to give them a personal telephone number. The opportunity to be available on limited terms is one of the civilities of electronic communication.
 
 A death notice for a piece of software tends to concentrate on its more spectacular achievements. In 2013, celebrating Skype’s tenth birthday, Microsoft had the satisfaction of looking back on a decade in which the business of talking across national boundaries had altered almost beyond recognition. Microsoft itself had acquired the company in 2011. The career of the product was long enough for some of the children introduced to their grandparents on a screen to have acquired distinguished collections of contacts of their own.
 
-There is a less obvious pleasure in the recollections. Writing in the Guardian last month, Adrian Horton described going back to a long-neglected Skype account and finding a dispiriting residue of unwanted messages. The directory of one’s former life can be a decidedly poor place to go looking for it. Sometimes the sound that used to announce an incoming call has survived in memory better than the details of the conversation.
+The recollections offer a less obvious pleasure. Writing in the Guardian last month, Adrian Horton described going back to a long-neglected Skype account and finding a dispiriting residue of unwanted messages. The directory of one’s former life can be a decidedly poor place to go looking for it. Sometimes the sound that used to announce an incoming call has survived in memory better than the details of the conversation.
 
 An engineer asked to improve matters has an apparently straightforward option. Invite everyone leaving to supply a forwarding address and circulate the result to their old contacts. A moment’s consideration of the word ‘old’ should be sufficient to put an end to that proposal. The passage of eight years may have done wonders for a friendship. It may have taken somebody all eight years to get out of one.
 
@@ -28,9 +28,9 @@ No hint should go to the unresponsive party that anybody has been enquiring. The
 
 Its weakness is formidable. For two dormant acquaintances to meet again in this fashion, both must hear of the closure and take the trouble to look through the list during the same short interval. The people I began by worrying about are the least likely to do so. A system of mutual introductions would recover only a fraction of the connections that unilateral forwarding could preserve. I think the loss worth accepting.
 
-There is a distinction here that deserves a place in our arguments about the right to take our information elsewhere. A copy of a letter I received ten years ago is part of my correspondence. The address at which its author can be found this afternoon is a fresh piece of information about somebody else. The ease with which a computer can put the two on adjacent lines conceals the distance between them.
+One distinction here deserves a place in our arguments about the right to take our information elsewhere. A copy of a letter I received ten years ago is part of my correspondence. The address at which its author can be found this afternoon is a fresh piece of information about somebody else. The ease with which a computer can put the two on adjacent lines conceals the distance between them.
 
-As for the man who translated the document, it would have been a kindness to let him know the outcome in 2017. There is a small moral hazard in the confidence with which we add a name to a permanent list of contacts. We can put off for years a letter which, at the time we received the favour, would have taken all of five minutes to write.
+As for the man who translated the document, it would have been a kindness to let him know the outcome in 2017. We run a small moral hazard in the confidence with which we add a name to a permanent list of contacts. We can put off for years a letter which, at the time we received the favour, would have taken all of five minutes to write.
 
 ⸻
 

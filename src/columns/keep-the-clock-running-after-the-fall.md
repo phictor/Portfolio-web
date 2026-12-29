@@ -24,13 +24,13 @@ The people who entered the DARPA Robotics Challenge a decade ago had to take an 
 
 I would like to see a purchaser ask for the same degree of candour about a much duller task. Begin by agreeing what the machine has been asked to accomplish. Then run it long enough for the ordinary inconveniences of a shift to make an appearance. Record the minutes that go by while work waits, and separately the minutes somebody spends helping it resume. If the supervisor has to leave a second job to provide that help, include her absence in the account.
 
-The two measurements can lead to very different conclusions. A one-minute intervention after an hour’s wait may argue for finding a better way to summon somebody. A machine attended almost continuously while it works may be doing splendidly at a job you would still have to pay someone to stand beside. There are duties for which continuous supervision is worth the price. One ought to discover that price before commissioning several more machines.
+The two measurements can lead to different conclusions. A one-minute intervention after an hour’s wait may argue for finding a better way to summon somebody. A machine attended almost continuously while it works may be doing well at a job you would still have to pay someone to stand beside. For some duties continuous supervision is worth the price. One ought to discover that price before commissioning several more machines.
 
-No sensible assessment should reward a robot for continuing to move when stopping is the correct response. Suppose a child walks into its path. The buyer should be willing to wait a very long time for the machine to decide it is safe to start again. A record of interruptions that treats all stops as failures could give a designer a handsome incentive to make a machine worse.
+No sensible assessment should reward a robot for continuing to move when stopping is the correct response. Say a child walks into its path. The buyer should be willing to wait a long time for the machine to decide it is safe to start again. A record of interruptions that treats all stops as failures could give a designer a handsome incentive to make a machine worse.
 
 Keep the interruptions, then, and distinguish their causes. Have a worker who will be responsible for the equipment on a Friday afternoon take part in the acceptance trial. Give that person a chance to object to any account of the work that describes several minutes of her time as a natural property of the machine. If a minute of assistance is a modest price for keeping a person out of danger, she is as capable as anybody else of acknowledging it.
 
-An inaugural race between humanoid machines is remarkable enough to justify all the attention paid to the winner. I should like the next person who buys one to make time for an apparently less distinguished performance. Ask to see the slowest satisfactory run, from the moment it begins until the last worker who had to interrupt another task is free to go back to it.
+An inaugural race between humanoid machines is remarkable enough to justify the attention paid to the winner. I should like the next person who buys one to make time for an apparently less distinguished performance. Ask to see the slowest satisfactory run, from the moment it begins until the last worker who had to interrupt another task is free to go back to it.
 
 ⸻
 

@@ -14,15 +14,15 @@ Washington therefore made a decision about the judgement of other countries as w
 
 Two years ago last Friday, the General Assembly gave itself an interesting opportunity to examine such exercises of power. Resolution 76/262 directs its President to convene a formal meeting within ten working days of a veto, unless the Assembly meets in emergency special session on the same situation. The permanent member responsible gets precedence on the list of speakers. The Council is invited to supply a special report.
 
-The modesty of the arrangement has attracted its share of impatience. A state can bring a proposal to a halt in one chamber and enjoy the privilege of speaking early in another. A Palestinian diplomat might reasonably prefer a less courteous procedure and a vote on admission.
+The modesty of the arrangement has attracted its share of impatience. A state can bring a proposal to a halt in one chamber and enjoy the privilege of speaking early in another. A Palestinian diplomat might prefer a less courteous procedure and a vote on admission.
 
 Yet there is a way of conducting these debates that could make them more taxing for a permanent member. Ask the representative to defend the distance between an abstention and a veto. Much of what passes for an explanation of a negative vote establishes only why a government could not bring itself to vote in favour.
 
-Consider the strongest American case. Robert Wood, speaking for the United States, referred to unresolved questions about whether the applicant met the requirements for membership. He cited the need for reform of the Palestinian Authority and the power Hamas continues to exercise in Gaza. Washington maintains that direct negotiations between the parties are essential to achieving Palestinian statehood.
+Take the strongest American case. Robert Wood, speaking for the United States, referred to unresolved questions about whether the applicant met the requirements for membership. He cited the need for reform of the Palestinian Authority and the power Hamas continues to exercise in Gaza. Washington maintains that direct negotiations between the parties are essential to achieving Palestinian statehood.
 
-These are serious matters. If a government concludes that an applicant falls outside the terms of the Charter, allowing a recommendation to go forward might strike it as an abdication. There is something faintly disreputable about inviting a country to abstain on a point of principle in the hope that somebody else will assume responsibility for the outcome.
+These are serious matters. If a government concludes that an applicant falls outside the terms of the Charter, allowing a recommendation to go forward might strike it as an abdication. I find it faintly disreputable to invite a country to abstain on a point of principle in the hope that somebody else will assume responsibility for the outcome.
 
-But an unresolved question and a settled finding of ineligibility are very different things. A committee’s inability to agree need hardly astonish anybody familiar with the history of this conflict. Why should the uncertainty be resolved by the doubts of one member rather than the judgement of the twelve prepared to recommend admission, followed by the deliberations of the wider membership?
+But an unresolved question and a settled finding of ineligibility are different things. A committee’s inability to agree need hardly astonish anybody familiar with the history of this conflict. Why should the uncertainty be resolved by the doubts of one member rather than the judgement of the twelve prepared to recommend admission, followed by the deliberations of the wider membership?
 
 Britain’s explanation helps to locate the difficulty. London also expressed grave concerns about Hamas and the fate of the hostages. Its representative wanted immediate attention to humanitarian access and the release of hostages. Britain chose to stand aside. One need attribute no particular courage to that decision. An abstention is easier when another government can be relied upon to block a proposal. We cannot know from the tally how Britain would have voted had the outcome depended on it.
 
@@ -32,7 +32,7 @@ The same standard would have been useful last July when the Assembly debated Rus
 
 When the Assembly discussed the new procedure in 2022, the Philippines warned that automatically convening meetings could waste time. The warning will look prescient if delegations arrive with the speeches they gave in the Council, slightly lengthened for a larger audience.
 
-I would give pride of place in the record of each debate to the least restrictive course the permanent member could have taken and its stated reasons for rejecting it. Where no reason emerges, leave the space blank. A government enjoying an exceptional privilege should occasionally have to endure the sight of a perfectly ordinary alternative printed beside its name.
+I would give pride of place in the record of each debate to the least restrictive course the permanent member could have taken and its stated reasons for rejecting it. Where no reason emerges, leave the space blank. A government enjoying an exceptional privilege should occasionally have to endure the sight of an ordinary alternative printed beside its name.
 
 ⸻
 

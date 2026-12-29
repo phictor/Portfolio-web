@@ -12,23 +12,23 @@ Where did the three documents get their information?
 
 Last week ITV began broadcasting *Mr Bates vs the Post Office*. The drama gives a wide audience an opportunity to consider what happened to people running British post office branches who found themselves faced with discrepancies in accounts produced through a computer system called Horizon. Anyone looking for an education in the evidential value of software should make time afterwards for a less promising piece of entertainment, the judgments of the English courts.
 
-The distinction that interests me most occurs in the appeals decided in April 2021. The Court of Appeal quashed 39 convictions. It dismissed three appeals. In those three cases, as the Criminal Cases Review Commission explained again last Wednesday, the prosecution had not depended on Horizon data in the way it had in the others.
+What matters most to me occurs in the appeals decided in April 2021. The Court of Appeal quashed 39 convictions. It dismissed three appeals. In those three cases, as the Criminal Cases Review Commission explained again last Wednesday, the prosecution had not depended on Horizon data in the way it had in the others.
 
-It is worth lingering over the three. They prevent a very comfortable reading of this affair in which the discovery of faults in a computer system conveniently disposes of every allegation ever made with its assistance. The judges had to consider what part the computer played in establishing a case against each individual. A fact capable of proof by independent means can survive a loss of confidence in a piece of software.
+It is worth lingering over the three. They prevent a comfortable reading of this affair in which the discovery of faults in a computer system conveniently disposes of every allegation ever made with its assistance. The judges had to consider what part the computer played in establishing a case against each individual. A fact capable of proof by independent means can survive a loss of confidence in a piece of software.
 
 Independence is an awkward property to establish in a modern office.
 
 Take a modest example from the design of a payment service. In this imaginary system, a clerk enters a transfer instruction. The software assigns it a reference and immediately writes the word ‘successful’ against it. A second service has the job of delivering the instruction to the institution that holds the recipient’s account. On this occasion the second service fails before it can do so.
 
-The receipt generator is in excellent health. So is the service that sends notifications. The report prepared for the supervisor is an entirely faithful account of what the database contains. Give an auditor a copy of that database and an afternoon to check the arithmetic and we may obtain a fourth endorsement of the original mistake.
+The receipt generator is in excellent health. So is the service that sends notifications. The report prepared for the supervisor is a faithful account of what the database contains. Give an auditor a copy of that database and an afternoon to check the arithmetic and we may obtain a fourth endorsement of the original mistake.
 
-I have deliberately made the fault easy to see. There is no suggestion that this was the mechanism at work in any particular Horizon case. Consider instead how difficult it would be for the intended recipient of the transfer to explain this fault to a room of people who had no access to the design of the system.
+I have deliberately made the fault easy to see. I do not suggest that this was the mechanism at work in any particular Horizon case. Think instead how difficult it would be for the intended recipient of the transfer to explain this fault to a room of people who had no access to the design of the system.
 
 The recipient can say what happened at one end of the transaction. The institution is in a position to discover what happened in between. Yet an invitation to provide proof of the error can easily turn into a demand that the person who knows least about the machinery should explain its internal behaviour.
 
-One of the disturbing features of the Horizon history is how much depended on access to information. The commission describes the difficulty branch operators faced in challenging figures when information about the software was beyond their reach. The appeal judgment addressed failures of investigation and disclosure. Those are human responsibilities. They remain so even where the defect that starts the trouble is a highly technical one.
+It is disturbing how much, in the Horizon history, depended on access to information. The commission describes the difficulty branch operators faced in challenging figures when information about the software was beyond their reach. The appeal judgment addressed failures of investigation and disclosure. Those are human responsibilities. They remain so even where the defect that starts the trouble is a technical one.
 
-There is a serious objection to making a business reconstruct its entire computing history whenever a customer disputes an entry. People forget purchases. Employees steal. Some complaints are calculated attempts to obtain a second payment. A cheap allegation can impose a very expensive investigation on somebody else.
+One can seriously object to making a business reconstruct its entire computing history whenever a customer disputes an entry. People forget purchases. Employees steal. Some complaints are calculated attempts to obtain a second payment. A cheap allegation can impose an expensive investigation on somebody else.
 
 The answer begins before the first complaint arrives. At the point at which a system designer proposes to label a transaction successful, somebody responsible for settling disputes should be in the room. That person has a useful question to ask. What event elsewhere would tell us we were wrong?
 
@@ -36,7 +36,7 @@ In the transfer example, an independently maintained record at the receiving ins
 
 Some checks will be straightforward enough to perform routinely. Others will justify the expense of investigation only when the stakes are high. I would distinguish sharply between an entry used to send a polite reminder and one used to dismiss an employee or to allege dishonesty. A system adequate for the first purpose may be seriously deficient for the second.
 
-There is a practical exercise I would commend to boards that receive assurances about the independence of an audit. Choose a disputed item, remove the original database entry from the evidence available for the exercise and ask the auditor to explain what can still be established. A sophisticated organisation could discover that its records prove an instruction was issued and tell it very little about what followed.
+I would commend a practical exercise to boards that receive assurances about the independence of an audit. Choose a disputed item, remove the original database entry from the evidence available for the exercise and ask the auditor to explain what can still be established. A sophisticated organisation could discover that its records prove an instruction was issued and tell it little about what followed.
 
 A citizen need know nothing of databases to appreciate the principle. If three people arrive in court to describe an accident and it emerges that two of them heard about it from the third, every listener in the room understands that something has happened to the weight of the testimony.
 

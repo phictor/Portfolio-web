@@ -28,15 +28,15 @@ An incumbent administration, however, enjoys one peculiar convenience. Governmen
 
 Electoral regulation can be impressively attentive to the number of minutes a broadcaster gives opposing candidates. I would be interested to see a similarly careful account of what happens to political visibility during an interval that has ceased to be part of the official campaign.
 
-There are good reasons for leaving some room to manoeuvre. A court asked to investigate a credible complaint should have enough time to examine it. A rigid insistence on polling under any circumstances could reward the very official who delayed disclosing a material defect until the last possible moment. There is little consolation in being vindicated the day after an election one should have been allowed to contest.
+Some room to manoeuvre is sensible. A court asked to investigate a credible complaint should have enough time to examine it. A rigid insistence on polling under any circumstances could reward the official who delayed disclosing a material defect until the last possible moment. It is little consolation to be vindicated the day after an election one should have been allowed to contest.
 
-This is where the public explanation for a postponement ought to become unusually specific. A candidate challenging exclusion can identify the decision in dispute. The authority asking a country to wait should be able to identify the work that remains to be done, who is competent to do it and the earliest point at which the need for further delay will be independently reconsidered. Even where a final date genuinely cannot be given, a date for accounting to the public usually can.
+This is where the public explanation for a postponement ought to become unusually specific. A candidate challenging exclusion can identify the decision in dispute. The authority asking a country to wait should be able to identify the work that remains to be done, who is competent to do it and the earliest point at which the need for further delay will be independently reconsidered. Even where a final date cannot be given, a date for accounting to the public usually can.
 
 On Sunday, the chairperson of the African Union Commission, Moussa Faki Mahamat, urged the Senegalese authorities to organise the election promptly and encouraged dialogue under the rule of law. The practical difficulty with dialogue is deciding whose agreement will suffice. A participant who benefits from delay acquires a useful bargaining instrument if disagreement alone can keep the calendar open.
 
 Senegal’s institutions have difficult matters to resolve. Their decisions will be examined closely across West Africa. I hope that somewhere in those deliberations there is a place for the citizen who agreed to spend two Sundays knocking on doors, and whose contribution will never appear in a party’s accounts.
 
-A democracy asks a great deal of people when it asks them to give their time freely. It ought at least to tell them when.
+A democracy asks much of people when it asks them to give their time freely. It ought at least to tell them when.
 
 ⸻
 

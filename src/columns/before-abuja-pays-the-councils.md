@@ -4,19 +4,19 @@ Date: 15 July 2024
 
 Summary: The Supreme Court says council money must go straight to the councils. Before the old records fade, each one needs a public opening balance.
 
-Nigeria has just acquired two remarkably cheerful accounts of the same divorce. President Bola Tinubu believes that citizens will at last be able to hold their local leaders to account for the money sent to them. The chairman of the Nigeria Governors’ Forum, AbdulRahman AbdulRazaq, says the governors will be relieved of a burden. People have little idea, he suggested on Friday, how much the states spend rescuing their councils.
+Nigeria has just acquired two cheerful accounts of the same divorce. President Bola Tinubu believes that citizens will at last be able to hold their local leaders to account for the money sent to them. The chairman of the Nigeria Governors’ Forum, AbdulRahman AbdulRazaq, says the governors will be relieved of a burden. People have little idea, he suggested on Friday, how much the states spend rescuing their councils.
 
-It would be a pity to let either man’s satisfaction pass without asking for the figures.
+We should not let either man’s satisfaction pass without asking for the figures.
 
 On Thursday the Supreme Court directed that allocations due to local governments from the Federation Account should go directly to them. The court also took issue with the displacement of elected councils by state authorities. The insistence on democratic government at the local level gives particular urgency to the position of councils being run by appointees.
 
-Much will be written about the constitutional reasoning behind the decision. There is a more prosaic matter on which the credibility of the new arrangement may turn. Each council needs an opening balance that residents can understand. Delay that exercise for a year and a great many answerable questions about the past will become matters of partisan recollection.
+Much will be written about the constitutional reasoning behind the decision. The credibility of the new arrangement may turn on a more prosaic matter. Each council needs an opening balance that residents can understand. Delay that exercise for a year and a great many answerable questions about the past will become matters of partisan recollection.
 
 Take an imaginary council with an allocation of ₦100 million for a particular month under the old arrangements. Suppose that ₦60 million reached its account and the state says it paid another ₦50 million in bills on the council’s behalf. A resident looking only at the difference between the allocation and the bank credit will want an explanation for the missing ₦40 million. The state, on the same figures, will want some appreciation for a subsidy of ₦10 million.
 
 A competent accountant could establish whether the second payment took place. The harder question is whose bill it was.
 
-Suppose part of the payment went to a contractor resurfacing a road used by residents of three adjoining local governments. The state negotiated the contract and chose to divide the cost equally. One council might have preferred to mend the approach to its own market, where a stretch of bad road was spoiling produce on the last mile of a long journey. Even if every naira is accounted for and the work is excellent, somebody has exercised the power to choose which inconvenience the residents should endure for another year.
+Say part of the payment went to a contractor resurfacing a road used by residents of three adjoining local governments. The state negotiated the contract and chose to divide the cost equally. One council might have preferred to mend the approach to its own market, where a stretch of bad road was spoiling produce on the last mile of a long journey. Even if every naira is accounted for and the work is excellent, somebody has exercised the power to choose which inconvenience the residents should endure for another year.
 
 That power is what makes this an argument about government. The public discussion of financial autonomy risks settling for the comparatively modest ambition of getting a bank alert to the right telephone.
 
@@ -24,11 +24,11 @@ It would help if, for the last complete financial year, each state laid beside e
 
 There will be rows. I would regard a properly documented disagreement over the cost of a road as an early dividend of the judgement. It would give residents something more useful to discuss than the character of two politicians, both of whom may be on their best behaviour at the moment.
 
-AbdulRazaq, who is also governor of Kwara, has raised a possibility that enthusiasts for local autonomy should take seriously. There may be councils whose ordinary resources cannot meet the obligations already entered into for them. A relatively prosperous neighbour may have been carrying some of the cost. Breaking up an arrangement that made it difficult to follow the money could also expose a dependence on transfers that ought, on grounds of fairness, to continue.
+AbdulRazaq, who is also governor of Kwara, has raised a possibility that enthusiasts for local autonomy should take seriously. Some councils may have ordinary resources that cannot meet the obligations already entered into for them. A relatively prosperous neighbour may have been carrying some of the cost. Breaking up an arrangement that made it difficult to follow the money could also expose a dependence on transfers that ought, on grounds of fairness, to continue.
 
-There is no great difficulty of principle in helping a poorer district to pay for a necessary service. There is difficulty in asking the residents of another district to contribute without telling them how much, for what purpose or on whose authority. If a subsidy is justified, let a government with the power to provide it defend it as an item of public expenditure. A poor council has as much interest as a rich one in knowing whether it can count on the money next year.
+In principle we have no great difficulty in helping a poorer district to pay for a necessary service. The difficulty comes in asking the residents of another district to contribute without telling them how much, for what purpose or on whose authority. If a subsidy is justified, let a government with the power to provide it defend it as an item of public expenditure. A poor council has as much interest as a rich one in knowing whether it can count on the money next year.
 
-There is a danger here of commissioning a costly reconciliation that becomes an excuse to postpone compliance with the court’s decision. The two exercises can proceed independently. The point of publishing a disputed balance is precisely to avoid waiting for officials to agree before the public is allowed to know what they disagree about.
+The danger here is a costly reconciliation that becomes an excuse to postpone compliance with the court’s decision. The two exercises can proceed independently. The point of publishing a disputed balance is precisely to avoid waiting for officials to agree before the public is allowed to know what they disagree about.
 
 A further difficulty is political. Where residents have had little opportunity to choose their local representatives, a signature on a statement of accounts will have limited democratic value. Questions about the conduct of council elections, already being raised in the reactions to Thursday’s decision, will outlast the excitement over direct payments. No change of banking instructions can make an election competitive.
 

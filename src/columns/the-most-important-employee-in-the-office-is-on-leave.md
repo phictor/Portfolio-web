@@ -8,29 +8,29 @@ Summary: An organisation that struggles whenever one person goes on leave has mi
 
 The woman in question is on annual leave. She has completed the necessary documentation, obtained the approval of her superior, handed over her responsibilities and travelled several hundred kilometres to spend Christmas with her family.
 
-Somewhere in the office, however, a report must be generated before the close of business. Three officers have examined the relevant records, two versions of the report have been produced, and nobody is sufficiently confident to forward either version to management.
+Somewhere in the office, however, a report must be generated before the close of business. Three officers have examined the relevant records, two versions of the report have been produced, and nobody is confident enough to forward either version to management.
 
-There is, fortunately, someone who understands precisely what should be done.
+Fortunately, someone understands precisely what should be done.
 
 She is on leave.
 
-The telephone call is made, the difficulty is resolved, and the report is submitted. Everyone is relieved. Someone remarks, perhaps with considerable admiration, that the organisation would be in serious trouble without her.
+The telephone call is made, the difficulty is resolved, and the report is submitted. Everyone is relieved. Someone remarks, perhaps with admiration, that the organisation would be in serious trouble without her.
 
 I have often wondered why such a declaration is so readily accepted as a compliment to the employee and so rarely recognised as an indictment of the organisation.
 
 The peculiar privilege of being indispensable
 
-There is a certain professional satisfaction associated with becoming indispensable. Colleagues seek your opinion, senior officers defer to your judgement, and difficult assignments eventually find their way to your desk. Your presence provides reassurance, particularly when established procedures fail to accommodate an unusual circumstance.
+Becoming indispensable brings a certain professional satisfaction. Colleagues seek your opinion, senior officers defer to your judgement, and difficult assignments eventually find their way to your desk. Your presence provides reassurance when established procedures fail to accommodate an unusual circumstance.
 
 For an ambitious young professional, this can be an encouraging indication of progress.
 
-Over time, however, the privilege acquires some rather inconvenient characteristics. Annual leave becomes an arrangement under which one continues to work from a different geographical location. Public holidays remain subject to telephone availability. A promotion becomes complicated by the difficulty of finding someone capable of assuming one’s existing responsibilities.
+Over time, however, the privilege acquires some inconvenient characteristics. Annual leave becomes an arrangement under which one continues to work from a different geographical location. Public holidays remain subject to telephone availability. A promotion becomes complicated by the difficulty of finding someone capable of assuming one’s existing responsibilities.
 
-In extreme circumstances, the very competence that qualifies an individual for greater responsibility becomes the reason management is reluctant to release that individual from a previous assignment.
+In extreme circumstances, the competence that qualifies an individual for greater responsibility becomes the reason management is reluctant to release that individual from a previous assignment.
 
-There is something fundamentally defective about an administrative arrangement in which excellence becomes an obstacle to professional mobility.
+An administrative arrangement is fundamentally defective when excellence becomes an obstacle to professional mobility.
 
-The circumstances under which such dependence develops are usually quite understandable. An employee demonstrates unusual competence in a particular assignment. Management, acting in the immediate interest of efficiency, assigns similar responsibilities to the same individual. Experience accumulates, exceptional cases become familiar, and colleagues gradually withdraw from activities that someone else appears to perform considerably better.
+The circumstances under which such dependence develops are usually understandable. An employee demonstrates unusual competence in a particular assignment. Management, acting in the immediate interest of efficiency, assigns similar responsibilities to the same individual. Experience accumulates, exceptional cases become familiar, and colleagues gradually withdraw from activities that someone else appears to perform better.
 
 After several years, the organisation discovers that it has concentrated a substantial proportion of its operational knowledge in the memory of one person.
 
@@ -48,7 +48,7 @@ Such knowledge may have been acquired through years of exposure to exceptional c
 
 An organisation may possess the documents associated with all these activities and still lack an adequate explanation of the decisions that produced them.
 
-Michael Polanyi, the philosopher of science, captured an important aspect of this difficulty in his observation that human beings can know more than they are able to articulate. His treatment of tacit knowledge remains particularly relevant to contemporary organisations, where considerable professional competence is acquired through experience and sustained participation in a community of practice.
+Michael Polanyi, the philosopher of science, captured an important aspect of this difficulty in his observation that human beings can know more than they are able to articulate. His treatment of tacit knowledge remains relevant to contemporary organisations, where much professional competence is acquired through experience and sustained participation in a community of practice.
 
 An experienced officer may recognise that something is wrong with a financial statement long before identifying the precise source of the discrepancy. A senior engineer may become suspicious of a particular system behaviour because it resembles an incident encountered several years earlier.
 
@@ -56,13 +56,13 @@ The acquisition of such judgement takes time. Its transmission requires more tha
 
 A familiar problem in software engineering
 
-Software engineering offers a particularly instructive illustration of this phenomenon.
+Software engineering offers an instructive illustration of this phenomenon.
 
 A company commissions the development of an application to manage its operations. The developer works closely with management, resolves technical difficulties, accommodates changes in business requirements and gradually becomes familiar with the peculiarities of the organisation.
 
 Several years later, the application has become central to the company’s activities.
 
-Management possesses the source code, maintains the necessary subscriptions and has paid for the development of the system. There is, consequently, a reasonable degree of confidence that the company owns the software.
+Management possesses the source code, maintains the necessary subscriptions and has paid for the development of the system. The company is consequently confident that it owns the software.
 
 Then the developer leaves.
 
@@ -70,19 +70,19 @@ The replacement engineer discovers that the production environment differs from 
 
 The company discovers that possessing a software application and possessing the institutional capacity to maintain it are two substantially different achievements.
 
-Within software engineering, the expression *bus factor* refers to the smallest number of people whose sudden departure would seriously compromise a project. A project with a bus factor of one is particularly exposed because its continuation depends on a single individual.
+Within software engineering, the expression *bus factor* refers to the smallest number of people whose sudden departure would seriously compromise a project. A project with a bus factor of one is most exposed because its continuation depends on a single individual.
 
 I suspect that many organisations would be uncomfortable with the results if this concept were extended beyond their technology departments.
 
 What is the bus factor of the payroll unit? The procurement department? The examinations office? The customer complaints desk? The office responsible for regulatory compliance?
 
-A considerable amount of institutional risk may be sitting quietly behind an ordinary office desk.
+Much institutional risk may be sitting quietly behind an ordinary office desk.
 
 The economics of concentrated knowledge
 
 Suppose an organisation employs 200 people and depends on a particular officer to resolve difficulties associated with a critical administrative process.
 
-Following the officer’s departure, 40 employees spend an additional hour each working day attempting to obtain information, correct errors or navigate delays that were previously resolved almost immediately.
+Following the officer’s departure, 40 employees spend an additional hour each working day attempting to obtain information, correct errors or work around delays that were previously resolved almost immediately.
 
 Over 20 working days, the organisation would have lost 800 hours of productive time.
 
@@ -90,9 +90,9 @@ That is equivalent to the monthly working capacity of five full-time employees, 
 
 The calculation is deliberately illustrative. It excludes the cost of recruiting a replacement, delayed transactions, dissatisfied customers, managerial intervention and the possibility that an inexperienced replacement may repeat an expensive mistake that the former employee had learnt to avoid.
 
-An organisation that previously considered the employment of an additional officer financially unjustifiable may consequently find itself absorbing a considerably greater cost through operational inefficiency.
+An organisation that previously considered the employment of an additional officer financially unjustifiable may consequently find itself absorbing a greater cost through operational inefficiency.
 
-There is a particular difficulty associated with persuading management to invest in institutional resilience. The benefits of such expenditure are frequently represented by events that do not occur.
+Persuading management to invest in institutional resilience is difficult. The benefits of such expenditure are frequently represented by events that do not occur.
 
 A successful knowledge transfer prevents a disruption. A properly trained deputy prevents a delay. An adequately documented system prevents an expensive investigation.
 
@@ -102,7 +102,7 @@ We have consequently developed, in some workplaces, an unfortunate tendency to c
 
 Why employees sometimes retain knowledge
 
-It would be intellectually convenient to attribute the concentration of organisational knowledge entirely to poor management. Employees themselves may have understandable reasons for protecting what they know.
+It would be intellectually convenient to attribute the concentration of organisational knowledge to poor management. Employees themselves may have understandable reasons for protecting what they know.
 
 In an environment where job security is uncertain, promotion criteria are obscure and professional contributions receive inadequate recognition, exclusive knowledge can become a valuable bargaining instrument.
 
@@ -114,7 +114,7 @@ Both perspectives deserve consideration.
 
 An organisation that expects its employees to develop successors must establish credible incentives for doing so. Experienced officers should receive recognition for the competence they develop in others. Mentoring, documentation and the transfer of professional knowledge should carry genuine weight in performance evaluation and promotion decisions.
 
-There is little sense in asking employees to surrender their principal source of professional security while offering them no convincing assurance that their contribution will continue to be valued.
+It makes little sense to ask employees to surrender their principal source of professional security while offering them no convincing assurance that their contribution will continue to be valued.
 
 ## Can artificial intelligence preserve institutional memory?
 
@@ -122,19 +122,19 @@ The increasing availability of artificial intelligence presents an interesting o
 
 An organisation could develop an internal knowledge system capable of retrieving previous decisions, identifying relevant procedures, summarising technical documentation and assisting newly appointed officers in understanding their responsibilities.
 
-Such a system could prove particularly valuable in institutions where administrative records extend across several decades and are distributed among numerous departments.
+Such a system could prove most valuable in institutions where administrative records extend across several decades and are distributed among numerous departments.
 
-There is, nevertheless, a preliminary difficulty.
+One difficulty comes first.
 
 What exactly would the artificial intelligence system learn from an organisation that has consistently failed to document its most important decisions?
 
-An intelligent retrieval system may locate a circular issued in 2019. It may even produce an excellent summary of its contents. Whether the circular remains applicable, whether a subsequent administrative decision modified its interpretation and whether an exceptional circumstance influenced its original implementation are considerably more difficult questions.
+An intelligent retrieval system may locate a circular issued in 2019. It may even produce an excellent summary of its contents. Whether the circular remains applicable, whether a subsequent administrative decision modified its interpretation and whether an exceptional circumstance influenced its original implementation are more difficult questions.
 
-Where these explanations exist exclusively in the recollections of an experienced officer, the technology has very little material upon which to operate.
+Where these explanations exist exclusively in the recollections of an experienced officer, the technology has little material upon which to operate.
 
 The enthusiasm surrounding artificial intelligence should therefore encourage renewed attention to the less fashionable disciplines of records management, organisational learning, information governance and business process documentation.
 
-There is a practical limit to the intelligence that an organisation can extract from a history it has neglected to preserve.
+An organisation can extract only so much intelligence from a history it has neglected to preserve.
 
 An inexpensive experiment for the new year
 
@@ -144,17 +144,17 @@ Identify an experienced employee responsible for a significant institutional pro
 
 Allow the experienced employee to take a genuine holiday.
 
-Every occasion on which the replacement officer requires clarification should be recorded. Particular attention should be paid to missing information, ambiguous procedures, inappropriate access arrangements and decisions for which no established guidance exists. Critical services should, of course, retain appropriate escalation arrangements throughout the exercise.
+Every occasion on which the replacement officer requires clarification should be recorded. Particular attention should be paid to missing information, ambiguous procedures, inappropriate access arrangements and decisions for which no established guidance exists. Critical services should retain appropriate escalation arrangements throughout the exercise.
 
-At the end of the period, management would possess something considerably more useful than a general assurance that adequate succession arrangements are in place.
+At the end of the period, management would possess something more useful than a general assurance that adequate succession arrangements are in place.
 
 It would possess evidence of where those arrangements require attention.
 
 The exercise should be conducted without embarrassment to either employee. Its purpose is to examine the organisation’s ability to preserve and distribute knowledge.
 
-There will always be individuals whose experience, creativity and professional judgement are exceptionally difficult to replace. No sensible institution should imagine that every human contribution can be reduced to a procedural manual or reproduced through a computer application.
+Some individuals will always have experience, creativity and professional judgement that are difficult to replace. No sensible institution should imagine that every human contribution can be reduced to a procedural manual or reproduced through a computer application.
 
-Indeed, the distinction between an exceptional employee and a genuinely exceptional institution may lie in what the latter is able to learn from the former.
+The distinction between an exceptional employee and an exceptional institution may lie in what the latter is able to learn from the former.
 
 As Christmas approaches, many employees will receive goodwill messages from their organisations expressing appreciation for their dedication throughout the year. Some will receive hampers, bonuses and carefully worded assurances that their contributions have been recognised.
 

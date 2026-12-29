@@ -6,7 +6,7 @@ Summary: A break in dangerous heat can be paid on paper and still cost the worke
 
 Two workers sit in the shade for a quarter of an hour. The first returns to work with the same wages she would have earned had she spent the time standing in the sun. The second will have to pick up the pace for the rest of the afternoon to put an equivalent sum in her pocket. Both have had what their employer describes as a paid break.
 
-The difference may be very little trouble to establish when the wages are paid. It is worth knowing about a few hours earlier.
+The difference may be little trouble to establish when the wages are paid. We ought to know about it a few hours earlier.
 
 Today is the World Day for Safety and Health at Work. The International Labour Organization has chosen to consider what digital technology can do for safety this year. I would give someone who designs the software that calculates wages an afternoon with the person who has to tell workers when it is too hot to carry on.
 
@@ -14,7 +14,7 @@ In a report published last July the ILO documented the exposure of workers to ex
 
 Consider a woman paid partly for each crate that reaches the end of a line. Her employer offers a fixed sum for fifteen minutes in the shade. The sum may represent an ordinary quarter of an hour at her base rate. On a day when there is plenty of work, she can earn more at the line. Her employer has met the stated cost of the break. She must meet the difference herself. If a further bonus depends on the number of crates she gets through by the end of the day, the difference may be larger than either party expects.
 
-That last possibility deserves attention even where most of the wage is paid by the hour. There may be a team bonus. Next week’s best shifts may go to people with the highest output this week. A supervisor who never denies anybody a break can supervise an arrangement in which workers have sound reasons to avoid asking for one.
+That last possibility deserves attention even where most of the wage is paid by the hour. A team bonus may be at stake. Next week’s best shifts may go to people with the highest output this week. A supervisor who never denies anybody a break can supervise an arrangement in which workers have sound reasons to avoid asking for one.
 
 In 2021 Qing Pan and colleagues reported on the relation between compensation and effort among farm workers in California. They found that workers paid by the piece had higher effort on average on the measure used in the study, and shorter shifts. The groups did different jobs and the findings admit of several interpretations. A worker with a strong reason to finish early may choose a rate and pace that an observer would find strange without knowing when she needs to leave.
 
@@ -22,13 +22,13 @@ The legitimate case for such payments is worth making. They can reward skill, le
 
 A better enquiry would begin with the moment at which a supervisor calls a halt. Is this a dependable instruction to suspend work or an invitation to spend some of one’s expected earnings on safety? A pair of sample payslips can often settle the matter more quickly than an employer’s account of its intentions.
 
-There is an instructive precedent in the proposed United States federal rule on heat at work, published last August. At the higher heat threshold it would require a paid rest break of at least fifteen minutes at least every two hours. This is a proposal. Its authors have had to grapple with what time in the break area entails and what it may cost. It would be premature to claim that workers have gained the proposed right nationwide.
+An instructive precedent is the proposed United States federal rule on heat at work, published last August. At the higher heat threshold it would require a paid rest break of at least fifteen minutes at least every two hours. This is a proposal. Its authors have had to grapple with what time in the break area entails and what it may cost. It would be premature to claim that workers have gained the proposed right nationwide.
 
-There is no need to await that outcome to examine a place of work. On a day of ordinary operations, have the payroll office show how it would calculate the wages of two otherwise identical workers, one of whom obeys an instruction to stop at the higher heat threshold. Ask who loses a bonus. Ask which team still has to fulfil its full quota. Ask what the same work will look like under tomorrow’s staffing plan if it cannot safely be done today.
+We need not await that outcome to examine a place of work. On a day of ordinary operations, have the payroll office show how it would calculate the wages of two otherwise identical workers, one of whom obeys an instruction to stop at the higher heat threshold. Ask who loses a bonus. Ask which team still has to fulfil its full quota. Ask what the same work will look like under tomorrow’s staffing plan if it cannot safely be done today.
 
 An employer might sensibly worry that nobody can establish how many crates a particular person would have handled in fifteen minutes. The number depends on the flow of work and the condition of the equipment. The exact counterfactual can be left to the philosophers. A reasonable alternative is to set a reference rate in advance and agree that the target against which the day is judged will be adjusted for required breaks. Workers should know the rate and target before the weather turns.
 
-There will be days on which the responsible decision costs a business a sale. A buyer demanding that a shipment be ready by five while insisting on a decent standard of safety has some responsibility to allow for that possibility. An employer may find it difficult to explain a quarter-hour delay to an impatient buyer. It may find it still more difficult to explain how paying for fifteen minutes of shade squared with expecting every worker to make up the time in the sun.
+On some days the responsible decision will cost a business a sale. A buyer demanding that a shipment be ready by five while insisting on a decent standard of safety has some responsibility to allow for that possibility. An employer may find it difficult to explain a quarter-hour delay to an impatient buyer. It may find it still more difficult to explain how paying for fifteen minutes of shade squared with expecting every worker to make up the time in the sun.
 
 Somewhere in an office today somebody will circulate a reminder to watch out for colleagues in hot weather. It would be worth sending the same note to the person who sets the conditions for the weekly bonus. That person may have a better idea than anybody else why a worker left the shade before she had finished her water.
 

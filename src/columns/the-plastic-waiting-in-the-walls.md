@@ -14,11 +14,11 @@ I have been thinking about the plumber while following the negotiations in Busan
 
 One of the most contentious issues has been the extent to which an agreement on pollution should restrain the production of new plastic. Reuters reported on Sunday that a proposal advanced by Panama would open a route to a global target for reducing production. Governments that would prefer to concentrate on managing waste have resisted efforts to bring output under international control.
 
-The case for dealing with production is formidable. In October the OECD published projections under which, without further policy changes, annual plastics production and use would rise from 435 million tonnes in 2020 to 736 million in 2040. A town council asked to improve its performance in collecting rubbish might reasonably enquire how fast the people supplying it with rubbish intend to increase their output.
+The case for dealing with production is formidable. In October the OECD published projections under which, without further policy changes, annual plastics production and use would rise from 435 million tonnes in 2020 to 736 million in 2040. A town council asked to improve its performance in collecting rubbish might enquire how fast the people supplying it with rubbish intend to increase their output.
 
-There is an equally awkward question for a government prepared to sign an ambitious agreement on production. How much of the plastic that will arrive at its disposal sites in the next few years has already left the factory?
+An equally awkward question faces a government prepared to sign an ambitious agreement on production. How much of the plastic that will arrive at its disposal sites in the next few years has already left the factory?
 
-The answer depends on which end of a building one approaches. At the front door a parcel arrives in a wrapper that may be in the bin before the delivery van has left the street. Behind the plaster, a pipe may remain at work for decades. The very property that makes the wrapper objectionable once it escapes into the environment is among the reasons one might choose a particular pipe.
+The answer depends on which end of a building one approaches. At the front door a parcel arrives in a wrapper that may be in the bin before the delivery van has left the street. Behind the plaster, a pipe may remain at work for decades. The property that makes the wrapper objectionable once it escapes into the environment is among the reasons one might choose a particular pipe.
 
 In its 2022 study of the outlook for plastics, the OECD made a striking calculation. In its projections, more than nine-tenths of the plastic waste arising from construction through to 2040 would come from materials produced before 2019. For packaging, by contrast, almost all the waste generated after 2019 would come from plastics made in or after that year.
 
@@ -26,9 +26,9 @@ These are global estimates from a model. A young city building furiously on what
 
 Imagine two cities of similar size buying the same quantity of new plastic this year. One is extending a water network across new settlements. The other is replacing a network put in by an earlier generation. Each can show an identical invoice for pipe. The second has a long trench full of the old stuff to account for as well.
 
-The distinction ought to influence the terms on which international assistance is offered. It would be quite possible to reward countries for reducing purchases of new material while leaving a poor municipality to finance the removal of an earlier generation’s purchases out of the proceeds of this year’s property rates.
+This ought to influence the terms on which international assistance is offered. A treaty could reward countries for reducing purchases of new material while leaving a poor municipality to finance the removal of an earlier generation’s purchases out of the proceeds of this year’s property rates.
 
-There is a familiar objection here. Every discussion of historical responsibility offers a skilful negotiator several new reasons for declining to do anything about the present. A manufacturer can express great enthusiasm for cleaning up somebody else’s old plastic, particularly if the generosity of the gesture secures permission to go on producing as much new material as the market will bear.
+Here comes a familiar objection. Every discussion of historical responsibility offers a skilful negotiator several new reasons for declining to do anything about the present. A manufacturer can express great enthusiasm for cleaning up somebody else’s old plastic, above all if the generosity of the gesture secures permission to go on producing as much new material as the market will bear.
 
 The objection is good enough to warrant separate accounts. An obligation to reduce the flow of new material should survive any amount of expenditure on clearing up old waste. Equally, a country that meets its production target should acquire no presumption that it has made adequate provision for the stock already in use.
 
@@ -38,7 +38,7 @@ For an immediate start, a city might put an inexpensive condition on the public 
 
 After a few contracts the authority would have the beginnings of a local estimate of a liability that might otherwise make its first appearance in an abandoned heap beside a road.
 
-There is some irony in the prospect of a well-made water pipe lasting longer than any international agreement negotiated to deal with it. By all means insist that the next pipe should give just as many years of service. Somewhere in the accounts of the people who commission it there ought to be a little money waiting for the plumber.
+I see some irony in the prospect of a well-made water pipe lasting longer than any international agreement negotiated to deal with it. By all means insist that the next pipe should give just as many years of service. Somewhere in the accounts of the people who commission it there ought to be a little money waiting for the plumber.
 
 ⸻
 

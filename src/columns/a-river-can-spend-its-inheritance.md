@@ -6,7 +6,7 @@ Summary: A river running unusually full may be spending ice stored over generati
 
 How many years would a river have to keep a promise before you felt comfortable building a town on the strength of it?
 
-Thirty years of observations would be an impressive answer in a meeting convened to consider the cost of a new water main. A conscientious engineer could point to the dry years in the record, make a prudent allowance for leakage and still find water enough for a large extension of the town. There is a circumstance in which the entire period of observation might have coincided with an exceptional piece of good fortune.
+Thirty years of observations would be an impressive answer in a meeting convened to consider the cost of a new water main. A conscientious engineer could point to the dry years in the record, make a prudent allowance for leakage and still find water enough for a large extension of the town. The entire period of observation might have coincided with an exceptional piece of good fortune.
 
 The glacier upstream could have been disappearing.
 
@@ -14,25 +14,25 @@ Friday was the first World Day for Glaciers. Saturday was World Water Day. Bring
 
 A glacier holds water over from one year to another. As the climate warms and the glacier loses ice, the amount of water coming off it can initially increase. The river receives a supplement from a store accumulated in an earlier climate. Eventually there is too little ice left to sustain that generosity. The contribution declines.
 
-The term for the turning point, ‘peak water’, has a satisfyingly precise sound. In practice one has to be careful about what has peaked. A river draining a substantial territory receives water from many sources. Rain falling a long way from the glacier may have a great deal more influence on the level at a particular bridge. A decline in the contribution from ice need have no immediately visible effect on the view from the bridge at all.
+The term for the turning point, ‘peak water’, has a satisfyingly precise sound. In practice one has to be careful about what has peaked. A river draining a substantial territory receives water from many sources. Rain falling a long way from the glacier may have much more influence on the level at a particular bridge. A decline in the contribution from ice need have no immediately visible effect on the view from the bridge at all.
 
 In 2018 the glaciologists Matthias Huss and Regine Hock published a study of 56 large drainage basins. They modelled the changes in water flowing from glaciers and examined the consequences for rivers downstream. In some regions with smaller glaciers, the best years for that contribution appeared already to have passed or to be close at hand. In parts of high mountain Asia the crest could lie much further ahead.
 
-There was a less conspicuous finding in the decision to do the calculations by month as well as by year. A small proportion of a river’s annual supply can become a large proportion of the water available during a dry spell. It makes a difference whether a mountain delivers its water while the lowlands are enjoying a generous rainfall or three months later when everybody has begun to look anxiously at the sky.
+A less conspicuous finding lay in the decision to do the calculations by month as well as by year. A small proportion of a river’s annual supply can become a large proportion of the water available during a dry spell. It makes a difference whether a mountain delivers its water while the lowlands are enjoying a generous rainfall or three months later when everybody has begun to look anxiously at the sky.
 
 Consider two irrigation schemes, each entitled to exactly the same volume over a year. One receives the water in a steady succession of deliveries agreed with the growers. The other receives almost the entire consignment on a wet afternoon in May. A person determined to establish the equality of the arrangements will have an excellent time with the annual accounts.
 
 The most unsettling observation in the material published last week came from the International Centre for Integrated Mountain Development. Writing about the Hindu Kush Himalaya, the centre drew attention to the extent to which people and their agricultural and energy systems are becoming accustomed to an additional supply from melting snow and ice. A temporary addition to the river can acquire a permanent constituency.
 
-That constituency will have a good case. A farmer who has borrowed to plant an orchard on the strength of an official assurance about water cannot dig up the trees every few years to accommodate a revision of the hydrological model. A municipality with a half-built housing estate cannot return its concrete. The period of apparent abundance can be the very time at which the eventual shortage becomes very expensive to manage.
+That constituency will have a good case. A farmer who has borrowed to plant an orchard on the strength of an official assurance about water cannot dig up the trees every few years to accommodate a revision of the hydrological model. A municipality with a half-built housing estate cannot return its concrete. The period of apparent abundance can be the time at which the eventual shortage becomes most expensive to manage.
 
-It would be perverse to let useful water go by while people are in need of it because a model suggests that less may come down the mountain in fifty years. Uncertainty runs in several directions. A different pattern of rainfall, better storage or changes in what farmers grow could leave a district better supplied than a cautious projection suggests. There is a cost to refusing a family a livelihood today on the authority of a distant forecast.
+It would be perverse to let useful water go by while people are in need of it because a model suggests that less may come down the mountain in fifty years. Uncertainty runs in several directions. A different pattern of rainfall, better storage or changes in what farmers grow could leave a district better supplied than a cautious projection suggests. Refusing a family a livelihood today on the authority of a distant forecast has a cost.
 
 One reasonable response is to distinguish uses that can be discontinued fairly cheaply from those that carry a long obligation. Offer additional water for a single growing season on terms that make the uncertainty plain. Require a more exacting account of the supply behind a proposed permanent settlement. Where a public authority invites a farmer to make a long investment under uncertain conditions, agree in advance who will bear the cost of changing course.
 
 Storage will be part of the argument. A reservoir can move a portion of the water from the wet afternoon to the dry month. Building one can also require other people to leave homes and relinquish land. A calculation of the benefits to the town ought to be accompanied by an intimate acquaintance with the valley it proposes to fill.
 
-There is a peculiar unfairness in the position of the engineer at our meeting. The records may be impeccable. Every litre claimed for the river may have passed the measuring station on precisely the day recorded. The instrument has no reason to distinguish the water earned that year from the water inherited. That judgement belongs to the people about to spend it.
+The engineer at our meeting is in a peculiarly unfair position. The records may be impeccable. Every litre claimed for the river may have passed the measuring station on precisely the day recorded. The instrument has no reason to distinguish the water earned that year from the water inherited. That judgement belongs to the people about to spend it.
 
 ⸻
 

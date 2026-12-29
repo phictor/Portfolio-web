@@ -4,15 +4,15 @@ Date: 22 April 2024
 
 Summary: A returnable bottle takes up space between drinks. The shopkeeper’s crowded storeroom explains why reuse succeeds or fails.
 
-A full bottle pays its way on a shopkeeper’s shelf. The empty one at the back of the shop is a tenant whose rent nobody has quite agreed to meet.
+A full bottle pays its way on a shopkeeper’s shelf. The empty one at the back of the shop is a tenant whose rent nobody has agreed to meet.
 
-Tomorrow in Ottawa, governments are due to begin a fourth round of negotiations towards an international agreement on plastic pollution. They have reasons to be ambitious. On the OECD’s projections, carrying on much as we are could leave the world producing nearly three times as much plastic waste in 2060 as it did in 2019. There is much interest in getting a single container to do the work of many.
+Tomorrow in Ottawa, governments are due to begin a fourth round of negotiations towards an international agreement on plastic pollution. They have reasons to be ambitious. On the OECD’s projections, carrying on much as we are could leave the world producing nearly three times as much plastic waste in 2060 as it did in 2019. Much interest surrounds getting a single container to do the work of many.
 
 One country’s novel idea can be another’s childhood errand. Anyone who has been sent to buy a soft drink with an empty bottle in hand will have a fair grasp of the mechanics of a return system. An adult who has tried to get the deposit back on a bottle bought elsewhere may also have an appreciation of its politics.
 
-The United Nations Environment Programme gives refillable bottles and deposit schemes a prominent place in its proposals for tackling plastic pollution. It is easy to see the appeal. Where a bottle survives another journey through the filling plant, the manufacturer can sell a second drink without having to make a second bottle. Recycling the material would require turning it into a container again.
+The United Nations Environment Programme gives refillable bottles and deposit schemes a prominent place in its proposals for tackling plastic pollution. The appeal is plain. Where a bottle survives another journey through the filling plant, the manufacturer can sell a second drink without having to make a second bottle. Recycling the material would require turning it into a container again.
 
-There is a small piece of arithmetic worth doing before we order the bottles. Suppose that after each sale nine bottles in ten, on average, make it all the way back into service. The others disappear or fail inspection. Imagine for simplicity that age makes no difference to a bottle’s prospects and that there is no compulsory retirement.
+Let us do a small piece of arithmetic before we order the bottles. Suppose that after each sale nine bottles in ten, on average, make it all the way back into service. The others disappear or fail inspection. Imagine for simplicity that age makes no difference to a bottle’s prospects and that there is no compulsory retirement.
 
 Take a thousand bottles through their first filling. About nine hundred will make a second trip, eight hundred and ten a third, and so on. Add up all the fillings, including the first, and those thousand bottles will have delivered an expected ten thousand drinks. Ten drinks each.
 
@@ -20,19 +20,19 @@ Now arrange matters so that ninety-eight bottles in a hundred make it back into 
 
 These are imaginary systems. Bottles wear out. A container engineered to survive twenty trips cannot be talked into fifty by a mathematician. The virtue of the exercise lies in what it suggests about those apparently unambitious final improvements to a return service. Extending collection to a few more shops might do more for the useful life of an entire stock of bottles than a formidable improvement in the strength of the plastic.
 
-What would persuade the next shop to take part? Consider a grocer who must surrender the space occupied by two crates of goods for sale, keep count of the empties and advance cash to customers against a promise of reimbursement. A collection van due every Friday but liable to miss a week makes the arrangement worse. An extra crate can be just enough to make a narrow passage impassable.
+What would persuade the next shop to take part? Take a grocer who must surrender the space occupied by two crates of goods for sale, keep count of the empties and advance cash to customers against a promise of reimbursement. A collection van due every Friday but liable to miss a week makes the arrangement worse. An extra crate can be just enough to make a narrow passage impassable.
 
 The intriguing feature of Coca-Cola’s Universal Bottle in Latin America is the label. According to a case study published by the Ellen MacArthur Foundation, the company uses a common plastic bottle across several brands. Retailers hand back a mixture of empties when a fresh delivery arrives. At the plant the labels come off, the bottles are cleaned and refilled, and a new label gives each its commercial identity.
 
-Here is a rare occasion on which one might welcome a little less individuality in the world. The customer can have strong opinions about the drink. The driver collecting the empties need have very few.
+Here is a rare occasion on which one might welcome a little less individuality in the world. The customer can have strong opinions about the drink. The driver collecting the empties need have few.
 
-But one company has an obvious interest in making its various brands cooperate. Asking competing firms to share collection arrangements involves a harder bargain. A small bottler might reasonably fear that the largest member of a common scheme would set the fees and decide which towns merited regular visits. A distinctive bottle may be one of the few ways a newcomer can get a buyer’s attention. Standardisation has a politics of its own.
+But one company has an obvious interest in making its various brands cooperate. Asking competing firms to share collection arrangements involves a harder bargain. A small bottler might fear that the largest member of a common scheme would set the fees and decide which towns merited regular visits. A distinctive bottle may be one of the few ways a newcomer can get a buyer’s attention. Standardisation has a politics of its own.
 
-I would start by letting retailers quote a price for the service they provide. Invite groups of shops to say what they would charge to receive a specified volume of empties, with a guaranteed collection interval and a fee for late removal. Publish the terms on which a small producer can join the collection route. A town experimenting with reuse could learn a great deal from the difference between the price offered for daily removal and the price for a visit once a fortnight.
+I would start by letting retailers quote a price for the service they provide. Invite groups of shops to say what they would charge to receive a specified volume of empties, with a guaranteed collection interval and a fee for late removal. Publish the terms on which a small producer can join the collection route. A town experimenting with reuse could learn much from the difference between the price offered for daily removal and the price for a visit once a fortnight.
 
 In some places the answer may be discouraging. Washing takes water and energy. A long journey to a distant plant may consume much of the environmental saving. People who already earn money gathering discarded containers have a claim to be heard about who will do the collecting and who will be paid. These are reasons to compare actual routes and livelihoods before promising universal benefits.
 
-A bottle can bear the word ‘returnable’ for the whole of its brief existence and go to the dump after one drink. Its better fortune may depend on a very ordinary commercial courtesy. On Friday morning, as agreed, somebody comes to fetch it.
+A bottle can bear the word ‘returnable’ for the whole of its brief existence and go to the dump after one drink. Its better fortune may depend on an ordinary commercial courtesy. On Friday morning, as agreed, somebody comes to fetch it.
 
 ⸻
 

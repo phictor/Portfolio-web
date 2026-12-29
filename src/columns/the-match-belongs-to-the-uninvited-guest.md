@@ -8,7 +8,7 @@ The most interesting person in a room full of Nigerians watching the Africa Cup 
 
 He would prefer to watch a film. He stands in the doorway long enough to dispute an offside decision, receives some unsolicited instruction on the laws of football and, by the eighty-third minute, has acquired a seat, an opinion of the coach and a powerful interest in the outcome of a match he had no intention of watching.
 
-It would be difficult to sell him a subscription on the strength of his interest in African football at the beginning of the evening. By the end of it somebody has done the expensive work of recruiting a supporter, quite possibly for life.
+It would be difficult to sell him a subscription on the strength of his interest in African football at the beginning of the evening. By the end of it somebody has done the expensive work of recruiting a supporter, possibly for life.
 
 In the recent anxiety over where Nigerians would watch the tournament in Côte d’Ivoire, there has been plenty of room for the paying customer and the committed fan. I want to enter a claim on behalf of the man in the doorway.
 
@@ -20,7 +20,7 @@ The commercial case for restricting entry deserves to be taken seriously. A broa
 
 It would be odd to urge African sporting bodies to develop the commercial value of their competitions and then express indignation when they attempt to discover what the market will bear. Good pictures cost money. So does getting a commentator into a position to tell us what has happened when the pictures leave a little room for argument.
 
-There is, however, a difficulty with selling a tournament on the evidence of the audience it already commands. The successful bidder acquires a commercial interest in this edition of the competition. The organiser has an interest in the child who will decide in ten years’ time whether the competition is worth following at all.
+Selling a tournament on the evidence of the audience it already commands has, however, a difficulty. The successful bidder acquires a commercial interest in this edition of the competition. The organiser has an interest in the child who will decide in ten years’ time whether the competition is worth following at all.
 
 Those interests overlap. A subscription service can introduce a household to unfamiliar teams, invest in excellent analysis and sustain interest between tournaments. An accessible public broadcast can be so poorly produced that it sends an entire generation outdoors to find something more rewarding to do. The argument for broad access rests on what it makes possible. Quality determines how much of that possibility survives.
 
@@ -28,13 +28,13 @@ Consider the fixture between two countries with which a Nigerian viewer has no o
 
 That bargain would preserve a national occasion. It could also impoverish the pleasure of watching a continental competition.
 
-There is a particular satisfaction in seeing a relatively unfamiliar side reach a quarter-final when you have watched its full-back get into trouble in the opening group match, recover his composure and gradually become the player through whom the team begins its attacks. By the time he takes a penalty, you have a history together. A highlights editor arriving at the quarter-final has very little chance of supplying it.
+It is satisfying to see a relatively unfamiliar side reach a quarter-final when you have watched its full-back get into trouble in the opening group match, recover his composure and gradually become the player through whom the team begins its attacks. By the time he takes a penalty, you have a history together. A highlights editor arriving at the quarter-final has little chance of supplying it.
 
 I would therefore attach some value to a right that attracts little public agitation. Reserve a place on widely available television for a run of ordinary group matches, spread across the draw, with commentary that gives a newcomer a reason to return. Announce the schedule early enough for a radio presenter in Ilorin or a newspaper in Enugu to make something of the fixtures. Nigeria’s announced package this time leaves ample room for just such an experiment.
 
 The British debate over protected sporting events offers a caution about the language of guarantees. In 2022 the government opened a review of how rules devised around conventional television should apply to digital rights. An opportunity for a broadcaster to bid, a signed agreement to show a match and the practical ability of a family to see it are separate achievements. A household with unreliable electricity understands the distinction without the assistance of a parliamentary committee.
 
-There would be some merit in asking viewers, after the final, which team they followed besides their own and how that attachment began. A curious broadcaster might discover that one of its cheaper afternoons had done more for the next tournament than a good deal of advertising.
+There would be some merit in asking viewers, after the final, which team they followed besides their own and how that attachment began. A curious broadcaster might discover that one of its cheaper afternoons had done more for the next tournament than much advertising.
 
 For the moment, the organisers have a useful ally in almost every sitting room. He has seen a tackle he considers disgraceful and is insisting on a replay. His telephone, fully charged by now, is in another room.
 
