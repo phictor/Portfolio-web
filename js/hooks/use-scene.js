@@ -1,8 +1,9 @@
 /* The picture, its light, the clock and the film.
-   Scrolling moves the hour on by one whole day. On the home page the city holds still until the day has passed;
+   Scrolling moves the hour on: by one whole day in the light look, through the night in the dark one. On the home page the city holds still until the day has passed;
    on the others it lasts the length of the page. */
 import { $, root, clamp, mix, motion, onScroll, redraw } from '../services/page.js';
 import { ibadanHour, clockText } from '../services/time.js';
+import { theme, sceneHour } from '../services/theme.js';
 import { lightAt, readable } from '../services/light.js';
 import { drawScene, drawRoofs } from '../services/scenes.js';
 
@@ -32,17 +33,21 @@ export function useScene() {
 
   let chosen = -1, now = 12, label = '';
   const passed = () => { const end = root.scrollHeight - innerHeight; return clamp(scrollY / Math.max(1, home ? Math.min(end, hero.parentElement.offsetHeight - hero.offsetHeight) : end)); };
+  /* Hours that pass while scrolling: a whole day in the light look; in the dark one, only what is left of the night. */
+  const span = () => { const left = (28.5 - now) % 24; return theme() === 'light' ? 24 : left < 10 ? left : 0; };
   function film() {
-    const p = motion ? passed() : 0, h = (now + p * 24) % 24, text = p > 0 && p < 1 ? clockText(h, 5) : label;
+    const p = motion ? passed() : 0, h = (now + p * span()) % 24, text = p > 0 && p < 1 ? clockText(h, 5) : label;
     paint(h);
     if (clock.textContent !== text) { clock.textContent = text; clock.setAttribute('aria-label', text + '. Change the time of day'); }
   }
   function tick() {
-    now = chosen < 0 ? ibadanHour() : stops[chosen][1];
-    label = chosen < 0 ? clockText(now) : stops[chosen][0] + ' in Ibadan';
+    now = chosen < 0 ? sceneHour() : stops[chosen][1];
+    const stop = stops.find(s => s[1] === now);
+    label = chosen < 0 && !(stop && now !== ibadanHour()) ? clockText(now) : stop[0] + ' in Ibadan';
     film();
   }
   clock.onclick = () => { const n = stops.findIndex(s => s[1] > now + .1); chosen = n < 0 ? 0 : n; tick(); };
+  addEventListener('look', () => { chosen = -1; tick(); });
   tick();
   setInterval(tick, 20000);
 

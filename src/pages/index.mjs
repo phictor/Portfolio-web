@@ -1,6 +1,7 @@
 import { clock } from '../components/layout.mjs';
 import { cards } from '../components/cards.mjs';
 import { link } from '../components/text.mjs';
+import { points, joins } from '../content/web.mjs';
 import { papers } from '../content/papers.mjs';
 import { courseCount } from '../content/courses.mjs';
 import { column } from '../content/site.mjs';
@@ -52,6 +53,10 @@ export default {
 </div>
 <section class="paths pad" id="content"><h2>What brings you here?</h2>
 ${cards(paths, '', 3)}</section>
+<section class="explore pad" aria-hidden="true" hidden><h2>Explore my work</h2>
+<p class="hint">Drag a point, or choose one to open its page.</p>
+<div class="web" id="web"></div>
+<script type="application/json" id="web-data">${JSON.stringify({ points, joins })}</script></section>
 <nav class="doors pad" aria-label="More">
 ${doors.map(([url, title, text]) => `<a href="${url}"><strong>${title}</strong><span>${text}</span></a>`).join('\n')}
 </nav>`

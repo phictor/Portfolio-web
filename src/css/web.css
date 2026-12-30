@@ -1,0 +1,26 @@
+/* The web of my work, on the home page */
+.explore { padding-block:clamp(20px,3vw,40px) }
+.explore .hint { font-size:16px; color:var(--soft); margin-top:4px }
+.web { position:relative; height:min(560px,74svh); touch-action:pan-y; user-select:none; -webkit-user-select:none }
+.web svg { position:absolute; inset:0; width:100%; height:100%; overflow:visible }
+.web line { stroke:color-mix(in srgb,var(--soft) 55%,var(--bg)); stroke-width:1.2; transition:stroke .2s,opacity .2s }
+.point { cursor:pointer; transition:opacity .2s }
+.point circle { fill:var(--soft) }
+.point.theme circle { fill:var(--vivid) }
+.point.me circle { fill:var(--clay) }
+.point .reach { fill:transparent!important }
+.point text { fill:var(--soft); font-size:14.5px; text-anchor:middle; paint-order:stroke; stroke:var(--bg); stroke-width:4px; pointer-events:none }
+.point.theme text,.point.me text { fill:var(--ink); font-weight:700; font-size:15.5px }
+.web.on .point:not(.hi),.web.on line:not(.hi) { opacity:.2 }
+.web line.hi { stroke:var(--vivid) }
+
+@media (max-width:900px) {
+  .web { height:440px }
+  .point text { font-size:12.5px }
+  .point.theme text,.point.me text { font-size:13px }
+}
+
+@media (max-width:374px) {
+  .point text { font-size:11px }
+  .point.theme text,.point.me text { font-size:11.5px }
+}

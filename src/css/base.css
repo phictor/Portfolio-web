@@ -1,6 +1,9 @@
 /* Shared rules: colours, type, spacing and buttons */
 @font-face { font-family:"Rethink Sans"; font-weight:400 800; font-display:swap; src:url(fonts/rethink-sans.woff2) format("woff2") }
-:root { color-scheme:light dark; --bg:light-dark(#fff,#0f1438); --ink:light-dark(#171d4d,#eef0ff); --soft:light-dark(#4a5079,#b9c0ea); --rule:light-dark(#d3d7ee,#343c7a); --link:light-dark(#a83c14,#ff9f78); --clay:#c4502a; --blush:light-dark(#ffe9dc,#1a2054); --panel:light-dark(#232f86,#1f2a7a); --card:light-dark(#eef0fb,#1a2054) }
+/* Each colour is light-dark(by day, by night). Without scripts the visitor's device decides which. */
+:root { color-scheme:light dark; --bg:light-dark(#fff,#17161c); --ink:light-dark(#171d4d,#eceaf4); --soft:light-dark(#4a5079,#b5b1c8); --rule:light-dark(#d3d7ee,#383545); --link:light-dark(#a83c14,#b9a2ff); --accent:light-dark(#a83c14,#ff8f63); --vivid:light-dark(#4d5cc9,#a88bff); --clay:light-dark(#c4502a,#ff8f63); --blush:light-dark(#ffe9dc,#211f2a); --panel:light-dark(#232f86,#29253d); --card:light-dark(#eef0fb,#211f2a) }
+:root[data-theme=light] { color-scheme:light }
+:root[data-theme=dark] { color-scheme:dark }
 * { box-sizing:border-box; min-width:0 }
 html { scroll-behavior:smooth; scroll-padding-top:72px; -webkit-text-size-adjust:100% }
 body { margin:0; background:var(--bg); color:var(--ink); font:17px/1.6 "Rethink Sans",system-ui,sans-serif; font-variant-ligatures:none; font-feature-settings:"liga" 0,"calt" 0; overflow-x:clip }

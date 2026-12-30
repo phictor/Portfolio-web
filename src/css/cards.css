@@ -5,10 +5,17 @@
 .cards h2 a,.cards h3 a { color:inherit; text-decoration:none }
 .cards h2 a:hover,.cards h3 a:hover { color:var(--link); text-decoration:underline; text-decoration-thickness:2px }
 .cards p { font-size:16px; line-height:1.5 }
-.cards .kind { font-size:15px; font-weight:700; color:var(--link) }
+.cards .kind { font-size:15px; font-weight:700; color:var(--accent) }
 .cards .ways { display:grid; justify-items:start; margin-top:auto; padding-top:6px }
 .cards .ways a { min-height:44px; display:flex; align-items:center; font-weight:700 }
 .cards.two { grid-template-columns:repeat(2,minmax(0,1fr)) }
+
+/* The glow follows the pointer: js/hooks/use-glow.js */
+.cards>li { position:relative }
+.cards>li::before,.cards>li::after { content:""; position:absolute; inset:0; border-radius:inherit; pointer-events:none; opacity:0; transition:opacity .3s }
+.cards>li::before { padding:2px; background:radial-gradient(280px circle at var(--x,50%) var(--y,50%),var(--vivid),var(--clay) 45%,transparent 72%); -webkit-mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0); mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0) }
+.cards>li::after { background:radial-gradient(340px circle at var(--x,50%) var(--y,50%),color-mix(in srgb,var(--vivid) 13%,transparent),transparent 70%) }
+.cards.near>li::before,.cards>li:hover::after { opacity:1 }
 
 @media (max-width:900px) {
   .cards,.cards.two { grid-template-columns:minmax(0,1fr) }

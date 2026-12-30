@@ -8,8 +8,12 @@ const shown = menu.filter(([, url]) => url !== 'columns.html' || columns.length)
 
 const address = p => p.home ? `${site.url}/` : `${site.url}/${p.file}`;
 
+/* Sets the look before the page is drawn, so it never flashes. The rest is in js/services/theme.js. Ibadan is an hour ahead of UTC all year. */
+const look = `<script>{let l;try{l=localStorage.getItem('look')}catch{}const h=(new Date().getUTCHours()+1)%24;document.documentElement.dataset.theme=l==='dark'||l==='light'?l:h>=19||h<6?'dark':'light'}</script>`;
+
 const head = p => `<head>
 <meta charset="utf-8">
+${look}
 <title>${p.home ? site.name : `${p.title} | ${site.name}`}</title>
 ${p.search ? `<meta name="claude:search" content="${p.search}">\n` : ''}<meta name="description" content="${p.description}">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -39,6 +43,7 @@ const topBar = p => `<a class="skip" href="#content">Skip to content</a>
 <a class="home" href="index.html">${site.name}</a>
 <button type="button" id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
 <nav id="nav" aria-label="Main">${shown.map(([text, url]) => `<a href="${url}"${url === (p.part || p.file) ? ' aria-current="page"' : ''}>${text}</a>`).join('')}</nav>
+<button type="button" id="look" aria-label="Change the look"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="moon" d="M20.5 14.2A8.5 8.5 0 1 1 9.8 3.5a6.8 6.8 0 0 0 10.7 10.7z"/><path class="sun" d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
 </div></header>`;
 
 export const clock = '<button type="button" id="clock" title="Change the light">Ibadan</button>';

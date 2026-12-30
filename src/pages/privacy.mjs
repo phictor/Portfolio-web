@@ -1,7 +1,7 @@
 import { mail } from '../components/mail.mjs';
 import { doc, updatedOn } from '../components/doc.mjs';
 
-const updated = '28 December 2026';
+const updated = '30 December 2026';
 
 /* Each section: its title, then its paragraphs. */
 const sections = [
@@ -18,8 +18,8 @@ const sections = [
     'You can ask me what I hold about you, or ask me to correct or delete it. If you’re in Nigeria and unhappy with my answer, you can complain to the Nigeria Data Protection Commission. Elsewhere, you can contact your own data protection authority.'
   ],
   [
-    'Cookies',
-    'This site sets no cookies and stores nothing in your browser, so there’s no consent banner to click.'
+    'Cookies and your choice of look',
+    'This site sets no cookies. It’s bright by day and dark by night in Ibadan. If you press the button in the top bar to change that, your browser remembers the one word “dark” or “light” so that the next page matches. It never leaves your device, and changing back or clearing your browser data removes it.'
   ],
   [
     'Links to other sites',
