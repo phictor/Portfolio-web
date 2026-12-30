@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<!-- Built from src/pages. Edit there, then run: node build.mjs -->
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<title>Every Benchmark Deserves a Retirement Plan | Emmanuel Adediran</title>
+<meta name="description" content="The latest Stanford AI Index describes extraordinary technical progress alongside persistent measurement difficulties. An evaluation that once distinguished capable systems may later cease doing so, creating a responsibility to retire it without erasing the historical record.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta property="og:title" content="Every Benchmark Deserves a Retirement Plan | Emmanuel Adediran, PhD">
+<meta property="og:description" content="The latest Stanford AI Index describes extraordinary technical progress alongside persistent measurement difficulties. An evaluation that once distinguished capable systems may later cease doing so, creating a responsibility to retire it without erasing the historical record.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23232f86'/%3E%3Cpath d='M3 20 9 10h14l6 10z' fill='%23e0683c'/%3E%3Cpath d='M6 20h20v7H6z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/rethink-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<link rel="modulepreload" href="js/services/draw.js">
+<link rel="modulepreload" href="js/services/light.js">
+<link rel="modulepreload" href="js/services/page.js">
+<link rel="modulepreload" href="js/services/scenes.js">
+<link rel="modulepreload" href="js/services/time.js">
+<link rel="modulepreload" href="js/hooks/use-copy.js">
+<link rel="modulepreload" href="js/hooks/use-figures.js">
+<link rel="modulepreload" href="js/hooks/use-filter.js">
+<link rel="modulepreload" href="js/hooks/use-menu.js">
+<link rel="modulepreload" href="js/hooks/use-old-links.js">
+<link rel="modulepreload" href="js/hooks/use-scene.js">
+<link rel="modulepreload" href="js/hooks/use-swipe.js">
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<header class="bar"><div class="pad">
+<a class="home" href="index.html">Emmanuel Adediran</a>
+<button type="button" id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Main"><a href="research.html">Research</a><a href="teaching.html">Teaching</a><a href="publications.html">Publications</a><a href="columns.html" aria-current="page">Columns</a><a href="products.html">Products</a><a href="service.html">Service</a><a href="career.html">Career</a><a href="#contact">Contact</a></nav>
+</div></header>
+<main>
+<div class="hero mini" id="top">
+<div class="view"><div class="scene" id="scene" data-scene="press" aria-hidden="true"></div><button type="button" id="clock" title="Change the light">Ibadan</button></div>
+<div class="title long pad"><h1>Every Benchmark Deserves a Retirement Plan</h1></div>
+<div class="band pad" id="content">
+<article class="article">
+<p class="soft">The Adediran Perspective · <time datetime="2026-04-20">20 April 2026</time> · <span>5 min read</span></p>
+<p>In August 2024, OpenAI introduced a revised examination for artificial intelligence systems undertaking software engineering tasks. The benchmark, SWE-bench Verified, used a human-reviewed selection of problems drawn from existing software projects. In February this year, the same company announced that it no longer considered the benchmark an effective means of measuring the coding abilities of the most advanced systems. It pointed to evidence of contamination and weaknesses in the automated tests used to assess proposed solutions. There is something admirable about an institution publicly reconsidering one of the instruments by which its own progress had been judged.</p>
+<p>Stanford University’s 2026 AI Index, released last Monday, supplies a broader context for that decision. Systems have improved substantially on numerous standardised tests; other tasks continue to reveal striking limitations. Some evaluations are losing their usefulness as the range of scores obtained by the strongest systems becomes compressed. The speed with which benchmark performance is changing has created an unusual problem for the scientific institutions and businesses responsible for measuring it.</p>
+<p>When a stopwatch breaks, its owner can ordinarily identify the trouble and make independent measurements using a different instrument. Establishing that a test of artificial intelligence has deteriorated is more complicated. Some evidence of deterioration looks remarkably like evidence that the machines have become better. A benchmark score improves because a system solves genuinely difficult problems. It can also improve because information resembling the test questions has entered the system’s training material or because the system has learnt characteristics peculiar to the test.</p>
+<p>A public benchmark can bring considerable scientific value at the beginning of its life. Different researchers can examine the tasks, reproduce one another’s findings and identify deficiencies in the method of evaluating answers. These opportunities are important to researchers without the resources to develop their own substantial collection of tasks. Over time, however, the continued availability of those materials can complicate the interpretation of results for systems trained on large and imperfectly documented collections of information.</p>
+<p>This is an awkward problem that cannot be solved merely by insisting on secrecy. Researchers investigating whether a test genuinely represents a particular skill need access to sufficient evidence about the questions and the answers accepted as correct. A wholly concealed benchmark administered by an interested company would provide little opportunity for outsiders to examine those matters. Protecting evaluation materials from inclusion in training data might come at the expense of public scrutiny if the arrangement were poorly designed.</p>
+<p>Work on benchmarks such as LiveBench, presented at the International Conference on Learning Representations last year, attempts to address this difficulty through designs less vulnerable to contamination and mechanisms for objective scoring. Other approaches broaden the types of information collected. Stanford’s Holistic Evaluation of Language Models initiative, first described in 2022, considered several dimensions of performance across a range of scenarios. Researchers at METR have investigated the length of tasks that AI systems can complete, using estimates of the time needed by human professionals. Each approach offers a different lens and inherits some limitations from its choice of tasks and methods.</p>
+<p>There is a further concern for the purchaser of these systems. An authoritative description of the average length of a software task that a model can perform is useful to a company considering adoption. It cannot establish whether the system is competent at adjusting one specific part of that company’s software while preserving vital properties elsewhere. Long and short tasks can vary enormously in their complexity, and the consequences of a mistake in the company’s actual systems might bear little resemblance to those of a mistake in an experimental setting.</p>
+<p>This is why the continuing validity of a benchmark is an essential part of its publication history. I would like to see organisations responsible for prominent evaluations establish a retirement procedure when they introduce them. Initial documentation might identify plausible sources of performance inflation, specify the conditions under which the test will be independently reviewed, and describe how revised tasks and scoring decisions will be recorded. Subsequent assessments could indicate whether a benchmark still distinguishes between the systems for which its scores are routinely advertised.</p>
+<p>A retiring evaluation should usually remain available, with its limitations prominently recorded and its historical results retained for appropriate comparisons. It should be possible for a researcher examining the development of a technology in 2024 to use the evidence available then without silently conflating it with modern measurements. Equally, purchasers should have little reason to interpret a result from an outdated evaluation as decisive evidence about present capabilities.</p>
+<p>There are sound objections to demanding that every benchmark be constantly revised. Long-running tests are valuable precisely because they allow comparisons across time. Frequent changes also make research more expensive, particularly for institutions with smaller budgets. The task is to distinguish instruments valuable for historical comparison from those that remain useful for differentiating contemporary systems. Several carefully designed evaluations with overlapping periods of use could help to establish continuity, provided those responsible for reporting the results make the change of instrument explicit.</p>
+<p>The National Institute of Standards and Technology’s 2023 AI Risk Management Framework advocates testing, formal documentation and independent review among the practices relevant to trustworthy assessment. Benchmark retirement deserves recognition within this larger programme. It would establish an expectation that the academics or companies responsible for a measurement exercise should remain accountable for the interpretation of its results after publication.</p>
+<p>Much effort is expended on persuading people that an artificial intelligence system has surpassed its competitors. The institution willing to announce that the established means of making such comparisons has outlived its purpose is performing a different service. Its announcement enables the rest of us to understand why confidence in a particular figure should change, even when our confidence in the underlying technology continues to grow.</p>
+<hr>
+<p>Emmanuel Adediran, PhD, is a software engineering researcher, lecturer and technology entrepreneur.</p>
+<p>The Adediran Perspective is a weekly column exploring technology, education, governance, research and contemporary society. The opinions expressed are personal.</p>
+<details class="sources"><summary>Sources and limits</summary><div><ul><li><a href="https://openai.com/index/introducing-swe-bench-verified/?_bhlid=b60a6eaaa1ac24424ced9b6d07ca0a6052ba67df">OpenAI, Introducing SWE-bench Verified</a>, 13 August 2024. Establishes original human-validated benchmark and purpose.</li><li><a href="https://openai.com/index/why-we-no-longer-evaluate-swe-bench-verified/">OpenAI, Why SWE-bench Verified no longer measures frontier coding capabilities</a>, 23 February 2026. Documents publisher’s reassessment and stated reasons.</li><li><a href="https://hai.stanford.edu/news/inside-the-ai-index-12-takeaways-from-the-2026-report">Stanford HAI, 2026 AI Index release overview</a>, 13 April 2026. Provides contemporaneous framing of divergent capabilities and measurement.</li><li><a href="https://hai.stanford.edu/ai-index/2026-ai-index-report/technical-performance?trk=public_post_comment-text">Stanford 2026 AI Index, technical performance</a>, 13 April 2026. Describes benchmark saturation and performance trends.</li><li><a href="https://proceedings.iclr.cc/paper_files/paper/2025/hash/e4a46394ba5378b3f9a186a5b4c650d1-Abstract-Conference.html">White et al., LiveBench, ICLR</a>, 2025. Describes contamination-resistant design and objective evaluation.</li><li><a href="https://arxiv.org/abs/2211.09110">Liang et al., Holistic Evaluation of Language Models</a>, 16 November 2022. Provides multi-dimensional evaluation framework.</li><li><a href="https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/?_bhlid=8ddfcc0c5e54a4a90ccd25eba3a9d7db3163b008">METR, Measuring AI Ability to Complete Long Software Tasks</a>, 19 March 2025. Defines task-length approach and human-time reference.</li><li><a href="https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf#page=33">NIST AI Risk Management Framework 1.0</a>, January 2023. Recommends rigorous measurement, documentation and independent review.</li></ul>
+<p>The relative contributions of genuine progress, contamination and test design are empirical questions; no claim all benchmarks are affected.</p></div></details>
+</article>
+<div class="after"><p><a class="go" href="mailto:adediran.emmanuel@lcu.edu.ng?subject=Re%3A%20Every%20Benchmark%20Deserves%20a%20Retirement%20Plan">Reply by email</a></p>
+<h2>More columns</h2>
+<ol class="columns">
+<li><h2><a href="column-a-book-should-cross-the-next-border.html">A Book Should Cross the Next Border</a></h2><p>African literature enjoys substantial international recognition, yet readers across the continent can struggle to acquire its books. Greater investment in regional publishing rights, distribution and library acquisition could turn literary achievements into a shared intellectual life.</p><p class="soft"><time datetime="2026-04-27">27 April 2026</time> · <span>5 min read</span></p></li>
+<li><h2><a href="column-a-rainy-day-fund-needs-a-postman.html">A Rainy-Day Fund Needs a Postman</a></h2><p>Higher oil prices expose the uncomfortable distinction between Nigeria’s public revenues and the expenses of its households. A durable response to economic shocks requires a delivery system that can turn financial resources into timely assistance.</p><p class="soft"><time datetime="2026-04-13">13 April 2026</time> · <span>5 min read</span></p></li>
+<li><h2><a href="column-who-will-answer-on-the-moon.html">Who Will Answer on the Moon?</a></h2><p>As Artemis II travels around the Moon, plans for lunar telecommunications invite attention to an overlooked form of exploration. Shared technical standards could determine which nations and institutions participate in future lunar activity without depending upon a single provider.</p><p class="soft"><time datetime="2026-04-06">6 April 2026</time> · <span>5 min read</span></p></li>
+</ol>
+<p><a class="go" href="columns.html">All columns</a></p></div>
+</div>
+</div>
+</main>
+<footer id="contact">
+<div class="in pad"><h2>Let’s work on something together</h2>
+<p class="lead">Write to me about research collaboration, supervision, training or a product idea.</p>
+<a class="mail" href="mailto:adediran.emmanuel@lcu.edu.ng">adediran.emmanuel@lcu.edu.ng</a>
+<button type="button" class="btn" id="copy" aria-live="polite">Copy address</button>
+<div class="links"><a href="https://scholar.google.com/citations?hl=en&amp;user=i-OIwjIAAAAJ">Google Scholar</a><a href="https://orcid.org/0000-0002-4064-4607">ORCID</a><a href="https://www.researchgate.net/profile/Emmanuel-Adediran-5">ResearchGate</a><a href="https://www.linkedin.com/in/emmanuel-adediran-162160100">LinkedIn</a><a href="https://github.com/phictor">GitHub</a><a href="#top">Back to top</a></div>
+<p class="legal"><span>Dr Emmanuel Adebowale Adediran, Department of Software Engineering, Lead City University, Ibadan, Nigeria</span> <span>Convener, Centre for Technology, Innovation and Advanced Research Development (CTIARD)</span> <span>© 2026 Emmanuel Adediran</span> <a href="privacy.html">Privacy, terms and accessibility</a></p></div>
+</footer>
+<script type="module" src="js/site.js"></script>
+</body>
+</html>

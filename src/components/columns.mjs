@@ -7,12 +7,13 @@ export const columnList = columns => `<ol class="columns">
 ${columns.map(c => `<li><h2>${link(c.title, c.file)}</h2><p>${c.summary}</p><p class="soft">${when(c)}</p></li>`).join('\n')}
 </ol>`;
 
-/* Earlier columns, folded by month. */
-export const months = columns => {
+/* Earlier columns, folded by year, then by month. */
+const fold = (columns, name, inside) => {
   const by = new Map();
-  for (const c of columns) { const month = c.date.replace(/^\d+ /, ''); by.set(month, [...(by.get(month) || []), c]); }
-  return `<div class="groups">${[...by].map(([month, list]) => `<details><summary><span><strong>${month}</strong> <small>${list.length} columns</small></span></summary>\n${columnList(list)}</details>`).join('\n')}</div>`;
+  for (const c of columns) by.set(name(c), [...(by.get(name(c)) || []), c]);
+  return `<div class="groups">${[...by].map(([title, list]) => `<details><summary><span><strong>${title}</strong> <small>${list.length} column${list.length > 1 ? 's' : ''}</small></span></summary>\n${inside(list)}</details>`).join('\n')}</div>`;
 };
+export const archive = columns => fold(columns, c => c.date.slice(-4), year => fold(year, c => c.date.split(' ')[1], columnList));
 
 /* One column, with a way to reply and the next few to read. */
 export const article = (c, others) => `<article class="article">

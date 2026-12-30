@@ -47,7 +47,9 @@ const all = readdirSync(folder).filter(f => /\.md$/i.test(f) && f !== 'README.md
 const twice = all.find((c, i) => all.findIndex(d => d.file === c.file) !== i);
 if (twice) throw new Error(`Two files in src/columns make the same address, ${twice.file}. Rename one.`);
 
-// The newest year is listed in full; earlier years fold away by month.
-const year = all[0]?.iso.slice(0, 4);
-export const columns = all.filter(c => c.iso.startsWith(year));
-export const earlier = all.filter(c => !c.iso.startsWith(year));
+// The newest months are listed in full, at least four columns; the rest fold away by year and month.
+const month = c => c.iso.slice(0, 7);
+const last = all[3] || all.at(-1);
+export const columns = all;
+export const recent = all.filter(c => month(c) >= month(last));
+export const earlier = all.filter(c => month(c) < month(last));

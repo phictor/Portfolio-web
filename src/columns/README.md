@@ -32,7 +32,7 @@ This repository is public, so anyone can read a file here, and its old versions,
 ## Sources and earlier columns
 
 - Put `## Sources` on its own line near the end, then a list of links. The site folds everything after it under "Sources and limits".
-- The newest year is listed in full. Earlier years fold away by month under "Earlier columns".
+- The newest months are listed in full, at least four columns. The rest fold away by year and month under "Earlier columns".
 - Every column dated September 2025 or later ends with these two paragraphs, after a line holding only `⸻` and before any sources:
 
 ```

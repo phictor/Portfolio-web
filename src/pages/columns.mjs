@@ -1,6 +1,6 @@
-import { columnList, months, article } from '../components/columns.mjs';
+import { columnList, archive, article } from '../components/columns.mjs';
 import { column } from '../content/site.mjs';
-import { columns, earlier } from '../content/columns.mjs';
+import { columns, recent, earlier } from '../content/columns.mjs';
 
 const look = { scene: 'press' };
 
@@ -14,18 +14,18 @@ export default columns.length ? [
     title: column.name,
     description: `${column.about} By Emmanuel Adediran.`,
     lead: column.about,
-    content: `${columnList(columns)}${earlier.length ? `
+    content: `${columnList(recent)}${earlier.length ? `
 <section class="earlier"><h2>Earlier columns</h2>
-<p>Open a month to read them.</p>
-${months(earlier)}</section>` : ''}`
+<p>Open a year, then a month.</p>
+${archive(earlier)}</section>` : ''}`
   },
-  ...[columns, earlier].flatMap(set => set.map(c => ({
+  ...columns.map(c => ({
     ...look,
     file: c.file,
     part: 'columns.html',
     title: c.title,
     long: true,
     description: c.summary,
-    content: article(c, near(set, c))
-  })))
+    content: article(c, near(columns, c))
+  }))
 ] : [];
