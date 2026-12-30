@@ -23,7 +23,8 @@ const sections = [
     { html: spine([
       ['Since 2026', 'PGD Coordinator and Compliance Officer', 'Board of computing departments', true],
       ['Since May 2025', 'Convener, CTIARD', 'Approved by the university council', true],
-      ['2022 to September 2026', 'Examination Officer', 'Assistant Examination Officer in 2021']
+      ['2022 to September 2026', 'Examination Officer', 'Assistant Examination Officer in 2021'],
+      ['Before it became a department', 'Coordinator, Software Engineering', 'Lead City University']
     ]) }
   ],
   [
