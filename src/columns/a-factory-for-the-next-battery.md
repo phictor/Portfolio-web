@@ -2,6 +2,8 @@ Title: A Factory for the Next Battery
 
 Date: 24 November 2025
 
+Topic: Work and money
+
 Summary: Africa has good reasons to process more of its minerals at home. A striking change in the chemistry of electric car batteries suggests that the most valuable industrial skill may be the ability to change the product.
 
 Four years ago today, a group of institutions interested in African industrialisation received an agreeable piece of arithmetic. BloombergNEF estimated that a plant for making a material used in electric vehicle batteries could be built in the Democratic Republic of the Congo for $39 million. Its estimate for a comparable plant in China was $112 million.

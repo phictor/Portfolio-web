@@ -2,6 +2,8 @@ Title: The Cruel Arithmetic of a Second Chance
 
 Date: 2 June 2025
 
+Topic: Education
+
 Summary: Letting UTME candidates keep the better of two scores sounds generous. The bill may go to someone who sat once, in another state.
 
 Among the more painful enquiries received by Punch after the rescheduled university entrance examination was one from parents who wanted to know whether their children could use the first result. The Joint Admissions and Matriculation Board’s answer, reported last Tuesday, was that the earlier scores of those who had sat again had been voided.

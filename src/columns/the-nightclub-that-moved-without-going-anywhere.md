@@ -2,6 +2,8 @@ Title: The Nightclub That Moved Without Going Anywhere
 
 Date: 28 October 2024
 
+Topic: Public institutions
+
 Summary: A block of flats goes up beside a music venue and the complaints begin. Lagos needs a fairer way to decide who pays for the quiet.
 
 A nightclub can move into a residential neighbourhood without changing its address. All that is required is an enterprising fellow with enough money to build a block of flats next door.

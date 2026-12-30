@@ -2,6 +2,8 @@ Title: A Rainy-Day Fund Needs a Postman
 
 Date: 13 April 2026
 
+Topic: Public institutions
+
 Summary: Higher oil prices expose the uncomfortable distinction between Nigeria’s public revenues and the expenses of its households. A durable response to economic shocks requires a delivery system that can turn financial resources into timely assistance.
 
 In the national accounts of an oil-exporting country, an increase in the international price of crude can be welcome news. In a household that pays for transport, cooking and the goods delivered to its neighbourhood, much the same event can be unwelcome. The fiscal advantages and household disadvantages arise through different channels and arrive at different times. It is possible for both to be considerable without either account being a distortion of economic reality.

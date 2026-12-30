@@ -2,6 +2,8 @@ Title: An Address Book Cannot Answer
 
 Date: 12 May 2025
 
+Topic: Technology
+
 Summary: Skype has retired. The hardest contacts to move are the ones who fell silent, and a kind farewell would let both people decide whether to be found.
 
 Of all the people one might have wished to reach on Skype, the most troublesome case is the person one last spoke to in 2017, on good terms.

@@ -2,6 +2,8 @@ Title: There Is Still a Fire Outside
 
 Date: 16 March 2026
 
+Topic: Society
+
 Summary: Distributing cooking equipment can be an important development achievement, but ownership tells us very little about everyday use. Evidence from Ghana and an international trial points towards a more demanding test of clean cooking policy.
 
 A household in northern Ghana is an exacting place to test the performance of a new cooking appliance. Consider a gasifier stove designed to burn biomass more efficiently. Its technical specification is impressive. But what if a component fails during the preparation of the staple dish on which the family depends? Or what if the stove works well for certain sauces but its owner finds it unsuitable for stirring tuo zaafi?

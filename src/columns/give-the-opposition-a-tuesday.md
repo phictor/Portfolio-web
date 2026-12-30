@@ -2,6 +2,8 @@ Title: Give the Opposition a Tuesday
 
 Date: 16 June 2025
 
+Topic: Public institutions
+
 Summary: A government can win every vote and still face real opposition. Give the minority one day a month to choose what everybody must vote on.
 
 A politician can spend a successful career answering questions of his own choosing. It takes some ingenuity on the part of a legislature to interrupt him.

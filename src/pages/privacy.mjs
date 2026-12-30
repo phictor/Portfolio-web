@@ -1,3 +1,4 @@
+import { mail } from '../components/mail.mjs';
 import { doc, updatedOn } from '../components/doc.mjs';
 
 const updated = '28 December 2026';
@@ -7,7 +8,7 @@ const sections = [
   [
     'Who runs this site',
     'This is the personal website of Dr Emmanuel Adebowale Adediran, Department of Software Engineering, Lead City University, Ibadan, Nigeria. I’m also Convener of the university’s Centre for Technology, Innovation and Advanced Research Development (CTIARD).',
-    'For anything on this page, write to <a href="mailto:adediran.emmanuel@lcu.edu.ng">adediran.emmanuel@lcu.edu.ng</a>.'
+    `For anything on this page, write to ${mail()}.`
   ],
   [
     'Your privacy',
@@ -37,7 +38,7 @@ const sections = [
   [
     'Accessibility',
     'The site is designed to work with a keyboard, a screen reader and enlarged text. If your device is set to reduce motion, the opening scene stays still.',
-    'If any part is hard to use, write to <a href="mailto:adediran.emmanuel@lcu.edu.ng">adediran.emmanuel@lcu.edu.ng</a> and I’ll send you the information another way.'
+    `If any part is hard to use, write to ${mail()} and I’ll send you the information another way.`
   ]
 ];
 

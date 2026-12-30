@@ -8,7 +8,21 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta property="og:title" content="A Repair Should Not Require Your Photographs | Emmanuel Adediran, PhD">
 <meta property="og:description" content="Europe’s new repair rules are changing the conditions under which owners can maintain digital devices. Given the amount of private information those devices contain, manufacturers should also recognise the ability to obtain a repair without disclosing that information as a design challenge.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23232f86'/%3E%3Cpath d='M3 20 9 10h14l6 10z' fill='%23e0683c'/%3E%3Cpath d='M6 20h20v7H6z' fill='%23fff'/%3E%3C/svg%3E">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://emmaadediran.vercel.app/column-a-repair-should-not-require-your-photographs.html">
+<meta property="og:site_name" content="Emmanuel Adediran">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://emmaadediran.vercel.app/images/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Illustration of Ibadan: terracotta roofs over the hills, with Mapo Hall and Cocoa House">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="article:published_time" content="2026-06-22">
+<link rel="canonical" href="https://emmaadediran.vercel.app/column-a-repair-should-not-require-your-photographs.html">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23232f86'/%3E%3Cpath d='M3 20 9 10h14l6 10z' fill='%23e0683c'/%3E%3Cpath d='M6 20h20v7H6z' fill='%23fff'/%3E%3C/svg%3E" type="image/svg+xml">
+<link rel="apple-touch-icon" href="images/touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="The Adediran Perspective" href="feed.xml">
 <link rel="preload" href="fonts/rethink-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 <link rel="modulepreload" href="js/services/draw.js">
@@ -19,6 +33,8 @@
 <link rel="modulepreload" href="js/hooks/use-copy.js">
 <link rel="modulepreload" href="js/hooks/use-figures.js">
 <link rel="modulepreload" href="js/hooks/use-filter.js">
+<link rel="modulepreload" href="js/hooks/use-finder.js">
+<link rel="modulepreload" href="js/hooks/use-mail.js">
 <link rel="modulepreload" href="js/hooks/use-menu.js">
 <link rel="modulepreload" href="js/hooks/use-old-links.js">
 <link rel="modulepreload" href="js/hooks/use-scene.js">
@@ -29,7 +45,7 @@
 <header class="bar"><div class="pad">
 <a class="home" href="index.html">Emmanuel Adediran</a>
 <button type="button" id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
-<nav id="nav" aria-label="Main"><a href="research.html">Research</a><a href="teaching.html">Teaching</a><a href="publications.html">Publications</a><a href="columns.html" aria-current="page">Columns</a><a href="products.html">Products</a><a href="service.html">Service</a><a href="career.html">Career</a><a href="#contact">Contact</a></nav>
+<nav id="nav" aria-label="Main"><a href="research.html">Research</a><a href="teaching.html">Teaching</a><a href="publications.html">Publications</a><a href="columns.html" aria-current="page">Columns</a><a href="products.html">Products</a><a href="service.html">Service</a><a href="career.html">Career</a><a href="contact.html">Contact</a></nav>
 </div></header>
 <main>
 <div class="hero mini" id="top">
@@ -37,7 +53,7 @@
 <div class="title long pad"><h1>A Repair Should Not Require Your Photographs</h1></div>
 <div class="band pad" id="content">
 <article class="article">
-<p class="soft">The Adediran Perspective · <time datetime="2026-06-22">22 June 2026</time> · <span>5 min read</span></p>
+<p class="soft">The Adediran Perspective · <time datetime="2026-06-22">22 June 2026</time> · <span>5 min read</span> · <a href="columns.html#technology">Technology</a></p>
 <p>There is an awkward moment in handing over a damaged telephone for repair. It occurs when an amiable person on the other side of a counter asks for the password. A device which requires a new microphone contains photographs of a family, conversations with colleagues and countless messages which had different intended audiences from the person who will be replacing the microphone.</p>
 <p>A simple mechanical fault can bring about a striking change in the privacy arrangements of its owner.</p>
 <p>On Saturday it was a year since the European Union introduced new ecodesign and energy-labelling requirements for phones and tablets placed on its market. A further important date approaches. By the end of July, member states must bring into effect the provisions necessary to comply with the directive adopted in 2024 on the repair of goods.</p>
@@ -61,12 +77,12 @@
 <details class="sources"><summary>Sources and limits</summary><div><ul><li><a href="https://single-market-economy.ec.europa.eu/news/new-eu-rules-durable-energy-efficient-and-repairable-smartphones-and-tablets-start-applying-2025-06-20_en?prefLang=cs">European Commission · New ecodesign and energy-labelling rules</a>, 20 June 2025. Application date and policy rationale.</li><li><a href="https://eur-lex.europa.eu/eli/dir/2024/1799/oj/eng/pdf#page=18">EU Directive 2024/1799 · Article 22</a>, 10 July 2024 (Official Journal). Transposition deadline of 31 July 2026.</li><li><a href="https://eur-lex.europa.eu/eli/dir/2024/1799/oj/eng/pdf#page=13">EU Directive 2024/1799 · Article 5</a>, 10 July 2024 (Official Journal). Covered repair barriers and legitimate exceptions.</li><li><a href="https://eur-lex.europa.eu/eli/reg/2023/1670/2025-06-20/eng">EU Regulation 2023/1670 · consolidated text</a>, 20 June 2025. Repair information and diagnostic/software access requirements.</li><li><a href="https://arxiv.org/abs/2211.05824">Ceci, Stegman and Khan · No Privacy in the Electronics Repair Industry</a>, 10 November 2022. North American repair studies and privacy breaches.</li><li><a href="https://www.ftc.gov/news-events/news/press-releases/2021/05/ftc-report-congress-examines-anti-competitive-repair-restrictions-recommends-ways-expand-consumers">U.S. Federal Trade Commission · Report to Congress on repair restrictions</a>, May 2021. Restricted diagnostic software, parts and other impediments.</li><li><a href="https://www.sciencedirect.com/science/article/pii/S0267364924000013">Towards a right to repair for the Internet of Things, Computer Law &amp; Security Review</a>, April 2024. Legal and policy connections between data protection and repairability.</li><li><a href="https://www.oeko.de/oekodoc/1372/2011-008-en.pdf#page=16">Öko-Institut and partners · Informal e-waste sectors in Ghana and Nigeria</a>, 2011. Historical field evidence of specialised repair and refurbishing.</li><li><a href="https://onlinelibrary.wiley.com/doi/full/10.1002/bsd2.222">Ultimate producer responsibility for e-waste management, Business Strategy &amp; Development</a>, 2022. Lagos fieldwork on repair, reuse and wider e-waste management.</li><li><a href="https://unitar.org/about/news-stories/press/global-e-waste-monitor-2024-electronic-waste-rising-five-times-faster-documented-e-waste-recycling">UNITAR and ITU · Global E-waste Monitor</a>, 20 March 2024. 2022 estimated total electronic waste.</li></ul>
 <p>The opening is illustrative. The North American study is small and not a prevalence estimate for Nigeria. The EU provisions apply to defined goods and need national transposition.</p></div></details>
 </article>
-<div class="after"><p><a class="go" href="mailto:adediran.emmanuel@lcu.edu.ng?subject=Re%3A%20A%20Repair%20Should%20Not%20Require%20Your%20Photographs">Reply by email</a></p>
+<div class="after"><p><a class="go" href="contact.html" data-mail="leunamme.narideda gn.ude.ucl" data-subject="Re: A Repair Should Not Require Your Photographs">Reply by email</a></p>
 <h2>More columns</h2>
 <ol class="columns">
-<li><h2><a href="column-the-seeds-that-must-leave-the-vault.html">The Seeds That Must Leave the Vault</a></h2><p>Svalbard’s seed vault has passed 1.4 million seed samples. The achievement deserves celebration, but saving agricultural diversity requires much more than refrigeration: national collections must remain viable, accessible and connected to farmers who can test their possibilities.</p><p class="soft"><time datetime="2026-06-29">29 June 2026</time> · <span>5 min read</span></p></li>
-<li><h2><a href="column-a-seat-and-the-people-behind-it.html">A Seat and the People Behind It</a></h2><p>Nigeria’s continuing debate about legislative seats reserved for women should encompass the electoral arrangements through which the new representatives would acquire authority. Improving representation is an important constitutional ambition; designing meaningful relationships between legislators and citizens is an essential part of achieving it.</p><p class="soft"><time datetime="2026-06-15">15 June 2026</time> · <span>5 min read</span></p></li>
-<li><h2><a href="column-who-will-ask-the-oceans-next-question.html">Who Will Ask the Ocean’s Next Question?</a></h2><p>The High Seas Treaty offers countries a greater share of the benefits arising from marine genetic research. Its implementation should pay particular attention to who acquires the equipment, time and intellectual independence needed to make their own discoveries.</p><p class="soft"><time datetime="2026-06-08">8 June 2026</time> · <span>5 min read</span></p></li>
+<li data-topic="environment"><h2><a href="column-the-seeds-that-must-leave-the-vault.html">The Seeds That Must Leave the Vault</a></h2><p>Svalbard’s seed vault has passed 1.4 million seed samples. The achievement deserves celebration, but saving agricultural diversity requires much more than refrigeration: national collections must remain viable, accessible and connected to farmers who can test their possibilities.</p><p class="soft"><time datetime="2026-06-29">29 June 2026</time> · <span>5 min read</span> · <a href="columns.html#environment">Environment</a></p></li>
+<li data-topic="public-institutions"><h2><a href="column-a-seat-and-the-people-behind-it.html">A Seat and the People Behind It</a></h2><p>Nigeria’s continuing debate about legislative seats reserved for women should encompass the electoral arrangements through which the new representatives would acquire authority. Improving representation is an important constitutional ambition; designing meaningful relationships between legislators and citizens is an essential part of achieving it.</p><p class="soft"><time datetime="2026-06-15">15 June 2026</time> · <span>5 min read</span> · <a href="columns.html#public-institutions">Public institutions</a></p></li>
+<li data-topic="research"><h2><a href="column-who-will-ask-the-oceans-next-question.html">Who Will Ask the Ocean’s Next Question?</a></h2><p>The High Seas Treaty offers countries a greater share of the benefits arising from marine genetic research. Its implementation should pay particular attention to who acquires the equipment, time and intellectual independence needed to make their own discoveries.</p><p class="soft"><time datetime="2026-06-08">8 June 2026</time> · <span>5 min read</span> · <a href="columns.html#research">Research</a></p></li>
 </ol>
 <p><a class="go" href="columns.html">All columns</a></p></div>
 </div>
@@ -74,8 +90,8 @@
 </main>
 <footer id="contact">
 <div class="in pad"><h2>Let’s work on something together</h2>
-<p class="lead">Write to me about research collaboration, supervision, training or a product idea.</p>
-<a class="mail" href="mailto:adediran.emmanuel@lcu.edu.ng">adediran.emmanuel@lcu.edu.ng</a>
+<p class="lead">Write to me about research collaboration, supervision, a talk or a product idea. <a href="contact.html">What to put in your message</a></p>
+<a class="mail" href="contact.html" data-mail="leunamme.narideda gn.ude.ucl" data-show>adediran.emmanuel at lcu.edu.ng</a>
 <button type="button" class="btn" id="copy" aria-live="polite">Copy address</button>
 <div class="links"><a href="https://scholar.google.com/citations?hl=en&amp;user=i-OIwjIAAAAJ">Google Scholar</a><a href="https://orcid.org/0000-0002-4064-4607">ORCID</a><a href="https://www.researchgate.net/profile/Emmanuel-Adediran-5">ResearchGate</a><a href="https://www.linkedin.com/in/emmanuel-adediran-162160100">LinkedIn</a><a href="https://github.com/phictor">GitHub</a><a href="#top">Back to top</a></div>
 <p class="legal"><span>Dr Emmanuel Adebowale Adediran, Department of Software Engineering, Lead City University, Ibadan, Nigeria</span> <span>Convener, Centre for Technology, Innovation and Advanced Research Development (CTIARD)</span> <span>© 2026 Emmanuel Adediran</span> <a href="privacy.html">Privacy, terms and accessibility</a></p></div>

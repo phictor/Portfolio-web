@@ -2,6 +2,8 @@ Title: The Olympics Need Two Construction Diaries
 
 Date: 9 February 2026
 
+Topic: Culture and sport
+
 Summary: The dispersed Winter Olympics in Italy offer a promising alternative to building entire sporting districts from scratch. Their long-term value, however, should be judged against the investment programme Italy would have pursued without the Games, including projects that were displaced.
 
 The spectators who travel from Milan to the mountains for this month’s Winter Olympics will be undertaking journeys which tell us something about a changing philosophy of international sport. The organisers have taken a large part of northern Italy as their venue. Mountain events are being held where there are mountains, many existing winter sports facilities are being used, and the country is spared the requirement to assemble everything for a few weeks in a single convenient place.

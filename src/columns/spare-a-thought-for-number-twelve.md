@@ -2,6 +2,8 @@ Title: Spare a Thought for Number Twelve
 
 Date: 20 January 2025
 
+Topic: Work and money
+
 Summary: In a rotating savings club, somebody has to take the last turn. What that member gets for waiting a year is something a bank may struggle to sell.
 
 Eleven members of a savings club have a tolerably straightforward explanation to offer their bank manager. I should like to be present when he interviews the twelfth.

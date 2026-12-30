@@ -1,6 +1,7 @@
-import { columnList, archive, article } from '../components/columns.mjs';
+import { columnList, archive, article, startHere, finder } from '../components/columns.mjs';
+import { link } from '../components/text.mjs';
 import { column } from '../content/site.mjs';
-import { columns, recent, earlier } from '../content/columns.mjs';
+import { columns, recent, earlier, start } from '../content/columns.mjs';
 
 const look = { scene: 'press' };
 
@@ -14,10 +15,17 @@ export default columns.length ? [
     title: column.name,
     description: `${column.about} By Emmanuel Adediran.`,
     lead: column.about,
-    content: `${columnList(recent)}${earlier.length ? `
+    content: `<section class="start"><h2>Start here</h2>
+${startHere(start)}</section>
+<section class="all"><h2>All columns</h2>
+${finder(columns)}
+<div id="browse">
+${columnList(recent)}${earlier.length ? `
 <section class="earlier"><h2>Earlier columns</h2>
 <p>Open a year, then a month.</p>
-${archive(earlier)}</section>` : ''}`
+${archive(earlier)}</section>` : ''}
+</div>
+<p>New columns also arrive by ${link('RSS feed', 'feed.xml')}, if you use a feed reader.</p></section>`
   },
   ...columns.map(c => ({
     ...look,
@@ -25,6 +33,7 @@ ${archive(earlier)}</section>` : ''}`
     part: 'columns.html',
     title: c.title,
     long: true,
+    published: c.iso,
     beforePhD: c.iso < '2025-09-01', // the PhD dates from September 2025
     description: c.summary,
     content: article(c, near(columns, c))

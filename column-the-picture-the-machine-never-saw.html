@@ -8,7 +8,21 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta property="og:title" content="The Picture the Machine Never Saw | Emmanuel Adediran">
 <meta property="og:description" content="A dozen black and white squares are enough to explore an idea behind this year’s physics Nobel, and to see a machine ‘remember’ something it was never shown.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23232f86'/%3E%3Cpath d='M3 20 9 10h14l6 10z' fill='%23e0683c'/%3E%3Cpath d='M6 20h20v7H6z' fill='%23fff'/%3E%3C/svg%3E">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://emmaadediran.vercel.app/column-the-picture-the-machine-never-saw.html">
+<meta property="og:site_name" content="Emmanuel Adediran">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://emmaadediran.vercel.app/images/share-before-phd.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Illustration of Ibadan: terracotta roofs over the hills, with Mapo Hall and Cocoa House">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="article:published_time" content="2024-10-14">
+<link rel="canonical" href="https://emmaadediran.vercel.app/column-the-picture-the-machine-never-saw.html">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23232f86'/%3E%3Cpath d='M3 20 9 10h14l6 10z' fill='%23e0683c'/%3E%3Cpath d='M6 20h20v7H6z' fill='%23fff'/%3E%3C/svg%3E" type="image/svg+xml">
+<link rel="apple-touch-icon" href="images/touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="The Adediran Perspective" href="feed.xml">
 <link rel="preload" href="fonts/rethink-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 <link rel="modulepreload" href="js/services/draw.js">
@@ -19,6 +33,8 @@
 <link rel="modulepreload" href="js/hooks/use-copy.js">
 <link rel="modulepreload" href="js/hooks/use-figures.js">
 <link rel="modulepreload" href="js/hooks/use-filter.js">
+<link rel="modulepreload" href="js/hooks/use-finder.js">
+<link rel="modulepreload" href="js/hooks/use-mail.js">
 <link rel="modulepreload" href="js/hooks/use-menu.js">
 <link rel="modulepreload" href="js/hooks/use-old-links.js">
 <link rel="modulepreload" href="js/hooks/use-scene.js">
@@ -29,7 +45,7 @@
 <header class="bar"><div class="pad">
 <a class="home" href="index.html">Emmanuel Adediran</a>
 <button type="button" id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
-<nav id="nav" aria-label="Main"><a href="research.html">Research</a><a href="teaching.html">Teaching</a><a href="publications.html">Publications</a><a href="columns.html" aria-current="page">Columns</a><a href="products.html">Products</a><a href="service.html">Service</a><a href="career.html">Career</a><a href="#contact">Contact</a></nav>
+<nav id="nav" aria-label="Main"><a href="research.html">Research</a><a href="teaching.html">Teaching</a><a href="publications.html">Publications</a><a href="columns.html" aria-current="page">Columns</a><a href="products.html">Products</a><a href="service.html">Service</a><a href="career.html">Career</a><a href="contact.html">Contact</a></nav>
 </div></header>
 <main>
 <div class="hero mini" id="top">
@@ -37,7 +53,7 @@
 <div class="title long pad"><h1>The Picture the Machine Never Saw</h1></div>
 <div class="band pad" id="content">
 <article class="article">
-<p class="soft">The Adediran Perspective · <time datetime="2024-10-14">14 October 2024</time> · <span>4 min read</span></p>
+<p class="soft">The Adediran Perspective · <time datetime="2024-10-14">14 October 2024</time> · <span>4 min read</span> · <a href="columns.html#technology">Technology</a></p>
 <p>Give a machine three pictures to remember. Test it on each in turn and it remembers them perfectly. Now show it a fourth, which it has never seen in its life. It remembers that one perfectly too.</p>
 <p>Among the pleasures of last Tuesday’s announcement of the Nobel Prize in Physics is the opportunity to explain this odd behaviour on a kitchen table. Find a sheet of paper and draw twelve squares in three rows of four. A modest amount of arithmetic will be required. We shall be finished well before the kettle needs boiling a second time.</p>
 <p>The prize goes to John Hopfield and Geoffrey Hinton for work that helped make learning in artificial neural networks possible. Hopfield, a physicist, published a paper in 1982 on the ability of a collection of simple elements to perform certain computations together. Hinton, with David Ackley and Terrence Sejnowski, subsequently described a way of teaching a related sort of network called a Boltzmann machine. For our purposes we can stay with a simple version of Hopfield’s idea.</p>
@@ -60,12 +76,12 @@
 <details class="sources"><summary>Sources and limits</summary><div><ul><li><a href="https://research.princeton.edu/news/princeton%E2%80%99s-john-hopfield-receives-nobel-prize-physics">Princeton University · John Hopfield receives Nobel Prize in Physics</a>, 8 October 2024. The award and Hopfield’s background in physics.</li><li><a href="https://www.utoronto.ca/news/geoffrey-hinton-wins-nobel-prize">University of Toronto · Geoffrey Hinton wins Nobel Prize in Physics</a>, 8 October 2024. The joint award and Hinton’s role in machine learning.</li><li><a href="https://www.nobelprize.org/uploads/2024/09/advanced-physicsprize2024.pdf#page=6">Royal Swedish Academy of Sciences · Scientific background to the physics prize</a>, 8 October 2024. Pairwise weights, updates, energy and the relation to statistical physics.</li><li><a href="https://pubmed.ncbi.nlm.nih.gov/6953413/">PNAS · Neural networks and physical systems</a>, April 1982. Hopfield’s paper on collective computation and associative memory.</li><li><a href="https://www.cs.toronto.edu/~fritz/absps/cogscibm.pdf#page=1">Cognitive Science · A Learning Algorithm for Boltzmann Machines</a>, 1985. Ackley, Hinton and Sejnowski’s learning method.</li><li><a href="https://www.scholarpedia.org/article/Hopfield_network">Scholarpedia · John Hopfield on the Hopfield network</a>, May 2007. Local minima and the distinction between forms of the network.</li><li><a href="https://journals.aps.org/pra/abstract/10.1103/PhysRevA.32.1007">Physical Review A · Spin-glass models of neural networks</a>, 1 August 1985. Amit, Gutfreund and Sompolinsky’s analysis of mixtures.</li><li><a href="https://journals.aps.org/pre/abstract/10.1103/PhysRevE.57.R3739">Physical Review E · Mixed states in a neural network model</a>, 1 April 1998. Subsequent research on mixed states and stability.</li></ul>
 <p>The arithmetic has been checked for the specified patterns only and gives no estimate of error rates in other networks.</p></div></details>
 </article>
-<div class="after"><p><a class="go" href="mailto:adediran.emmanuel@lcu.edu.ng?subject=Re%3A%20The%20Picture%20the%20Machine%20Never%20Saw">Reply by email</a></p>
+<div class="after"><p><a class="go" href="contact.html" data-mail="leunamme.narideda gn.ude.ucl" data-subject="Re: The Picture the Machine Never Saw">Reply by email</a></p>
 <h2>More columns</h2>
 <ol class="columns">
-<li><h2><a href="column-a-household-has-no-mouth.html">A Household Has No Mouth</a></h2><p>A family can sit well above the poverty line while its youngest child eats almost nothing but rice. Household registers will not find that child.</p><p class="soft"><time datetime="2024-10-21">21 October 2024</time> · <span>4 min read</span></p></li>
-<li><h2><a href="column-the-missing-noun-in-the-presidents-arithmetic.html">The Missing Noun in the President’s Arithmetic</a></h2><p>The President said the debt service ratio fell from 97 to 68 per cent. Before we argue about it, we should ask: 68 per cent of what?</p><p class="soft"><time datetime="2024-10-07">7 October 2024</time> · <span>4 min read</span></p></li>
-<li><h2><a href="column-who-may-sing-in-the-first-person.html">Who May Sing in the First Person?</a></h2><p>The hardest word in our restored anthem is ‘we’. Two girls from the same street find out what it means when the state bursary form arrives.</p><p class="soft"><time datetime="2024-09-30">30 September 2024</time> · <span>4 min read</span></p></li>
+<li data-topic="society"><h2><a href="column-a-household-has-no-mouth.html">A Household Has No Mouth</a></h2><p>A family can sit well above the poverty line while its youngest child eats almost nothing but rice. Household registers will not find that child.</p><p class="soft"><time datetime="2024-10-21">21 October 2024</time> · <span>4 min read</span> · <a href="columns.html#society">Society</a></p></li>
+<li data-topic="public-institutions"><h2><a href="column-the-missing-noun-in-the-presidents-arithmetic.html">The Missing Noun in the President’s Arithmetic</a></h2><p>The President said the debt service ratio fell from 97 to 68 per cent. Before we argue about it, we should ask: 68 per cent of what?</p><p class="soft"><time datetime="2024-10-07">7 October 2024</time> · <span>4 min read</span> · <a href="columns.html#public-institutions">Public institutions</a></p></li>
+<li data-topic="public-institutions"><h2><a href="column-who-may-sing-in-the-first-person.html">Who May Sing in the First Person?</a></h2><p>The hardest word in our restored anthem is ‘we’. Two girls from the same street find out what it means when the state bursary form arrives.</p><p class="soft"><time datetime="2024-09-30">30 September 2024</time> · <span>4 min read</span> · <a href="columns.html#public-institutions">Public institutions</a></p></li>
 </ol>
 <p><a class="go" href="columns.html">All columns</a></p></div>
 </div>
@@ -73,8 +89,8 @@
 </main>
 <footer id="contact">
 <div class="in pad"><h2>Let’s work on something together</h2>
-<p class="lead">Write to me about research collaboration, supervision, training or a product idea.</p>
-<a class="mail" href="mailto:adediran.emmanuel@lcu.edu.ng">adediran.emmanuel@lcu.edu.ng</a>
+<p class="lead">Write to me about research collaboration, supervision, a talk or a product idea. <a href="contact.html">What to put in your message</a></p>
+<a class="mail" href="contact.html" data-mail="leunamme.narideda gn.ude.ucl" data-show>adediran.emmanuel at lcu.edu.ng</a>
 <button type="button" class="btn" id="copy" aria-live="polite">Copy address</button>
 <div class="links"><a href="https://scholar.google.com/citations?hl=en&amp;user=i-OIwjIAAAAJ">Google Scholar</a><a href="https://orcid.org/0000-0002-4064-4607">ORCID</a><a href="https://www.researchgate.net/profile/Emmanuel-Adediran-5">ResearchGate</a><a href="https://www.linkedin.com/in/emmanuel-adediran-162160100">LinkedIn</a><a href="https://github.com/phictor">GitHub</a><a href="#top">Back to top</a></div>
 <p class="legal"><span>Dr Emmanuel Adebowale Adediran, Department of Software Engineering, Lead City University, Ibadan, Nigeria</span> <span>Convener, Centre for Technology, Innovation and Advanced Research Development (CTIARD)</span> <span>© 2026 Emmanuel Adediran</span> <a href="privacy.html">Privacy, terms and accessibility</a></p></div>

@@ -2,6 +2,8 @@ Title: An Unlabelled Photograph Is Still a Photograph
 
 Date: 3 August 2026
 
+Topic: Technology
+
 Summary: Europe’s new requirements for identifying certain AI-generated content establish an important principle of transparency. They should also prompt careful thinking about genuine material without credentials, and the danger of treating an authenticated history as evidence of truth.
 
 Suppose two photographers witness the same extraordinary event. The first carries a modern camera capable of adding digitally verifiable credentials to its photographs. The second uses a much older device, with no equivalent function. Each records the event accurately. When their pictures appear on a website, however, only one may arrive with the supporting technical information that enables the website to confirm some aspects of its origin. Should the other photographer’s picture consequently become less worthy of belief?

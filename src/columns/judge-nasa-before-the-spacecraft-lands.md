@@ -2,6 +2,8 @@ Title: Judge NASA Before the Spacecraft Lands
 
 Date: 2 September 2024
 
+Topic: Research
+
 Summary: Boeing’s Starliner is coming home empty. The honest time to judge NASA’s decision is now, before a smooth landing makes it look too cautious.
 
 We have a few days left in which to form an honest opinion of NASA’s decision to bring Boeing’s Starliner back to Earth empty. I propose to use them.

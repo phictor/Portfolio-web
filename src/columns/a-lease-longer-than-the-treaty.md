@@ -2,6 +2,8 @@ Title: A Lease Longer Than the Treaty
 
 Date: 10 March 2025
 
+Topic: Public institutions
+
 Summary: West Africans can still cross the border after three countries left ECOWAS. The harder test comes when a tailor in Kano wants a longer lease.
 
 A passport officer and a landlord can reach different conclusions about the same traveller without either of them behaving unreasonably. The officer is satisfied that the visitor may enter the country today. The landlord would like to know if the prospective tenant will still be entitled to run a business there in three years.

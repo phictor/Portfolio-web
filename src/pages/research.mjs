@@ -1,4 +1,4 @@
-import { themes, feature, numbers, note, codeRisk, table, trio } from '../components/research.mjs';
+import { path, process, bars, themes, feature, numbers, note, codeRisk, table, trio } from '../components/research.mjs';
 
 const areas = [
   {
@@ -59,10 +59,13 @@ const projects = [
       ['        total += s.ms', 24],
       ['    return total / len(samples)', 92, true]
     ])
+      + bars('Read the riskiest 20% of lines, and this share of the faulty lines is found (split by time)', [
+        ['BugsplorerPy', 80.1, true],
+        ['Bugsplorer', 75.4]
+      ])
       + table('Published results, split by time', ['Measure', 'BugsplorerPy', 'Bugsplorer'], [
         ['Balanced accuracy', '81.4%', '78.4%'],
-        ['AUROC', '0.882', '0.841'],
-        ['Recall at 20% of lines', '80.1%', '75.4%']
+        ['AUROC', '0.882', '0.841']
       ])
       + '<figcaption>The code is an illustration, not real model output. The marked line fails when the list is empty.</figcaption>'
   },
@@ -81,7 +84,14 @@ const projects = [
       ['Read the preprint', 'https://doi.org/10.2139/ssrn.7315789'],
       ['Get the code and benchmark', 'https://doi.org/10.5281/zenodo.21792316']
     ],
-    figure: '<svg id="dots" viewBox="0 0 600 300" role="img" aria-label="800 dots, one per test case: 766 filled for released answers and 34 hollow for abstentions"></svg>'
+    figure: process('How Bytechain-KG reaches an answer', [
+        ['Program', 'read as code'],
+        ['Knowledge graph', 'what refers to what'],
+        ['Proof', 'state followed step by step'],
+        ['Replay', 'the proof is checked again, separately'],
+        ['Answer or abstain', 'no valid proof, no answer']
+      ])
+      + '<svg id="dots" viewBox="0 0 600 300" role="img" aria-label="800 dots, one per test case: 766 filled for released answers and 34 hollow for abstentions"></svg>'
       + numbers([
         ['answers released', '766'],
         ['abstained', '34'],
@@ -130,10 +140,21 @@ const other = [
   }
 ];
 
+/* How the four themes fit together. */
+const map = {
+  title: 'Four questions about one change to the code',
+  steps: [
+    ['Where is it likely to fail?', 'AI-augmented software engineering', 'BugsplorerPy'],
+    ['Can the answer be proved?', 'Neuro-symbolic reasoning', 'Bytechain-KG'],
+    ['Was the change authorised?', 'Trustworthy AI and agent oversight', 'AssuranceMesh']
+  ],
+  base: ['Can we trust the tests behind all three?', 'Empirical software engineering', 'ORACLETRUST-SE, RCAEval audit and CoherencyGuard']
+};
+
 export default {
   title: 'Research',
   description: 'Research on AI-augmented software engineering, trustworthy AI, empirical software engineering and neuro-symbolic reasoning, with results and limits.',
   lead: 'A model’s output is a proposal. Someone must be able to verify it. Four themes follow from that idea.',
   scene: 'graph',
-  content: [themes(areas), ...projects.map(feature), trio('Interdisciplinary research', other)].join('\n')
+  content: [`<div>${path(map)}${themes(areas)}</div>`, ...projects.map(feature), trio('Interdisciplinary research', other)].join('\n')
 };

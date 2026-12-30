@@ -2,6 +2,8 @@ Title: Leave a Blank Week for JAMB
 
 Date: 19 May 2025
 
+Topic: Education
+
 Summary: Our examination bodies fit their timetables together so tightly that a serious error leaves no room to put it right. Reserve a week, and say so early.
 
 An examination candidate is expected to read the instructions carefully before answering the questions. The most revealing instruction issued by the Joint Admissions and Matriculation Board last week was the one asking candidates to print their examination slips again.

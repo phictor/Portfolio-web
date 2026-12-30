@@ -2,6 +2,8 @@ Title: The Caller the Computer Never Heard
 
 Date: 16 February 2026
 
+Topic: Technology
+
 Summary: Radio stations are beginning to use artificial intelligence to interpret the voices of their listeners at scale. Before turning thousands of calls into evidence of public opinion, they must investigate who and what their transcription systems have failed to understand.
 
 One of the extraordinary achievements of radio is that a person who has difficulty writing a formal letter to a public authority can nevertheless have a fairly spirited argument with its representative. A telephone conversation conducted on air may oblige somebody occupying an office in the capital to answer a question from somebody standing outside a shop in a remote town. The caller requires neither an impressive education nor a large vocabulary in the official language of the country.

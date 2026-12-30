@@ -2,6 +2,8 @@ Title: A Repair Should Not Require Your Photographs
 
 Date: 22 June 2026
 
+Topic: Technology
+
 Summary: Europe’s new repair rules are changing the conditions under which owners can maintain digital devices. Given the amount of private information those devices contain, manufacturers should also recognise the ability to obtain a repair without disclosing that information as a design challenge.
 
 There is an awkward moment in handing over a damaged telephone for repair. It occurs when an amiable person on the other side of a counter asks for the password. A device which requires a new microphone contains photographs of a family, conversations with colleagues and countless messages which had different intended audiences from the person who will be replacing the microphone.

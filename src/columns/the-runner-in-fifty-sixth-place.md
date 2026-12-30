@@ -2,6 +2,8 @@ Title: The Runner in Fifty-Sixth Place
 
 Date: 24 June 2024
 
+Topic: Culture and sport
+
 Summary: The timing sheets from the Tokyo marathon suggest a better way to watch the Refugee Olympic Team: as competitors, with tactics.
 
 By the time Tachlowini Gabriyesos reached the halfway point of the men’s marathon at the Tokyo Olympics, fifty-five other men had got there before him. A television producer who took a sudden interest in his fortunes at that moment would have had some explaining to do.

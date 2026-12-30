@@ -2,6 +2,8 @@ Title: A Household Has No Mouth
 
 Date: 21 October 2024
 
+Topic: Society
+
 Summary: A family can sit well above the poverty line while its youngest child eats almost nothing but rice. Household registers will not find that child.
 
 It would take some detective work to reconstruct a child’s supper from a receipt for the family shopping. We might establish that somebody bought fish. Thereafter the trail goes cold.

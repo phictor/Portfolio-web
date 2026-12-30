@@ -2,6 +2,8 @@ Title: Who Will Ask the Ocean’s Next Question?
 
 Date: 8 June 2026
 
+Topic: Research
+
 Summary: The High Seas Treaty offers countries a greater share of the benefits arising from marine genetic research. Its implementation should pay particular attention to who acquires the equipment, time and intellectual independence needed to make their own discoveries.
 
 A Nigerian doctoral student can acquire a collection of information about organisms that have been recovered from depths of the ocean her university has never had the equipment to visit. This is a remarkable development in the history of science. There is nothing unusual any more about embarking on a significant investigation without first undertaking an expedition.

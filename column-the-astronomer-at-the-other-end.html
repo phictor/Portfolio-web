@@ -8,7 +8,21 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta property="og:title" content="The Astronomer at the Other End | Emmanuel Adediran">
 <meta property="og:description" content="A conference poster in Cape Town let a remote visitor interrupt. That is a better test of what African researchers gain than a list of attendees.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23232f86'/%3E%3Cpath d='M3 20 9 10h14l6 10z' fill='%23e0683c'/%3E%3Cpath d='M6 20h20v7H6z' fill='%23fff'/%3E%3C/svg%3E">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://emmaadediran.vercel.app/column-the-astronomer-at-the-other-end.html">
+<meta property="og:site_name" content="Emmanuel Adediran">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://emmaadediran.vercel.app/images/share-before-phd.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Illustration of Ibadan: terracotta roofs over the hills, with Mapo Hall and Cocoa House">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="article:published_time" content="2024-08-19">
+<link rel="canonical" href="https://emmaadediran.vercel.app/column-the-astronomer-at-the-other-end.html">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23232f86'/%3E%3Cpath d='M3 20 9 10h14l6 10z' fill='%23e0683c'/%3E%3Cpath d='M6 20h20v7H6z' fill='%23fff'/%3E%3C/svg%3E" type="image/svg+xml">
+<link rel="apple-touch-icon" href="images/touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="The Adediran Perspective" href="feed.xml">
 <link rel="preload" href="fonts/rethink-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 <link rel="modulepreload" href="js/services/draw.js">
@@ -19,6 +33,8 @@
 <link rel="modulepreload" href="js/hooks/use-copy.js">
 <link rel="modulepreload" href="js/hooks/use-figures.js">
 <link rel="modulepreload" href="js/hooks/use-filter.js">
+<link rel="modulepreload" href="js/hooks/use-finder.js">
+<link rel="modulepreload" href="js/hooks/use-mail.js">
 <link rel="modulepreload" href="js/hooks/use-menu.js">
 <link rel="modulepreload" href="js/hooks/use-old-links.js">
 <link rel="modulepreload" href="js/hooks/use-scene.js">
@@ -29,7 +45,7 @@
 <header class="bar"><div class="pad">
 <a class="home" href="index.html">Emmanuel Adediran</a>
 <button type="button" id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
-<nav id="nav" aria-label="Main"><a href="research.html">Research</a><a href="teaching.html">Teaching</a><a href="publications.html">Publications</a><a href="columns.html" aria-current="page">Columns</a><a href="products.html">Products</a><a href="service.html">Service</a><a href="career.html">Career</a><a href="#contact">Contact</a></nav>
+<nav id="nav" aria-label="Main"><a href="research.html">Research</a><a href="teaching.html">Teaching</a><a href="publications.html">Publications</a><a href="columns.html" aria-current="page">Columns</a><a href="products.html">Products</a><a href="service.html">Service</a><a href="career.html">Career</a><a href="contact.html">Contact</a></nav>
 </div></header>
 <main>
 <div class="hero mini" id="top">
@@ -37,7 +53,7 @@
 <div class="title long pad"><h1>The Astronomer at the Other End</h1></div>
 <div class="band pad" id="content">
 <article class="article">
-<p class="soft">The Adediran Perspective · <time datetime="2024-08-19">19 August 2024</time> · <span>4 min read</span></p>
+<p class="soft">The Adediran Perspective · <time datetime="2024-08-19">19 August 2024</time> · <span>4 min read</span> · <a href="columns.html#research">Research</a></p>
 <p>Of all the equipment assembled in Cape Town this month for the benefit of the world’s astronomers, I have developed a particular affection for a microphone attached to a poster display.</p>
 <p>The organisers of the International Astronomical Union’s General Assembly had a good idea. A scientist would be able to stand beside a screen displaying a research poster and talk to anybody who wandered over. Each screen would also have its own Zoom room. A visitor several thousand miles away could join the conversation in front of that poster.</p>
 <p>I like the care taken to reproduce, at some technical inconvenience, one of the least formal arrangements in academic life. A poster session allows a visitor to stop the author halfway through an explanation and ask to go back to the little diagram on the left.</p>
@@ -60,12 +76,12 @@
 <details class="sources"><summary>Sources and limits</summary><div><ul><li><a href="https://www.sarao.ac.za/news/iau-xxxii-general-assembly-commences-in-cape-town/">South African Radio Astronomy Observatory · Assembly opens</a>, 7 August 2024. First African venue and the open-access announcement.</li><li><a href="https://www.gov.za/news/media-advisories/conferences-summits-seminars-and-workshops/minister-blade-nzimande-5">South African Government · Assembly advisory</a>, 5 August 2024. Dates, venue and hybrid format.</li><li><a href="https://astronomy2024.org/what-to-expect/">Organising committee · What to expect</a>, Advance guidance for August 2024, undated. The display, camera, microphone, Zoom room and ticket arrangements.</li><li><a href="https://www.iau.org/static/publications/ga_newspapers/2024/ga-2024-2.pdf#page=17">IAU · General Assembly newspaper, edition 2</a>, 7 August 2024. Contemporary programme and registration information.</li><li><a href="https://www.nature.com/articles/d41586-024-00892-1">Nature · Visa policies and researchers</a>, 26 March 2024. Financial and administrative costs of research travel.</li><li><a href="https://www.bmj.com/content/380/bmj.p78">BMJ · Visa discrimination and health conferences</a>, 23 January 2023. The Montreal meeting as a case study.</li><li><a href="https://www.sciencedirect.com/science/article/pii/S2211912424000099">Global Food Security · Moving a food conference online</a>, March 2024. Mixed-methods study of access, attendance and questions.</li><li><a href="https://www.nature.com/articles/s41893-021-00823-2">Nature Sustainability · Conference demographics</a>, 9 December 2021. How virtual formats affected the composition of audiences.</li><li><a href="https://www.sciencedirect.com/science/article/pii/S2542519621003557">The Lancet Planetary Health · Virtual events</a>, February 2022. Trade-offs between travel, participation and interaction.</li></ul>
 <p>The organiser’s guidance describes a plan. It has no visible publication day. The conversation is hypothetical and the separate food conference study does not establish outcomes in Cape Town.</p></div></details>
 </article>
-<div class="after"><p><a class="go" href="mailto:adediran.emmanuel@lcu.edu.ng?subject=Re%3A%20The%20Astronomer%20at%20the%20Other%20End">Reply by email</a></p>
+<div class="after"><p><a class="go" href="contact.html" data-mail="leunamme.narideda gn.ude.ucl" data-subject="Re: The Astronomer at the Other End">Reply by email</a></p>
 <h2>More columns</h2>
 <ol class="columns">
-<li><h2><a href="column-an-unscheduled-lunch-in-paris.html">An Unscheduled Lunch in Paris</a></h2><p>Paris made special arrangements for Paralympic spectators. The harder test is when a wheelchair user decides to go somewhere else.</p><p class="soft"><time datetime="2024-08-26">26 August 2024</time> · <span>4 min read</span></p></li>
-<li><h2><a href="column-google-gets-the-easy-questions-too.html">Google Gets the Easy Questions Too</a></h2><p>A search engine tried only after Google fails gets only the hard questions. Last week’s American judgment is a reason to compare them fairly.</p><p class="soft"><time datetime="2024-08-12">12 August 2024</time> · <span>4 min read</span></p></li>
-<li><h2><a href="column-a-landing-right-has-a-time-of-day.html">A Landing Right Has a Time of Day</a></h2><p>A Lagos to London flight depends on journeys that never appear on its ticket. The hour of a landing right matters as much as the airport.</p><p class="soft"><time datetime="2024-08-05">5 August 2024</time> · <span>4 min read</span></p></li>
+<li data-topic="society"><h2><a href="column-an-unscheduled-lunch-in-paris.html">An Unscheduled Lunch in Paris</a></h2><p>Paris made special arrangements for Paralympic spectators. The harder test is when a wheelchair user decides to go somewhere else.</p><p class="soft"><time datetime="2024-08-26">26 August 2024</time> · <span>4 min read</span> · <a href="columns.html#society">Society</a></p></li>
+<li data-topic="technology"><h2><a href="column-google-gets-the-easy-questions-too.html">Google Gets the Easy Questions Too</a></h2><p>A search engine tried only after Google fails gets only the hard questions. Last week’s American judgment is a reason to compare them fairly.</p><p class="soft"><time datetime="2024-08-12">12 August 2024</time> · <span>4 min read</span> · <a href="columns.html#technology">Technology</a></p></li>
+<li data-topic="work-and-money"><h2><a href="column-a-landing-right-has-a-time-of-day.html">A Landing Right Has a Time of Day</a></h2><p>A Lagos to London flight depends on journeys that never appear on its ticket. The hour of a landing right matters as much as the airport.</p><p class="soft"><time datetime="2024-08-05">5 August 2024</time> · <span>4 min read</span> · <a href="columns.html#work-and-money">Work and money</a></p></li>
 </ol>
 <p><a class="go" href="columns.html">All columns</a></p></div>
 </div>
@@ -73,8 +89,8 @@
 </main>
 <footer id="contact">
 <div class="in pad"><h2>Let’s work on something together</h2>
-<p class="lead">Write to me about research collaboration, supervision, training or a product idea.</p>
-<a class="mail" href="mailto:adediran.emmanuel@lcu.edu.ng">adediran.emmanuel@lcu.edu.ng</a>
+<p class="lead">Write to me about research collaboration, supervision, a talk or a product idea. <a href="contact.html">What to put in your message</a></p>
+<a class="mail" href="contact.html" data-mail="leunamme.narideda gn.ude.ucl" data-show>adediran.emmanuel at lcu.edu.ng</a>
 <button type="button" class="btn" id="copy" aria-live="polite">Copy address</button>
 <div class="links"><a href="https://scholar.google.com/citations?hl=en&amp;user=i-OIwjIAAAAJ">Google Scholar</a><a href="https://orcid.org/0000-0002-4064-4607">ORCID</a><a href="https://www.researchgate.net/profile/Emmanuel-Adediran-5">ResearchGate</a><a href="https://www.linkedin.com/in/emmanuel-adediran-162160100">LinkedIn</a><a href="https://github.com/phictor">GitHub</a><a href="#top">Back to top</a></div>
 <p class="legal"><span>Dr Emmanuel Adebowale Adediran, Department of Software Engineering, Lead City University, Ibadan, Nigeria</span> <span>Convener, Centre for Technology, Innovation and Advanced Research Development (CTIARD)</span> <span>© 2026 Emmanuel Adediran</span> <a href="privacy.html">Privacy, terms and accessibility</a></p></div>

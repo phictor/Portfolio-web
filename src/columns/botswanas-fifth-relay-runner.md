@@ -2,6 +2,8 @@ Title: Botswana’s Fifth Relay Runner
 
 Date: 22 September 2025
 
+Topic: Culture and sport
+
 Summary: The four men who took Botswana to a world relay title in Tokyo on Sunday were a little slower than the four who won their heat on Saturday. One name disappears between the two lists. It deserves to be remembered.
 
 There is a small difficulty in deciding which of Botswana’s two excellent men’s relay teams to congratulate this morning. One of them won the world championship. The other ran faster.

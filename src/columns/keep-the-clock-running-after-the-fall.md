@@ -2,6 +2,8 @@ Title: Keep the Clock Running After the Fall
 
 Date: 18 August 2025
 
+Topic: Technology
+
 Summary: At Beijing’s robot games a handler could lift a fallen runner while the clock kept running. Buyers of robots should count the helper’s minutes too.
 
 In the rules for a running race in Beijing last weekend, there was a provision for what would happen if a competitor fell down and needed to be put back on its feet. A handler could ask the referee for permission to go on to the track. The clock would keep running.

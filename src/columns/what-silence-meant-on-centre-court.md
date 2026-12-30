@@ -2,6 +2,8 @@ Title: What Silence Meant on Centre Court
 
 Date: 14 July 2025
 
+Topic: Technology
+
 Summary: A ball landed out at Wimbledon and the electronic official said nothing. A silent system may have found no fault, or may not have been looking.
 
 For a few uncomfortable moments at Wimbledon this month, the ball was out and the silence was in.

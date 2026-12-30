@@ -8,7 +8,21 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta property="og:title" content="An Apprenticeship in the Marsh | Emmanuel Adediran, PhD">
 <meta property="og:description" content="The restoration of a Finnish wetland illustrates a frequently neglected aspect of conservation: people who know how a landscape changes through the seasons. Protecting their capacity to notice and interpret change can be as important as conserving the physical habitat.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23232f86'/%3E%3Cpath d='M3 20 9 10h14l6 10z' fill='%23e0683c'/%3E%3Cpath d='M6 20h20v7H6z' fill='%23fff'/%3E%3C/svg%3E">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://emmaadediran.vercel.app/column-an-apprenticeship-in-the-marsh.html">
+<meta property="og:site_name" content="Emmanuel Adediran">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://emmaadediran.vercel.app/images/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Illustration of Ibadan: terracotta roofs over the hills, with Mapo Hall and Cocoa House">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="article:published_time" content="2026-02-02">
+<link rel="canonical" href="https://emmaadediran.vercel.app/column-an-apprenticeship-in-the-marsh.html">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23232f86'/%3E%3Cpath d='M3 20 9 10h14l6 10z' fill='%23e0683c'/%3E%3Cpath d='M6 20h20v7H6z' fill='%23fff'/%3E%3C/svg%3E" type="image/svg+xml">
+<link rel="apple-touch-icon" href="images/touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="The Adediran Perspective" href="feed.xml">
 <link rel="preload" href="fonts/rethink-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 <link rel="modulepreload" href="js/services/draw.js">
@@ -19,6 +33,8 @@
 <link rel="modulepreload" href="js/hooks/use-copy.js">
 <link rel="modulepreload" href="js/hooks/use-figures.js">
 <link rel="modulepreload" href="js/hooks/use-filter.js">
+<link rel="modulepreload" href="js/hooks/use-finder.js">
+<link rel="modulepreload" href="js/hooks/use-mail.js">
 <link rel="modulepreload" href="js/hooks/use-menu.js">
 <link rel="modulepreload" href="js/hooks/use-old-links.js">
 <link rel="modulepreload" href="js/hooks/use-scene.js">
@@ -29,7 +45,7 @@
 <header class="bar"><div class="pad">
 <a class="home" href="index.html">Emmanuel Adediran</a>
 <button type="button" id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
-<nav id="nav" aria-label="Main"><a href="research.html">Research</a><a href="teaching.html">Teaching</a><a href="publications.html">Publications</a><a href="columns.html" aria-current="page">Columns</a><a href="products.html">Products</a><a href="service.html">Service</a><a href="career.html">Career</a><a href="#contact">Contact</a></nav>
+<nav id="nav" aria-label="Main"><a href="research.html">Research</a><a href="teaching.html">Teaching</a><a href="publications.html">Publications</a><a href="columns.html" aria-current="page">Columns</a><a href="products.html">Products</a><a href="service.html">Service</a><a href="career.html">Career</a><a href="contact.html">Contact</a></nav>
 </div></header>
 <main>
 <div class="hero mini" id="top">
@@ -37,7 +53,7 @@
 <div class="title long pad"><h1>An Apprenticeship in the Marsh</h1></div>
 <div class="band pad" id="content">
 <article class="article">
-<p class="soft">The Adediran Perspective · <time datetime="2026-02-02">2 February 2026</time> · <span>5 min read</span></p>
+<p class="soft">The Adediran Perspective · <time datetime="2026-02-02">2 February 2026</time> · <span>5 min read</span> · <a href="columns.html#environment">Environment</a></p>
 <p>Dead fish in a river might first appear in the notebook of a scientist, in a report to a regulatory authority or in the course of somebody making his supper. In the Finnish region of North Karelia in 2010, it was the people who fished the Jukajoki River who were in a position to observe what was going wrong with it.</p>
 <p>Upstream lay Linnunsuo, an area mined for peat between 1982 and 2010. Acidic discharge from the mining operation was implicated in the deaths of fish. The fishermen, working with village leaders in Selkie, successfully pressed for mining to be suspended. An extensive restoration project subsequently developed in the area. The cooperative Snowchange purchased the wetland site in 2017 as part of this endeavour.</p>
 <p>The episode appears in the US National Oceanic and Atmospheric Administration’s Arctic Report Card for 2023. There are also two earlier studies by Tero Mustonen which are well worth reading together. One, published in Fennia in 2013, draws on local oral histories to examine the transformation of the landscape. The other, in Ambio, examines the considerable differences between what institutions with authority over the area understood to be happening and what the villagers reported.</p>
@@ -58,12 +74,12 @@
 <details class="sources"><summary>Sources and limits</summary><div><ul><li><a href="https://www.ramsar.org/news/world-wetlands-day-2026-materials-now-available">Convention on Wetlands · World Wetlands Day materials</a>, 25 November 2025. Theme and date announced in advance.</li><li><a href="https://arctic.noaa.gov/report-card/report-card-2023/peatlands-and-associated-boreal-forests-of-finland-under-restoration/">NOAA · Arctic Report Card 2023</a>, 2023. Linnunsuo peat mining, fish mortality, restoration programme and community involvement.</li><li><a href="https://fennia.journal.fi/article/download/7637/6607/23750#page=9">Mustonen · Oral histories as a baseline of landscape restoration, Fennia</a>, 2013. Fieldwork on oral histories, fish deaths and intergenerational fishing knowledge.</li><li><a href="https://pubmed.ncbi.nlm.nih.gov/23852881/">Mustonen · Power discourses of fish death, Ambio</a>, March 2014. Institutional and local accounts of Jukajoki damage.</li><li><a href="https://www.iccaconsortium.org/2020/09/16/community-restoration-jukajoki-basin-boreal-territories-of-life/">ICCA Consortium · Community-led restoration</a>, 16 September 2020. Rewetting and purchase; proposed locally grounded monitoring.</li><li><a href="https://www.sciencedirect.com/science/article/pii/S1873965218301427">Mustonen and Kontkanen · Safe places, Polar Science</a>, September 2019. Five-year monitoring and study conclusions.</li><li><a href="https://eprints.gouni.edu.ng/5446/1/3.Flood%20risks%20to%20urban%20development%202021c.pdf#page=13">Obiefuna and colleagues · Scientific African 12, e00787</a>, 2021. Modelled flood risks and conversion of coastal wetlands in Lekki.</li><li><a href="https://punchng.com/lagos-suspends-wetlands-reclamation-projects-over-environmental-concerns/">Punch · Lagos suspends wetlands reclamation projects</a>, 18 September 2025. Government announcement and stated grounds.</li><li><a href="https://www.ramsar.org/sites/default/files/documents/library/key_res_vii.08e.pdf#page=5">Convention on Wetlands · Resolution VII.8</a>, May 1999. Guidance on community participation in management.</li><li><a href="https://www.ramsar.org/sites/default/files/2025-09/GWO2025_Eng_Rev.1.pdf#page=11">Convention on Wetlands · Global Wetland Outlook</a>, 2025. Background on the extent and patterns of wetland degradation.</li></ul>
 <p>The Finnish case suggests possibilities rather than proving a universal intervention effect; no claims are made about the status of specific Lagos projects beyond the September announcement.</p></div></details>
 </article>
-<div class="after"><p><a class="go" href="mailto:adediran.emmanuel@lcu.edu.ng?subject=Re%3A%20An%20Apprenticeship%20in%20the%20Marsh">Reply by email</a></p>
+<div class="after"><p><a class="go" href="contact.html" data-mail="leunamme.narideda gn.ude.ucl" data-subject="Re: An Apprenticeship in the Marsh">Reply by email</a></p>
 <h2>More columns</h2>
 <ol class="columns">
-<li><h2><a href="column-the-olympics-need-two-construction-diaries.html">The Olympics Need Two Construction Diaries</a></h2><p>The dispersed Winter Olympics in Italy offer a promising alternative to building entire sporting districts from scratch. Their long-term value, however, should be judged against the investment programme Italy would have pursued without the Games, including projects that were displaced.</p><p class="soft"><time datetime="2026-02-09">9 February 2026</time> · <span>5 min read</span></p></li>
-<li><h2><a href="column-who-gets-the-sunshine-at-noon.html">Who Gets the Sunshine at Noon?</a></h2><p>Once a block of flats acquires solar panels, its residents face a small constitutional problem. The people who contributed equally to the installation may have very different opportunities to be at home while the investment is earning its keep.</p><p class="soft"><time datetime="2026-01-26">26 January 2026</time> · <span>4 min read</span></p></li>
-<li><h2><a href="column-before-wikipedia-can-know-about-ibadan.html">Before Wikipedia Can Know About Ibadan</a></h2><p>At twenty-five, Wikipedia has a demanding birthday request for Nigerian publishers. An encyclopaedia that depends on reliable published work can inherit the silences of a local newspaper as faithfully as it reproduces the paper’s discoveries.</p><p class="soft"><time datetime="2026-01-19">19 January 2026</time> · <span>4 min read</span></p></li>
+<li data-topic="culture-and-sport"><h2><a href="column-the-olympics-need-two-construction-diaries.html">The Olympics Need Two Construction Diaries</a></h2><p>The dispersed Winter Olympics in Italy offer a promising alternative to building entire sporting districts from scratch. Their long-term value, however, should be judged against the investment programme Italy would have pursued without the Games, including projects that were displaced.</p><p class="soft"><time datetime="2026-02-09">9 February 2026</time> · <span>5 min read</span> · <a href="columns.html#culture-and-sport">Culture and sport</a></p></li>
+<li data-topic="environment"><h2><a href="column-who-gets-the-sunshine-at-noon.html">Who Gets the Sunshine at Noon?</a></h2><p>Once a block of flats acquires solar panels, its residents face a small constitutional problem. The people who contributed equally to the installation may have very different opportunities to be at home while the investment is earning its keep.</p><p class="soft"><time datetime="2026-01-26">26 January 2026</time> · <span>4 min read</span> · <a href="columns.html#environment">Environment</a></p></li>
+<li data-topic="technology"><h2><a href="column-before-wikipedia-can-know-about-ibadan.html">Before Wikipedia Can Know About Ibadan</a></h2><p>At twenty-five, Wikipedia has a demanding birthday request for Nigerian publishers. An encyclopaedia that depends on reliable published work can inherit the silences of a local newspaper as faithfully as it reproduces the paper’s discoveries.</p><p class="soft"><time datetime="2026-01-19">19 January 2026</time> · <span>4 min read</span> · <a href="columns.html#technology">Technology</a></p></li>
 </ol>
 <p><a class="go" href="columns.html">All columns</a></p></div>
 </div>
@@ -71,8 +87,8 @@
 </main>
 <footer id="contact">
 <div class="in pad"><h2>Let’s work on something together</h2>
-<p class="lead">Write to me about research collaboration, supervision, training or a product idea.</p>
-<a class="mail" href="mailto:adediran.emmanuel@lcu.edu.ng">adediran.emmanuel@lcu.edu.ng</a>
+<p class="lead">Write to me about research collaboration, supervision, a talk or a product idea. <a href="contact.html">What to put in your message</a></p>
+<a class="mail" href="contact.html" data-mail="leunamme.narideda gn.ude.ucl" data-show>adediran.emmanuel at lcu.edu.ng</a>
 <button type="button" class="btn" id="copy" aria-live="polite">Copy address</button>
 <div class="links"><a href="https://scholar.google.com/citations?hl=en&amp;user=i-OIwjIAAAAJ">Google Scholar</a><a href="https://orcid.org/0000-0002-4064-4607">ORCID</a><a href="https://www.researchgate.net/profile/Emmanuel-Adediran-5">ResearchGate</a><a href="https://www.linkedin.com/in/emmanuel-adediran-162160100">LinkedIn</a><a href="https://github.com/phictor">GitHub</a><a href="#top">Back to top</a></div>
 <p class="legal"><span>Dr Emmanuel Adebowale Adediran, Department of Software Engineering, Lead City University, Ibadan, Nigeria</span> <span>Convener, Centre for Technology, Innovation and Advanced Research Development (CTIARD)</span> <span>© 2026 Emmanuel Adediran</span> <a href="privacy.html">Privacy, terms and accessibility</a></p></div>

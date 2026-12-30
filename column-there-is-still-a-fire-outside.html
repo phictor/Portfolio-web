@@ -8,7 +8,21 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta property="og:title" content="There Is Still a Fire Outside | Emmanuel Adediran, PhD">
 <meta property="og:description" content="Distributing cooking equipment can be an important development achievement, but ownership tells us very little about everyday use. Evidence from Ghana and an international trial points towards a more demanding test of clean cooking policy.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23232f86'/%3E%3Cpath d='M3 20 9 10h14l6 10z' fill='%23e0683c'/%3E%3Cpath d='M6 20h20v7H6z' fill='%23fff'/%3E%3C/svg%3E">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://emmaadediran.vercel.app/column-there-is-still-a-fire-outside.html">
+<meta property="og:site_name" content="Emmanuel Adediran">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://emmaadediran.vercel.app/images/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Illustration of Ibadan: terracotta roofs over the hills, with Mapo Hall and Cocoa House">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="article:published_time" content="2026-03-16">
+<link rel="canonical" href="https://emmaadediran.vercel.app/column-there-is-still-a-fire-outside.html">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23232f86'/%3E%3Cpath d='M3 20 9 10h14l6 10z' fill='%23e0683c'/%3E%3Cpath d='M6 20h20v7H6z' fill='%23fff'/%3E%3C/svg%3E" type="image/svg+xml">
+<link rel="apple-touch-icon" href="images/touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="The Adediran Perspective" href="feed.xml">
 <link rel="preload" href="fonts/rethink-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 <link rel="modulepreload" href="js/services/draw.js">
@@ -19,6 +33,8 @@
 <link rel="modulepreload" href="js/hooks/use-copy.js">
 <link rel="modulepreload" href="js/hooks/use-figures.js">
 <link rel="modulepreload" href="js/hooks/use-filter.js">
+<link rel="modulepreload" href="js/hooks/use-finder.js">
+<link rel="modulepreload" href="js/hooks/use-mail.js">
 <link rel="modulepreload" href="js/hooks/use-menu.js">
 <link rel="modulepreload" href="js/hooks/use-old-links.js">
 <link rel="modulepreload" href="js/hooks/use-scene.js">
@@ -29,7 +45,7 @@
 <header class="bar"><div class="pad">
 <a class="home" href="index.html">Emmanuel Adediran</a>
 <button type="button" id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
-<nav id="nav" aria-label="Main"><a href="research.html">Research</a><a href="teaching.html">Teaching</a><a href="publications.html">Publications</a><a href="columns.html" aria-current="page">Columns</a><a href="products.html">Products</a><a href="service.html">Service</a><a href="career.html">Career</a><a href="#contact">Contact</a></nav>
+<nav id="nav" aria-label="Main"><a href="research.html">Research</a><a href="teaching.html">Teaching</a><a href="publications.html">Publications</a><a href="columns.html" aria-current="page">Columns</a><a href="products.html">Products</a><a href="service.html">Service</a><a href="career.html">Career</a><a href="contact.html">Contact</a></nav>
 </div></header>
 <main>
 <div class="hero mini" id="top">
@@ -37,7 +53,7 @@
 <div class="title long pad"><h1>There Is Still a Fire Outside</h1></div>
 <div class="band pad" id="content">
 <article class="article">
-<p class="soft">The Adediran Perspective · <time datetime="2026-03-16">16 March 2026</time> · <span>5 min read</span></p>
+<p class="soft">The Adediran Perspective · <time datetime="2026-03-16">16 March 2026</time> · <span>5 min read</span> · <a href="columns.html#society">Society</a></p>
 <p>A household in northern Ghana is an exacting place to test the performance of a new cooking appliance. Consider a gasifier stove designed to burn biomass more efficiently. Its technical specification is impressive. But what if a component fails during the preparation of the staple dish on which the family depends? Or what if the stove works well for certain sauces but its owner finds it unsuitable for stirring tuo zaafi?</p>
 <p>These were among the difficulties encountered in a research project in northern Ghana whose results were published in Energy Policy in 2019. Investigators examined the adoption of two types of improved biomass stove. They found that the simpler rocket stove was used at a higher rate than its more technologically sophisticated counterpart. Households had obtained the stoves free of charge, yet continued to use traditional cooking arrangements extensively. The difficulty was not simply the initial price of modern equipment.</p>
 <p>The World Health Organization reported in December that around 2.1 billion people still use polluting fuels and technologies for cooking. The scale of the resulting exposure has attracted considerable international attention. In May 2024 an international summit convened in Paris mobilised $2.2 billion in financial pledges specifically to increase access to clean cooking in Africa. The International Energy Agency is among the organisations trying to establish what the transition would require in the way of equipment, distribution networks and investment.</p>
@@ -57,12 +73,12 @@
 <details class="sources"><summary>Sources and limits</summary><div><ul><li><a href="https://www.sciencedirect.com/science/article/pii/S0301421518308036">Energy Policy · Adoption of improved biomass stoves in Ghana</a>, July 2019. Stove preferences, suitability for preparing tuo zaafi and maintenance difficulties.</li><li><a href="https://www.sciencedirect.com/science/article/abs/pii/S0973082616302137">Energy for Sustainable Development · Assessment of stove stacking</a>, October 2016. Direct and survey measurement of continued traditional stove usage.</li><li><a href="https://www.iea.org/news/landmark-summit-mobilises-22-billion-to-make-2024-a-turning-point-for-clean-cooking-access-in-africa">IEA · Paris summit financing announcement</a>, 14 May 2024. The $2.2 billion pledged for African clean cooking.</li><li><a href="https://www.who.int/news-room/fact-sheets/detail/household-air-pollution-and-health">WHO · Household air pollution</a>, 16 December 2025. Estimate of the global population cooking with polluting fuels and devices.</li><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10327189/">HAPIN · Fidelity and adherence</a>, 2023. Four-country fuel, maintenance and behavioural intervention design.</li><li><a href="https://www.nejm.org/doi/full/10.1056/NEJMoa2206734">New England Journal of Medicine · LPG and birth weight</a>, 2022. The birth-weight result and trial design.</li><li><a href="https://www.iea.org/reports/universal-access-to-clean-cooking-in-africa/executive-summary">IEA · Universal Access to Clean Cooking in Africa</a>, 2025. Capital requirements including fuel supply infrastructure.</li><li><a href="https://www.worldbank.org/en/brief/2020/09/24/fact-sheet-multi-tier-framework-for-cooking">World Bank · Multi-Tier Framework for Cooking</a>, 24 September 2020. Multiple access criteria beyond initial equipment acquisition.</li></ul>
 <p>Ghana studies examined improved biomass stoves, which must not be confused with stoves demonstrably meeting WHO clean-cooking emissions criteria. HAPIN findings are endpoint-specific.</p></div></details>
 </article>
-<div class="after"><p><a class="go" href="mailto:adediran.emmanuel@lcu.edu.ng?subject=Re%3A%20There%20Is%20Still%20a%20Fire%20Outside">Reply by email</a></p>
+<div class="after"><p><a class="go" href="contact.html" data-mail="leunamme.narideda gn.ude.ucl" data-subject="Re: There Is Still a Fire Outside">Reply by email</a></p>
 <h2>More columns</h2>
 <ol class="columns">
-<li><h2><a href="column-the-medicine-we-hope-to-leave-unused.html">The Medicine We Hope to Leave Unused</a></h2><p>Britain’s experiment in paying for particular antibiotics independently of the quantity prescribed challenges conventional pharmaceutical economics. The larger question is how to reward genuinely useful discoveries while ensuring that the treatments reach patients in poorer countries.</p><p class="soft"><time datetime="2026-03-23">23 March 2026</time> · <span>5 min read</span></p></li>
-<li><h2><a href="column-a-land-register-for-two.html">A Land Register for Two</a></h2><p>International Women’s Day provides an occasion to examine who enters the land registry and on whose authority. Evidence from East Africa suggests that the apparently mundane design of registration procedures can make a consequential difference to women’s economic security.</p><p class="soft"><time datetime="2026-03-09">9 March 2026</time> · <span>5 min read</span></p></li>
-<li><h2><a href="column-the-form-nobody-can-submit.html">The Form Nobody Can Submit</a></h2><p>Public institutions can have attractive websites and inaccessible services. A more useful measure of digital inclusion is whether a person can complete an important transaction independently, including the difficult moments which occur after something goes wrong.</p><p class="soft"><time datetime="2026-03-02">2 March 2026</time> · <span>4 min read</span></p></li>
+<li data-topic="society"><h2><a href="column-the-medicine-we-hope-to-leave-unused.html">The Medicine We Hope to Leave Unused</a></h2><p>Britain’s experiment in paying for particular antibiotics independently of the quantity prescribed challenges conventional pharmaceutical economics. The larger question is how to reward genuinely useful discoveries while ensuring that the treatments reach patients in poorer countries.</p><p class="soft"><time datetime="2026-03-23">23 March 2026</time> · <span>5 min read</span> · <a href="columns.html#society">Society</a></p></li>
+<li data-topic="public-institutions"><h2><a href="column-a-land-register-for-two.html">A Land Register for Two</a></h2><p>International Women’s Day provides an occasion to examine who enters the land registry and on whose authority. Evidence from East Africa suggests that the apparently mundane design of registration procedures can make a consequential difference to women’s economic security.</p><p class="soft"><time datetime="2026-03-09">9 March 2026</time> · <span>5 min read</span> · <a href="columns.html#public-institutions">Public institutions</a></p></li>
+<li data-topic="public-institutions"><h2><a href="column-the-form-nobody-can-submit.html">The Form Nobody Can Submit</a></h2><p>Public institutions can have attractive websites and inaccessible services. A more useful measure of digital inclusion is whether a person can complete an important transaction independently, including the difficult moments which occur after something goes wrong.</p><p class="soft"><time datetime="2026-03-02">2 March 2026</time> · <span>4 min read</span> · <a href="columns.html#public-institutions">Public institutions</a></p></li>
 </ol>
 <p><a class="go" href="columns.html">All columns</a></p></div>
 </div>
@@ -70,8 +86,8 @@
 </main>
 <footer id="contact">
 <div class="in pad"><h2>Let’s work on something together</h2>
-<p class="lead">Write to me about research collaboration, supervision, training or a product idea.</p>
-<a class="mail" href="mailto:adediran.emmanuel@lcu.edu.ng">adediran.emmanuel@lcu.edu.ng</a>
+<p class="lead">Write to me about research collaboration, supervision, a talk or a product idea. <a href="contact.html">What to put in your message</a></p>
+<a class="mail" href="contact.html" data-mail="leunamme.narideda gn.ude.ucl" data-show>adediran.emmanuel at lcu.edu.ng</a>
 <button type="button" class="btn" id="copy" aria-live="polite">Copy address</button>
 <div class="links"><a href="https://scholar.google.com/citations?hl=en&amp;user=i-OIwjIAAAAJ">Google Scholar</a><a href="https://orcid.org/0000-0002-4064-4607">ORCID</a><a href="https://www.researchgate.net/profile/Emmanuel-Adediran-5">ResearchGate</a><a href="https://www.linkedin.com/in/emmanuel-adediran-162160100">LinkedIn</a><a href="https://github.com/phictor">GitHub</a><a href="#top">Back to top</a></div>
 <p class="legal"><span>Dr Emmanuel Adebowale Adediran, Department of Software Engineering, Lead City University, Ibadan, Nigeria</span> <span>Convener, Centre for Technology, Innovation and Advanced Research Development (CTIARD)</span> <span>© 2026 Emmanuel Adediran</span> <a href="privacy.html">Privacy, terms and accessibility</a></p></div>

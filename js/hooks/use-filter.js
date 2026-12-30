@@ -1,6 +1,6 @@
 /* The publication filter. It opens on the selection; without scripts the full list shows. */
 export function useFilter() {
-  const tabs = [...document.querySelectorAll('.tabs button')], groups = [...document.querySelectorAll('.year')];
+  const tabs = [...document.querySelectorAll('.list .tabs button')], groups = [...document.querySelectorAll('.year')];
   if (!tabs.length) return;
   function show(tab) {
     tabs.forEach(t => t.setAttribute('aria-pressed', t === tab));

@@ -2,6 +2,8 @@ Title: Fifty Cardinals Without a Vote
 
 Date: 5 May 2025
 
+Topic: Public institutions
+
 Summary: Fifty cardinals too old to vote still sat with those who will choose the next pope. Anyone planning a retirement could learn from the arrangement.
 
 On Saturday morning in Rome, 177 cardinals attended a meeting to discuss the affairs of the Catholic Church. Of those present, 127 were entitled to vote in the forthcoming election of a pope. I have been trying to imagine the pleasure, and the occasional frustration, of being one of the other fifty.

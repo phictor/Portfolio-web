@@ -2,6 +2,8 @@ Title: A Library Just Beyond Closing Time
 
 Date: 21 April 2025
 
+Topic: Culture and sport
+
 Summary: Rio de Janeiro becomes World Book Capital this week. Its librarians could ask what people would borrow if they could get there before closing.
 
 A librarian knows a surprising amount about the people who come through the door. She can tell which books they take home, which they leave half-read on a table and how often somebody enquires about the latest detective novel. A person who arrives eleven minutes after closing can leave a fainter impression.

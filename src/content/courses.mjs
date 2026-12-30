@@ -71,8 +71,8 @@ export const courseGroups = [
     ]
   },
   {
-    title: 'Postgraduate Teaching and Research Supervision',
-    text: 'Advanced courses in software engineering and computing, and the research I supervise.',
+    title: 'Postgraduate Teaching',
+    text: 'Advanced courses in software engineering and computing.',
     courses: [
       ['CSC 602', 'Compiler Design'],
       ['CSC 612', 'Computer Architecture and Organisation'],
@@ -85,21 +85,19 @@ export const courseGroups = [
       ['SEN 708', 'Software Engineering'],
       ['SEN 808', 'Software Engineering'],
       ['RDG 703', 'Advanced Computing in Health Sciences']
-    ],
-    supervision: {
-      text: 'I supervise undergraduate, master’s and doctoral research, from research methods and experimental evaluation to implementation and thesis writing. Areas I supervise:',
-      areas: [
-        'Software fault prediction and program analysis',
-        'Verification of AI-written code',
-        'Trustworthy AI and responsible machine learning',
-        'Benchmark design and the evaluation of AI models',
-        'Software testing, architecture and reproducibility'
-      ]
-    }
+    ]
   }
 ];
 
 const codes = courseGroups.flatMap(g => g.courses.map(c => c[0]));
 const twice = codes.find((c, i) => codes.indexOf(c) !== i);
 if (twice) throw new Error(`src/content/courses.mjs lists ${twice} twice`);
+export const supervision = [
+  'Software fault prediction and program analysis',
+  'Verification of AI-written code',
+  'Trustworthy AI and responsible machine learning',
+  'Benchmark design and the evaluation of AI models',
+  'Software testing, architecture and reproducibility'
+];
+
 export const courseCount = codes.length;

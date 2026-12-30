@@ -2,6 +2,8 @@ Title: The Bee That Makes No Honey
 
 Date: 26 May 2025
 
+Topic: Environment
+
 Summary: A jar of honey shows what a beekeeper has achieved. It says little about the wild bees that do much of the work in the orchard.
 
 A company wishing to do something for the environment has an excellent reason to prefer a beehive to a patch of bare earth. At the end of the financial year the chairman can present each member of the board with a small jar of honey. I cannot see what he could offer them from the patch of earth.

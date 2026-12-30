@@ -2,6 +2,8 @@ Title: The Astronomer at the Other End
 
 Date: 19 August 2024
 
+Topic: Research
+
 Summary: A conference poster in Cape Town let a remote visitor interrupt. That is a better test of what African researchers gain than a list of attendees.
 
 Of all the equipment assembled in Cape Town this month for the benefit of the world’s astronomers, I have developed a particular affection for a microphone attached to a poster display.

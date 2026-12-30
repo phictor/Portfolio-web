@@ -8,7 +8,21 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta property="og:title" content="A Ship’s Last Owner Needs Its History | Emmanuel Adediran">
 <meta property="og:description" content="A ship changes hands many times before somebody is paid to break it up. A new convention gives that last worker a claim on the ship’s records.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23232f86'/%3E%3Cpath d='M3 20 9 10h14l6 10z' fill='%23e0683c'/%3E%3Cpath d='M6 20h20v7H6z' fill='%23fff'/%3E%3C/svg%3E">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://emmaadediran.vercel.app/column-a-ships-last-owner-needs-its-history.html">
+<meta property="og:site_name" content="Emmanuel Adediran">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://emmaadediran.vercel.app/images/share-before-phd.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Illustration of Ibadan: terracotta roofs over the hills, with Mapo Hall and Cocoa House">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="article:published_time" content="2025-06-30">
+<link rel="canonical" href="https://emmaadediran.vercel.app/column-a-ships-last-owner-needs-its-history.html">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23232f86'/%3E%3Cpath d='M3 20 9 10h14l6 10z' fill='%23e0683c'/%3E%3Cpath d='M6 20h20v7H6z' fill='%23fff'/%3E%3C/svg%3E" type="image/svg+xml">
+<link rel="apple-touch-icon" href="images/touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="The Adediran Perspective" href="feed.xml">
 <link rel="preload" href="fonts/rethink-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 <link rel="modulepreload" href="js/services/draw.js">
@@ -19,6 +33,8 @@
 <link rel="modulepreload" href="js/hooks/use-copy.js">
 <link rel="modulepreload" href="js/hooks/use-figures.js">
 <link rel="modulepreload" href="js/hooks/use-filter.js">
+<link rel="modulepreload" href="js/hooks/use-finder.js">
+<link rel="modulepreload" href="js/hooks/use-mail.js">
 <link rel="modulepreload" href="js/hooks/use-menu.js">
 <link rel="modulepreload" href="js/hooks/use-old-links.js">
 <link rel="modulepreload" href="js/hooks/use-scene.js">
@@ -29,7 +45,7 @@
 <header class="bar"><div class="pad">
 <a class="home" href="index.html">Emmanuel Adediran</a>
 <button type="button" id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
-<nav id="nav" aria-label="Main"><a href="research.html">Research</a><a href="teaching.html">Teaching</a><a href="publications.html">Publications</a><a href="columns.html" aria-current="page">Columns</a><a href="products.html">Products</a><a href="service.html">Service</a><a href="career.html">Career</a><a href="#contact">Contact</a></nav>
+<nav id="nav" aria-label="Main"><a href="research.html">Research</a><a href="teaching.html">Teaching</a><a href="publications.html">Publications</a><a href="columns.html" aria-current="page">Columns</a><a href="products.html">Products</a><a href="service.html">Service</a><a href="career.html">Career</a><a href="contact.html">Contact</a></nav>
 </div></header>
 <main>
 <div class="hero mini" id="top">
@@ -37,7 +53,7 @@
 <div class="title long pad"><h1>A Ship’s Last Owner Needs Its History</h1></div>
 <div class="band pad" id="content">
 <article class="article">
-<p class="soft">The Adediran Perspective · <time datetime="2025-06-30">30 June 2025</time> · <span>4 min read</span></p>
+<p class="soft">The Adediran Perspective · <time datetime="2025-06-30">30 June 2025</time> · <span>4 min read</span> · <a href="columns.html#work-and-money">Work and money</a></p>
 <p>A person buying a ship for a final voyage is entitled to ask how well its engines have been maintained. A person paid to take the same ship apart has an equally good reason to ask what went into the walls when the engines were last repaired.</p>
 <p>The first question is likely to interest the previous owner. The second may be of no particular concern to him by the time somebody has occasion to ask it.</p>
 <p>Last Thursday the Hong Kong Convention on ship recycling entered into force. It was adopted in 2009. The International Maritime Organization describes requirements for ships and the facilities that take them apart, as well as obligations on the governments responsible for enforcing the rules. Among the provisions is an inventory of hazardous materials. The convention gives an international standing to information that might otherwise look to an owner like the least valuable part of a ship’s papers.</p>
@@ -56,12 +72,12 @@
 <details class="sources"><summary>Sources and limits</summary><div><ul><li><a href="https://www.imo.org/en/mediacentre/pressbriefings/pages/hong-kong-convention-entry-into-force.aspx">International Maritime Organization · Entry into force</a>, 26 June 2025. Effective date, scope and institutional obligations.</li><li><a href="https://www.imo.org/en/about/conventions/pages/the-hong-kong-international-convention-for-the-safe-and-environmentally-sound-recycling-of-ships.aspx">International Maritime Organization · Convention overview</a>, 2009 text and adoption history. Original instrument and its stated purpose.</li><li><a href="https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MEPCDocuments/MEPC.379%2880%29.pdf#page=4">IMO Marine Environment Protection Committee · Resolution 379(80)</a>, 7 July 2023. Development, upkeep and documentation of inventories.</li><li><a href="https://eur-lex.europa.eu/eli/reg/2013/1257/2018-07-04/eng">European Union · Consolidated ship recycling regulation</a>, 4 July 2018. Regional requirements for inventories and changes.</li><li><a href="https://shipbreakingplatform.org/hong-kong-conventions-provides-no-roadmap-for-sustainable-recycling/">NGO Shipbreaking Platform · Response to entry into force</a>, 26 June 2025. Objections concerning environmental and working conditions.</li><li><a href="https://shipbreakingplatform.org/our-work/the-problem/cash-buyers/">NGO Shipbreaking Platform · Cash buyers</a>, Undated background guidance. The role of intermediaries in end-of-life transfers.</li><li><a href="https://www.imo.org/en/mediacentre/hottopics/pages/recycling-of-ships-and-hong-kong-convention.aspx">International Maritime Organization · Ship recycling background</a>, June 2025 entry-into-force context. Ratification and the inventory regime.</li><li><a href="https://www.dnv.com/news/2023/hong-kong-recycling-convention-ratified-entering-into-force-in-2025-245173/">DNV · Ratification and entry into force</a>, 2023. Industry explanation of ship certification and the relationship to EU rules.</li></ul>
 <p>The yard scenario is hypothetical. The Convention’s applicability depends on the vessel and jurisdiction. The essay proposes a contractual measure and gives no operational instructions.</p></div></details>
 </article>
-<div class="after"><p><a class="go" href="mailto:adediran.emmanuel@lcu.edu.ng?subject=Re%3A%20A%20Ship%E2%80%99s%20Last%20Owner%20Needs%20Its%20History">Reply by email</a></p>
+<div class="after"><p><a class="go" href="contact.html" data-mail="leunamme.narideda gn.ude.ucl" data-subject="Re: A Ship’s Last Owner Needs Its History">Reply by email</a></p>
 <h2>More columns</h2>
 <ol class="columns">
-<li><h2><a href="column-the-driver-who-has-been-waiting-longest.html">The Driver Who Has Been Waiting Longest</a></h2><p>Should a driver-owned taxi app send the nearest car or the driver who has waited longest? The people who own the software can put it to a vote.</p><p class="soft"><time datetime="2025-07-07">7 July 2025</time> · <span>4 min read</span></p></li>
-<li><h2><a href="column-what-remains-after-the-applause.html">What Remains After the Applause</a></h2><p>Mathematicians are rewriting the proof of Fermat’s Last Theorem for a computer that takes nothing for granted. Explaining the obvious pays.</p><p class="soft"><time datetime="2025-06-23">23 June 2025</time> · <span>4 min read</span></p></li>
-<li><h2><a href="column-give-the-opposition-a-tuesday.html">Give the Opposition a Tuesday</a></h2><p>A government can win every vote and still face real opposition. Give the minority one day a month to choose what everybody must vote on.</p><p class="soft"><time datetime="2025-06-16">16 June 2025</time> · <span>4 min read</span></p></li>
+<li data-topic="technology"><h2><a href="column-the-driver-who-has-been-waiting-longest.html">The Driver Who Has Been Waiting Longest</a></h2><p>Should a driver-owned taxi app send the nearest car or the driver who has waited longest? The people who own the software can put it to a vote.</p><p class="soft"><time datetime="2025-07-07">7 July 2025</time> · <span>4 min read</span> · <a href="columns.html#technology">Technology</a></p></li>
+<li data-topic="research"><h2><a href="column-what-remains-after-the-applause.html">What Remains After the Applause</a></h2><p>Mathematicians are rewriting the proof of Fermat’s Last Theorem for a computer that takes nothing for granted. Explaining the obvious pays.</p><p class="soft"><time datetime="2025-06-23">23 June 2025</time> · <span>4 min read</span> · <a href="columns.html#research">Research</a></p></li>
+<li data-topic="public-institutions"><h2><a href="column-give-the-opposition-a-tuesday.html">Give the Opposition a Tuesday</a></h2><p>A government can win every vote and still face real opposition. Give the minority one day a month to choose what everybody must vote on.</p><p class="soft"><time datetime="2025-06-16">16 June 2025</time> · <span>4 min read</span> · <a href="columns.html#public-institutions">Public institutions</a></p></li>
 </ol>
 <p><a class="go" href="columns.html">All columns</a></p></div>
 </div>
@@ -69,8 +85,8 @@
 </main>
 <footer id="contact">
 <div class="in pad"><h2>Let’s work on something together</h2>
-<p class="lead">Write to me about research collaboration, supervision, training or a product idea.</p>
-<a class="mail" href="mailto:adediran.emmanuel@lcu.edu.ng">adediran.emmanuel@lcu.edu.ng</a>
+<p class="lead">Write to me about research collaboration, supervision, a talk or a product idea. <a href="contact.html">What to put in your message</a></p>
+<a class="mail" href="contact.html" data-mail="leunamme.narideda gn.ude.ucl" data-show>adediran.emmanuel at lcu.edu.ng</a>
 <button type="button" class="btn" id="copy" aria-live="polite">Copy address</button>
 <div class="links"><a href="https://scholar.google.com/citations?hl=en&amp;user=i-OIwjIAAAAJ">Google Scholar</a><a href="https://orcid.org/0000-0002-4064-4607">ORCID</a><a href="https://www.researchgate.net/profile/Emmanuel-Adediran-5">ResearchGate</a><a href="https://www.linkedin.com/in/emmanuel-adediran-162160100">LinkedIn</a><a href="https://github.com/phictor">GitHub</a><a href="#top">Back to top</a></div>
 <p class="legal"><span>Dr Emmanuel Adebowale Adediran, Department of Software Engineering, Lead City University, Ibadan, Nigeria</span> <span>Convener, Centre for Technology, Innovation and Advanced Research Development (CTIARD)</span> <span>© 2026 Emmanuel Adediran</span> <a href="privacy.html">Privacy, terms and accessibility</a></p></div>

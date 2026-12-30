@@ -2,6 +2,8 @@ Title: After the Cheque Has Been Presented
 
 Date: 20 October 2025
 
+Topic: Public institutions
+
 Summary: Five years after the #EndSARS protests, the public record of compensation offers an incomplete account of what Nigeria did with the evidence it collected. A family should be able to follow a recommendation after the panel goes home.
 
 In the photographs there is usually a cheque. Somebody holds it at one end, somebody else at the other, and for a moment the machinery of the Nigerian state has a human face at either end of a piece of paper.

@@ -1,9 +1,12 @@
 /* The frame every page shares: head, top bar, scene, content, footer. */
-import { site, menu, profiles } from '../content/site.mjs';
+import { site, column, menu, profiles } from '../content/site.mjs';
 import { columns } from '../content/columns.mjs';
 import { links } from './text.mjs';
+import { mail } from './mail.mjs';
 
 const shown = menu.filter(([, url]) => url !== 'columns.html' || columns.length);
+
+const address = p => p.home ? `${site.url}/` : `${site.url}/${p.file}`;
 
 const head = p => `<head>
 <meta charset="utf-8">
@@ -12,7 +15,20 @@ ${p.search ? `<meta name="claude:search" content="${p.search}">\n` : ''}<meta na
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta property="og:title" content="${p.home ? '' : `${p.title} | `}${site.name}${p.beforePhD ? '' : ', PhD'}">
 <meta property="og:description" content="${p.share || p.description}">
-<link rel="icon" href="${site.icon}">
+<meta property="og:type" content="${p.published ? 'article' : 'website'}">
+<meta property="og:url" content="${address(p)}">
+<meta property="og:site_name" content="${site.name}">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="${site.url}/images/${p.beforePhD ? 'share-before-phd' : 'share'}.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Illustration of Ibadan: terracotta roofs over the hills, with Mapo Hall and Cocoa House">
+<meta name="twitter:card" content="summary_large_image">
+${p.published ? `<meta property="article:published_time" content="${p.published}">\n` : ''}<link rel="canonical" href="${address(p)}">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="${site.icon}" type="image/svg+xml">
+<link rel="apple-touch-icon" href="images/touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="${column.name}" href="feed.xml">
 <link rel="preload" href="fonts/rethink-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 ${p.scripts.map(s => `<link rel="modulepreload" href="${s}">`).join('\n')}
@@ -38,8 +54,8 @@ ${p.content}
 
 const footer = p => `<footer id="contact">
 <div class="in pad"><h2>Let’s work on something together</h2>
-<p class="lead">Write to me about research collaboration, supervision, training or a product idea.</p>
-<a class="mail" href="mailto:${site.email}">${site.email}</a>
+<p class="lead">Write to me about research collaboration, supervision, a talk or a product idea. <a href="contact.html">What to put in your message</a></p>
+${mail({ cls: 'mail' })}
 <button type="button" class="btn" id="copy" aria-live="polite">Copy address</button>
 <div class="links">${links([...profiles, ['Back to top', '#top']], '')}</div>
 <p class="legal">${site.legal.map(t => `<span>${t}</span>`).join(' ')} <a href="privacy.html">Privacy, terms and accessibility</a></p></div>${p.home ? '\n<div class="roofs" id="roofs"></div>' : ''}

@@ -2,6 +2,8 @@ Title: A Song Can Outlive Its Listeners Twice
 
 Date: 1 January 2024
 
+Topic: Culture and sport
+
 Summary: A song can be lost twice: once when the last singer dies, and again when a good recording sits under a description nobody can search.
 
 Five thousand eight hundred and sixty-eight sides. The Library of Congress used a unit of melancholy precision to describe a piece of work it undertook in 2022. A side is what you get when you put a record on a turntable and resist the temptation to turn it over.

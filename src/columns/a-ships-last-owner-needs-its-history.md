@@ -2,6 +2,8 @@ Title: A Ship’s Last Owner Needs Its History
 
 Date: 30 June 2025
 
+Topic: Work and money
+
 Summary: A ship changes hands many times before somebody is paid to break it up. A new convention gives that last worker a claim on the ship’s records.
 
 A person buying a ship for a final voyage is entitled to ask how well its engines have been maintained. A person paid to take the same ship apart has an equally good reason to ask what went into the walls when the engines were last repaired.

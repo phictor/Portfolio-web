@@ -2,6 +2,8 @@ Title: The Tariff on a Missing Purchase
 
 Date: 7 April 2025
 
+Topic: Work and money
+
 Summary: Washington has set a 50 per cent tariff for Lesotho. The formula treats what a poor country does not buy as evidence of how it treats sellers.
 
 The American invoice for a pair of jeans made in Lesotho has a conspicuous absence. It says nothing about what the woman who made them would like to buy from America. It says even less about what she could afford.

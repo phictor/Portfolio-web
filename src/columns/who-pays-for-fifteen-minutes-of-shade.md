@@ -2,6 +2,8 @@ Title: Who Pays for Fifteen Minutes of Shade
 
 Date: 28 April 2025
 
+Topic: Work and money
+
 Summary: A break in dangerous heat can be paid on paper and still cost the worker who takes it. Employers should check the payslip before the weather turns.
 
 Two workers sit in the shade for a quarter of an hour. The first returns to work with the same wages she would have earned had she spent the time standing in the sun. The second will have to pick up the pace for the rest of the afternoon to put an equivalent sum in her pocket. Both have had what their employer describes as a paid break.

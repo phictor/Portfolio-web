@@ -11,6 +11,17 @@ export const feature = (p, i) => `<div class="feature${i % 2 ? ' flip' : ''}">
 <figure class="fig">${p.figure}</figure>
 </div>`;
 
+/* The path of a code change, with a check at each step, and the work that tests the checks underneath. */
+export const path = ({ title, steps, base }) => `<div class="path-map"><h2>${title}</h2>
+<ol class="flow">${steps.map(([question, name, work]) => `<li><strong>${question}</strong><span>${name}</span><small>${work}</small></li>`).join('')}</ol>
+<p class="base"><strong>${base[0]}</strong><span>${base[1]}</span><small>${base[2]}</small></p></div>`;
+
+/* A process in a figure: [step, what happens]. */
+export const process = (label, steps) => `<ol class="process" aria-label="${label}">${steps.map(([step, text]) => `<li><strong>${step}</strong><span>${text}</span></li>`).join('')}</ol>`;
+
+/* Bars out of 100 with their values: [name, percent, main]. */
+export const bars = (title, items) => `<div class="bars"><p>${title}</p><dl>${items.map(([name, n, main]) => `<div${main ? ' class="main"' : ''}><dt>${name}</dt><dd><i style="--v:${n}%"></i><b>${n}%</b></dd></div>`).join('')}</dl></div>`;
+
 export const numbers = items => facts(items, 'nums');
 export const note = (strong, text) => `<figcaption class="note"><strong>${strong}</strong> ${text}</figcaption>`;
 

@@ -2,6 +2,8 @@ Title: A Name the Family Already Knew
 
 Date: 11 November 2024
 
+Topic: Society
+
 Summary: African names are being recovered from First World War records. The institution announcing a discovery may be the last to learn who the man was.
 
 Chichole was the name Mwamkon Mwavaka gave for his grandfather when he spoke to the Guardian in southern Kenya. The older man had carried supplies for the British army in the First World War. His grandson knew what the family had received after his death. Somebody had brought back his hair.

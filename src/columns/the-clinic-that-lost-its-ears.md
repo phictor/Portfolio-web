@@ -2,6 +2,8 @@ Title: The Clinic That Lost Its Ears
 
 Date: 1 December 2025
 
+Topic: Society
+
 Summary: On World AIDS Day, a funding crisis threatens the institutions that translate medical progress into public health. The people who tell us why services fail deserve a firmer place in health budgets than they have traditionally enjoyed.
 
 A government can know how many appointments a clinic completed last month and remain ignorant of what happened to the people who never arrived. Their absence rarely produces an angry letter from a procurement officer. It might not even disturb a spreadsheet if the clinic manages to serve somebody else in their place. On World AIDS Day, this elementary problem in institutional knowledge deserves almost as much attention as the remarkable medicines now available to prevent and treat HIV.

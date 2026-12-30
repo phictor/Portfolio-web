@@ -2,6 +2,8 @@ Title: Evidence Should Travel with Its Warrant
 
 Date: 27 October 2025
 
+Topic: Public institutions
+
 Summary: The new United Nations cybercrime treaty could make international investigations faster. The difficult work begins with designing a system in which the authority to collect information remains visible and contestable after the information has crossed a border.
 
 A detective can wait months for an answer from abroad and then discover that the evidence she sought no longer exists. The records might have been deleted in the ordinary course of business while the paperwork for obtaining them made its way between two countries. There need be no particularly cunning criminal in this story. An ordinary retention policy and two overstretched civil services will suffice.

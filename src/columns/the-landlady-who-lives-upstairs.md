@@ -2,6 +2,8 @@ Title: The Landlady Who Lives Upstairs
 
 Date: 1 September 2025
 
+Topic: Work and money
+
 Summary: Real estate has overtaken oil in Nigeria’s revised account of 2019. To see why a large property sector can coexist with an acute shortage of decent housing, consider the rent a homeowner might have paid herself.
 
 The landlady occupies the upper flat. Downstairs she has a tenant. The flats are identical, the stairs being the principal disadvantage of the one and the occasional sound of furniture moving overhead the corresponding disadvantage of the other.

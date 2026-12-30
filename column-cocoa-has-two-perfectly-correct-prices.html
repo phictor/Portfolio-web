@@ -8,7 +8,21 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta property="og:title" content="Cocoa Has Two Perfectly Correct Prices | Emmanuel Adediran">
 <meta property="og:description" content="Ghana’s cocoa price rose by 129 per cent, or by 45, depending on where you start. Neither figure says how a particular farmer fared.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23232f86'/%3E%3Cpath d='M3 20 9 10h14l6 10z' fill='%23e0683c'/%3E%3Cpath d='M6 20h20v7H6z' fill='%23fff'/%3E%3C/svg%3E">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://emmaadediran.vercel.app/column-cocoa-has-two-perfectly-correct-prices.html">
+<meta property="og:site_name" content="Emmanuel Adediran">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://emmaadediran.vercel.app/images/share-before-phd.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Illustration of Ibadan: terracotta roofs over the hills, with Mapo Hall and Cocoa House">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="article:published_time" content="2024-11-04">
+<link rel="canonical" href="https://emmaadediran.vercel.app/column-cocoa-has-two-perfectly-correct-prices.html">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23232f86'/%3E%3Cpath d='M3 20 9 10h14l6 10z' fill='%23e0683c'/%3E%3Cpath d='M6 20h20v7H6z' fill='%23fff'/%3E%3C/svg%3E" type="image/svg+xml">
+<link rel="apple-touch-icon" href="images/touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="The Adediran Perspective" href="feed.xml">
 <link rel="preload" href="fonts/rethink-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 <link rel="modulepreload" href="js/services/draw.js">
@@ -19,6 +33,8 @@
 <link rel="modulepreload" href="js/hooks/use-copy.js">
 <link rel="modulepreload" href="js/hooks/use-figures.js">
 <link rel="modulepreload" href="js/hooks/use-filter.js">
+<link rel="modulepreload" href="js/hooks/use-finder.js">
+<link rel="modulepreload" href="js/hooks/use-mail.js">
 <link rel="modulepreload" href="js/hooks/use-menu.js">
 <link rel="modulepreload" href="js/hooks/use-old-links.js">
 <link rel="modulepreload" href="js/hooks/use-scene.js">
@@ -29,7 +45,7 @@
 <header class="bar"><div class="pad">
 <a class="home" href="index.html">Emmanuel Adediran</a>
 <button type="button" id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
-<nav id="nav" aria-label="Main"><a href="research.html">Research</a><a href="teaching.html">Teaching</a><a href="publications.html">Publications</a><a href="columns.html" aria-current="page">Columns</a><a href="products.html">Products</a><a href="service.html">Service</a><a href="career.html">Career</a><a href="#contact">Contact</a></nav>
+<nav id="nav" aria-label="Main"><a href="research.html">Research</a><a href="teaching.html">Teaching</a><a href="publications.html">Publications</a><a href="columns.html" aria-current="page">Columns</a><a href="products.html">Products</a><a href="service.html">Service</a><a href="career.html">Career</a><a href="contact.html">Contact</a></nav>
 </div></header>
 <main>
 <div class="hero mini" id="top">
@@ -37,7 +53,7 @@
 <div class="title long pad"><h1>Cocoa Has Two Perfectly Correct Prices</h1></div>
 <div class="band pad" id="content">
 <article class="article">
-<p class="soft">The Adediran Perspective · <time datetime="2024-11-04">4 November 2024</time> · <span>4 min read</span></p>
+<p class="soft">The Adediran Perspective · <time datetime="2024-11-04">4 November 2024</time> · <span>4 min read</span> · <a href="columns.html#work-and-money">Work and money</a></p>
 <p>A schoolboy asked to calculate the increase in the price paid to Ghanaian cocoa farmers this season might ask his teacher which answer she would prefer. He can give her 129 per cent. With an equally respectable piece of arithmetic he can make it 45.</p>
 <p>On 11 September, Ghana announced a producer price of 48,000 cedis a tonne for the 2024/25 season. When the previous season opened, the figure was 20,928 cedis. The Ghana Cocoa Board used those two opening prices in its announcement. An article on the board’s website last month celebrated the resulting increase of 129 per cent.</p>
 <p>Something changed on 5 April. With part of the old season still to run, the government raised the price to 33,120 cedis a tonne. A farmer who sold at that price and has now sold again at the September figure has experienced a rise of about 45 per cent.</p>
@@ -57,12 +73,12 @@
 <details class="sources"><summary>Sources and limits</summary><div><ul><li><a href="https://cocobod.gh/news/review-of-the-producer-price-of-cocoa-for-the-20242025-cocoa-season-wednesday-11th-september-2024">Ghana Cocoa Board · Opening price</a>, 11 September 2024. The two opening prices were 20,928 and 48,000 cedis per tonne.</li><li><a href="https://cocobod.gh/news/ghanas-new-cocoa-price-sustaining-incomes-livelihoods-and-the-environment">Ghana Cocoa Board · Cocoa and livelihoods</a>, 1 October 2024. The board’s account used the 129 per cent comparison.</li><li><a href="https://cocobod.gh/news/review-of-the-producer-price-of-cocoa-for-the-202324-cocoa-season">Ghana Cocoa Board · Mid-season revision</a>, 5 April 2024. The revised price of 33,120 cedis yields a different comparison.</li><li><a href="https://www.icco.org/august-2024-quarterly-bulletin-of-cocoa-statistics/">International Cocoa Organization · Quarterly bulletin</a>, 31 August 2024. The deficit forecast for 2023/24 stood at 462,000 tonnes.</li><li><a href="https://www.icco.org/wp-content/uploads/Cocoa-Market-Report-September-2024.pdf">International Cocoa Organization · September market review</a>, 21 October 2024. The London contract quotations and Ghana’s use of forward contracts.</li><li><a href="https://www.icco.org/cocoa-market-report-for-june-2024/">International Cocoa Organization · June market report</a>, 14 July 2024. Market prices had already retreated despite a shortage.</li><li><a href="https://www.fairtrade.net/content/dam/fairtrade/global/why-we-do-it/living-income/living-income-reference-prices/Fairtrade-Living-Income-Reference-Price-for-Cocoa-update-1-Oct-2023.pdf">Fairtrade · Living income reference prices</a>, October 2023. The model specifies cultivated area and yield assumptions.</li><li><a href="https://www.oxfam.org/en/research/towards-living-income-cocoa-farmers-ghana">Oxfam · Living incomes in Ghana</a>, 14 February 2023. A review of company initiatives and their impact on farmers’ incomes.</li></ul>
 <p>The two farms are hypothetical and the August global deficit was a forecast.</p></div></details>
 </article>
-<div class="after"><p><a class="go" href="mailto:adediran.emmanuel@lcu.edu.ng?subject=Re%3A%20Cocoa%20Has%20Two%20Perfectly%20Correct%20Prices">Reply by email</a></p>
+<div class="after"><p><a class="go" href="contact.html" data-mail="leunamme.narideda gn.ude.ucl" data-subject="Re: Cocoa Has Two Perfectly Correct Prices">Reply by email</a></p>
 <h2>More columns</h2>
 <ol class="columns">
-<li><h2><a href="column-a-name-the-family-already-knew.html">A Name the Family Already Knew</a></h2><p>African names are being recovered from First World War records. The institution announcing a discovery may be the last to learn who the man was.</p><p class="soft"><time datetime="2024-11-11">11 November 2024</time> · <span>4 min read</span></p></li>
-<li><h2><a href="column-the-nightclub-that-moved-without-going-anywhere.html">The Nightclub That Moved Without Going Anywhere</a></h2><p>A block of flats goes up beside a music venue and the complaints begin. Lagos needs a fairer way to decide who pays for the quiet.</p><p class="soft"><time datetime="2024-10-28">28 October 2024</time> · <span>4 min read</span></p></li>
-<li><h2><a href="column-a-household-has-no-mouth.html">A Household Has No Mouth</a></h2><p>A family can sit well above the poverty line while its youngest child eats almost nothing but rice. Household registers will not find that child.</p><p class="soft"><time datetime="2024-10-21">21 October 2024</time> · <span>4 min read</span></p></li>
+<li data-topic="society"><h2><a href="column-a-name-the-family-already-knew.html">A Name the Family Already Knew</a></h2><p>African names are being recovered from First World War records. The institution announcing a discovery may be the last to learn who the man was.</p><p class="soft"><time datetime="2024-11-11">11 November 2024</time> · <span>4 min read</span> · <a href="columns.html#society">Society</a></p></li>
+<li data-topic="public-institutions"><h2><a href="column-the-nightclub-that-moved-without-going-anywhere.html">The Nightclub That Moved Without Going Anywhere</a></h2><p>A block of flats goes up beside a music venue and the complaints begin. Lagos needs a fairer way to decide who pays for the quiet.</p><p class="soft"><time datetime="2024-10-28">28 October 2024</time> · <span>4 min read</span> · <a href="columns.html#public-institutions">Public institutions</a></p></li>
+<li data-topic="society"><h2><a href="column-a-household-has-no-mouth.html">A Household Has No Mouth</a></h2><p>A family can sit well above the poverty line while its youngest child eats almost nothing but rice. Household registers will not find that child.</p><p class="soft"><time datetime="2024-10-21">21 October 2024</time> · <span>4 min read</span> · <a href="columns.html#society">Society</a></p></li>
 </ol>
 <p><a class="go" href="columns.html">All columns</a></p></div>
 </div>
@@ -70,8 +86,8 @@
 </main>
 <footer id="contact">
 <div class="in pad"><h2>Let’s work on something together</h2>
-<p class="lead">Write to me about research collaboration, supervision, training or a product idea.</p>
-<a class="mail" href="mailto:adediran.emmanuel@lcu.edu.ng">adediran.emmanuel@lcu.edu.ng</a>
+<p class="lead">Write to me about research collaboration, supervision, a talk or a product idea. <a href="contact.html">What to put in your message</a></p>
+<a class="mail" href="contact.html" data-mail="leunamme.narideda gn.ude.ucl" data-show>adediran.emmanuel at lcu.edu.ng</a>
 <button type="button" class="btn" id="copy" aria-live="polite">Copy address</button>
 <div class="links"><a href="https://scholar.google.com/citations?hl=en&amp;user=i-OIwjIAAAAJ">Google Scholar</a><a href="https://orcid.org/0000-0002-4064-4607">ORCID</a><a href="https://www.researchgate.net/profile/Emmanuel-Adediran-5">ResearchGate</a><a href="https://www.linkedin.com/in/emmanuel-adediran-162160100">LinkedIn</a><a href="https://github.com/phictor">GitHub</a><a href="#top">Back to top</a></div>
 <p class="legal"><span>Dr Emmanuel Adebowale Adediran, Department of Software Engineering, Lead City University, Ibadan, Nigeria</span> <span>Convener, Centre for Technology, Innovation and Advanced Research Development (CTIARD)</span> <span>© 2026 Emmanuel Adediran</span> <a href="privacy.html">Privacy, terms and accessibility</a></p></div>

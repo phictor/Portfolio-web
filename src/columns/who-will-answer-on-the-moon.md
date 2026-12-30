@@ -2,6 +2,8 @@ Title: Who Will Answer on the Moon?
 
 Date: 6 April 2026
 
+Topic: Technology
+
 Summary: As Artemis II travels around the Moon, plans for lunar telecommunications invite attention to an overlooked form of exploration. Shared technical standards could determine which nations and institutions participate in future lunar activity without depending upon a single provider.
 
 A lunar expedition capable of obtaining its position and transmitting information to Earth with the assistance of another country’s equipment would represent a different kind of achievement from planting a national flag. It would show that the people involved had agreed on an intricate set of conventions before anybody needed to use them. As the four astronauts aboard Artemis II undertake their planned journey around the Moon following Wednesday’s launch, those terrestrial negotiations deserve a share of the public imagination.

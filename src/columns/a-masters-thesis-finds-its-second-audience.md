@@ -2,6 +2,8 @@ Title: A Master’s Thesis Finds Its Second Audience
 
 Date: 31 March 2025
 
+Topic: Research
+
 Summary: Masaki Kashiwara’s handwritten thesis waited twenty-five years for an English edition. Other old dissertations may still have a class to teach.
 
 It is an unusual compliment to a master’s thesis to suggest, a quarter of a century after the examination, that it would still make an excellent textbook. Going to the trouble of making it available for the purpose is a rarer compliment still.

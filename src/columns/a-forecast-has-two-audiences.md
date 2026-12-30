@@ -2,6 +2,8 @@ Title: A Forecast Has Two Audiences
 
 Date: 12 October 2026
 
+Topic: Research
+
 Summary: Today’s economics prize recognises the importance of understanding individual behaviour when designing national policy. The implications extend to central banks’ public communication: official forecasts compete with highly personal, repeated experiences of prices in everyday life.
 
 The monetary policy committee issues a statement shortly after concluding its deliberations. By the following morning, the institution has reason to believe that the financial markets have studied it closely. Economists have discussed its language. A small business owner visiting a wholesale market might have learnt rather less about it than about the unexpected price of a consignment of flour.

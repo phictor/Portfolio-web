@@ -2,6 +2,8 @@ Title: A Draw Still Has to Be Played
 
 Date: 16 December 2024
 
+Topic: Culture and sport
+
 Summary: Gukesh won the world title from a position he expected to draw. A computer can tell us what a position is worth, but not what it costs to defend.
 
 On Thursday in Singapore a young man who was expecting to draw a game of chess became world champion instead. Among the people entitled to be surprised by the result was the young man himself.

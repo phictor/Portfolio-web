@@ -61,5 +61,5 @@ h1 small { font-size:.5em; letter-spacing:-.01em }
 }
 
 @media (max-height:520px) {
-  .film .title a[href="#contact"] { background:var(--s2) }
+  .film .title a.alt { background:var(--s2) }
 }

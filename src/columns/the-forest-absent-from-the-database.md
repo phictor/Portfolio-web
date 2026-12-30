@@ -2,6 +2,8 @@ Title: The Forest Absent from the Database
 
 Date: 30 March 2026
 
+Topic: Environment
+
 Summary: A worldwide increase in digital biodiversity records need not produce a correspondingly complete picture of nature. African scientific institutions should be equipped to influence which evidence is collected, curated and made available for consequential conservation decisions.
 
 A plant in a collection may have had a surprisingly complicated journey from the place where it grew. It was collected, pressed, given a name and preserved with a label. An adequate record might tell a botanist where and when it was collected and who undertook the identification. There may even be an opportunity to revise the latter judgement many years afterwards. Yet if the collection has never published its holdings in an electronic catalogue, the plant may be absent from a modern investigation covering the entire continent.

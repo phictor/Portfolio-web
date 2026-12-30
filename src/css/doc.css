@@ -20,3 +20,4 @@
   .doc { padding-block:0 }
   .doc section { margin-top:28px; padding-top:16px; gap:10px }
 }
+.reach { display:grid; gap:22px }

@@ -2,6 +2,8 @@ Title: The Record You Play After ‘Water’
 
 Date: 12 February 2024
 
+Topic: Culture and sport
+
 Summary: Tyla has won the first Grammy for Best African Music Performance. The real test is which record a curious listener plays next.
 
 A small difficulty awaits the record shop assistant whose customer has just heard Tyla’s ‘Water’ and would like something else from the same part of the shop. How large a part of the shop does the customer have in mind?

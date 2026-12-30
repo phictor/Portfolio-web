@@ -2,6 +2,8 @@ Title: Six Buses an Hour Can Be Three Too Few
 
 Date: 13 January 2025
 
+Topic: Public institutions
+
 Summary: New York now charges drivers to enter much of Manhattan. One test of its success is how evenly the buses arrive, well outside the zone.
 
 A bus company can run every vehicle it has promised, maintain a respectable average speed and leave its customers with the well-founded impression that half the service has been cancelled.

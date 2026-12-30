@@ -2,6 +2,8 @@ Title: What Remains of the Purchase Price
 
 Date: 29 December 2025
 
+Topic: Technology
+
 Summary: New European repairability rules offer a reason to reconsider the meaning of owning an electronic device. A product’s future repair options constitute a valuable part of the purchase, one that remains difficult for buyers to assess.
 
 The price paid for a new telephone buys a beautifully functioning device and a series of future possibilities. It may be sold to somebody else, lent to a relative or repaired several years after the purchase. Of these possibilities, the last deserves particular attention over the Christmas period, as new purchases replace objects whose useful lives may have considerable time to run. Repair is a peculiar kind of insurance that the buyer acquires partly through the quality of a manufacturer’s subsequent arrangements.

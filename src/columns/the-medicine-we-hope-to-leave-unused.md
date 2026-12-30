@@ -2,6 +2,8 @@ Title: The Medicine We Hope to Leave Unused
 
 Date: 23 March 2026
 
+Topic: Society
+
 Summary: Britain’s experiment in paying for particular antibiotics independently of the quantity prescribed challenges conventional pharmaceutical economics. The larger question is how to reward genuinely useful discoveries while ensuring that the treatments reach patients in poorer countries.
 
 The chief executive of a company that produces an unusually successful new medicine would ordinarily expect to sell as much of it as possible. In 2024 the English National Health Service launched the first procurement round of an expanded scheme in which a rather different commercial proposition was offered to pharmaceutical companies. The NHS proposed to pay for certain antimicrobials according to their value to the health service rather than primarily according to the quantity consumed.

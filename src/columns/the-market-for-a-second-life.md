@@ -2,6 +2,8 @@ Title: The Market for a Second Life
 
 Date: 20 July 2026
 
+Topic: Work and money
+
 Summary: European initiatives to make manufactured goods easier to repair could change the economics of maintaining electronics far beyond Europe. Nigeria’s substantial repair expertise offers a useful starting point for considering an industrial policy for product longevity.
 
 For the owner of a telephone which has ceased to hold a charge, the most remarkable technological advance available may be a new battery at an acceptable price. Unfortunately the object which requires replacement and the inconvenience of replacing it are two distinct things. An engineer can devise an ingenious battery and a different engineer can make reaching it expensive.

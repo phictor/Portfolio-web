@@ -2,6 +2,8 @@ Title: The Trade That Arrives Before the Statistics
 
 Date: 24 August 2026
 
+Topic: Work and money
+
 Summary: As researchers and officials meet in Lagos to discuss African borderlands, regional food trade provides an instructive problem of public measurement. Economic integration cannot be assessed reliably from recorded transactions alone when policy changes alter which transactions become visible.
 
 An official account of trade between two neighbouring countries may suggest that their economies have relatively little to do with each other. A visit to markets on either side of their shared boundary might leave a different impression. Traders, customers and transport workers may have acquired considerable knowledge of one another’s requirements, even though many of their transactions have never entered the records from which governments construct their picture of international commerce.

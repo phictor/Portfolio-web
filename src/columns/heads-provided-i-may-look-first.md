@@ -2,6 +2,8 @@ Title: Heads, Provided I May Look First
 
 Date: 16 September 2024
 
+Topic: Research
+
 Summary: An Ig Nobel Prize for 350,757 coin tosses has a lesson in fairness. A coin can favour neither side and still help the person who calls.
 
 I should be happy to let you choose the coin, inspect it at leisure and toss it yourself. In return I ask only the privilege of looking at your thumb before I call.

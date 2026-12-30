@@ -2,6 +2,8 @@ Title: Nigeria Needs a Second Customer
 
 Date: 9 September 2024
 
+Topic: Work and money
+
 Summary: Winning a big foreign order is good news for a Nigerian factory. The real gain shows a few years later, in orders from quite different customers.
 
 If I could have one afternoon with the accounts of a Nigerian company that had just won a large order from a Chinese contractor, I would ask to come back in four years. I should like to know what had become of the other customers.

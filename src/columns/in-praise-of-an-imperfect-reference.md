@@ -2,6 +2,8 @@ Title: In Praise of an Imperfect Reference
 
 Date: 24 February 2025
 
+Topic: Work and money
+
 Summary: In a South African experiment, a reference with top marks for everything did nothing for the applicant. Employers should write more honest ones.
 
 A certain kind of employee must, on departing, leave an organisation in ruins. Punctual to a fault, equally at ease in company and in solitude, a natural leader with an uncommon aptitude for taking orders, this paragon is available for immediate employment elsewhere.

@@ -4,6 +4,8 @@ Title: Why Is the Student Still the University’s Courier?
 
 Date: 14 December 2026
 
+Topic: Education
+
 Summary: Universities have gone digital, yet students still carry papers from office to office to prove what the university already knows.
 
 

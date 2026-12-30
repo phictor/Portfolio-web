@@ -8,7 +8,21 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta property="og:title" content="The Bee That Makes No Honey | Emmanuel Adediran">
 <meta property="og:description" content="A jar of honey shows what a beekeeper has achieved. It says little about the wild bees that do much of the work in the orchard.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23232f86'/%3E%3Cpath d='M3 20 9 10h14l6 10z' fill='%23e0683c'/%3E%3Cpath d='M6 20h20v7H6z' fill='%23fff'/%3E%3C/svg%3E">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://emmaadediran.vercel.app/column-the-bee-that-makes-no-honey.html">
+<meta property="og:site_name" content="Emmanuel Adediran">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://emmaadediran.vercel.app/images/share-before-phd.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Illustration of Ibadan: terracotta roofs over the hills, with Mapo Hall and Cocoa House">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="article:published_time" content="2025-05-26">
+<link rel="canonical" href="https://emmaadediran.vercel.app/column-the-bee-that-makes-no-honey.html">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23232f86'/%3E%3Cpath d='M3 20 9 10h14l6 10z' fill='%23e0683c'/%3E%3Cpath d='M6 20h20v7H6z' fill='%23fff'/%3E%3C/svg%3E" type="image/svg+xml">
+<link rel="apple-touch-icon" href="images/touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="The Adediran Perspective" href="feed.xml">
 <link rel="preload" href="fonts/rethink-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 <link rel="modulepreload" href="js/services/draw.js">
@@ -19,6 +33,8 @@
 <link rel="modulepreload" href="js/hooks/use-copy.js">
 <link rel="modulepreload" href="js/hooks/use-figures.js">
 <link rel="modulepreload" href="js/hooks/use-filter.js">
+<link rel="modulepreload" href="js/hooks/use-finder.js">
+<link rel="modulepreload" href="js/hooks/use-mail.js">
 <link rel="modulepreload" href="js/hooks/use-menu.js">
 <link rel="modulepreload" href="js/hooks/use-old-links.js">
 <link rel="modulepreload" href="js/hooks/use-scene.js">
@@ -29,7 +45,7 @@
 <header class="bar"><div class="pad">
 <a class="home" href="index.html">Emmanuel Adediran</a>
 <button type="button" id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
-<nav id="nav" aria-label="Main"><a href="research.html">Research</a><a href="teaching.html">Teaching</a><a href="publications.html">Publications</a><a href="columns.html" aria-current="page">Columns</a><a href="products.html">Products</a><a href="service.html">Service</a><a href="career.html">Career</a><a href="#contact">Contact</a></nav>
+<nav id="nav" aria-label="Main"><a href="research.html">Research</a><a href="teaching.html">Teaching</a><a href="publications.html">Publications</a><a href="columns.html" aria-current="page">Columns</a><a href="products.html">Products</a><a href="service.html">Service</a><a href="career.html">Career</a><a href="contact.html">Contact</a></nav>
 </div></header>
 <main>
 <div class="hero mini" id="top">
@@ -37,7 +53,7 @@
 <div class="title long pad"><h1>The Bee That Makes No Honey</h1></div>
 <div class="band pad" id="content">
 <article class="article">
-<p class="soft">The Adediran Perspective · <time datetime="2025-05-26">26 May 2025</time> · <span>4 min read</span></p>
+<p class="soft">The Adediran Perspective · <time datetime="2025-05-26">26 May 2025</time> · <span>4 min read</span> · <a href="columns.html#environment">Environment</a></p>
 <p>A company wishing to do something for the environment has an excellent reason to prefer a beehive to a patch of bare earth. At the end of the financial year the chairman can present each member of the board with a small jar of honey. I cannot see what he could offer them from the patch of earth.</p>
 <p>This little advantage in public relations can have large consequences for the insects concerned.</p>
 <p>Last Tuesday the Food and Agriculture Organization of the United Nations celebrated World Bee Day in Jimma, Ethiopia. The choice made good commercial sense. Ethiopia is Africa’s largest producer of honey, according to the organisation, which put the continent’s share of world production in 2023 at about 12 per cent. A good business in honey deserves the same serious interest as a good business in coffee, including the closest attention to how much of the selling price reaches the producer.</p>
@@ -56,12 +72,12 @@
 <details class="sources"><summary>Sources and limits</summary><div><ul><li><a href="https://www.fao.org/africa/news-stories/news-detail/world-bee-day-2025--africa-honey-production-has-highest-global-growth-rate/">FAO · World Bee Day in Jimma, Ethiopia</a>, 20 May 2025. Location, approximate global species count, Ethiopia’s standing and Africa’s share of 2023 honey production.</li><li><a href="https://www.fao.org/new-york/events/detail/world-bee-day-2025---new-york-observance/en">FAO · World Bee Day observance in New York</a>, 20 May 2025. The wider focus on pollinator diversity and food systems.</li><li><a href="https://growwild.kew.org/blog/bee-ware-which-bees-are-you-really-helping">Kew, Grow Wild · Which bees are you helping?</a>, 4 March 2024. Solitary bees and the distinction between conserving wild species and managing hives.</li><li><a href="https://pubmed.ncbi.nlm.nih.gov/23449997/">Science · Garibaldi and colleagues on wild pollinators</a>, 29 March 2013. Fruit set and visitation across 41 crop systems.</li><li><a href="https://pubmed.ncbi.nlm.nih.gov/16940358/">PNAS · Wild bees and hybrid sunflower pollination</a>, 12 September 2006. Interactions that increased honeybee pollination efficiency in the fields studied.</li><li><a href="https://pubmed.ncbi.nlm.nih.gov/36755869/">PeerJ · Wild bee species richness in Montreal</a>, 3 February 2023. Observational findings after a substantial increase in managed hives.</li><li><a href="https://pubmed.ncbi.nlm.nih.gov/33550468/">Oecologia · Bee visits to flowers in Munich</a>, March 2021. Observations at 29 plant species and evidence of competition for resources.</li><li><a href="https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0189268">PLOS ONE · Systematic review of managed and wild bees</a>, 8 December 2017. Limits of inferring population consequences from evidence of competition.</li><li><a href="https://extension.unh.edu/blog/2019/05/should-i-be-concerned-about-ground-nesting-bees-my-yard">University of New Hampshire Extension · Ground-nesting bees</a>, 15 May 2019. The nesting requirements of solitary bees that use open ground.</li></ul>
 <p>The cited studies establish no universal stocking level or prediction for a particular Nigerian site.</p></div></details>
 </article>
-<div class="after"><p><a class="go" href="mailto:adediran.emmanuel@lcu.edu.ng?subject=Re%3A%20The%20Bee%20That%20Makes%20No%20Honey">Reply by email</a></p>
+<div class="after"><p><a class="go" href="contact.html" data-mail="leunamme.narideda gn.ude.ucl" data-subject="Re: The Bee That Makes No Honey">Reply by email</a></p>
 <h2>More columns</h2>
 <ol class="columns">
-<li><h2><a href="column-the-cruel-arithmetic-of-a-second-chance.html">The Cruel Arithmetic of a Second Chance</a></h2><p>Letting UTME candidates keep the better of two scores sounds generous. The bill may go to someone who sat once, in another state.</p><p class="soft"><time datetime="2025-06-02">2 June 2025</time> · <span>4 min read</span></p></li>
-<li><h2><a href="column-leave-a-blank-week-for-jamb.html">Leave a Blank Week for JAMB</a></h2><p>Our examination bodies fit their timetables together so tightly that a serious error leaves no room to put it right. Reserve a week, and say so early.</p><p class="soft"><time datetime="2025-05-19">19 May 2025</time> · <span>4 min read</span></p></li>
-<li><h2><a href="column-an-address-book-cannot-answer.html">An Address Book Cannot Answer</a></h2><p>Skype has retired. The hardest contacts to move are the ones who fell silent, and a kind farewell would let both people decide whether to be found.</p><p class="soft"><time datetime="2025-05-12">12 May 2025</time> · <span>4 min read</span></p></li>
+<li data-topic="education"><h2><a href="column-the-cruel-arithmetic-of-a-second-chance.html">The Cruel Arithmetic of a Second Chance</a></h2><p>Letting UTME candidates keep the better of two scores sounds generous. The bill may go to someone who sat once, in another state.</p><p class="soft"><time datetime="2025-06-02">2 June 2025</time> · <span>4 min read</span> · <a href="columns.html#education">Education</a></p></li>
+<li data-topic="education"><h2><a href="column-leave-a-blank-week-for-jamb.html">Leave a Blank Week for JAMB</a></h2><p>Our examination bodies fit their timetables together so tightly that a serious error leaves no room to put it right. Reserve a week, and say so early.</p><p class="soft"><time datetime="2025-05-19">19 May 2025</time> · <span>4 min read</span> · <a href="columns.html#education">Education</a></p></li>
+<li data-topic="technology"><h2><a href="column-an-address-book-cannot-answer.html">An Address Book Cannot Answer</a></h2><p>Skype has retired. The hardest contacts to move are the ones who fell silent, and a kind farewell would let both people decide whether to be found.</p><p class="soft"><time datetime="2025-05-12">12 May 2025</time> · <span>4 min read</span> · <a href="columns.html#technology">Technology</a></p></li>
 </ol>
 <p><a class="go" href="columns.html">All columns</a></p></div>
 </div>
@@ -69,8 +85,8 @@
 </main>
 <footer id="contact">
 <div class="in pad"><h2>Let’s work on something together</h2>
-<p class="lead">Write to me about research collaboration, supervision, training or a product idea.</p>
-<a class="mail" href="mailto:adediran.emmanuel@lcu.edu.ng">adediran.emmanuel@lcu.edu.ng</a>
+<p class="lead">Write to me about research collaboration, supervision, a talk or a product idea. <a href="contact.html">What to put in your message</a></p>
+<a class="mail" href="contact.html" data-mail="leunamme.narideda gn.ude.ucl" data-show>adediran.emmanuel at lcu.edu.ng</a>
 <button type="button" class="btn" id="copy" aria-live="polite">Copy address</button>
 <div class="links"><a href="https://scholar.google.com/citations?hl=en&amp;user=i-OIwjIAAAAJ">Google Scholar</a><a href="https://orcid.org/0000-0002-4064-4607">ORCID</a><a href="https://www.researchgate.net/profile/Emmanuel-Adediran-5">ResearchGate</a><a href="https://www.linkedin.com/in/emmanuel-adediran-162160100">LinkedIn</a><a href="https://github.com/phictor">GitHub</a><a href="#top">Back to top</a></div>
 <p class="legal"><span>Dr Emmanuel Adebowale Adediran, Department of Software Engineering, Lead City University, Ibadan, Nigeria</span> <span>Convener, Centre for Technology, Innovation and Advanced Research Development (CTIARD)</span> <span>© 2026 Emmanuel Adediran</span> <a href="privacy.html">Privacy, terms and accessibility</a></p></div>

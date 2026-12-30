@@ -8,7 +8,21 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta property="og:title" content="The Long Way from Ibadan to Ibadan | Emmanuel Adediran">
 <meta property="og:description" content="Damaged undersea cables disrupted payments across West Africa. Two people on one street in Ibadan should still be able to tell if money moved.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23232f86'/%3E%3Cpath d='M3 20 9 10h14l6 10z' fill='%23e0683c'/%3E%3Cpath d='M6 20h20v7H6z' fill='%23fff'/%3E%3C/svg%3E">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://emmaadediran.vercel.app/column-the-long-way-from-ibadan-to-ibadan.html">
+<meta property="og:site_name" content="Emmanuel Adediran">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://emmaadediran.vercel.app/images/share-before-phd.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Illustration of Ibadan: terracotta roofs over the hills, with Mapo Hall and Cocoa House">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="article:published_time" content="2024-03-18">
+<link rel="canonical" href="https://emmaadediran.vercel.app/column-the-long-way-from-ibadan-to-ibadan.html">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23232f86'/%3E%3Cpath d='M3 20 9 10h14l6 10z' fill='%23e0683c'/%3E%3Cpath d='M6 20h20v7H6z' fill='%23fff'/%3E%3C/svg%3E" type="image/svg+xml">
+<link rel="apple-touch-icon" href="images/touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="The Adediran Perspective" href="feed.xml">
 <link rel="preload" href="fonts/rethink-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 <link rel="modulepreload" href="js/services/draw.js">
@@ -19,6 +33,8 @@
 <link rel="modulepreload" href="js/hooks/use-copy.js">
 <link rel="modulepreload" href="js/hooks/use-figures.js">
 <link rel="modulepreload" href="js/hooks/use-filter.js">
+<link rel="modulepreload" href="js/hooks/use-finder.js">
+<link rel="modulepreload" href="js/hooks/use-mail.js">
 <link rel="modulepreload" href="js/hooks/use-menu.js">
 <link rel="modulepreload" href="js/hooks/use-old-links.js">
 <link rel="modulepreload" href="js/hooks/use-scene.js">
@@ -29,7 +45,7 @@
 <header class="bar"><div class="pad">
 <a class="home" href="index.html">Emmanuel Adediran</a>
 <button type="button" id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
-<nav id="nav" aria-label="Main"><a href="research.html">Research</a><a href="teaching.html">Teaching</a><a href="publications.html">Publications</a><a href="columns.html" aria-current="page">Columns</a><a href="products.html">Products</a><a href="service.html">Service</a><a href="career.html">Career</a><a href="#contact">Contact</a></nav>
+<nav id="nav" aria-label="Main"><a href="research.html">Research</a><a href="teaching.html">Teaching</a><a href="publications.html">Publications</a><a href="columns.html" aria-current="page">Columns</a><a href="products.html">Products</a><a href="service.html">Service</a><a href="career.html">Career</a><a href="contact.html">Contact</a></nav>
 </div></header>
 <main>
 <div class="hero mini" id="top">
@@ -37,7 +53,7 @@
 <div class="title long pad"><h1>The Long Way from Ibadan to Ibadan</h1></div>
 <div class="band pad" id="content">
 <article class="article">
-<p class="soft">The Adediran Perspective · <time datetime="2024-03-18">18 March 2024</time> · <span>4 min read</span></p>
+<p class="soft">The Adediran Perspective · <time datetime="2024-03-18">18 March 2024</time> · <span>4 min read</span> · <a href="columns.html#technology">Technology</a></p>
 <p>The distance between a customer and a pharmacist in Ibadan can be measured by the width of a counter. The distance a request for payment must travel between them is a more interesting geographical problem.</p>
 <p>Last Thursday, as international cables serving West Africa ran into trouble, Nairametrics reported difficulties processing transactions at some Nigerian banks. Cloudflare, which handles much internet traffic, observed disruption in Ghana and Côte d’Ivoire several hours before seeing it in Nigeria. Ghana’s National Communications Authority reported on Friday that all four of the country’s submarine cable links to Europe through Côte d’Ivoire and Senegal were still out of service.</p>
 <p>It is too early to draw a map of the journey taken by a particular failed Nigerian payment. A customer may have had difficulty reaching a bank whose own computers were working well. The distinction will matter to the engineers. Our pharmacist has a different problem.</p>
@@ -58,12 +74,12 @@
 <details class="sources"><summary>Sources and limits</summary><div><ul><li><a href="https://nairametrics.com/2024/03/14/undersea-cable-damage-causes-internet-outage-in-nigeria-telcos-banks-hit/">Nairametrics · Nigerian banks and telecoms affected</a>, 14 March 2024. Contemporaneous reports of difficulties with transactions.</li><li><a href="https://blog.cloudflare.com/undersea-cable-failures-cause-internet-disruptions-across-africa-march-14-2024">Cloudflare · Network disruptions across Africa</a>, 14 March 2024. Timing of observed traffic changes in Ghana, Côte d’Ivoire and Nigeria.</li><li><a href="https://nca.org.gh/2024/03/14/undersea-cable-disruptions-affect-data-services/">Ghana National Communications Authority · Initial notice</a>, 14 March 2024. Disruption to both fixed and mobile services.</li><li><a href="https://nca.org.gh/2024/03/14/update-2-undersea-cable-disruptions-affect-data-services/">Ghana National Communications Authority · Second update</a>, 14 March 2024. Local caches and traffic redirected via Lagos.</li><li><a href="https://nca.org.gh/2024/03/15/update-3-undersea-cable-disruptions-affect-data-services/">Ghana National Communications Authority · Third update</a>, 15 March 2024. Status of the four routes to Europe on Friday.</li><li><a href="https://www.mtn.com/media-statement-15-march-2024-bayobab-group-acknowledges-connectivity-disruptions-due-to-undersea-cable-damage/">MTN · Bayobab connectivity update</a>, 15 March 2024. Operator account of alternative routing and additional circuits.</li><li><a href="https://www.internetsociety.org/blog/2020/09/nigerias-ixps-enabling-better-connectivity-faster-internet-delivery-and-improving-internet-service/">Internet Society · Nigeria’s internet exchange points</a>, 30 September 2020. Domestic interconnection and expansion beyond Lagos.</li><li><a href="https://www.bis.org/media-releases/20210331-basel-committee-issues-principles-operational-resilience-and-risk">Basel Committee · Principles for operational resilience and risk</a>, 31 March 2021. The scope of the international principles for banks.</li><li><a href="https://www.bis.org/publications/fsi-summary-principles-operational-resilience-executive-summary">Financial Stability Institute · Operational resilience principles</a>, 29 September 2022. Mapping dependencies and testing continuity arrangements.</li></ul>
 <p>The precise chain of failures affecting individual Nigerian banks has yet to be established.</p></div></details>
 </article>
-<div class="after"><p><a class="go" href="mailto:adediran.emmanuel@lcu.edu.ng?subject=Re%3A%20The%20Long%20Way%20from%20Ibadan%20to%20Ibadan">Reply by email</a></p>
+<div class="after"><p><a class="go" href="contact.html" data-mail="leunamme.narideda gn.ude.ucl" data-subject="Re: The Long Way from Ibadan to Ibadan">Reply by email</a></p>
 <h2>More columns</h2>
 <ol class="columns">
-<li><h2><a href="column-the-water-between-the-well-and-the-cup.html">The Water Between the Well and the Cup</a></h2><p>In Ibadan, clean water can deteriorate on the short journey home. An honest account of supply must follow it all the way to the cup.</p><p class="soft"><time datetime="2024-03-25">25 March 2024</time> · <span>4 min read</span></p></li>
-<li><h2><a href="column-who-gets-credit-for-changing-the-question.html">Who Gets Credit for Changing the Question?</a></h2><p>A paper can name every contributor and still hide the decisive idea. Researchers should record why they changed course, and who persuaded them.</p><p class="soft"><time datetime="2024-03-11">11 March 2024</time> · <span>4 min read</span></p></li>
-<li><h2><a href="column-the-photograph-missing-from-the-moon.html">The Photograph Missing from the Moon</a></h2><p>Four cameras reached the Moon and missed the landing they were sent to photograph. Research funders should plan for the moment that comes once.</p><p class="soft"><time datetime="2024-03-04">4 March 2024</time> · <span>4 min read</span></p></li>
+<li data-topic="society"><h2><a href="column-the-water-between-the-well-and-the-cup.html">The Water Between the Well and the Cup</a></h2><p>In Ibadan, clean water can deteriorate on the short journey home. An honest account of supply must follow it all the way to the cup.</p><p class="soft"><time datetime="2024-03-25">25 March 2024</time> · <span>4 min read</span> · <a href="columns.html#society">Society</a></p></li>
+<li data-topic="research"><h2><a href="column-who-gets-credit-for-changing-the-question.html">Who Gets Credit for Changing the Question?</a></h2><p>A paper can name every contributor and still hide the decisive idea. Researchers should record why they changed course, and who persuaded them.</p><p class="soft"><time datetime="2024-03-11">11 March 2024</time> · <span>4 min read</span> · <a href="columns.html#research">Research</a></p></li>
+<li data-topic="research"><h2><a href="column-the-photograph-missing-from-the-moon.html">The Photograph Missing from the Moon</a></h2><p>Four cameras reached the Moon and missed the landing they were sent to photograph. Research funders should plan for the moment that comes once.</p><p class="soft"><time datetime="2024-03-04">4 March 2024</time> · <span>4 min read</span> · <a href="columns.html#research">Research</a></p></li>
 </ol>
 <p><a class="go" href="columns.html">All columns</a></p></div>
 </div>
@@ -71,8 +87,8 @@
 </main>
 <footer id="contact">
 <div class="in pad"><h2>Let’s work on something together</h2>
-<p class="lead">Write to me about research collaboration, supervision, training or a product idea.</p>
-<a class="mail" href="mailto:adediran.emmanuel@lcu.edu.ng">adediran.emmanuel@lcu.edu.ng</a>
+<p class="lead">Write to me about research collaboration, supervision, a talk or a product idea. <a href="contact.html">What to put in your message</a></p>
+<a class="mail" href="contact.html" data-mail="leunamme.narideda gn.ude.ucl" data-show>adediran.emmanuel at lcu.edu.ng</a>
 <button type="button" class="btn" id="copy" aria-live="polite">Copy address</button>
 <div class="links"><a href="https://scholar.google.com/citations?hl=en&amp;user=i-OIwjIAAAAJ">Google Scholar</a><a href="https://orcid.org/0000-0002-4064-4607">ORCID</a><a href="https://www.researchgate.net/profile/Emmanuel-Adediran-5">ResearchGate</a><a href="https://www.linkedin.com/in/emmanuel-adediran-162160100">LinkedIn</a><a href="https://github.com/phictor">GitHub</a><a href="#top">Back to top</a></div>
 <p class="legal"><span>Dr Emmanuel Adebowale Adediran, Department of Software Engineering, Lead City University, Ibadan, Nigeria</span> <span>Convener, Centre for Technology, Innovation and Advanced Research Development (CTIARD)</span> <span>© 2026 Emmanuel Adediran</span> <a href="privacy.html">Privacy, terms and accessibility</a></p></div>

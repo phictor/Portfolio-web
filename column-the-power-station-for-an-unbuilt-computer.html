@@ -8,7 +8,21 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta property="og:title" content="The Power Station for an Unbuilt Computer | Emmanuel Adediran, PhD">
 <meta property="og:description" content="Demand for artificial intelligence is reshaping electricity infrastructure, but building the infrastructure ahead of actual demand creates financial risks. Communities should examine who will pay if the anticipated customers arrive late, use less power or never arrive.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23232f86'/%3E%3Cpath d='M3 20 9 10h14l6 10z' fill='%23e0683c'/%3E%3Cpath d='M6 20h20v7H6z' fill='%23fff'/%3E%3C/svg%3E">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://emmaadediran.vercel.app/column-the-power-station-for-an-unbuilt-computer.html">
+<meta property="og:site_name" content="Emmanuel Adediran">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://emmaadediran.vercel.app/images/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Illustration of Ibadan: terracotta roofs over the hills, with Mapo Hall and Cocoa House">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="article:published_time" content="2026-10-19">
+<link rel="canonical" href="https://emmaadediran.vercel.app/column-the-power-station-for-an-unbuilt-computer.html">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23232f86'/%3E%3Cpath d='M3 20 9 10h14l6 10z' fill='%23e0683c'/%3E%3Cpath d='M6 20h20v7H6z' fill='%23fff'/%3E%3C/svg%3E" type="image/svg+xml">
+<link rel="apple-touch-icon" href="images/touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="The Adediran Perspective" href="feed.xml">
 <link rel="preload" href="fonts/rethink-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 <link rel="modulepreload" href="js/services/draw.js">
@@ -19,6 +33,8 @@
 <link rel="modulepreload" href="js/hooks/use-copy.js">
 <link rel="modulepreload" href="js/hooks/use-figures.js">
 <link rel="modulepreload" href="js/hooks/use-filter.js">
+<link rel="modulepreload" href="js/hooks/use-finder.js">
+<link rel="modulepreload" href="js/hooks/use-mail.js">
 <link rel="modulepreload" href="js/hooks/use-menu.js">
 <link rel="modulepreload" href="js/hooks/use-old-links.js">
 <link rel="modulepreload" href="js/hooks/use-scene.js">
@@ -29,7 +45,7 @@
 <header class="bar"><div class="pad">
 <a class="home" href="index.html">Emmanuel Adediran</a>
 <button type="button" id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
-<nav id="nav" aria-label="Main"><a href="research.html">Research</a><a href="teaching.html">Teaching</a><a href="publications.html">Publications</a><a href="columns.html" aria-current="page">Columns</a><a href="products.html">Products</a><a href="service.html">Service</a><a href="career.html">Career</a><a href="#contact">Contact</a></nav>
+<nav id="nav" aria-label="Main"><a href="research.html">Research</a><a href="teaching.html">Teaching</a><a href="publications.html">Publications</a><a href="columns.html" aria-current="page">Columns</a><a href="products.html">Products</a><a href="service.html">Service</a><a href="career.html">Career</a><a href="contact.html">Contact</a></nav>
 </div></header>
 <main>
 <div class="hero mini" id="top">
@@ -37,7 +53,7 @@
 <div class="title long pad"><h1>The Power Station for an Unbuilt Computer</h1></div>
 <div class="band pad" id="content">
 <article class="article">
-<p class="soft">The Adediran Perspective · <time datetime="2026-10-19">19 October 2026</time> · <span>5 min read</span></p>
+<p class="soft">The Adediran Perspective · <time datetime="2026-10-19">19 October 2026</time> · <span>5 min read</span> · <a href="columns.html#technology">Technology</a></p>
 <p>The cheapest electricity customer may be a very large one that has yet to appear. In the plans presented to a utility company, it will acquire an extraordinary amount of power every day for many years. The utility can imagine sharing the cost of important infrastructure among a much larger volume of sales. There is a considerable danger in setting those plans in concrete while the customer is still deciding whether to build.</p>
 <p>A report published today in the English-language edition of El País describes some of the difficulties encountered by residents of Loudoun County in Virginia, where data centres have become a prominent feature of the landscape. Its account of local concerns is a reminder that the physical infrastructure of computing has neighbours. The national ambition to obtain greater computational capacity must be accommodated in places that already supply people with homes, roads and electricity.</p>
 <p>The International Energy Agency reported in April that global electricity consumption by data centres rose by 17 per cent last year, compared with three per cent growth in total global electricity demand. It expects substantial further increases as the use of artificial intelligence expands. The question occupying many electricity providers is how sufficiently large additions to the system can be made in time.</p>
@@ -58,12 +74,12 @@
 <details class="sources"><summary>Sources and limits</summary><div><ul><li><a href="https://english.elpais.com/economy-and-business/2026-10-19/living-with-230-data-centers-on-the-doorstep-nobody-warned-us-what-was-going-to-happen.html">El País, Living with 230 data centres on the doorstep</a>, 19 October 2026. Documents local concerns in Loudoun County; no unverified resident health claims relied upon.</li><li><a href="https://www.iea.org/news/data-centre-electricity-use-surged-in-2025-even-with-tightening-bottlenecks-driving-a-scramble-for-solutions">IEA, Data centre electricity use surged in 2025</a>, 16 April 2026. Provides observed annual global demand growth estimates.</li><li><a href="https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary">IEA, Key Questions on Energy and AI, executive summary</a>, April 2026. Discusses investment timing risks and possible benefits of large customers.</li><li><a href="https://www.fredericksburgva.gov/DocumentCenter/View/28959/JLARC---Data-Centers-Study_Report_120924#page=9">Virginia Joint Legislative Audit and Review Commission, Data Centers in Virginia</a>, December 2024. Distinguishes existing cost allocation from prospective system cost impacts.</li><li><a href="https://puco.ohio.gov/news/puco-orders-aep-ohio-to-create-data-center-specific-tariff?trk=article-ssr-frontend-pulse_little-text-block">Public Utilities Commission of Ohio, data centre tariff order announcement</a>, 9 July 2025. Documents adopted regulatory response to underused investment risk.</li><li><a href="https://www.epri.com/news/about/media-resources/press-release/k9a90mz9mhzkmrbky1i7bftczkb5lcqb">EPRI, Flex MOSAIC announcement</a>, 23 March 2026. Establishes proposed framework for classifying load flexibility.</li><li><a href="https://seta.lbl.gov/publications/united-states-data-center-energy-2025">Lawrence Berkeley National Laboratory, US Data Center Energy Usage Report: 2025 Update</a>, June 2026. Reports scenario range and modelling basis.</li><li><a href="https://pjm.my.site.com/publicknowledge/s/article/Load-Forecasting-Supplement-and-2026-PJM-Load-Forecast-Report?language=en_US">PJM load forecasting supplement and report</a>, 20 May 2026. Documents regional planning and assessment of requested load adjustments.</li><li><a href="https://rmi.org/resources/large-energy-users-want-power-heres-how-to-protect-other-ratepayers-from-the-costs/">RMI, Large Energy Users Want Power</a>, 7 November 2025. Explains consumer cost-shifting safeguards and tariff design.</li></ul>
 <p>The eventual tariff effects are contingent; the utility example is hypothetical, and published projections concern different geographic scopes.</p></div></details>
 </article>
-<div class="after"><p><a class="go" href="mailto:adediran.emmanuel@lcu.edu.ng?subject=Re%3A%20The%20Power%20Station%20for%20an%20Unbuilt%20Computer">Reply by email</a></p>
+<div class="after"><p><a class="go" href="contact.html" data-mail="leunamme.narideda gn.ude.ucl" data-subject="Re: The Power Station for an Unbuilt Computer">Reply by email</a></p>
 <h2>More columns</h2>
 <ol class="columns">
-<li><h2><a href="column-save-the-means-of-listening.html">Save the Means of Listening</a></h2><p>Audiovisual archives can retain every digital file and still lose the ability to present their contents faithfully. The approaching international day of audiovisual heritage offers a reason to establish clear, practical preservation obligations before valuable recordings enter a collection.</p><p class="soft"><time datetime="2026-10-26">26 October 2026</time> · <span>5 min read</span></p></li>
-<li><h2><a href="column-a-forecast-has-two-audiences.html">A Forecast Has Two Audiences</a></h2><p>Today’s economics prize recognises the importance of understanding individual behaviour when designing national policy. The implications extend to central banks’ public communication: official forecasts compete with highly personal, repeated experiences of prices in everyday life.</p><p class="soft"><time datetime="2026-10-12">12 October 2026</time> · <span>5 min read</span></p></li>
-<li><h2><a href="column-a-timetable-needs-room-for-an-empty-chair.html">A Timetable Needs Room for an Empty Chair</a></h2><p>Counting teachers employed by a school reveals remarkably little about whether lessons continue when somebody is away. On World Teachers’ Day, there is a case for treating replacement capacity as an educational resource in its own right.</p><p class="soft"><time datetime="2026-10-05">5 October 2026</time> · <span>5 min read</span></p></li>
+<li data-topic="culture-and-sport"><h2><a href="column-save-the-means-of-listening.html">Save the Means of Listening</a></h2><p>Audiovisual archives can retain every digital file and still lose the ability to present their contents faithfully. The approaching international day of audiovisual heritage offers a reason to establish clear, practical preservation obligations before valuable recordings enter a collection.</p><p class="soft"><time datetime="2026-10-26">26 October 2026</time> · <span>5 min read</span> · <a href="columns.html#culture-and-sport">Culture and sport</a></p></li>
+<li data-topic="research"><h2><a href="column-a-forecast-has-two-audiences.html">A Forecast Has Two Audiences</a></h2><p>Today’s economics prize recognises the importance of understanding individual behaviour when designing national policy. The implications extend to central banks’ public communication: official forecasts compete with highly personal, repeated experiences of prices in everyday life.</p><p class="soft"><time datetime="2026-10-12">12 October 2026</time> · <span>5 min read</span> · <a href="columns.html#research">Research</a></p></li>
+<li data-topic="education"><h2><a href="column-a-timetable-needs-room-for-an-empty-chair.html">A Timetable Needs Room for an Empty Chair</a></h2><p>Counting teachers employed by a school reveals remarkably little about whether lessons continue when somebody is away. On World Teachers’ Day, there is a case for treating replacement capacity as an educational resource in its own right.</p><p class="soft"><time datetime="2026-10-05">5 October 2026</time> · <span>5 min read</span> · <a href="columns.html#education">Education</a></p></li>
 </ol>
 <p><a class="go" href="columns.html">All columns</a></p></div>
 </div>
@@ -71,8 +87,8 @@
 </main>
 <footer id="contact">
 <div class="in pad"><h2>Let’s work on something together</h2>
-<p class="lead">Write to me about research collaboration, supervision, training or a product idea.</p>
-<a class="mail" href="mailto:adediran.emmanuel@lcu.edu.ng">adediran.emmanuel@lcu.edu.ng</a>
+<p class="lead">Write to me about research collaboration, supervision, a talk or a product idea. <a href="contact.html">What to put in your message</a></p>
+<a class="mail" href="contact.html" data-mail="leunamme.narideda gn.ude.ucl" data-show>adediran.emmanuel at lcu.edu.ng</a>
 <button type="button" class="btn" id="copy" aria-live="polite">Copy address</button>
 <div class="links"><a href="https://scholar.google.com/citations?hl=en&amp;user=i-OIwjIAAAAJ">Google Scholar</a><a href="https://orcid.org/0000-0002-4064-4607">ORCID</a><a href="https://www.researchgate.net/profile/Emmanuel-Adediran-5">ResearchGate</a><a href="https://www.linkedin.com/in/emmanuel-adediran-162160100">LinkedIn</a><a href="https://github.com/phictor">GitHub</a><a href="#top">Back to top</a></div>
 <p class="legal"><span>Dr Emmanuel Adebowale Adediran, Department of Software Engineering, Lead City University, Ibadan, Nigeria</span> <span>Convener, Centre for Technology, Innovation and Advanced Research Development (CTIARD)</span> <span>© 2026 Emmanuel Adediran</span> <a href="privacy.html">Privacy, terms and accessibility</a></p></div>

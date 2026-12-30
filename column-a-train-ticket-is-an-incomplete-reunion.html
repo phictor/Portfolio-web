@@ -8,7 +8,21 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta property="og:title" content="A Train Ticket Is an Incomplete Reunion | Emmanuel Adediran, PhD">
 <meta property="og:description" content="China’s vast Spring Festival travel season is a remarkable feat of transport engineering. Its progress also invites examination of the less visible barriers governing how close working families can live to one another, and how often they can afford to meet.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23232f86'/%3E%3Cpath d='M3 20 9 10h14l6 10z' fill='%23e0683c'/%3E%3Cpath d='M6 20h20v7H6z' fill='%23fff'/%3E%3C/svg%3E">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://emmaadediran.vercel.app/column-a-train-ticket-is-an-incomplete-reunion.html">
+<meta property="og:site_name" content="Emmanuel Adediran">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://emmaadediran.vercel.app/images/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Illustration of Ibadan: terracotta roofs over the hills, with Mapo Hall and Cocoa House">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="article:published_time" content="2026-02-23">
+<link rel="canonical" href="https://emmaadediran.vercel.app/column-a-train-ticket-is-an-incomplete-reunion.html">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23232f86'/%3E%3Cpath d='M3 20 9 10h14l6 10z' fill='%23e0683c'/%3E%3Cpath d='M6 20h20v7H6z' fill='%23fff'/%3E%3C/svg%3E" type="image/svg+xml">
+<link rel="apple-touch-icon" href="images/touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="The Adediran Perspective" href="feed.xml">
 <link rel="preload" href="fonts/rethink-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 <link rel="modulepreload" href="js/services/draw.js">
@@ -19,6 +33,8 @@
 <link rel="modulepreload" href="js/hooks/use-copy.js">
 <link rel="modulepreload" href="js/hooks/use-figures.js">
 <link rel="modulepreload" href="js/hooks/use-filter.js">
+<link rel="modulepreload" href="js/hooks/use-finder.js">
+<link rel="modulepreload" href="js/hooks/use-mail.js">
 <link rel="modulepreload" href="js/hooks/use-menu.js">
 <link rel="modulepreload" href="js/hooks/use-old-links.js">
 <link rel="modulepreload" href="js/hooks/use-scene.js">
@@ -29,7 +45,7 @@
 <header class="bar"><div class="pad">
 <a class="home" href="index.html">Emmanuel Adediran</a>
 <button type="button" id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
-<nav id="nav" aria-label="Main"><a href="research.html">Research</a><a href="teaching.html">Teaching</a><a href="publications.html">Publications</a><a href="columns.html" aria-current="page">Columns</a><a href="products.html">Products</a><a href="service.html">Service</a><a href="career.html">Career</a><a href="#contact">Contact</a></nav>
+<nav id="nav" aria-label="Main"><a href="research.html">Research</a><a href="teaching.html">Teaching</a><a href="publications.html">Publications</a><a href="columns.html" aria-current="page">Columns</a><a href="products.html">Products</a><a href="service.html">Service</a><a href="career.html">Career</a><a href="contact.html">Contact</a></nav>
 </div></header>
 <main>
 <div class="hero mini" id="top">
@@ -37,7 +53,7 @@
 <div class="title long pad"><h1>A Train Ticket Is an Incomplete Reunion</h1></div>
 <div class="band pad" id="content">
 <article class="article">
-<p class="soft">The Adediran Perspective · <time datetime="2026-02-23">23 February 2026</time> · <span>5 min read</span></p>
+<p class="soft">The Adediran Perspective · <time datetime="2026-02-23">23 February 2026</time> · <span>5 min read</span> · <a href="columns.html#society">Society</a></p>
 <p>The busiest journey a parent makes during the year may take place on a train which the child cannot see. All the child will know is that somebody has said his mother is coming on Friday. For a railway company, the interesting event is a successful journey. For that family, the important thing occurs after the passenger has left the station.</p>
 <p>China’s official nine-day Spring Festival holiday ends today. Yesterday the country’s transport authorities announced that there had been about 5.08 billion passenger trips between regions in the first twenty days of the wider travel season. The extraordinary figure needs some explanation. It refers to trips, including road journeys, and counts individuals more than once. It is a measure of activity in the transport system, rather than a count of different people who have gone home.</p>
 <p>The forty-day travel period, known as chunyun, continues until 13 March. The country’s vast railway system and road network have an opportunity to demonstrate what modern infrastructure can make possible. A degree of interest in passenger volumes as an indication of economic activity is entirely understandable.</p>
@@ -60,12 +76,12 @@
 <details class="sources"><summary>Sources and limits</summary><div><ul><li><a href="https://english.www.gov.cn/news/202602/23/content_WS699ba3b1c6d00ca5f9a0934c.html">State Council of China / Xinhua · Spring Festival halfway mark</a>, 23 February 2026. Ministry of Transport figures and reporting period.</li><li><a href="https://en.bjhd.gov.cn/workinginhaidian/supportingservices/publicholidays/202512/t20251211_4797062.shtml">General Office of State Council · 2026 public holidays notice</a>, 2025. Dates and nine-day break.</li><li><a href="https://www.marketscreener.com/news/china-s-lunar-new-year-travel-rush-is-world-s-biggest-annual-migration-ce7e5ddbdf8dff21">Reuters · Lunar New Year travel rush</a>, 16 February 2026. Scale, timing, multiple purposes and economic interpretation.</li><li><a href="https://english.scio.gov.cn/m/in-depth/2026-02/03/content_118313936.html">State Council Information Office / Xinhua · Travel rush opens</a>, 3 February 2026. Family tourism and holidaymaking trends.</li><li><a href="https://onlinelibrary.wiley.com/doi/10.1002/psp.2673">Liang, Li and Yue · Parental migration, children and family reunification in China</a>, 2023. Housing and schooling obstacles for migrant children.</li><li><a href="https://www.unicef.cn/en/media/28801/file/Children%20in%20China%3A%20An%20Atlas%20of%20Social%20Indicators%202024.pdf#page=136">UNICEF China and partners · Children in China: An Atlas of Social Indicators</a>, 2024. Evidence and definitions on children affected by migration.</li><li><a href="https://www.ilo.org/dyn/natlex/natlex4.detail?p_isn=81509&amp;p_lang=en">International Labour Organization NATLEX · Regulations on Paid Annual Leave</a>, 14 December 2007. Annual leave regulation and provision for employee preferences.</li><li><a href="https://english.www.gov.cn/news/202402/18/content_WS65d19ad1c6d0868f4e8e4180.html">State Council of China / Xinhua · Longer Spring Festival holiday sparks travel frenzy</a>, 18 February 2024. Earlier evidence combining family reunion and tourism.</li></ul>
 <p>The opening illustrates a hypothetical family. The official travel figure counts trips, not distinct people; the 40-day period was incomplete at publication.</p></div></details>
 </article>
-<div class="after"><p><a class="go" href="mailto:adediran.emmanuel@lcu.edu.ng?subject=Re%3A%20A%20Train%20Ticket%20Is%20an%20Incomplete%20Reunion">Reply by email</a></p>
+<div class="after"><p><a class="go" href="contact.html" data-mail="leunamme.narideda gn.ude.ucl" data-subject="Re: A Train Ticket Is an Incomplete Reunion">Reply by email</a></p>
 <h2>More columns</h2>
 <ol class="columns">
-<li><h2><a href="column-the-form-nobody-can-submit.html">The Form Nobody Can Submit</a></h2><p>Public institutions can have attractive websites and inaccessible services. A more useful measure of digital inclusion is whether a person can complete an important transaction independently, including the difficult moments which occur after something goes wrong.</p><p class="soft"><time datetime="2026-03-02">2 March 2026</time> · <span>4 min read</span></p></li>
-<li><h2><a href="column-the-caller-the-computer-never-heard.html">The Caller the Computer Never Heard</a></h2><p>Radio stations are beginning to use artificial intelligence to interpret the voices of their listeners at scale. Before turning thousands of calls into evidence of public opinion, they must investigate who and what their transcription systems have failed to understand.</p><p class="soft"><time datetime="2026-02-16">16 February 2026</time> · <span>5 min read</span></p></li>
-<li><h2><a href="column-the-olympics-need-two-construction-diaries.html">The Olympics Need Two Construction Diaries</a></h2><p>The dispersed Winter Olympics in Italy offer a promising alternative to building entire sporting districts from scratch. Their long-term value, however, should be judged against the investment programme Italy would have pursued without the Games, including projects that were displaced.</p><p class="soft"><time datetime="2026-02-09">9 February 2026</time> · <span>5 min read</span></p></li>
+<li data-topic="public-institutions"><h2><a href="column-the-form-nobody-can-submit.html">The Form Nobody Can Submit</a></h2><p>Public institutions can have attractive websites and inaccessible services. A more useful measure of digital inclusion is whether a person can complete an important transaction independently, including the difficult moments which occur after something goes wrong.</p><p class="soft"><time datetime="2026-03-02">2 March 2026</time> · <span>4 min read</span> · <a href="columns.html#public-institutions">Public institutions</a></p></li>
+<li data-topic="technology"><h2><a href="column-the-caller-the-computer-never-heard.html">The Caller the Computer Never Heard</a></h2><p>Radio stations are beginning to use artificial intelligence to interpret the voices of their listeners at scale. Before turning thousands of calls into evidence of public opinion, they must investigate who and what their transcription systems have failed to understand.</p><p class="soft"><time datetime="2026-02-16">16 February 2026</time> · <span>5 min read</span> · <a href="columns.html#technology">Technology</a></p></li>
+<li data-topic="culture-and-sport"><h2><a href="column-the-olympics-need-two-construction-diaries.html">The Olympics Need Two Construction Diaries</a></h2><p>The dispersed Winter Olympics in Italy offer a promising alternative to building entire sporting districts from scratch. Their long-term value, however, should be judged against the investment programme Italy would have pursued without the Games, including projects that were displaced.</p><p class="soft"><time datetime="2026-02-09">9 February 2026</time> · <span>5 min read</span> · <a href="columns.html#culture-and-sport">Culture and sport</a></p></li>
 </ol>
 <p><a class="go" href="columns.html">All columns</a></p></div>
 </div>
@@ -73,8 +89,8 @@
 </main>
 <footer id="contact">
 <div class="in pad"><h2>Let’s work on something together</h2>
-<p class="lead">Write to me about research collaboration, supervision, training or a product idea.</p>
-<a class="mail" href="mailto:adediran.emmanuel@lcu.edu.ng">adediran.emmanuel@lcu.edu.ng</a>
+<p class="lead">Write to me about research collaboration, supervision, a talk or a product idea. <a href="contact.html">What to put in your message</a></p>
+<a class="mail" href="contact.html" data-mail="leunamme.narideda gn.ude.ucl" data-show>adediran.emmanuel at lcu.edu.ng</a>
 <button type="button" class="btn" id="copy" aria-live="polite">Copy address</button>
 <div class="links"><a href="https://scholar.google.com/citations?hl=en&amp;user=i-OIwjIAAAAJ">Google Scholar</a><a href="https://orcid.org/0000-0002-4064-4607">ORCID</a><a href="https://www.researchgate.net/profile/Emmanuel-Adediran-5">ResearchGate</a><a href="https://www.linkedin.com/in/emmanuel-adediran-162160100">LinkedIn</a><a href="https://github.com/phictor">GitHub</a><a href="#top">Back to top</a></div>
 <p class="legal"><span>Dr Emmanuel Adebowale Adediran, Department of Software Engineering, Lead City University, Ibadan, Nigeria</span> <span>Convener, Centre for Technology, Innovation and Advanced Research Development (CTIARD)</span> <span>© 2026 Emmanuel Adediran</span> <a href="privacy.html">Privacy, terms and accessibility</a></p></div>

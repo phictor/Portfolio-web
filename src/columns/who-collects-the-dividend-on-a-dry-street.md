@@ -2,6 +2,8 @@ Title: Who Collects the Dividend on a Dry Street?
 
 Date: 25 November 2024
 
+Topic: Environment
+
 Summary: A drain can save a town several times its cost and still leave the council that borrowed for it unable to repay. Climate finance should notice.
 
 Imagine a drainage scheme so successful that the entire investment pays for itself in a single rainy season. The baker keeps his oven. A wholesaler saves a warehouse full of rice. The owner of a block of flats escapes an expensive argument with her insurers. The local authority, which borrowed the money and built the drains, misses its first repayment.

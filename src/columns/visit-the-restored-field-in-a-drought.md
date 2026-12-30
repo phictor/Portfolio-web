@@ -2,6 +2,8 @@ Title: Visit the Restored Field in a Drought
 
 Date: 17 August 2026
 
+Topic: Environment
+
 Summary: Today’s opening of the United Nations land conference in Mongolia presents an opportunity to reconsider the measurement of restoration. Projects should demonstrate how landscapes withstand difficult seasons as well as how attractive their first results look in favourable conditions.
 
 A hectare of recently restored land can look convincing after a good rainy season. Its vegetation is more abundant, the ground is less exposed and the people responsible for the restoration have something impressive to show visitors. The more revealing visit might take place after a succession of disappointing rains. It would allow observers to consider whether the investment has changed the land’s capacity to withstand the very circumstances that made the investment necessary.

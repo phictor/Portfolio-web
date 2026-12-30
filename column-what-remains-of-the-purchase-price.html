@@ -8,7 +8,21 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta property="og:title" content="What Remains of the Purchase Price | Emmanuel Adediran, PhD">
 <meta property="og:description" content="New European repairability rules offer a reason to reconsider the meaning of owning an electronic device. A product’s future repair options constitute a valuable part of the purchase, one that remains difficult for buyers to assess.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23232f86'/%3E%3Cpath d='M3 20 9 10h14l6 10z' fill='%23e0683c'/%3E%3Cpath d='M6 20h20v7H6z' fill='%23fff'/%3E%3C/svg%3E">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://emmaadediran.vercel.app/column-what-remains-of-the-purchase-price.html">
+<meta property="og:site_name" content="Emmanuel Adediran">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://emmaadediran.vercel.app/images/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Illustration of Ibadan: terracotta roofs over the hills, with Mapo Hall and Cocoa House">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="article:published_time" content="2025-12-29">
+<link rel="canonical" href="https://emmaadediran.vercel.app/column-what-remains-of-the-purchase-price.html">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23232f86'/%3E%3Cpath d='M3 20 9 10h14l6 10z' fill='%23e0683c'/%3E%3Cpath d='M6 20h20v7H6z' fill='%23fff'/%3E%3C/svg%3E" type="image/svg+xml">
+<link rel="apple-touch-icon" href="images/touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="The Adediran Perspective" href="feed.xml">
 <link rel="preload" href="fonts/rethink-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 <link rel="modulepreload" href="js/services/draw.js">
@@ -19,6 +33,8 @@
 <link rel="modulepreload" href="js/hooks/use-copy.js">
 <link rel="modulepreload" href="js/hooks/use-figures.js">
 <link rel="modulepreload" href="js/hooks/use-filter.js">
+<link rel="modulepreload" href="js/hooks/use-finder.js">
+<link rel="modulepreload" href="js/hooks/use-mail.js">
 <link rel="modulepreload" href="js/hooks/use-menu.js">
 <link rel="modulepreload" href="js/hooks/use-old-links.js">
 <link rel="modulepreload" href="js/hooks/use-scene.js">
@@ -29,7 +45,7 @@
 <header class="bar"><div class="pad">
 <a class="home" href="index.html">Emmanuel Adediran</a>
 <button type="button" id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
-<nav id="nav" aria-label="Main"><a href="research.html">Research</a><a href="teaching.html">Teaching</a><a href="publications.html">Publications</a><a href="columns.html" aria-current="page">Columns</a><a href="products.html">Products</a><a href="service.html">Service</a><a href="career.html">Career</a><a href="#contact">Contact</a></nav>
+<nav id="nav" aria-label="Main"><a href="research.html">Research</a><a href="teaching.html">Teaching</a><a href="publications.html">Publications</a><a href="columns.html" aria-current="page">Columns</a><a href="products.html">Products</a><a href="service.html">Service</a><a href="career.html">Career</a><a href="contact.html">Contact</a></nav>
 </div></header>
 <main>
 <div class="hero mini" id="top">
@@ -37,7 +53,7 @@
 <div class="title long pad"><h1>What Remains of the Purchase Price</h1></div>
 <div class="band pad" id="content">
 <article class="article">
-<p class="soft">The Adediran Perspective · <time datetime="2025-12-29">29 December 2025</time> · <span>5 min read</span></p>
+<p class="soft">The Adediran Perspective · <time datetime="2025-12-29">29 December 2025</time> · <span>5 min read</span> · <a href="columns.html#technology">Technology</a></p>
 <p>The price paid for a new telephone buys a beautifully functioning device and a series of future possibilities. It may be sold to somebody else, lent to a relative or repaired several years after the purchase. Of these possibilities, the last deserves particular attention over the Christmas period, as new purchases replace objects whose useful lives may have considerable time to run. Repair is a peculiar kind of insurance that the buyer acquires partly through the quality of a manufacturer’s subsequent arrangements.</p>
 <p>In June, new European ecodesign and energy-labelling requirements began to apply to specified categories of mobile phones and tablets placed on the European Union market. Among other provisions, the rules establish new obligations concerning the availability and delivery of important spare parts. The labels for smartphones and tablets provide information about characteristics including repairability. Last year’s European directive on the repair of goods forms another part of the region’s attempt to improve consumer access to repair.</p>
 <p>The significance extends beyond European environmental policy. A market in consumer electronics comprises two very different transactions. The first takes place when a customer acquires a model that may be available from numerous competing retailers, with a wealth of information about its functions and price. Years later, the same customer may require a replacement part or a particular diagnostic procedure. At that point, the number of suppliers able to meet the need could be considerably smaller. Competition at the moment of purchase provides an imperfect protection against dependence at the moment of repair.</p>
@@ -56,12 +72,12 @@
 <details class="sources"><summary>Sources and limits</summary><div><ul><li><a href="https://single-market-economy.ec.europa.eu/news/new-eu-rules-durable-energy-efficient-and-repairable-smartphones-and-tablets-start-applying-2025-06-20_en?prefLang=lt">European Commission, smartphone and tablet rules</a>, 20 June 2025. Summarises applicability and label information.</li><li><a href="https://eur-lex.europa.eu/eli/reg/2023/1670/oj/eng">Commission Regulation (EU) 2023/1670</a>, 16 June 2023. Sets ecodesign and spare-parts requirements.</li><li><a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?qid=1720774784757&amp;uri=CELEX%3A32024L1799">Directive (EU) 2024/1799 on repair of goods</a>, 13 June 2024. Original adopted repair directive, not later consolidated text.</li><li><a href="https://ec.europa.eu/commission/presscorner/detail/en/ip_24_608">European Commission right-to-repair political agreement</a>, 2 February 2024. Explains indicative pricing and access policy.</li><li><a href="https://openrepair.org/open-data/insights/2024-report/">Open Repair Alliance community repair report</a>, 15 October 2024. Provides scale and obstacles in community dataset.</li><li><a href="https://www.repaircafe.org/en/repairmonitor-factsheet-provides-insight-into-repair-data-for-2024/">Repair Café RepairMonitor factsheet announcement</a>, 13 May 2025. Reports logged repairs and success proportion for 2024.</li><li><a href="https://unitar.org/about/news-stories/press/global-e-waste-monitor-2024-electronic-waste-rising-five-times-faster-documented-e-waste-recycling">ITU and UNITAR Global E-waste Monitor announcement</a>, 20 March 2024. Provides global estimate of 2022 e-waste.</li><li><a href="https://www.ftc.gov/news-events/news/press-releases/2021/05/ftc-report-congress-examines-anti-competitive-repair-restrictions-recommends-ways-expand-consumers">FTC Nixing the Fix report announcement</a>, 6 May 2021. Summarises restrictions and evidence limitations.</li><li><a href="https://www.autoinc.org/content/uploads/2021/05/z/c/FTC-Report-on-Repair-Restrictions-5.621.pdf#page=29">FTC Nixing the Fix full report (archived copy)</a>, May 2021. Examines safety-based objections and empirical evidence.</li></ul>
 <p>Repair-group samples are selected, not population estimates, and future repair prices remain uncertain.</p></div></details>
 </article>
-<div class="after"><p><a class="go" href="mailto:adediran.emmanuel@lcu.edu.ng?subject=Re%3A%20What%20Remains%20of%20the%20Purchase%20Price">Reply by email</a></p>
+<div class="after"><p><a class="go" href="contact.html" data-mail="leunamme.narideda gn.ude.ucl" data-subject="Re: What Remains of the Purchase Price">Reply by email</a></p>
 <h2>More columns</h2>
 <ol class="columns">
-<li><h2><a href="column-a-coffee-has-more-votes-than-a-refrigerator.html">A Coffee Has More Votes Than a Refrigerator</a></h2><p>Bulgaria’s adoption of the euro offers an opportunity to examine a recurring quarrel between shoppers and statisticians. One counts the money spent on a purchase. The other may remember how often there was occasion to complain about it.</p><p class="soft"><time datetime="2026-01-05">5 January 2026</time> · <span>4 min read</span></p></li>
-<li><h2><a href="column-a-bargain-that-changes-the-bin.html">A Bargain That Changes the Bin</a></h2><p>Christmas food waste invites familiar appeals to household discipline. Recent research into supermarket promotions suggests a wider responsibility: waste should be measured across the journey from retailer to consumer, especially when commercial success depends on larger purchases.</p><p class="soft"><time datetime="2025-12-22">22 December 2025</time> · <span>4 min read</span></p></li>
-<li><h2><a href="column-a-timetable-is-a-contract-in-disguise.html">A Timetable Is a Contract in Disguise</a></h2><p>Europe’s plans for faster railways encounter a stubborn administrative problem: a passenger may buy an apparently seamless journey without obtaining seamless protection. The cost of a missed connection belongs in the economics of a transport network.</p><p class="soft"><time datetime="2025-12-15">15 December 2025</time> · <span>5 min read</span></p></li>
+<li data-topic="work-and-money"><h2><a href="column-a-coffee-has-more-votes-than-a-refrigerator.html">A Coffee Has More Votes Than a Refrigerator</a></h2><p>Bulgaria’s adoption of the euro offers an opportunity to examine a recurring quarrel between shoppers and statisticians. One counts the money spent on a purchase. The other may remember how often there was occasion to complain about it.</p><p class="soft"><time datetime="2026-01-05">5 January 2026</time> · <span>4 min read</span> · <a href="columns.html#work-and-money">Work and money</a></p></li>
+<li data-topic="work-and-money"><h2><a href="column-a-bargain-that-changes-the-bin.html">A Bargain That Changes the Bin</a></h2><p>Christmas food waste invites familiar appeals to household discipline. Recent research into supermarket promotions suggests a wider responsibility: waste should be measured across the journey from retailer to consumer, especially when commercial success depends on larger purchases.</p><p class="soft"><time datetime="2025-12-22">22 December 2025</time> · <span>4 min read</span> · <a href="columns.html#work-and-money">Work and money</a></p></li>
+<li data-topic="public-institutions"><h2><a href="column-a-timetable-is-a-contract-in-disguise.html">A Timetable Is a Contract in Disguise</a></h2><p>Europe’s plans for faster railways encounter a stubborn administrative problem: a passenger may buy an apparently seamless journey without obtaining seamless protection. The cost of a missed connection belongs in the economics of a transport network.</p><p class="soft"><time datetime="2025-12-15">15 December 2025</time> · <span>5 min read</span> · <a href="columns.html#public-institutions">Public institutions</a></p></li>
 </ol>
 <p><a class="go" href="columns.html">All columns</a></p></div>
 </div>
@@ -69,8 +85,8 @@
 </main>
 <footer id="contact">
 <div class="in pad"><h2>Let’s work on something together</h2>
-<p class="lead">Write to me about research collaboration, supervision, training or a product idea.</p>
-<a class="mail" href="mailto:adediran.emmanuel@lcu.edu.ng">adediran.emmanuel@lcu.edu.ng</a>
+<p class="lead">Write to me about research collaboration, supervision, a talk or a product idea. <a href="contact.html">What to put in your message</a></p>
+<a class="mail" href="contact.html" data-mail="leunamme.narideda gn.ude.ucl" data-show>adediran.emmanuel at lcu.edu.ng</a>
 <button type="button" class="btn" id="copy" aria-live="polite">Copy address</button>
 <div class="links"><a href="https://scholar.google.com/citations?hl=en&amp;user=i-OIwjIAAAAJ">Google Scholar</a><a href="https://orcid.org/0000-0002-4064-4607">ORCID</a><a href="https://www.researchgate.net/profile/Emmanuel-Adediran-5">ResearchGate</a><a href="https://www.linkedin.com/in/emmanuel-adediran-162160100">LinkedIn</a><a href="https://github.com/phictor">GitHub</a><a href="#top">Back to top</a></div>
 <p class="legal"><span>Dr Emmanuel Adebowale Adediran, Department of Software Engineering, Lead City University, Ibadan, Nigeria</span> <span>Convener, Centre for Technology, Innovation and Advanced Research Development (CTIARD)</span> <span>© 2026 Emmanuel Adediran</span> <a href="privacy.html">Privacy, terms and accessibility</a></p></div>

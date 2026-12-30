@@ -2,6 +2,8 @@ Title: The Driver Who Has Been Waiting Longest
 
 Date: 7 July 2025
 
+Topic: Technology
+
 Summary: Should a driver-owned taxi app send the nearest car or the driver who has waited longest? The people who own the software can put it to a vote.
 
 A passenger requests a car. Two drivers are available. One is three minutes away and has completed six good fares since breakfast. The other is five minutes away and has been sitting under a tree for the better part of an hour.

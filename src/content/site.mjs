@@ -1,6 +1,7 @@
 /* Details that appear on every page. */
 export const site = {
   name: 'Emmanuel Adediran',
+  url: 'https://emmaadediran.vercel.app', // if the site gets its own domain, change it here and in `person` below
   email: 'adediran.emmanuel@lcu.edu.ng',
   legal: [
     'Dr Emmanuel Adebowale Adediran, Department of Software Engineering, Lead City University, Ibadan, Nigeria',
@@ -12,6 +13,7 @@ export const site = {
     "@context": "https://schema.org",
     "@type": "Person",
     "name": "Emmanuel Adebowale Adediran",
+    "url": "https://emmaadediran.vercel.app/",
     "honorificPrefix": "Dr",
     "jobTitle": [
       "Lecturer",
@@ -34,7 +36,9 @@ export const site = {
 /* The name of the column and what it is about. */
 export const column = {
   name: 'The Adediran Perspective',
-  about: 'A weekly column examining technology, education, research and contemporary society.'
+  about: 'A weekly column examining technology, education, research and contemporary society.',
+  topics: ['Education', 'Technology', 'Public institutions', 'Research', 'Work and money', 'Environment', 'Culture and sport', 'Society'],
+  start: ['a-perfect-reference-can-still-be-wrong', 'give-the-pupil-a-second-opinion', 'one-drain-three-names-and-a-missing-link'] // "Start here": three file names from src/columns
 };
 
 /* The menu, in order: [text, address]. */
@@ -46,7 +50,7 @@ export const menu = [
   ['Products', 'products.html'],
   ['Service', 'service.html'],
   ['Career', 'career.html'],
-  ['Contact', '#contact']
+  ['Contact', 'contact.html']
 ];
 
 /* Profiles on other sites: [name, address]. */

@@ -2,6 +2,8 @@ Title: A Camera That Has to Catch Up
 
 Date: 3 March 2025
 
+Topic: Culture and sport
+
 Summary: The makers of Flow could put a virtual camera anywhere. Their most interesting choice was to let it struggle to keep up with a cat.
 
 Gints Zilbalodis tried walking about with a telephone to record the sort of movement he wanted for the camera in his animated film *Flow*. The results were insufficiently precise. He settled on a more laborious method of controlling the camera by computer, then took great trouble to put some of the imprecision back.

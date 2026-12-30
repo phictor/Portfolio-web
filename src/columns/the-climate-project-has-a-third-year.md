@@ -2,6 +2,8 @@ Title: The Climate Project Has a Third Year
 
 Date: 16 November 2026
 
+Topic: Environment
+
 Summary: Climate adaptation finance remains far short of developing countries’ needs. The negotiations in Antalya should also recognise that a completed project is only the beginning of a continuing obligation to maintain and assess the protection it provides.
 
 A grant agreement for a new flood defence will specify a sum of money and a date for finishing the work. It may be considerably less precise about which public authority must keep the defence in working order when the original contractor has left. The omission creates a peculiar kind of obligation for a future government: inherited equipment, a population reliant upon it, and perhaps an inadequate budget with which to sustain its usefulness. A programme intended to reduce the risks faced by a community can quietly create another financial risk for its custodian.

@@ -2,6 +2,8 @@ Title: A Refrigerator Has One More Customer
 
 Date: 14 September 2026
 
+Topic: Work and money
+
 Summary: Ahead of World Ozone Day, discussions of cleaner cooling should pay more attention to the businesses that receive discarded equipment. Environmental progress depends partly on creating a workable market for recovering refrigerants already in circulation.
 
 A refrigerator may have reached the end of its working life without reaching the end of its environmental life. The useful service for which somebody purchased the machine has ceased. Some of the material inside it is still capable of causing difficulties far beyond the premises of its owner. The moment at which this happens is worth considering before Wednesday’s International Day for the Preservation of the Ozone Layer.

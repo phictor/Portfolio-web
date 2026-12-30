@@ -2,6 +2,8 @@ Title: The Most Expensive Glass of Water
 
 Date: 13 October 2025
 
+Topic: Research
+
 Summary: Some of the materials honoured with the chemistry Nobel can collect water from desert air. The best place to judge the economics of that feat may be a small outpost just beyond the end of a reliable road.
 
 The last glass of water in a settlement can cost considerably more than the first thousand litres. There may be quite enough water in the district. The difficulty is persuading somebody to drive forty miles with a glass of it.

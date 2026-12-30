@@ -2,6 +2,8 @@ Title: A Train Ticket Is an Incomplete Reunion
 
 Date: 23 February 2026
 
+Topic: Society
+
 Summary: China’s vast Spring Festival travel season is a remarkable feat of transport engineering. Its progress also invites examination of the less visible barriers governing how close working families can live to one another, and how often they can afford to meet.
 
 The busiest journey a parent makes during the year may take place on a train which the child cannot see. All the child will know is that somebody has said his mother is coming on Friday. For a railway company, the interesting event is a successful journey. For that family, the important thing occurs after the passenger has left the station.

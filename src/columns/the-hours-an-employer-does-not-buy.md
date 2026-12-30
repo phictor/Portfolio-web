@@ -2,6 +2,8 @@ Title: The Hours an Employer Does Not Buy
 
 Date: 9 November 2026
 
+Topic: Work and money
+
 Summary: An unpredictable working week imposes costs beyond the hours an employee actually works. Evidence from retail scheduling experiments suggests that organisations can often improve both operating performance and the lives of their staff by designing for predictability.
 
 A shop manager requires somebody to be available on a Friday afternoon if the morning’s trading suggests the shop will be busy. A member of staff agrees to remain available. By lunchtime the manager has decided that the additional help will not be needed. The company has made a sensible decision concerning the deployment of its workforce. The employee may have lost the greater part of Friday afternoon without having worked or been paid for it.

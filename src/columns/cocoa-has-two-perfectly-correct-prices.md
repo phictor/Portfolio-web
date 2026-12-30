@@ -2,6 +2,8 @@ Title: Cocoa Has Two Perfectly Correct Prices
 
 Date: 4 November 2024
 
+Topic: Work and money
+
 Summary: Ghana’s cocoa price rose by 129 per cent, or by 45, depending on where you start. Neither figure says how a particular farmer fared.
 
 A schoolboy asked to calculate the increase in the price paid to Ghanaian cocoa farmers this season might ask his teacher which answer she would prefer. He can give her 129 per cent. With an equally respectable piece of arithmetic he can make it 45.

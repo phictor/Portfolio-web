@@ -2,6 +2,8 @@ Title: The Long Way from Ibadan to Ibadan
 
 Date: 18 March 2024
 
+Topic: Technology
+
 Summary: Damaged undersea cables disrupted payments across West Africa. Two people on one street in Ibadan should still be able to tell if money moved.
 
 The distance between a customer and a pharmacist in Ibadan can be measured by the width of a counter. The distance a request for payment must travel between them is a more interesting geographical problem.

@@ -2,6 +2,8 @@ Title: The Electoral Advantage of an Empty Calendar
 
 Date: 5 February 2024
 
+Topic: Public institutions
+
 Summary: Senegal’s postponed election shows how an open-ended delay falls differently on a governing party, a challenger and a volunteer.
 
 A political volunteer can take a fortnight off work. It is much harder to take a fortnight off work at a date to be announced.

@@ -2,6 +2,8 @@ Title: Before Wikipedia Can Know About Ibadan
 
 Date: 19 January 2026
 
+Topic: Technology
+
 Summary: At twenty-five, Wikipedia has a demanding birthday request for Nigerian publishers. An encyclopaedia that depends on reliable published work can inherit the silences of a local newspaper as faithfully as it reproduces the paper’s discoveries.
 
 Imagine that the best living authority on the history of a printing establishment in Ibadan is its retired proofreader. She joined the business as a young woman, knew both the founders and can still identify, from the shape of a damaged letter, which of the firm’s early books came off its second press.

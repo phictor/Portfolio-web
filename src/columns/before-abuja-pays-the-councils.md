@@ -2,6 +2,8 @@ Title: Before Abuja Pays the Councils
 
 Date: 15 July 2024
 
+Topic: Public institutions
+
 Summary: The Supreme Court says council money must go straight to the councils. Before the old records fade, each one needs a public opening balance.
 
 Nigeria has just acquired two cheerful accounts of the same divorce. President Bola Tinubu believes that citizens will at last be able to hold their local leaders to account for the money sent to them. The chairman of the Nigeria Governors’ Forum, AbdulRahman AbdulRazaq, says the governors will be relieved of a burden. People have little idea, he suggested on Friday, how much the states spend rescuing their councils.

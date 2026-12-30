@@ -2,6 +2,8 @@ Title: Low Tide in the Bijagós
 
 Date: 21 July 2025
 
+Topic: Environment
+
 Summary: On the mudflats of Guinea-Bissau, women gathering shellfish and migrating birds seem to want the same lunch. Sort the shells by size and look again.
 
 The difference between a livelihood and a threat to wildlife can sometimes be measured across the width of a shell.

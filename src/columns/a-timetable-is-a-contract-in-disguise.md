@@ -2,6 +2,8 @@ Title: A Timetable Is a Contract in Disguise
 
 Date: 15 December 2025
 
+Topic: Public institutions
+
 Summary: Europe’s plans for faster railways encounter a stubborn administrative problem: a passenger may buy an apparently seamless journey without obtaining seamless protection. The cost of a missed connection belongs in the economics of a transport network.
 
 A train journey that ends in an unfamiliar station at midnight can reveal more about the organisation of a railway than a thousand successful departures. The unfortunate traveller wants to know who is responsible for getting them to their destination. There may be several plausible answers, and they depend partly on how the original tickets were purchased. It is a curious feature of modern railway travel that two people on the same trains can find themselves in different contractual situations when those trains fail to run as intended.

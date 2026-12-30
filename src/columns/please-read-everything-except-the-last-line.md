@@ -2,6 +2,8 @@ Title: Please Read Everything Except the Last Line
 
 Date: 8 September 2025
 
+Topic: Technology
+
 Summary: A person who asks for help with an online form can find it difficult to keep a private answer private. On International Literacy Day, there is a case for teaching a very particular skill to the designers of public services.
 
 An applicant has reached the last page of a form. There is one sentence she would like somebody to explain. Immediately below it, in commendably large type, is the amount of money she earned last year.

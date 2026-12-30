@@ -2,6 +2,8 @@ Title: A Bargain That Changes the Bin
 
 Date: 22 December 2025
 
+Topic: Work and money
+
 Summary: Christmas food waste invites familiar appeals to household discipline. Recent research into supermarket promotions suggests a wider responsibility: waste should be measured across the journey from retailer to consumer, especially when commercial success depends on larger purchases.
 
 A supermarket that sells two packets of vegetables instead of one can congratulate itself twice. It has increased sales and reduced the quantity of unsold produce that might eventually enter its waste stream. The customer, who required only one packet, has acquired a more complicated bargain. The second packet may provide a useful meal or spend the holidays in the refrigerator until somebody reluctantly throws it away. The outcome makes a considerable difference to the environmental value of the transaction, although the supermarket’s records will look precisely the same in either case.

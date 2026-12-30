@@ -2,6 +2,8 @@ Title: Democracy and the Unanswered Invitation
 
 Date: 15 September 2025
 
+Topic: Public institutions
+
 Summary: A citizens’ assembly can reproduce the age, education and geographical spread of a country with impressive accuracy. It has more difficulty representing the disposition of a person who would never dream of joining a citizens’ assembly.
 
 In November 2019 the British Parliament announced that 30,000 invitations were going out to households across the United Kingdom. A selection of ordinary citizens would be asked to advise on how the country should get to net zero greenhouse gas emissions. The organisers eventually received expressions of interest from 1,748 people.

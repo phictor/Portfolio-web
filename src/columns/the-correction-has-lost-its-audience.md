@@ -2,6 +2,8 @@ Title: The Correction Has Lost Its Audience
 
 Date: 4 May 2026
 
+Topic: Culture and sport
+
 Summary: A newsroom can correct a report in minutes and leave nearly everyone who read it mistaken. Editors owe the subjects of serious errors an account of how far the better information travelled.
 
 A shopper on Oxford Street walked past a large hoarding depicting a street scene. A photographer took a picture. By the time the shopper appeared in the business pages of the Guardian in March, an explanation of which part of the street was real would have been helpful. The newspaper duly supplied one in its corrections column, adding a detail of considerable interest to anyone concerned with the circulation of errors. The photograph had appeared only in print.

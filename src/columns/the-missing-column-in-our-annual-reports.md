@@ -2,6 +2,8 @@ Title: The Missing Column in Our Annual Reports
 
 Date: 28 December 2026
 
+Topic: Public institutions
+
 Summary: How much of what we celebrate in our end-of-year reports has measurably improved the lives of the people it was meant for?
 
 In a few days, 2026 will become history. Across the country, government departments, corporate organisations, educational institutions and professional associations will be completing the familiar exercise of documenting their achievements over the preceding twelve months.

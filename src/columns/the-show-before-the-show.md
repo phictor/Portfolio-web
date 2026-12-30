@@ -2,6 +2,8 @@ Title: The Show Before the Show
 
 Date: 25 August 2025
 
+Topic: Culture and sport
+
 Summary: The Edinburgh Fringe ends today. Artists would gamble more wisely if somebody paid for the rough first showing that comes long before August.
 
 A company can sell every seat at the first performance of a play in Edinburgh and learn the following morning that it brought the wrong play. The writing was sound enough. The trouble was the hour the audience spent waiting for it to begin to matter.

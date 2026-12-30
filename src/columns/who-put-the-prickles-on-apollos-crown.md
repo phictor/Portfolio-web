@@ -2,6 +2,8 @@ Title: Who Put the Prickles on Apollo’s Crown?
 
 Date: 18 May 2026
 
+Topic: Culture and sport
+
 Summary: A tactile version of a painting involves choices as consequential as those a translator makes in a novel. Museums should let visitors meet the people who make those choices and hear where they disagreed.
 
 How prickly did Velázquez intend the laurel leaves on Apollo’s head to be?

@@ -2,6 +2,8 @@ Title: The Missing Noun in the President’s Arithmetic
 
 Date: 7 October 2024
 
+Topic: Public institutions
+
 Summary: The President said the debt service ratio fell from 97 to 68 per cent. Before we argue about it, we should ask: 68 per cent of what?
 
 President Bola Tinubu gave Nigerians two percentages in the course of his Independence Day broadcast last Tuesday. The debt service ratio, he said, had come down from 97 per cent to 68 per cent. I would gladly have traded one of the percentages for a noun.

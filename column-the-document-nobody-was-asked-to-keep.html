@@ -8,7 +8,21 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta property="og:title" content="The Document Nobody Was Asked to Keep | Emmanuel Adediran, PhD">
 <meta property="og:description" content="Access to information is most useful when public institutions preserve evidence of their decisions. As Sierra Leone hosts an international conference on the subject, Nigeria should make the quality of record-keeping a more visible part of public accountability.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23232f86'/%3E%3Cpath d='M3 20 9 10h14l6 10z' fill='%23e0683c'/%3E%3Cpath d='M6 20h20v7H6z' fill='%23fff'/%3E%3C/svg%3E">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://emmaadediran.vercel.app/column-the-document-nobody-was-asked-to-keep.html">
+<meta property="og:site_name" content="Emmanuel Adediran">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://emmaadediran.vercel.app/images/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Illustration of Ibadan: terracotta roofs over the hills, with Mapo Hall and Cocoa House">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="article:published_time" content="2026-09-28">
+<link rel="canonical" href="https://emmaadediran.vercel.app/column-the-document-nobody-was-asked-to-keep.html">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23232f86'/%3E%3Cpath d='M3 20 9 10h14l6 10z' fill='%23e0683c'/%3E%3Cpath d='M6 20h20v7H6z' fill='%23fff'/%3E%3C/svg%3E" type="image/svg+xml">
+<link rel="apple-touch-icon" href="images/touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="The Adediran Perspective" href="feed.xml">
 <link rel="preload" href="fonts/rethink-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 <link rel="modulepreload" href="js/services/draw.js">
@@ -19,6 +33,8 @@
 <link rel="modulepreload" href="js/hooks/use-copy.js">
 <link rel="modulepreload" href="js/hooks/use-figures.js">
 <link rel="modulepreload" href="js/hooks/use-filter.js">
+<link rel="modulepreload" href="js/hooks/use-finder.js">
+<link rel="modulepreload" href="js/hooks/use-mail.js">
 <link rel="modulepreload" href="js/hooks/use-menu.js">
 <link rel="modulepreload" href="js/hooks/use-old-links.js">
 <link rel="modulepreload" href="js/hooks/use-scene.js">
@@ -29,7 +45,7 @@
 <header class="bar"><div class="pad">
 <a class="home" href="index.html">Emmanuel Adediran</a>
 <button type="button" id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
-<nav id="nav" aria-label="Main"><a href="research.html">Research</a><a href="teaching.html">Teaching</a><a href="publications.html">Publications</a><a href="columns.html" aria-current="page">Columns</a><a href="products.html">Products</a><a href="service.html">Service</a><a href="career.html">Career</a><a href="#contact">Contact</a></nav>
+<nav id="nav" aria-label="Main"><a href="research.html">Research</a><a href="teaching.html">Teaching</a><a href="publications.html">Publications</a><a href="columns.html" aria-current="page">Columns</a><a href="products.html">Products</a><a href="service.html">Service</a><a href="career.html">Career</a><a href="contact.html">Contact</a></nav>
 </div></header>
 <main>
 <div class="hero mini" id="top">
@@ -37,7 +53,7 @@
 <div class="title long pad"><h1>The Document Nobody Was Asked to Keep</h1></div>
 <div class="band pad" id="content">
 <article class="article">
-<p class="soft">The Adediran Perspective · <time datetime="2026-09-28">28 September 2026</time> · <span>5 min read</span></p>
+<p class="soft">The Adediran Perspective · <time datetime="2026-09-28">28 September 2026</time> · <span>5 min read</span> · <a href="columns.html#public-institutions">Public institutions</a></p>
 <p>Imagine that a contract to repair a public building has been amended. The cost of the work has increased, the completion date has changed, and the reasons for those changes are of considerable interest to the people whose money will pay for them. A citizen requests the evidence considered when the amendment was approved. The institution replies that it does not hold the requested information. The most interesting question has now shifted. What evidence should the institution have been keeping in the course of its ordinary business?</p>
 <p>Today the Government of Sierra Leone and UNESCO are hosting a global conference to mark the International Day for Universal Access to Information. Its theme concerns the integrity of information in the digital age. A substantial part of the response to unreliable public information lies in the capacity of authoritative institutions to provide reliable accounts of what they themselves have done.</p>
 <p>Nigeria has an important legal foundation for pursuing this objective. The Freedom of Information Act of 2011 addresses both the release of public records and the responsibilities of the organisations that maintain them. Section 9 establishes duties concerning the keeping and organisation of institutional records. The law’s applicability to state institutions received significant judicial clarification in April 2025. In the case brought against the Edo State Agency for the Control of AIDS, the Supreme Court ruled that the federal legislation applied to public records in that state and other states of the federation.</p>
@@ -57,12 +73,12 @@
 <details class="sources"><summary>Sources and limits</summary><div><ul><li><a href="https://www.unesco.org/en/articles/international-day-universal-access-information-2026?hub=68184">UNESCO, International Day for Universal Access to Information 2026</a>, 28 September 2026. Confirms contemporaneous international conference and theme in Sierra Leone.</li><li><a href="https://login.nipc.gov.ng/assets/resources/freedom-of-information-act-2011/foi-act-2011.pdf#page=8">Nigeria, Freedom of Information Act No. 4</a>, 2011. Section 9 sets out public-institution record-keeping duties.</li><li><a href="https://media.premiumtimesng.com/wp-content/files/2025/05/SUPREME-COURT-JUDGMENT-on-FOI-Act_watermark_watermark_compressed_watermark.pdf#page=41">Supreme Court of Nigeria, SC/614/2018</a>, 11 April 2025. Primary judgment confirms federal Act’s applicability to state public records.</li><li><a href="https://globalfreedomofexpression.columbia.edu/cases/osakwe-v-edo-state-agency-for-the-control-of-aids/">Columbia Global Freedom of Expression case analysis</a>, 2025 judgment. Corroborates scope and procedural background of Supreme Court decision.</li><li><a href="https://mediarightsagenda.org/wp-content/uploads/2025/08/President-Tinubus-Mid-term-FOE-Media-Freedom-Performance.pdf#page=21">Media Rights Agenda mid-term report</a>, August 2025. Reports 2024 FOI ranking sample and responsiveness and proactivity figures.</li><li><a href="https://www.ica.org/app/uploads/2024/01/English-%E2%80%93-Universal-Declaration-on-Archives-UDA.pdf#page=2">International Council on Archives, Universal Declaration on Archives</a>, 2010; UNESCO endorsement 2011. Recognises administrative and societal value of responsible records management.</li><li><a href="https://www.gov.uk/government/publications/code-of-practice-on-the-management-of-records-issued-under-section-46-the-freedom-of-information-act-2000">UK National Archives records management code under section 46</a>, 15 July 2021. Provides technical records-management guidance for access legislation.</li><li><a href="https://www.icpc.gov.ng/wp-content/uploads/2019/02/REVISED_GUIDELINES_ON_THE_IMPLEMENTATION_OF_THE_FOIA_2013.pdf#page=6">Nigeria, revised FOI implementation guidelines</a>, 2013. Explains proactive and independent record maintenance obligations.</li><li><a href="https://raic.gov.sl/index.php/all-categories-list/press-release/raic-launches-fifth-annual-report">Sierra Leone Right to Access Information Commission fifth annual report announcement</a>, 23 March 2025. Documents annual monitoring and reporting by statutory oversight institution.</li><li><a href="https://www.opengovpartnership.org/wp-content/uploads/2019/06/open-gov-guide_summary_cross-cutting-topics.pdf#page=156">Open Government Partnership, Open Government Guide</a>, 11 November 2014. Discusses agency-wide records management and retention schedules.</li></ul>
 <p>The civil-society ranking does not cover every government institution or determine why its observed disclosure failures occurred. Example is hypothetical.</p></div></details>
 </article>
-<div class="after"><p><a class="go" href="mailto:adediran.emmanuel@lcu.edu.ng?subject=Re%3A%20The%20Document%20Nobody%20Was%20Asked%20to%20Keep">Reply by email</a></p>
+<div class="after"><p><a class="go" href="contact.html" data-mail="leunamme.narideda gn.ude.ucl" data-subject="Re: The Document Nobody Was Asked to Keep">Reply by email</a></p>
 <h2>More columns</h2>
 <ol class="columns">
-<li><h2><a href="column-a-timetable-needs-room-for-an-empty-chair.html">A Timetable Needs Room for an Empty Chair</a></h2><p>Counting teachers employed by a school reveals remarkably little about whether lessons continue when somebody is away. On World Teachers’ Day, there is a case for treating replacement capacity as an educational resource in its own right.</p><p class="soft"><time datetime="2026-10-05">5 October 2026</time> · <span>5 min read</span></p></li>
-<li><h2><a href="column-the-patient-a-test-does-not-recognise.html">The Patient a Test Does Not Recognise</a></h2><p>On World Alzheimer’s Day, a new international report examines dementia research. Its ambitions depend partly on the quality of culturally appropriate cognitive assessments, because exclusion can begin long before a patient is invited to join a trial.</p><p class="soft"><time datetime="2026-09-21">21 September 2026</time> · <span>5 min read</span></p></li>
-<li><h2><a href="column-a-refrigerator-has-one-more-customer.html">A Refrigerator Has One More Customer</a></h2><p>Ahead of World Ozone Day, discussions of cleaner cooling should pay more attention to the businesses that receive discarded equipment. Environmental progress depends partly on creating a workable market for recovering refrigerants already in circulation.</p><p class="soft"><time datetime="2026-09-14">14 September 2026</time> · <span>5 min read</span></p></li>
+<li data-topic="education"><h2><a href="column-a-timetable-needs-room-for-an-empty-chair.html">A Timetable Needs Room for an Empty Chair</a></h2><p>Counting teachers employed by a school reveals remarkably little about whether lessons continue when somebody is away. On World Teachers’ Day, there is a case for treating replacement capacity as an educational resource in its own right.</p><p class="soft"><time datetime="2026-10-05">5 October 2026</time> · <span>5 min read</span> · <a href="columns.html#education">Education</a></p></li>
+<li data-topic="research"><h2><a href="column-the-patient-a-test-does-not-recognise.html">The Patient a Test Does Not Recognise</a></h2><p>On World Alzheimer’s Day, a new international report examines dementia research. Its ambitions depend partly on the quality of culturally appropriate cognitive assessments, because exclusion can begin long before a patient is invited to join a trial.</p><p class="soft"><time datetime="2026-09-21">21 September 2026</time> · <span>5 min read</span> · <a href="columns.html#research">Research</a></p></li>
+<li data-topic="work-and-money"><h2><a href="column-a-refrigerator-has-one-more-customer.html">A Refrigerator Has One More Customer</a></h2><p>Ahead of World Ozone Day, discussions of cleaner cooling should pay more attention to the businesses that receive discarded equipment. Environmental progress depends partly on creating a workable market for recovering refrigerants already in circulation.</p><p class="soft"><time datetime="2026-09-14">14 September 2026</time> · <span>5 min read</span> · <a href="columns.html#work-and-money">Work and money</a></p></li>
 </ol>
 <p><a class="go" href="columns.html">All columns</a></p></div>
 </div>
@@ -70,8 +86,8 @@
 </main>
 <footer id="contact">
 <div class="in pad"><h2>Let’s work on something together</h2>
-<p class="lead">Write to me about research collaboration, supervision, training or a product idea.</p>
-<a class="mail" href="mailto:adediran.emmanuel@lcu.edu.ng">adediran.emmanuel@lcu.edu.ng</a>
+<p class="lead">Write to me about research collaboration, supervision, a talk or a product idea. <a href="contact.html">What to put in your message</a></p>
+<a class="mail" href="contact.html" data-mail="leunamme.narideda gn.ude.ucl" data-show>adediran.emmanuel at lcu.edu.ng</a>
 <button type="button" class="btn" id="copy" aria-live="polite">Copy address</button>
 <div class="links"><a href="https://scholar.google.com/citations?hl=en&amp;user=i-OIwjIAAAAJ">Google Scholar</a><a href="https://orcid.org/0000-0002-4064-4607">ORCID</a><a href="https://www.researchgate.net/profile/Emmanuel-Adediran-5">ResearchGate</a><a href="https://www.linkedin.com/in/emmanuel-adediran-162160100">LinkedIn</a><a href="https://github.com/phictor">GitHub</a><a href="#top">Back to top</a></div>
 <p class="legal"><span>Dr Emmanuel Adebowale Adediran, Department of Software Engineering, Lead City University, Ibadan, Nigeria</span> <span>Convener, Centre for Technology, Innovation and Advanced Research Development (CTIARD)</span> <span>© 2026 Emmanuel Adediran</span> <a href="privacy.html">Privacy, terms and accessibility</a></p></div>

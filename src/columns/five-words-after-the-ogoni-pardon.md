@@ -2,6 +2,8 @@ Title: Five Words After the Ogoni Pardon
 
 Date: 17 November 2025
 
+Topic: Public institutions
+
 Summary: The Nigerian presidency’s October account of the pardon of the Ogoni Nine contains a heading that deserves a second reading. Remembering four murdered men need never require an unqualified endorsement of the tribunal that followed.
 
 On the website of the Nigerian presidency, in a statement dated 12 October, there is a heading of five words. It comes immediately after the list of the Ogoni Nine, whom President Bola Tinubu has pardoned posthumously. The heading reads ‘Victims of Ogoni Nine Honoured’.

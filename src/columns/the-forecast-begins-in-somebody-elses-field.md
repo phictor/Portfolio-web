@@ -2,6 +2,8 @@ Title: The Forecast Begins in Somebody Else’s Field
 
 Date: 11 August 2025
 
+Topic: Research
+
 Summary: Europe wants to rely less on American science. A weather balloon launched far away shows how much independence a forecaster can really have.
 
 On 20 March an American weather office announced that six stations would send up fewer balloons. A station accustomed to making two flights a day would make one. Some of the economies involved were of the most ordinary sort. A station with too few people on a shift does less work.

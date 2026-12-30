@@ -8,7 +8,20 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta property="og:title" content="Privacy, terms and accessibility | Emmanuel Adediran, PhD">
 <meta property="og:description" content="How Emmanuel Adediran’s website handles privacy, cookies, copyright and accessibility.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23232f86'/%3E%3Cpath d='M3 20 9 10h14l6 10z' fill='%23e0683c'/%3E%3Cpath d='M6 20h20v7H6z' fill='%23fff'/%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://emmaadediran.vercel.app/privacy.html">
+<meta property="og:site_name" content="Emmanuel Adediran">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://emmaadediran.vercel.app/images/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Illustration of Ibadan: terracotta roofs over the hills, with Mapo Hall and Cocoa House">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://emmaadediran.vercel.app/privacy.html">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23232f86'/%3E%3Cpath d='M3 20 9 10h14l6 10z' fill='%23e0683c'/%3E%3Cpath d='M6 20h20v7H6z' fill='%23fff'/%3E%3C/svg%3E" type="image/svg+xml">
+<link rel="apple-touch-icon" href="images/touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="The Adediran Perspective" href="feed.xml">
 <link rel="preload" href="fonts/rethink-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 <link rel="modulepreload" href="js/services/draw.js">
@@ -19,6 +32,8 @@
 <link rel="modulepreload" href="js/hooks/use-copy.js">
 <link rel="modulepreload" href="js/hooks/use-figures.js">
 <link rel="modulepreload" href="js/hooks/use-filter.js">
+<link rel="modulepreload" href="js/hooks/use-finder.js">
+<link rel="modulepreload" href="js/hooks/use-mail.js">
 <link rel="modulepreload" href="js/hooks/use-menu.js">
 <link rel="modulepreload" href="js/hooks/use-old-links.js">
 <link rel="modulepreload" href="js/hooks/use-scene.js">
@@ -29,7 +44,7 @@
 <header class="bar"><div class="pad">
 <a class="home" href="index.html">Emmanuel Adediran</a>
 <button type="button" id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
-<nav id="nav" aria-label="Main"><a href="research.html">Research</a><a href="teaching.html">Teaching</a><a href="publications.html">Publications</a><a href="columns.html">Columns</a><a href="products.html">Products</a><a href="service.html">Service</a><a href="career.html">Career</a><a href="#contact">Contact</a></nav>
+<nav id="nav" aria-label="Main"><a href="research.html">Research</a><a href="teaching.html">Teaching</a><a href="publications.html">Publications</a><a href="columns.html">Columns</a><a href="products.html">Products</a><a href="service.html">Service</a><a href="career.html">Career</a><a href="contact.html">Contact</a></nav>
 </div></header>
 <main>
 <div class="hero mini" id="top">
@@ -38,21 +53,21 @@
 <div class="band pad" id="content">
 <div class="doc">
 <p class="soft">Last updated 28 December 2026</p>
-<section><h2>Who runs this site</h2><div><p>This is the personal website of Dr Emmanuel Adebowale Adediran, Department of Software Engineering, Lead City University, Ibadan, Nigeria. I’m also Convener of the university’s Centre for Technology, Innovation and Advanced Research Development (CTIARD).</p><p>For anything on this page, write to <a href="mailto:adediran.emmanuel@lcu.edu.ng">adediran.emmanuel@lcu.edu.ng</a>.</p></div></section>
-<section><h2>Your privacy</h2><div><p>This site has no contact form, account, newsletter, advert or analytics, and it doesn’t load anything from other companies while you read it.</p><p>The company that hosts the site may record technical details of each visit, such as your IP address, browser and the time, to deliver the pages and keep them secure. Its own privacy policy covers that.</p><p>If you email me, I receive your address and whatever you write. I use it to reply and to deal with what you asked about. I don’t sell it or add you to a mailing list. My email is provided by Lead City University.</p><p>You can ask me what I hold about you, or ask me to correct or delete it. If you’re in Nigeria and unhappy with my answer, you can complain to the Nigeria Data Protection Commission. Elsewhere, you can contact your own data protection authority.</p></div></section>
-<section><h2>Cookies</h2><div><p>This site sets no cookies and stores nothing in your browser, so there’s no consent banner to click.</p></div></section>
-<section><h2>Links to other sites</h2><div><p>Papers, profiles and code open on other sites, such as Google Scholar, ORCID and journal pages. Those sites have their own privacy and cookie policies.</p></div></section>
-<section><h2>Using this site</h2><div><p>The site is for general information about my work. I try to keep it accurate, but details can go out of date. If something is wrong, tell me and I’ll look into it.</p><p>Research results are described with their limits. The pages linked beside each result are the full record. Products marked as prototypes aren’t offered for sale here, and nothing on this site is an offer or a contract.</p></div></section>
-<section><h2>Copyright</h2><div><p>The text, page design and illustrations are © 2026 Emmanuel Adediran. You’re welcome to link to the site and to quote short passages with credit. Published papers belong to their authors or publishers, under the terms on each paper’s page.</p><p>The illustrations were drawn for this site, with no stock photos. The typeface is Rethink Sans, used under the <a href="fonts/OFL.txt">SIL Open Font License</a>. Product and company names belong to their owners.</p></div></section>
-<section><h2>Accessibility</h2><div><p>The site is designed to work with a keyboard, a screen reader and enlarged text. If your device is set to reduce motion, the opening scene stays still.</p><p>If any part is hard to use, write to <a href="mailto:adediran.emmanuel@lcu.edu.ng">adediran.emmanuel@lcu.edu.ng</a> and I’ll send you the information another way.</p></div></section>
+<section id="who-runs-this-site"><h2>Who runs this site</h2><div><p>This is the personal website of Dr Emmanuel Adebowale Adediran, Department of Software Engineering, Lead City University, Ibadan, Nigeria. I’m also Convener of the university’s Centre for Technology, Innovation and Advanced Research Development (CTIARD).</p><p>For anything on this page, write to <a href="contact.html" data-mail="leunamme.narideda gn.ude.ucl" data-show>adediran.emmanuel at lcu.edu.ng</a>.</p></div></section>
+<section id="your-privacy"><h2>Your privacy</h2><div><p>This site has no contact form, account, newsletter, advert or analytics, and it doesn’t load anything from other companies while you read it.</p><p>The company that hosts the site may record technical details of each visit, such as your IP address, browser and the time, to deliver the pages and keep them secure. Its own privacy policy covers that.</p><p>If you email me, I receive your address and whatever you write. I use it to reply and to deal with what you asked about. I don’t sell it or add you to a mailing list. My email is provided by Lead City University.</p><p>You can ask me what I hold about you, or ask me to correct or delete it. If you’re in Nigeria and unhappy with my answer, you can complain to the Nigeria Data Protection Commission. Elsewhere, you can contact your own data protection authority.</p></div></section>
+<section id="cookies"><h2>Cookies</h2><div><p>This site sets no cookies and stores nothing in your browser, so there’s no consent banner to click.</p></div></section>
+<section id="links-to-other-sites"><h2>Links to other sites</h2><div><p>Papers, profiles and code open on other sites, such as Google Scholar, ORCID and journal pages. Those sites have their own privacy and cookie policies.</p></div></section>
+<section id="using-this-site"><h2>Using this site</h2><div><p>The site is for general information about my work. I try to keep it accurate, but details can go out of date. If something is wrong, tell me and I’ll look into it.</p><p>Research results are described with their limits. The pages linked beside each result are the full record. Products marked as prototypes aren’t offered for sale here, and nothing on this site is an offer or a contract.</p></div></section>
+<section id="copyright"><h2>Copyright</h2><div><p>The text, page design and illustrations are © 2026 Emmanuel Adediran. You’re welcome to link to the site and to quote short passages with credit. Published papers belong to their authors or publishers, under the terms on each paper’s page.</p><p>The illustrations were drawn for this site, with no stock photos. The typeface is Rethink Sans, used under the <a href="fonts/OFL.txt">SIL Open Font License</a>. Product and company names belong to their owners.</p></div></section>
+<section id="accessibility"><h2>Accessibility</h2><div><p>The site is designed to work with a keyboard, a screen reader and enlarged text. If your device is set to reduce motion, the opening scene stays still.</p><p>If any part is hard to use, write to <a href="contact.html" data-mail="leunamme.narideda gn.ude.ucl" data-show>adediran.emmanuel at lcu.edu.ng</a> and I’ll send you the information another way.</p></div></section>
 </div>
 </div>
 </div>
 </main>
 <footer id="contact">
 <div class="in pad"><h2>Let’s work on something together</h2>
-<p class="lead">Write to me about research collaboration, supervision, training or a product idea.</p>
-<a class="mail" href="mailto:adediran.emmanuel@lcu.edu.ng">adediran.emmanuel@lcu.edu.ng</a>
+<p class="lead">Write to me about research collaboration, supervision, a talk or a product idea. <a href="contact.html">What to put in your message</a></p>
+<a class="mail" href="contact.html" data-mail="leunamme.narideda gn.ude.ucl" data-show>adediran.emmanuel at lcu.edu.ng</a>
 <button type="button" class="btn" id="copy" aria-live="polite">Copy address</button>
 <div class="links"><a href="https://scholar.google.com/citations?hl=en&amp;user=i-OIwjIAAAAJ">Google Scholar</a><a href="https://orcid.org/0000-0002-4064-4607">ORCID</a><a href="https://www.researchgate.net/profile/Emmanuel-Adediran-5">ResearchGate</a><a href="https://www.linkedin.com/in/emmanuel-adediran-162160100">LinkedIn</a><a href="https://github.com/phictor">GitHub</a><a href="#top">Back to top</a></div>
 <p class="legal"><span>Dr Emmanuel Adebowale Adediran, Department of Software Engineering, Lead City University, Ibadan, Nigeria</span> <span>Convener, Centre for Technology, Innovation and Advanced Research Development (CTIARD)</span> <span>© 2026 Emmanuel Adediran</span> <a href="privacy.html">Privacy, terms and accessibility</a></p></div>

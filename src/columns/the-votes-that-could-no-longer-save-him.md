@@ -2,6 +2,8 @@ Title: The Votes That Could No Longer Save Him
 
 Date: 9 December 2024
 
+Topic: Public institutions
+
 Summary: Mahamudu Bawumia knew enough on Sunday to concede. The officials still had votes to count, and a duty to the people who had voted for him.
 
 At some point over the weekend a vote for Mahamudu Bawumia ceased to be of any practical use to Mahamudu Bawumia. It retained its full value to the citizen who cast it.

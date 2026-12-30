@@ -8,7 +8,21 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta property="og:title" content="A Bargain That Changes the Bin | Emmanuel Adediran, PhD">
 <meta property="og:description" content="Christmas food waste invites familiar appeals to household discipline. Recent research into supermarket promotions suggests a wider responsibility: waste should be measured across the journey from retailer to consumer, especially when commercial success depends on larger purchases.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23232f86'/%3E%3Cpath d='M3 20 9 10h14l6 10z' fill='%23e0683c'/%3E%3Cpath d='M6 20h20v7H6z' fill='%23fff'/%3E%3C/svg%3E">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://emmaadediran.vercel.app/column-a-bargain-that-changes-the-bin.html">
+<meta property="og:site_name" content="Emmanuel Adediran">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://emmaadediran.vercel.app/images/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Illustration of Ibadan: terracotta roofs over the hills, with Mapo Hall and Cocoa House">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="article:published_time" content="2025-12-22">
+<link rel="canonical" href="https://emmaadediran.vercel.app/column-a-bargain-that-changes-the-bin.html">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23232f86'/%3E%3Cpath d='M3 20 9 10h14l6 10z' fill='%23e0683c'/%3E%3Cpath d='M6 20h20v7H6z' fill='%23fff'/%3E%3C/svg%3E" type="image/svg+xml">
+<link rel="apple-touch-icon" href="images/touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="The Adediran Perspective" href="feed.xml">
 <link rel="preload" href="fonts/rethink-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 <link rel="modulepreload" href="js/services/draw.js">
@@ -19,6 +33,8 @@
 <link rel="modulepreload" href="js/hooks/use-copy.js">
 <link rel="modulepreload" href="js/hooks/use-figures.js">
 <link rel="modulepreload" href="js/hooks/use-filter.js">
+<link rel="modulepreload" href="js/hooks/use-finder.js">
+<link rel="modulepreload" href="js/hooks/use-mail.js">
 <link rel="modulepreload" href="js/hooks/use-menu.js">
 <link rel="modulepreload" href="js/hooks/use-old-links.js">
 <link rel="modulepreload" href="js/hooks/use-scene.js">
@@ -29,7 +45,7 @@
 <header class="bar"><div class="pad">
 <a class="home" href="index.html">Emmanuel Adediran</a>
 <button type="button" id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
-<nav id="nav" aria-label="Main"><a href="research.html">Research</a><a href="teaching.html">Teaching</a><a href="publications.html">Publications</a><a href="columns.html" aria-current="page">Columns</a><a href="products.html">Products</a><a href="service.html">Service</a><a href="career.html">Career</a><a href="#contact">Contact</a></nav>
+<nav id="nav" aria-label="Main"><a href="research.html">Research</a><a href="teaching.html">Teaching</a><a href="publications.html">Publications</a><a href="columns.html" aria-current="page">Columns</a><a href="products.html">Products</a><a href="service.html">Service</a><a href="career.html">Career</a><a href="contact.html">Contact</a></nav>
 </div></header>
 <main>
 <div class="hero mini" id="top">
@@ -37,7 +53,7 @@
 <div class="title long pad"><h1>A Bargain That Changes the Bin</h1></div>
 <div class="band pad" id="content">
 <article class="article">
-<p class="soft">The Adediran Perspective · <time datetime="2025-12-22">22 December 2025</time> · <span>4 min read</span></p>
+<p class="soft">The Adediran Perspective · <time datetime="2025-12-22">22 December 2025</time> · <span>4 min read</span> · <a href="columns.html#work-and-money">Work and money</a></p>
 <p>A supermarket that sells two packets of vegetables instead of one can congratulate itself twice. It has increased sales and reduced the quantity of unsold produce that might eventually enter its waste stream. The customer, who required only one packet, has acquired a more complicated bargain. The second packet may provide a useful meal or spend the holidays in the refrigerator until somebody reluctantly throws it away. The outcome makes a considerable difference to the environmental value of the transaction, although the supermarket’s records will look precisely the same in either case.</p>
 <p>The British food-waste charity WRAP launched its seasonal campaign earlier this month, encouraging households to make better use of the food bought for festive meals. Such advice is entirely sensible. Christmas celebrations are occasions when many households willingly exchange their ordinary routines for a few days of generous hospitality. Food has a social significance that makes it difficult to calculate how much is enough. An inadequate supply at a family gathering is remembered in a way that an excessive supply rarely is.</p>
 <p>We should nevertheless consider where some of the excess originates. In 2024 the United Nations Environment Programme published its updated Food Waste Index, estimating that households accounted for 60 per cent of global food waste in 2022 at household, food-service and retail levels combined. The figure includes inedible components and should be understood in that context. What it cannot tell us is which decisions caused the material to arrive in the household in the first place.</p>
@@ -56,12 +72,12 @@
 <details class="sources"><summary>Sources and limits</summary><div><ul><li><a href="https://www.unep.org/en/news-and-stories/press-release/world-squanders-over-1-billion-meals-day-un-report?trk=article-ssr-frontend-pulse_little-text-block">UNEP Food Waste Index announcement</a>, 27 March 2024. Provides 2022 household share, denominator and inclusion of inedible components.</li><li><a href="https://www.unep.org/en/news-and-stories/press-release/food-waste-focus-world-marks-international-day-zero-waste?trk=article-ssr-frontend-pulse_little-text-block">UNEP Zero Waste Day statement</a>, March 2025. Frames household and commercial roles.</li><li><a href="https://larac.org.uk/news-blogs-features/introducing-most-wasted-festive-food-campaign">WRAP seasonal campaign announcement via LARAC</a>, 2 December 2025. Establishes contemporaneous festive campaign.</li><li><a href="https://eur-lex.europa.eu/eli/dir/2025/1892/oj/eng">Directive (EU) 2025/1892</a>, 10 September 2025. Sets combined per-capita waste reduction target.</li><li><a href="https://www.gov.uk/government/publications/food-and-drink-waste-hierarchy-deal-with-surplus-and-waste/food-and-drink-waste-hierarchy-deal-with-surplus-and-waste">Defra food and drink waste hierarchy</a>, 1 January 2024 update. Prioritises prevention and identifies retailer role.</li><li><a href="https://pubmed.ncbi.nlm.nih.gov/37956478/">Tsalis et al., Waste Management</a>, 1 January 2024 issue. Actual waste and receipt data from Danish households.</li><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12102269/">Scientific Reports field experiment on promotions</a>, 23 May 2025. Tests multi-unit offers and household consumption reports.</li><li><a href="https://www.sciencedirect.com/science/article/pii/S0195666316306687">Aschemann-Witzel et al., Appetite</a>, 1 September 2017. Reports price consciousness and lower self-reported waste.</li></ul>
 <p>The studies have different settings and measurements, including self-reported consumption. Generalisability of interventions is uncertain.</p></div></details>
 </article>
-<div class="after"><p><a class="go" href="mailto:adediran.emmanuel@lcu.edu.ng?subject=Re%3A%20A%20Bargain%20That%20Changes%20the%20Bin">Reply by email</a></p>
+<div class="after"><p><a class="go" href="contact.html" data-mail="leunamme.narideda gn.ude.ucl" data-subject="Re: A Bargain That Changes the Bin">Reply by email</a></p>
 <h2>More columns</h2>
 <ol class="columns">
-<li><h2><a href="column-what-remains-of-the-purchase-price.html">What Remains of the Purchase Price</a></h2><p>New European repairability rules offer a reason to reconsider the meaning of owning an electronic device. A product’s future repair options constitute a valuable part of the purchase, one that remains difficult for buyers to assess.</p><p class="soft"><time datetime="2025-12-29">29 December 2025</time> · <span>5 min read</span></p></li>
-<li><h2><a href="column-a-timetable-is-a-contract-in-disguise.html">A Timetable Is a Contract in Disguise</a></h2><p>Europe’s plans for faster railways encounter a stubborn administrative problem: a passenger may buy an apparently seamless journey without obtaining seamless protection. The cost of a missed connection belongs in the economics of a transport network.</p><p class="soft"><time datetime="2025-12-15">15 December 2025</time> · <span>5 min read</span></p></li>
-<li><h2><a href="column-the-birthday-an-algorithm-has-to-guess.html">The Birthday an Algorithm Has to Guess</a></h2><p>Australian social media platforms will soon have to distinguish children under sixteen from older users. Their methods will test whether democratic societies can demand age-appropriate online environments while preserving the privacy and dignity of the people they regulate.</p><p class="soft"><time datetime="2025-12-08">8 December 2025</time> · <span>5 min read</span></p></li>
+<li data-topic="technology"><h2><a href="column-what-remains-of-the-purchase-price.html">What Remains of the Purchase Price</a></h2><p>New European repairability rules offer a reason to reconsider the meaning of owning an electronic device. A product’s future repair options constitute a valuable part of the purchase, one that remains difficult for buyers to assess.</p><p class="soft"><time datetime="2025-12-29">29 December 2025</time> · <span>5 min read</span> · <a href="columns.html#technology">Technology</a></p></li>
+<li data-topic="public-institutions"><h2><a href="column-a-timetable-is-a-contract-in-disguise.html">A Timetable Is a Contract in Disguise</a></h2><p>Europe’s plans for faster railways encounter a stubborn administrative problem: a passenger may buy an apparently seamless journey without obtaining seamless protection. The cost of a missed connection belongs in the economics of a transport network.</p><p class="soft"><time datetime="2025-12-15">15 December 2025</time> · <span>5 min read</span> · <a href="columns.html#public-institutions">Public institutions</a></p></li>
+<li data-topic="technology"><h2><a href="column-the-birthday-an-algorithm-has-to-guess.html">The Birthday an Algorithm Has to Guess</a></h2><p>Australian social media platforms will soon have to distinguish children under sixteen from older users. Their methods will test whether democratic societies can demand age-appropriate online environments while preserving the privacy and dignity of the people they regulate.</p><p class="soft"><time datetime="2025-12-08">8 December 2025</time> · <span>5 min read</span> · <a href="columns.html#technology">Technology</a></p></li>
 </ol>
 <p><a class="go" href="columns.html">All columns</a></p></div>
 </div>
@@ -69,8 +85,8 @@
 </main>
 <footer id="contact">
 <div class="in pad"><h2>Let’s work on something together</h2>
-<p class="lead">Write to me about research collaboration, supervision, training or a product idea.</p>
-<a class="mail" href="mailto:adediran.emmanuel@lcu.edu.ng">adediran.emmanuel@lcu.edu.ng</a>
+<p class="lead">Write to me about research collaboration, supervision, a talk or a product idea. <a href="contact.html">What to put in your message</a></p>
+<a class="mail" href="contact.html" data-mail="leunamme.narideda gn.ude.ucl" data-show>adediran.emmanuel at lcu.edu.ng</a>
 <button type="button" class="btn" id="copy" aria-live="polite">Copy address</button>
 <div class="links"><a href="https://scholar.google.com/citations?hl=en&amp;user=i-OIwjIAAAAJ">Google Scholar</a><a href="https://orcid.org/0000-0002-4064-4607">ORCID</a><a href="https://www.researchgate.net/profile/Emmanuel-Adediran-5">ResearchGate</a><a href="https://www.linkedin.com/in/emmanuel-adediran-162160100">LinkedIn</a><a href="https://github.com/phictor">GitHub</a><a href="#top">Back to top</a></div>
 <p class="legal"><span>Dr Emmanuel Adebowale Adediran, Department of Software Engineering, Lead City University, Ibadan, Nigeria</span> <span>Convener, Centre for Technology, Innovation and Advanced Research Development (CTIARD)</span> <span>© 2026 Emmanuel Adediran</span> <a href="privacy.html">Privacy, terms and accessibility</a></p></div>

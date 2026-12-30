@@ -2,6 +2,8 @@ Title: A Herd Needs a Return Ticket
 
 Date: 27 January 2025
 
+Topic: Public institutions
+
 Summary: Three Sahel countries leave ECOWAS on Wednesday. A herd that crosses the border this season needs to know the rules for the journey home.
 
 Among the papers worth putting on the table when the next round of West African diplomacy begins is a form with space for a description of a herd of cattle.

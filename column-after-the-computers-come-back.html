@@ -8,7 +8,21 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta property="og:title" content="After the Computers Come Back | Emmanuel Adediran">
 <meta property="og:description" content="Withdrawing a faulty software update took 78 minutes. Clearing the paper backlog is a separate job, and tests of critical services should include it.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23232f86'/%3E%3Cpath d='M3 20 9 10h14l6 10z' fill='%23e0683c'/%3E%3Cpath d='M6 20h20v7H6z' fill='%23fff'/%3E%3C/svg%3E">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://emmaadediran.vercel.app/column-after-the-computers-come-back.html">
+<meta property="og:site_name" content="Emmanuel Adediran">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://emmaadediran.vercel.app/images/share-before-phd.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Illustration of Ibadan: terracotta roofs over the hills, with Mapo Hall and Cocoa House">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="article:published_time" content="2024-07-22">
+<link rel="canonical" href="https://emmaadediran.vercel.app/column-after-the-computers-come-back.html">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23232f86'/%3E%3Cpath d='M3 20 9 10h14l6 10z' fill='%23e0683c'/%3E%3Cpath d='M6 20h20v7H6z' fill='%23fff'/%3E%3C/svg%3E" type="image/svg+xml">
+<link rel="apple-touch-icon" href="images/touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="The Adediran Perspective" href="feed.xml">
 <link rel="preload" href="fonts/rethink-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 <link rel="modulepreload" href="js/services/draw.js">
@@ -19,6 +33,8 @@
 <link rel="modulepreload" href="js/hooks/use-copy.js">
 <link rel="modulepreload" href="js/hooks/use-figures.js">
 <link rel="modulepreload" href="js/hooks/use-filter.js">
+<link rel="modulepreload" href="js/hooks/use-finder.js">
+<link rel="modulepreload" href="js/hooks/use-mail.js">
 <link rel="modulepreload" href="js/hooks/use-menu.js">
 <link rel="modulepreload" href="js/hooks/use-old-links.js">
 <link rel="modulepreload" href="js/hooks/use-scene.js">
@@ -29,7 +45,7 @@
 <header class="bar"><div class="pad">
 <a class="home" href="index.html">Emmanuel Adediran</a>
 <button type="button" id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
-<nav id="nav" aria-label="Main"><a href="research.html">Research</a><a href="teaching.html">Teaching</a><a href="publications.html">Publications</a><a href="columns.html" aria-current="page">Columns</a><a href="products.html">Products</a><a href="service.html">Service</a><a href="career.html">Career</a><a href="#contact">Contact</a></nav>
+<nav id="nav" aria-label="Main"><a href="research.html">Research</a><a href="teaching.html">Teaching</a><a href="publications.html">Publications</a><a href="columns.html" aria-current="page">Columns</a><a href="products.html">Products</a><a href="service.html">Service</a><a href="career.html">Career</a><a href="contact.html">Contact</a></nav>
 </div></header>
 <main>
 <div class="hero mini" id="top">
@@ -37,7 +53,7 @@
 <div class="title long pad"><h1>After the Computers Come Back</h1></div>
 <div class="band pad" id="content">
 <article class="article">
-<p class="soft">The Adediran Perspective · <time datetime="2024-07-22">22 July 2024</time> · <span>4 min read</span></p>
+<p class="soft">The Adediran Perspective · <time datetime="2024-07-22">22 July 2024</time> · <span>4 min read</span> · <a href="columns.html#technology">Technology</a></p>
 <p>At nine on Friday morning the principal electronic care record system affected by the computer outage in Northern Ireland was working again. At six that evening the last of its affected interfaces, the one for endoscopy images, was restarted. A reasonable answer to the question of when the system came back depends on what you wanted to see on it.</p>
 <p>The Department of Health published those details yesterday. It also reported that the last affected installation of a staff rostering system came back on Saturday afternoon. The account is unusually helpful. It gives several different times for the end of a single incident and leaves open the possibility that there is more to learn.</p>
 <p>CrowdStrike, whose security software was the source of Friday’s international misery, has a much shorter interval to report. At nine minutes past four in the morning, Coordinated Universal Time, it issued a configuration update for Windows machines. By twenty-seven minutes past five it had corrected the offending update. Seventy-eight minutes.</p>
@@ -58,12 +74,12 @@
 <details class="sources"><summary>Sources and limits</summary><div><ul><li><a href="https://www.health-ni.gov.uk/news/global-it-outage-health-service-update">Northern Ireland Department of Health · Service update</a>, 21 July 2024. Separate restoration times for the care record, interfaces and rostering.</li><li><a href="https://www.crowdstrike.com/en-us/blog/falcon-update-for-windows-hosts-technical-details/">CrowdStrike · Technical details</a>, 20 July 2024. The update and correction times and the reported crash mechanism.</li><li><a href="https://www.crowdstrike.com/en-us/blog/to-our-customers-and-partners/">CrowdStrike · Customer communication</a>, 19 July 2024. The affected platform and initial attribution to a defective update.</li><li><a href="https://blogs.microsoft.com/blog/2024/07/20/helping-our-customers-through-the-crowdstrike-outage/">Microsoft · Support during the outage</a>, 20 July 2024. Estimated affected device count and proportion of Windows machines.</li><li><a href="https://www.england.nhs.uk/2024/07/response-to-global-it-outage/">NHS England · Initial response</a>, 19 July 2024. Disruption to practices and the fallback to paper records.</li><li><a href="https://www.england.nhs.uk/2024/07/updated-response-to-global-it-outage-22-july/">NHS England · Updated response</a>, 22 July 2024. Systems online with some appointments still requiring rebooking.</li><li><a href="https://www.cyber.gov.au/alert/widespread-outages-relating-crowdstrike-software-update">Australian Signals Directorate · Windows outages</a>, 19 July 2024. The alert and its 21 July update corroborate international disruption.</li><li><a href="https://www.ncsc.gov.uk/news/major-it-outage">UK National Cyber Security Centre · Outage statement</a>, 19 July 2024. Independent confirmation that organisations needed to apply recovery measures.</li></ul>
 <p>Device counts are preliminary estimates and the university example is hypothetical.</p></div></details>
 </article>
-<div class="after"><p><a class="go" href="mailto:adediran.emmanuel@lcu.edu.ng?subject=Re%3A%20After%20the%20Computers%20Come%20Back">Reply by email</a></p>
+<div class="after"><p><a class="go" href="contact.html" data-mail="leunamme.narideda gn.ude.ucl" data-subject="Re: After the Computers Come Back">Reply by email</a></p>
 <h2>More columns</h2>
 <ol class="columns">
-<li><h2><a href="column-forty-minutes-in-the-water.html">Forty Minutes in the Water</a></h2><p>France has built a fine Olympic pool in a district short of them. The better test is how long each child actually spends in the water.</p><p class="soft"><time datetime="2024-07-29">29 July 2024</time> · <span>4 min read</span></p></li>
-<li><h2><a href="column-before-abuja-pays-the-councils.html">Before Abuja Pays the Councils</a></h2><p>The Supreme Court says council money must go straight to the councils. Before the old records fade, each one needs a public opening balance.</p><p class="soft"><time datetime="2024-07-15">15 July 2024</time> · <span>4 min read</span></p></li>
-<li><h2><a href="column-a-sigh-inside-the-polling-station.html">A Sigh Inside the Polling Station</a></h2><p>An overheard vote at a British election shows the difference between helping someone vote and protecting their freedom to change their mind.</p><p class="soft"><time datetime="2024-07-08">8 July 2024</time> · <span>4 min read</span></p></li>
+<li data-topic="education"><h2><a href="column-forty-minutes-in-the-water.html">Forty Minutes in the Water</a></h2><p>France has built a fine Olympic pool in a district short of them. The better test is how long each child actually spends in the water.</p><p class="soft"><time datetime="2024-07-29">29 July 2024</time> · <span>4 min read</span> · <a href="columns.html#education">Education</a></p></li>
+<li data-topic="public-institutions"><h2><a href="column-before-abuja-pays-the-councils.html">Before Abuja Pays the Councils</a></h2><p>The Supreme Court says council money must go straight to the councils. Before the old records fade, each one needs a public opening balance.</p><p class="soft"><time datetime="2024-07-15">15 July 2024</time> · <span>4 min read</span> · <a href="columns.html#public-institutions">Public institutions</a></p></li>
+<li data-topic="public-institutions"><h2><a href="column-a-sigh-inside-the-polling-station.html">A Sigh Inside the Polling Station</a></h2><p>An overheard vote at a British election shows the difference between helping someone vote and protecting their freedom to change their mind.</p><p class="soft"><time datetime="2024-07-08">8 July 2024</time> · <span>4 min read</span> · <a href="columns.html#public-institutions">Public institutions</a></p></li>
 </ol>
 <p><a class="go" href="columns.html">All columns</a></p></div>
 </div>
@@ -71,8 +87,8 @@
 </main>
 <footer id="contact">
 <div class="in pad"><h2>Let’s work on something together</h2>
-<p class="lead">Write to me about research collaboration, supervision, training or a product idea.</p>
-<a class="mail" href="mailto:adediran.emmanuel@lcu.edu.ng">adediran.emmanuel@lcu.edu.ng</a>
+<p class="lead">Write to me about research collaboration, supervision, a talk or a product idea. <a href="contact.html">What to put in your message</a></p>
+<a class="mail" href="contact.html" data-mail="leunamme.narideda gn.ude.ucl" data-show>adediran.emmanuel at lcu.edu.ng</a>
 <button type="button" class="btn" id="copy" aria-live="polite">Copy address</button>
 <div class="links"><a href="https://scholar.google.com/citations?hl=en&amp;user=i-OIwjIAAAAJ">Google Scholar</a><a href="https://orcid.org/0000-0002-4064-4607">ORCID</a><a href="https://www.researchgate.net/profile/Emmanuel-Adediran-5">ResearchGate</a><a href="https://www.linkedin.com/in/emmanuel-adediran-162160100">LinkedIn</a><a href="https://github.com/phictor">GitHub</a><a href="#top">Back to top</a></div>
 <p class="legal"><span>Dr Emmanuel Adebowale Adediran, Department of Software Engineering, Lead City University, Ibadan, Nigeria</span> <span>Convener, Centre for Technology, Innovation and Advanced Research Development (CTIARD)</span> <span>© 2026 Emmanuel Adediran</span> <a href="privacy.html">Privacy, terms and accessibility</a></p></div>

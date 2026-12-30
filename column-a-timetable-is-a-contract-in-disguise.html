@@ -8,7 +8,21 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta property="og:title" content="A Timetable Is a Contract in Disguise | Emmanuel Adediran, PhD">
 <meta property="og:description" content="Europe’s plans for faster railways encounter a stubborn administrative problem: a passenger may buy an apparently seamless journey without obtaining seamless protection. The cost of a missed connection belongs in the economics of a transport network.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23232f86'/%3E%3Cpath d='M3 20 9 10h14l6 10z' fill='%23e0683c'/%3E%3Cpath d='M6 20h20v7H6z' fill='%23fff'/%3E%3C/svg%3E">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://emmaadediran.vercel.app/column-a-timetable-is-a-contract-in-disguise.html">
+<meta property="og:site_name" content="Emmanuel Adediran">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://emmaadediran.vercel.app/images/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Illustration of Ibadan: terracotta roofs over the hills, with Mapo Hall and Cocoa House">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="article:published_time" content="2025-12-15">
+<link rel="canonical" href="https://emmaadediran.vercel.app/column-a-timetable-is-a-contract-in-disguise.html">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23232f86'/%3E%3Cpath d='M3 20 9 10h14l6 10z' fill='%23e0683c'/%3E%3Cpath d='M6 20h20v7H6z' fill='%23fff'/%3E%3C/svg%3E" type="image/svg+xml">
+<link rel="apple-touch-icon" href="images/touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="The Adediran Perspective" href="feed.xml">
 <link rel="preload" href="fonts/rethink-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 <link rel="modulepreload" href="js/services/draw.js">
@@ -19,6 +33,8 @@
 <link rel="modulepreload" href="js/hooks/use-copy.js">
 <link rel="modulepreload" href="js/hooks/use-figures.js">
 <link rel="modulepreload" href="js/hooks/use-filter.js">
+<link rel="modulepreload" href="js/hooks/use-finder.js">
+<link rel="modulepreload" href="js/hooks/use-mail.js">
 <link rel="modulepreload" href="js/hooks/use-menu.js">
 <link rel="modulepreload" href="js/hooks/use-old-links.js">
 <link rel="modulepreload" href="js/hooks/use-scene.js">
@@ -29,7 +45,7 @@
 <header class="bar"><div class="pad">
 <a class="home" href="index.html">Emmanuel Adediran</a>
 <button type="button" id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
-<nav id="nav" aria-label="Main"><a href="research.html">Research</a><a href="teaching.html">Teaching</a><a href="publications.html">Publications</a><a href="columns.html" aria-current="page">Columns</a><a href="products.html">Products</a><a href="service.html">Service</a><a href="career.html">Career</a><a href="#contact">Contact</a></nav>
+<nav id="nav" aria-label="Main"><a href="research.html">Research</a><a href="teaching.html">Teaching</a><a href="publications.html">Publications</a><a href="columns.html" aria-current="page">Columns</a><a href="products.html">Products</a><a href="service.html">Service</a><a href="career.html">Career</a><a href="contact.html">Contact</a></nav>
 </div></header>
 <main>
 <div class="hero mini" id="top">
@@ -37,7 +53,7 @@
 <div class="title long pad"><h1>A Timetable Is a Contract in Disguise</h1></div>
 <div class="band pad" id="content">
 <article class="article">
-<p class="soft">The Adediran Perspective · <time datetime="2025-12-15">15 December 2025</time> · <span>5 min read</span></p>
+<p class="soft">The Adediran Perspective · <time datetime="2025-12-15">15 December 2025</time> · <span>5 min read</span> · <a href="columns.html#public-institutions">Public institutions</a></p>
 <p>A train journey that ends in an unfamiliar station at midnight can reveal more about the organisation of a railway than a thousand successful departures. The unfortunate traveller wants to know who is responsible for getting them to their destination. There may be several plausible answers, and they depend partly on how the original tickets were purchased. It is a curious feature of modern railway travel that two people on the same trains can find themselves in different contractual situations when those trains fail to run as intended.</p>
 <p>Europe has reached its December timetable change with reason for both optimism and disappointment. Austrian railway operator ÖBB’s Nightjet services linking Paris with Berlin and Vienna were scheduled to disappear this weekend, following the loss of French public funding. Another operator, European Sleeper, has announced plans to restore an overnight Paris–Berlin service by the end of March. The success of a railway journey across several countries depends on arrangements between organisations that have sometimes different financial priorities.</p>
 <p>In November, the European Commission set out a sizeable ambition for a more connected high-speed railway network. Its plans envisage improved physical infrastructure as well as better arrangements for booking across borders. The latter consideration deserves an unusual degree of attention. A railway cannot be understood completely through a map of the places its trains reach. It also needs to be understood through the allocation of responsibility for a journey that goes wrong.</p>
@@ -57,12 +73,12 @@
 <details class="sources"><summary>Sources and limits</summary><div><ul><li><a href="https://www.euronews.com/2025/10/02/obb-scraps-sleeper-from-paris-to-vienna-hop-aboard-these-alternative-night-trains-instead">Euronews, Nightjet withdrawals</a>, 2 October 2025. Establishes announced withdrawal and context.</li><li><a href="https://www.railjournal.com/passenger/main-line/european-sleeper-to-continue-paris-berlin-night-train/">International Railway Journal, European Sleeper plans</a>, 12 November 2025. Reports planned replacement by March 2026.</li><li><a href="https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX%3A52025DC0903">European Commission high-speed rail communication</a>, 5 November 2025. Sets out rail plan and proposed ticketing initiative.</li><li><a href="https://eur-lex.europa.eu/eli/reg/2021/782/oj?locale=en">EU Rail Passenger Rights Regulation 2021/782</a>, 29 April 2021. Article 12 explains through-ticket regime.</li><li><a href="https://transport.ec.europa.eu/news-events/news/rail-transport-passengers-enjoy-better-protection-and-smoother-travel-experience-2023-06-07_en?prefLang=cs">European Commission, passenger rights commencement</a>, 7 June 2023. Explains commencement and obligations.</li><li><a href="https://cit-rail.org/media/files/civ-products-april-2025/ajc-note_2025-04-01_en.pdf?cid=415911#page=1">CIT and EPF, Journey Continuation guidance</a>, 1 April 2025. Documents conditional cross-carrier commercial arrangement.</li><li><a href="https://www.eca.europa.eu/en/publications?did=46398">European Court of Auditors Special Report 19/2018</a>, 26 June 2018. Questions investment coherence and cost efficiency.</li><li><a href="https://www.beuc.eu/position-papers/successful-single-digital-booking-and-ticketing-regulation">BEUC digital booking recommendations</a>, 12 November 2024. Represents consumer perspective on ticketing and protection.</li><li><a href="https://ec.europa.eu/eurostat/en/web/products-eurostat-news/w/ddn-20251031-1">Eurostat rail passenger transport statistics</a>, 31 October 2025. Confirms record passenger-kilometres in 2024 as then published.</li></ul>
 <p>The announced replacement sleeper service is prospective; examples of buffers are hypothetical.</p></div></details>
 </article>
-<div class="after"><p><a class="go" href="mailto:adediran.emmanuel@lcu.edu.ng?subject=Re%3A%20A%20Timetable%20Is%20a%20Contract%20in%20Disguise">Reply by email</a></p>
+<div class="after"><p><a class="go" href="contact.html" data-mail="leunamme.narideda gn.ude.ucl" data-subject="Re: A Timetable Is a Contract in Disguise">Reply by email</a></p>
 <h2>More columns</h2>
 <ol class="columns">
-<li><h2><a href="column-a-bargain-that-changes-the-bin.html">A Bargain That Changes the Bin</a></h2><p>Christmas food waste invites familiar appeals to household discipline. Recent research into supermarket promotions suggests a wider responsibility: waste should be measured across the journey from retailer to consumer, especially when commercial success depends on larger purchases.</p><p class="soft"><time datetime="2025-12-22">22 December 2025</time> · <span>4 min read</span></p></li>
-<li><h2><a href="column-the-birthday-an-algorithm-has-to-guess.html">The Birthday an Algorithm Has to Guess</a></h2><p>Australian social media platforms will soon have to distinguish children under sixteen from older users. Their methods will test whether democratic societies can demand age-appropriate online environments while preserving the privacy and dignity of the people they regulate.</p><p class="soft"><time datetime="2025-12-08">8 December 2025</time> · <span>5 min read</span></p></li>
-<li><h2><a href="column-the-clinic-that-lost-its-ears.html">The Clinic That Lost Its Ears</a></h2><p>On World AIDS Day, a funding crisis threatens the institutions that translate medical progress into public health. The people who tell us why services fail deserve a firmer place in health budgets than they have traditionally enjoyed.</p><p class="soft"><time datetime="2025-12-01">1 December 2025</time> · <span>4 min read</span></p></li>
+<li data-topic="work-and-money"><h2><a href="column-a-bargain-that-changes-the-bin.html">A Bargain That Changes the Bin</a></h2><p>Christmas food waste invites familiar appeals to household discipline. Recent research into supermarket promotions suggests a wider responsibility: waste should be measured across the journey from retailer to consumer, especially when commercial success depends on larger purchases.</p><p class="soft"><time datetime="2025-12-22">22 December 2025</time> · <span>4 min read</span> · <a href="columns.html#work-and-money">Work and money</a></p></li>
+<li data-topic="technology"><h2><a href="column-the-birthday-an-algorithm-has-to-guess.html">The Birthday an Algorithm Has to Guess</a></h2><p>Australian social media platforms will soon have to distinguish children under sixteen from older users. Their methods will test whether democratic societies can demand age-appropriate online environments while preserving the privacy and dignity of the people they regulate.</p><p class="soft"><time datetime="2025-12-08">8 December 2025</time> · <span>5 min read</span> · <a href="columns.html#technology">Technology</a></p></li>
+<li data-topic="society"><h2><a href="column-the-clinic-that-lost-its-ears.html">The Clinic That Lost Its Ears</a></h2><p>On World AIDS Day, a funding crisis threatens the institutions that translate medical progress into public health. The people who tell us why services fail deserve a firmer place in health budgets than they have traditionally enjoyed.</p><p class="soft"><time datetime="2025-12-01">1 December 2025</time> · <span>4 min read</span> · <a href="columns.html#society">Society</a></p></li>
 </ol>
 <p><a class="go" href="columns.html">All columns</a></p></div>
 </div>
@@ -70,8 +86,8 @@
 </main>
 <footer id="contact">
 <div class="in pad"><h2>Let’s work on something together</h2>
-<p class="lead">Write to me about research collaboration, supervision, training or a product idea.</p>
-<a class="mail" href="mailto:adediran.emmanuel@lcu.edu.ng">adediran.emmanuel@lcu.edu.ng</a>
+<p class="lead">Write to me about research collaboration, supervision, a talk or a product idea. <a href="contact.html">What to put in your message</a></p>
+<a class="mail" href="contact.html" data-mail="leunamme.narideda gn.ude.ucl" data-show>adediran.emmanuel at lcu.edu.ng</a>
 <button type="button" class="btn" id="copy" aria-live="polite">Copy address</button>
 <div class="links"><a href="https://scholar.google.com/citations?hl=en&amp;user=i-OIwjIAAAAJ">Google Scholar</a><a href="https://orcid.org/0000-0002-4064-4607">ORCID</a><a href="https://www.researchgate.net/profile/Emmanuel-Adediran-5">ResearchGate</a><a href="https://www.linkedin.com/in/emmanuel-adediran-162160100">LinkedIn</a><a href="https://github.com/phictor">GitHub</a><a href="#top">Back to top</a></div>
 <p class="legal"><span>Dr Emmanuel Adebowale Adediran, Department of Software Engineering, Lead City University, Ibadan, Nigeria</span> <span>Convener, Centre for Technology, Innovation and Advanced Research Development (CTIARD)</span> <span>© 2026 Emmanuel Adediran</span> <a href="privacy.html">Privacy, terms and accessibility</a></p></div>

@@ -8,7 +8,21 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta property="og:title" content="Evidence Should Travel with Its Warrant | Emmanuel Adediran, PhD">
 <meta property="og:description" content="The new United Nations cybercrime treaty could make international investigations faster. The difficult work begins with designing a system in which the authority to collect information remains visible and contestable after the information has crossed a border.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23232f86'/%3E%3Cpath d='M3 20 9 10h14l6 10z' fill='%23e0683c'/%3E%3Cpath d='M6 20h20v7H6z' fill='%23fff'/%3E%3C/svg%3E">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://emmaadediran.vercel.app/column-evidence-should-travel-with-its-warrant.html">
+<meta property="og:site_name" content="Emmanuel Adediran">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://emmaadediran.vercel.app/images/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Illustration of Ibadan: terracotta roofs over the hills, with Mapo Hall and Cocoa House">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="article:published_time" content="2025-10-27">
+<link rel="canonical" href="https://emmaadediran.vercel.app/column-evidence-should-travel-with-its-warrant.html">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23232f86'/%3E%3Cpath d='M3 20 9 10h14l6 10z' fill='%23e0683c'/%3E%3Cpath d='M6 20h20v7H6z' fill='%23fff'/%3E%3C/svg%3E" type="image/svg+xml">
+<link rel="apple-touch-icon" href="images/touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="The Adediran Perspective" href="feed.xml">
 <link rel="preload" href="fonts/rethink-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 <link rel="modulepreload" href="js/services/draw.js">
@@ -19,6 +33,8 @@
 <link rel="modulepreload" href="js/hooks/use-copy.js">
 <link rel="modulepreload" href="js/hooks/use-figures.js">
 <link rel="modulepreload" href="js/hooks/use-filter.js">
+<link rel="modulepreload" href="js/hooks/use-finder.js">
+<link rel="modulepreload" href="js/hooks/use-mail.js">
 <link rel="modulepreload" href="js/hooks/use-menu.js">
 <link rel="modulepreload" href="js/hooks/use-old-links.js">
 <link rel="modulepreload" href="js/hooks/use-scene.js">
@@ -29,7 +45,7 @@
 <header class="bar"><div class="pad">
 <a class="home" href="index.html">Emmanuel Adediran</a>
 <button type="button" id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
-<nav id="nav" aria-label="Main"><a href="research.html">Research</a><a href="teaching.html">Teaching</a><a href="publications.html">Publications</a><a href="columns.html" aria-current="page">Columns</a><a href="products.html">Products</a><a href="service.html">Service</a><a href="career.html">Career</a><a href="#contact">Contact</a></nav>
+<nav id="nav" aria-label="Main"><a href="research.html">Research</a><a href="teaching.html">Teaching</a><a href="publications.html">Publications</a><a href="columns.html" aria-current="page">Columns</a><a href="products.html">Products</a><a href="service.html">Service</a><a href="career.html">Career</a><a href="contact.html">Contact</a></nav>
 </div></header>
 <main>
 <div class="hero mini" id="top">
@@ -37,7 +53,7 @@
 <div class="title long pad"><h1>Evidence Should Travel with Its Warrant</h1></div>
 <div class="band pad" id="content">
 <article class="article">
-<p class="soft">The Adediran Perspective · <time datetime="2025-10-27">27 October 2025</time> · <span>5 min read</span></p>
+<p class="soft">The Adediran Perspective · <time datetime="2025-10-27">27 October 2025</time> · <span>5 min read</span> · <a href="columns.html#public-institutions">Public institutions</a></p>
 <p>A detective can wait months for an answer from abroad and then discover that the evidence she sought no longer exists. The records might have been deleted in the ordinary course of business while the paperwork for obtaining them made its way between two countries. There need be no particularly cunning criminal in this story. An ordinary retention policy and two overstretched civil services will suffice.</p>
 <p>This was one of the practical problems confronting the delegates who assembled in Hanoi over the weekend to sign the United Nations Convention against Cybercrime. Seventy-one states and the European Union signed, according to the UN Office of Legal Affairs. The convention was adopted by the General Assembly last December. Its promise is that national investigators will become better at securing evidence from places beyond the reach of their own courts.</p>
 <p>There is something curious about the description of an investigation as a domestic affair now that evidence of a transaction in Ibadan may be held by a company with no physical office in Nigeria. An individual whose property has been stolen has a fairly legitimate interest in overcoming that jurisdictional inconvenience. Countries with comparatively modest budgets for international investigations have an especially good reason to welcome arrangements which make the process more predictable.</p>
@@ -58,12 +74,12 @@
 <details class="sources"><summary>Sources and limits</summary><div><ul><li><a href="https://www.un.org/ola/en/news/united-nations-convention-against-cybercrime-opens-signature-hanoi">United Nations Office of Legal Affairs · Hanoi signatures</a>, 25 October 2025. Opening ceremony and number of signatures.</li><li><a href="https://mandates.un.org/mandate/A/RES/79/243?subject=Cybercrime">United Nations General Assembly · Resolution 79/243</a>, 24 December 2024. Article 2 definitions and general scope.</li><li><a href="https://sherloc.unodc.org/cld/uploads/res/treaties/definitions/treaty/united_nations_convention_against_cybercrime_html/cybercrime_full_text.pdf#page=75">United Nations · Certified treaty text, Article 24</a>, 24 December 2024. Proportionality and safeguards; text adopted on date.</li><li><a href="https://sherloc.unodc.org/cld/uploads/res/treaties/definitions/treaty/united_nations_convention_against_cybercrime_html/cybercrime_full_text.pdf#page=83">United Nations · Certified treaty text, Articles 35–36</a>, 24 December 2024. Electronic evidence and personal data provisions.</li><li><a href="https://www.hrw.org/news/2024/12/30/new-un-cybercrime-treaty-primed-abuse">Human Rights Watch · New UN Cybercrime Treaty Primed for Abuse</a>, 30 December 2024. Criticism of the final treaty; calls against ratification.</li><li><a href="https://globalnetworkinitiative.org/gni-statement-on-the-uncc-ahead-of-the-signing-ceremony-for-the-hanoi-convention/">Global Network Initiative · Statement ahead of Hanoi</a>, 20 October 2025. Risks of misuse, surveillance of dissidents and demands for safeguards.</li><li><a href="https://www.un.org/sg/en/content/sg/statements/2025-10-25/secretary-generals-remarks-the-cybercrime-convention-signing-ceremony-delivered">United Nations Secretary-General · Hanoi remarks</a>, 25 October 2025. Official justification for the convention.</li><li><a href="https://www.consilium.europa.eu/en/press/press-releases/2023/02/14/access-to-e-evidence-council-authorises-member-states-to-ratify-international-agreement/pdf/">Council of the European Union · Access to electronic evidence</a>, 14 February 2023. EU decision authorising ratification of the Budapest second protocol.</li><li><a href="https://www.coe.int/en/web/portal/-/enhanced-co-operation-and-disclosure-of-electronic-evidence-22-countries-sign-new-protocol-to-cybercrime-convention">Council of Europe · Signing of the second protocol</a>, 12 May 2022. Earlier procedures for international cooperation and safeguards.</li><li><a href="https://www.reuters.com/sustainability/society-equity/un-cybercrime-treaty-be-signed-hanoi-tackle-global-offences-2025-10-25/">Reuters · UN cybercrime treaty to be signed in Hanoi</a>, 25 October 2025. Contemporaneous account of the signing and competing interpretations.</li></ul>
 <p>The convention was at signature stage on publication date; implementation choices, enforcement and ratification remain unsettled. The example is expressly hypothetical.</p></div></details>
 </article>
-<div class="after"><p><a class="go" href="mailto:adediran.emmanuel@lcu.edu.ng?subject=Re%3A%20Evidence%20Should%20Travel%20with%20Its%20Warrant">Reply by email</a></p>
+<div class="after"><p><a class="go" href="contact.html" data-mail="leunamme.narideda gn.ude.ucl" data-subject="Re: Evidence Should Travel with Its Warrant">Reply by email</a></p>
 <h2>More columns</h2>
 <ol class="columns">
-<li><h2><a href="column-the-case-for-a-copy-of-tutankhamuns-tomb.html">The Case for a Copy of Tutankhamun’s Tomb</a></h2><p>Egypt has brought together the extraordinary contents of Tutankhamun’s tomb at Giza. A replica could still teach a visitor something that even a superb arrangement of the originals might struggle to convey.</p><p class="soft"><time datetime="2025-11-03">3 November 2025</time> · <span>4 min read</span></p></li>
-<li><h2><a href="column-after-the-cheque-has-been-presented.html">After the Cheque Has Been Presented</a></h2><p>Five years after the #EndSARS protests, the public record of compensation offers an incomplete account of what Nigeria did with the evidence it collected. A family should be able to follow a recommendation after the panel goes home.</p><p class="soft"><time datetime="2025-10-20">20 October 2025</time> · <span>4 min read</span></p></li>
-<li><h2><a href="column-the-most-expensive-glass-of-water.html">The Most Expensive Glass of Water</a></h2><p>Some of the materials honoured with the chemistry Nobel can collect water from desert air. The best place to judge the economics of that feat may be a small outpost just beyond the end of a reliable road.</p><p class="soft"><time datetime="2025-10-13">13 October 2025</time> · <span>4 min read</span></p></li>
+<li data-topic="culture-and-sport"><h2><a href="column-the-case-for-a-copy-of-tutankhamuns-tomb.html">The Case for a Copy of Tutankhamun’s Tomb</a></h2><p>Egypt has brought together the extraordinary contents of Tutankhamun’s tomb at Giza. A replica could still teach a visitor something that even a superb arrangement of the originals might struggle to convey.</p><p class="soft"><time datetime="2025-11-03">3 November 2025</time> · <span>4 min read</span> · <a href="columns.html#culture-and-sport">Culture and sport</a></p></li>
+<li data-topic="public-institutions"><h2><a href="column-after-the-cheque-has-been-presented.html">After the Cheque Has Been Presented</a></h2><p>Five years after the #EndSARS protests, the public record of compensation offers an incomplete account of what Nigeria did with the evidence it collected. A family should be able to follow a recommendation after the panel goes home.</p><p class="soft"><time datetime="2025-10-20">20 October 2025</time> · <span>4 min read</span> · <a href="columns.html#public-institutions">Public institutions</a></p></li>
+<li data-topic="research"><h2><a href="column-the-most-expensive-glass-of-water.html">The Most Expensive Glass of Water</a></h2><p>Some of the materials honoured with the chemistry Nobel can collect water from desert air. The best place to judge the economics of that feat may be a small outpost just beyond the end of a reliable road.</p><p class="soft"><time datetime="2025-10-13">13 October 2025</time> · <span>4 min read</span> · <a href="columns.html#research">Research</a></p></li>
 </ol>
 <p><a class="go" href="columns.html">All columns</a></p></div>
 </div>
@@ -71,8 +87,8 @@
 </main>
 <footer id="contact">
 <div class="in pad"><h2>Let’s work on something together</h2>
-<p class="lead">Write to me about research collaboration, supervision, training or a product idea.</p>
-<a class="mail" href="mailto:adediran.emmanuel@lcu.edu.ng">adediran.emmanuel@lcu.edu.ng</a>
+<p class="lead">Write to me about research collaboration, supervision, a talk or a product idea. <a href="contact.html">What to put in your message</a></p>
+<a class="mail" href="contact.html" data-mail="leunamme.narideda gn.ude.ucl" data-show>adediran.emmanuel at lcu.edu.ng</a>
 <button type="button" class="btn" id="copy" aria-live="polite">Copy address</button>
 <div class="links"><a href="https://scholar.google.com/citations?hl=en&amp;user=i-OIwjIAAAAJ">Google Scholar</a><a href="https://orcid.org/0000-0002-4064-4607">ORCID</a><a href="https://www.researchgate.net/profile/Emmanuel-Adediran-5">ResearchGate</a><a href="https://www.linkedin.com/in/emmanuel-adediran-162160100">LinkedIn</a><a href="https://github.com/phictor">GitHub</a><a href="#top">Back to top</a></div>
 <p class="legal"><span>Dr Emmanuel Adebowale Adediran, Department of Software Engineering, Lead City University, Ibadan, Nigeria</span> <span>Convener, Centre for Technology, Innovation and Advanced Research Development (CTIARD)</span> <span>© 2026 Emmanuel Adediran</span> <a href="privacy.html">Privacy, terms and accessibility</a></p></div>

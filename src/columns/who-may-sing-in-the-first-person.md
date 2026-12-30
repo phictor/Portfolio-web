@@ -2,6 +2,8 @@ Title: Who May Sing in the First Person?
 
 Date: 30 September 2024
 
+Topic: Public institutions
+
 Summary: The hardest word in our restored anthem is ‘we’. Two girls from the same street find out what it means when the state bursary form arrives.
 
 Tomorrow, for the first time in the lives of a good many Nigerians, the appropriate song for Independence Day will be the one their parents were taught to stop singing.

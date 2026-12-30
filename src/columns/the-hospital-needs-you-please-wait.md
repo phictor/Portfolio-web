@@ -2,6 +2,8 @@ Title: The Hospital Needs You. Please Wait.
 
 Date: 11 May 2026
 
+Topic: Society
+
 Summary: Ghana’s delayed nursing appointments expose a neglected cost of health policy. Families can spend years financing a reserve of qualified labour while hospitals struggle to staff their wards and governments appeal for professional loyalty.
 
 In July last year Ghana’s Daily Graphic reported a meeting between the Minister for Health and representatives of a group of trained nurses. The minister had been talking to his colleagues in finance about securing clearance to deploy them. The disconcerting detail was the year attached to the group’s name. These were the nurses of the 2020 batch.

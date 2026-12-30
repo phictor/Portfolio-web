@@ -8,7 +8,21 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta property="og:title" content="Before Wikipedia Can Know About Ibadan | Emmanuel Adediran, PhD">
 <meta property="og:description" content="At twenty-five, Wikipedia has a demanding birthday request for Nigerian publishers. An encyclopaedia that depends on reliable published work can inherit the silences of a local newspaper as faithfully as it reproduces the paper’s discoveries.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23232f86'/%3E%3Cpath d='M3 20 9 10h14l6 10z' fill='%23e0683c'/%3E%3Cpath d='M6 20h20v7H6z' fill='%23fff'/%3E%3C/svg%3E">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://emmaadediran.vercel.app/column-before-wikipedia-can-know-about-ibadan.html">
+<meta property="og:site_name" content="Emmanuel Adediran">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://emmaadediran.vercel.app/images/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Illustration of Ibadan: terracotta roofs over the hills, with Mapo Hall and Cocoa House">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="article:published_time" content="2026-01-19">
+<link rel="canonical" href="https://emmaadediran.vercel.app/column-before-wikipedia-can-know-about-ibadan.html">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23232f86'/%3E%3Cpath d='M3 20 9 10h14l6 10z' fill='%23e0683c'/%3E%3Cpath d='M6 20h20v7H6z' fill='%23fff'/%3E%3C/svg%3E" type="image/svg+xml">
+<link rel="apple-touch-icon" href="images/touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="The Adediran Perspective" href="feed.xml">
 <link rel="preload" href="fonts/rethink-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 <link rel="modulepreload" href="js/services/draw.js">
@@ -19,6 +33,8 @@
 <link rel="modulepreload" href="js/hooks/use-copy.js">
 <link rel="modulepreload" href="js/hooks/use-figures.js">
 <link rel="modulepreload" href="js/hooks/use-filter.js">
+<link rel="modulepreload" href="js/hooks/use-finder.js">
+<link rel="modulepreload" href="js/hooks/use-mail.js">
 <link rel="modulepreload" href="js/hooks/use-menu.js">
 <link rel="modulepreload" href="js/hooks/use-old-links.js">
 <link rel="modulepreload" href="js/hooks/use-scene.js">
@@ -29,7 +45,7 @@
 <header class="bar"><div class="pad">
 <a class="home" href="index.html">Emmanuel Adediran</a>
 <button type="button" id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
-<nav id="nav" aria-label="Main"><a href="research.html">Research</a><a href="teaching.html">Teaching</a><a href="publications.html">Publications</a><a href="columns.html" aria-current="page">Columns</a><a href="products.html">Products</a><a href="service.html">Service</a><a href="career.html">Career</a><a href="#contact">Contact</a></nav>
+<nav id="nav" aria-label="Main"><a href="research.html">Research</a><a href="teaching.html">Teaching</a><a href="publications.html">Publications</a><a href="columns.html" aria-current="page">Columns</a><a href="products.html">Products</a><a href="service.html">Service</a><a href="career.html">Career</a><a href="contact.html">Contact</a></nav>
 </div></header>
 <main>
 <div class="hero mini" id="top">
@@ -37,7 +53,7 @@
 <div class="title long pad"><h1>Before Wikipedia Can Know About Ibadan</h1></div>
 <div class="band pad" id="content">
 <article class="article">
-<p class="soft">The Adediran Perspective · <time datetime="2026-01-19">19 January 2026</time> · <span>4 min read</span></p>
+<p class="soft">The Adediran Perspective · <time datetime="2026-01-19">19 January 2026</time> · <span>4 min read</span> · <a href="columns.html#technology">Technology</a></p>
 <p>Imagine that the best living authority on the history of a printing establishment in Ibadan is its retired proofreader. She joined the business as a young woman, knew both the founders and can still identify, from the shape of a damaged letter, which of the firm’s early books came off its second press.</p>
 <p>She sits down at a computer and puts the date of the installation of that press into Wikipedia. An editor several thousand miles away, who has never been to Ibadan and may until that afternoon have been unaware of the existence of the business, is perfectly entitled to ask her for a reliable published source.</p>
 <p>I have invented the proofreader. I am very much on her side. I am also on the side of the editor.</p>
@@ -59,12 +75,12 @@
 <details class="sources"><summary>Sources and limits</summary><div><ul><li><a href="https://wikimediafoundation.org/news/2026/01/15/wikipedia-celebrates-25years/">Wikimedia Foundation · Wikipedia celebrates 25 years</a>, 15 January 2026. Anniversary and volunteer model.</li><li><a href="https://wikimediafoundation.org/news/2025/10/02/the-3-building-blocks-of-trustworthy-information-lessons-from-wikipedia/">Wikimedia Foundation · Building blocks of trustworthy information</a>, 2 October 2025. Verifiability and the principle against original research.</li><li><a href="https://wikimediafoundation.org/news/2025/10/10/wikimedia-foundation-responds-to-questions-about-how-wikipedia-works/">Wikimedia Foundation · How Wikipedia works</a>, 10 October 2025. Editorial discussions, reliable publications and revision.</li><li><a href="https://diff.wikimedia.org/2011/01/12/new-wikimedia-fellow/">Wikimedia Foundation · Achal Prabhala’s research fellowship</a>, 12 January 2011. Research proposal on gaps in printed sources in South Africa and India.</li><li><a href="https://www.oii.ox.ac.uk/what-explains-the-worldwide-patterns-in-user-generated-geographical-content-2/">Oxford Internet Institute · Patterns of user-generated geographical content</a>, 8 September 2014. Geographical inequalities in the online production of knowledge.</li><li><a href="https://diff.wikimedia.org/2025/10/03/1lib1ref-2025-campaign-in-nigeria/">Wikimedia Nigeria contributors · 1Lib1Ref campaign</a>, 3 October 2025. June campaign, scope and participation of authors in Lagos.</li><li><a href="https://diff.wikimedia.org/2024/02/28/wiki-loves-librarians-kaduna-nigeria/">Diff · Wiki Loves Librarians, Kaduna</a>, 28 February 2024. Another documented instance of Nigerian librarians’ engagement with editing.</li><li><a href="https://wikimediafoundation.org/news/2024/06/26/wikimedia-foundation-statement-volunteer-processes-reliable-sources/">Wikimedia Foundation · Volunteer decisions on reliable sources</a>, 26 June 2024. How a source’s reliability can depend on context.</li></ul>
 <p>The printing enterprise and its history are fictional illustrations of source criticism.</p></div></details>
 </article>
-<div class="after"><p><a class="go" href="mailto:adediran.emmanuel@lcu.edu.ng?subject=Re%3A%20Before%20Wikipedia%20Can%20Know%20About%20Ibadan">Reply by email</a></p>
+<div class="after"><p><a class="go" href="contact.html" data-mail="leunamme.narideda gn.ude.ucl" data-subject="Re: Before Wikipedia Can Know About Ibadan">Reply by email</a></p>
 <h2>More columns</h2>
 <ol class="columns">
-<li><h2><a href="column-who-gets-the-sunshine-at-noon.html">Who Gets the Sunshine at Noon?</a></h2><p>Once a block of flats acquires solar panels, its residents face a small constitutional problem. The people who contributed equally to the installation may have very different opportunities to be at home while the investment is earning its keep.</p><p class="soft"><time datetime="2026-01-26">26 January 2026</time> · <span>4 min read</span></p></li>
-<li><h2><a href="column-did-anybody-remember-the-white-shirt.html">Did Anybody Remember the White Shirt?</a></h2><p>A robot doing the laundry in Las Vegas has drawn attention to the speed of its arms. The more interesting test of domestic automation concerns the person who remembered, three days earlier, which shirt would be needed on Monday.</p><p class="soft"><time datetime="2026-01-12">12 January 2026</time> · <span>4 min read</span></p></li>
-<li><h2><a href="column-a-coffee-has-more-votes-than-a-refrigerator.html">A Coffee Has More Votes Than a Refrigerator</a></h2><p>Bulgaria’s adoption of the euro offers an opportunity to examine a recurring quarrel between shoppers and statisticians. One counts the money spent on a purchase. The other may remember how often there was occasion to complain about it.</p><p class="soft"><time datetime="2026-01-05">5 January 2026</time> · <span>4 min read</span></p></li>
+<li data-topic="environment"><h2><a href="column-who-gets-the-sunshine-at-noon.html">Who Gets the Sunshine at Noon?</a></h2><p>Once a block of flats acquires solar panels, its residents face a small constitutional problem. The people who contributed equally to the installation may have very different opportunities to be at home while the investment is earning its keep.</p><p class="soft"><time datetime="2026-01-26">26 January 2026</time> · <span>4 min read</span> · <a href="columns.html#environment">Environment</a></p></li>
+<li data-topic="technology"><h2><a href="column-did-anybody-remember-the-white-shirt.html">Did Anybody Remember the White Shirt?</a></h2><p>A robot doing the laundry in Las Vegas has drawn attention to the speed of its arms. The more interesting test of domestic automation concerns the person who remembered, three days earlier, which shirt would be needed on Monday.</p><p class="soft"><time datetime="2026-01-12">12 January 2026</time> · <span>4 min read</span> · <a href="columns.html#technology">Technology</a></p></li>
+<li data-topic="work-and-money"><h2><a href="column-a-coffee-has-more-votes-than-a-refrigerator.html">A Coffee Has More Votes Than a Refrigerator</a></h2><p>Bulgaria’s adoption of the euro offers an opportunity to examine a recurring quarrel between shoppers and statisticians. One counts the money spent on a purchase. The other may remember how often there was occasion to complain about it.</p><p class="soft"><time datetime="2026-01-05">5 January 2026</time> · <span>4 min read</span> · <a href="columns.html#work-and-money">Work and money</a></p></li>
 </ol>
 <p><a class="go" href="columns.html">All columns</a></p></div>
 </div>
@@ -72,8 +88,8 @@
 </main>
 <footer id="contact">
 <div class="in pad"><h2>Let’s work on something together</h2>
-<p class="lead">Write to me about research collaboration, supervision, training or a product idea.</p>
-<a class="mail" href="mailto:adediran.emmanuel@lcu.edu.ng">adediran.emmanuel@lcu.edu.ng</a>
+<p class="lead">Write to me about research collaboration, supervision, a talk or a product idea. <a href="contact.html">What to put in your message</a></p>
+<a class="mail" href="contact.html" data-mail="leunamme.narideda gn.ude.ucl" data-show>adediran.emmanuel at lcu.edu.ng</a>
 <button type="button" class="btn" id="copy" aria-live="polite">Copy address</button>
 <div class="links"><a href="https://scholar.google.com/citations?hl=en&amp;user=i-OIwjIAAAAJ">Google Scholar</a><a href="https://orcid.org/0000-0002-4064-4607">ORCID</a><a href="https://www.researchgate.net/profile/Emmanuel-Adediran-5">ResearchGate</a><a href="https://www.linkedin.com/in/emmanuel-adediran-162160100">LinkedIn</a><a href="https://github.com/phictor">GitHub</a><a href="#top">Back to top</a></div>
 <p class="legal"><span>Dr Emmanuel Adebowale Adediran, Department of Software Engineering, Lead City University, Ibadan, Nigeria</span> <span>Convener, Centre for Technology, Innovation and Advanced Research Development (CTIARD)</span> <span>© 2026 Emmanuel Adediran</span> <a href="privacy.html">Privacy, terms and accessibility</a></p></div>

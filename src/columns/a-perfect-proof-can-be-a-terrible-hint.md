@@ -2,6 +2,8 @@ Title: A Perfect Proof Can Be a Terrible Hint
 
 Date: 28 July 2025
 
+Topic: Education
+
 Summary: An AI system has written proofs worth a gold medal. I would set it a second paper, on how little of the answer to give a child who is stuck.
 
 There is an awkward moment in teaching mathematics when a student asks for a hint and the teacher, delighted to have been asked about a favourite problem, gives away the whole thing.

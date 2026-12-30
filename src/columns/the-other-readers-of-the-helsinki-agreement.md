@@ -2,6 +2,8 @@ Title: The Other Readers of the Helsinki Agreement
 
 Date: 4 August 2025
 
+Topic: Public institutions
+
 Summary: Fifty years ago diplomats signed the Helsinki agreement. Some of its closest readers were citizens nobody had invited to the talks.
 
 The people who signed the Helsinki Final Act had a good idea who would read it the next morning. Their own officials would read it. Other governments would send copies to their embassies. A few journalists would be obliged to work out what a large number of heads of government had spent their time agreeing.

@@ -2,6 +2,8 @@ Title: After the Computers Come Back
 
 Date: 22 July 2024
 
+Topic: Technology
+
 Summary: Withdrawing a faulty software update took 78 minutes. Clearing the paper backlog is a separate job, and tests of critical services should include it.
 
 At nine on Friday morning the principal electronic care record system affected by the computer outage in Northern Ireland was working again. At six that evening the last of its affected interfaces, the one for endoscopy images, was restarted. A reasonable answer to the question of when the system came back depends on what you wanted to see on it.

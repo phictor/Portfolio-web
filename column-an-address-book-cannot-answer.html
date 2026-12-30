@@ -8,7 +8,21 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta property="og:title" content="An Address Book Cannot Answer | Emmanuel Adediran">
 <meta property="og:description" content="Skype has retired. The hardest contacts to move are the ones who fell silent, and a kind farewell would let both people decide whether to be found.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23232f86'/%3E%3Cpath d='M3 20 9 10h14l6 10z' fill='%23e0683c'/%3E%3Cpath d='M6 20h20v7H6z' fill='%23fff'/%3E%3C/svg%3E">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://emmaadediran.vercel.app/column-an-address-book-cannot-answer.html">
+<meta property="og:site_name" content="Emmanuel Adediran">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://emmaadediran.vercel.app/images/share-before-phd.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Illustration of Ibadan: terracotta roofs over the hills, with Mapo Hall and Cocoa House">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="article:published_time" content="2025-05-12">
+<link rel="canonical" href="https://emmaadediran.vercel.app/column-an-address-book-cannot-answer.html">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23232f86'/%3E%3Cpath d='M3 20 9 10h14l6 10z' fill='%23e0683c'/%3E%3Cpath d='M6 20h20v7H6z' fill='%23fff'/%3E%3C/svg%3E" type="image/svg+xml">
+<link rel="apple-touch-icon" href="images/touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="The Adediran Perspective" href="feed.xml">
 <link rel="preload" href="fonts/rethink-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 <link rel="modulepreload" href="js/services/draw.js">
@@ -19,6 +33,8 @@
 <link rel="modulepreload" href="js/hooks/use-copy.js">
 <link rel="modulepreload" href="js/hooks/use-figures.js">
 <link rel="modulepreload" href="js/hooks/use-filter.js">
+<link rel="modulepreload" href="js/hooks/use-finder.js">
+<link rel="modulepreload" href="js/hooks/use-mail.js">
 <link rel="modulepreload" href="js/hooks/use-menu.js">
 <link rel="modulepreload" href="js/hooks/use-old-links.js">
 <link rel="modulepreload" href="js/hooks/use-scene.js">
@@ -29,7 +45,7 @@
 <header class="bar"><div class="pad">
 <a class="home" href="index.html">Emmanuel Adediran</a>
 <button type="button" id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
-<nav id="nav" aria-label="Main"><a href="research.html">Research</a><a href="teaching.html">Teaching</a><a href="publications.html">Publications</a><a href="columns.html" aria-current="page">Columns</a><a href="products.html">Products</a><a href="service.html">Service</a><a href="career.html">Career</a><a href="#contact">Contact</a></nav>
+<nav id="nav" aria-label="Main"><a href="research.html">Research</a><a href="teaching.html">Teaching</a><a href="publications.html">Publications</a><a href="columns.html" aria-current="page">Columns</a><a href="products.html">Products</a><a href="service.html">Service</a><a href="career.html">Career</a><a href="contact.html">Contact</a></nav>
 </div></header>
 <main>
 <div class="hero mini" id="top">
@@ -37,7 +53,7 @@
 <div class="title long pad"><h1>An Address Book Cannot Answer</h1></div>
 <div class="band pad" id="content">
 <article class="article">
-<p class="soft">The Adediran Perspective · <time datetime="2025-05-12">12 May 2025</time> · <span>4 min read</span></p>
+<p class="soft">The Adediran Perspective · <time datetime="2025-05-12">12 May 2025</time> · <span>4 min read</span> · <a href="columns.html#technology">Technology</a></p>
 <p>Of all the people one might have wished to reach on Skype, the most troublesome case is the person one last spoke to in 2017, on good terms.</p>
 <p>Somebody in daily contact will have helped to settle the question of where to talk next. A family with a regular Sunday appointment can devote the last five minutes of a call to making alternative arrangements. The man who translated a document for you eight years ago and would be delighted to hear how the matter turned out is unlikely to be sitting by his computer awaiting instructions.</p>
 <p>Microsoft retired Skype last Monday. The company gave notice in February, invited users to move to the free version of Microsoft Teams and offered those who preferred to leave an opportunity to export their contacts, chats and call history. During the changeover a person on one service could reach somebody still using the other. As arrangements for a removal go, these were considerate.</p>
@@ -57,12 +73,12 @@
 <details class="sources"><summary>Sources and limits</summary><div><ul><li><a href="https://www.microsoft.com/en-us/copilot/blog/2025/02/28/the-next-chapter-moving-from-skype-to-microsoft-teams/">Microsoft · Moving from Skype to Microsoft Teams</a>, 28 February 2025. Transition window, interoperability, export options and intended retirement date.</li><li><a href="https://arstechnica.com/gadgets/2025/05/microsoft-officially-shuts-down-skype-redirects-all-app-users-to-teams/">Ars Technica · Skype retires</a>, 5 May 2025. Contemporaneous report of the service’s retirement.</li><li><a href="https://arstechnica.com/gadgets/2025/02/on-may-5-microsofts-skype-will-shut-down-for-good/">Ars Technica · Microsoft confirms the end of Skype</a>, 28 February 2025. Which records Microsoft offered to transfer or export.</li><li><a href="https://techcrunch.com/2025/02/28/microsoft-hangs-up-on-skype-service-to-shut-down-may-5-2025/">TechCrunch · Microsoft announces Skype shutdown</a>, 28 February 2025. Transition to Teams and alternative data download.</li><li><a href="https://techcrunch.com/2025/05/05/skype-is-shutting-down-today-these-are-the-best-alternatives/">TechCrunch · Skype shutdown and alternative services</a>, 5 May 2025. User choices as the retirement took effect.</li><li><a href="https://blogs.microsoft.com/blog/2011/10/13/tony-bates-weighs-in-on-microsofts-acquisition-of-skype/">Microsoft · Tony Bates on the acquisition of Skype</a>, 13 October 2011. Completion of the acquisition in 2011.</li><li><a href="https://blogs.microsoft.com/blog/2013/09/17/skype-turns-10-talkin-bout-a-revolution/">Microsoft · Skype turns ten</a>, 17 September 2013. Company retrospective on communication across borders.</li><li><a href="https://www.theguardian.com/technology/2025/apr/27/skype-shutting-down">The Guardian · Adrian Horton says goodbye to Skype</a>, 27 April 2025. Horton’s own account of reopening a dormant account and remembering Skype’s sounds.</li></ul>
 <p>The fate of dormant contacts is explored through hypothetical examples, with no estimate of how many users lost touch.</p></div></details>
 </article>
-<div class="after"><p><a class="go" href="mailto:adediran.emmanuel@lcu.edu.ng?subject=Re%3A%20An%20Address%20Book%20Cannot%20Answer">Reply by email</a></p>
+<div class="after"><p><a class="go" href="contact.html" data-mail="leunamme.narideda gn.ude.ucl" data-subject="Re: An Address Book Cannot Answer">Reply by email</a></p>
 <h2>More columns</h2>
 <ol class="columns">
-<li><h2><a href="column-leave-a-blank-week-for-jamb.html">Leave a Blank Week for JAMB</a></h2><p>Our examination bodies fit their timetables together so tightly that a serious error leaves no room to put it right. Reserve a week, and say so early.</p><p class="soft"><time datetime="2025-05-19">19 May 2025</time> · <span>4 min read</span></p></li>
-<li><h2><a href="column-fifty-cardinals-without-a-vote.html">Fifty Cardinals Without a Vote</a></h2><p>Fifty cardinals too old to vote still sat with those who will choose the next pope. Anyone planning a retirement could learn from the arrangement.</p><p class="soft"><time datetime="2025-05-05">5 May 2025</time> · <span>4 min read</span></p></li>
-<li><h2><a href="column-who-pays-for-fifteen-minutes-of-shade.html">Who Pays for Fifteen Minutes of Shade</a></h2><p>A break in dangerous heat can be paid on paper and still cost the worker who takes it. Employers should check the payslip before the weather turns.</p><p class="soft"><time datetime="2025-04-28">28 April 2025</time> · <span>4 min read</span></p></li>
+<li data-topic="education"><h2><a href="column-leave-a-blank-week-for-jamb.html">Leave a Blank Week for JAMB</a></h2><p>Our examination bodies fit their timetables together so tightly that a serious error leaves no room to put it right. Reserve a week, and say so early.</p><p class="soft"><time datetime="2025-05-19">19 May 2025</time> · <span>4 min read</span> · <a href="columns.html#education">Education</a></p></li>
+<li data-topic="public-institutions"><h2><a href="column-fifty-cardinals-without-a-vote.html">Fifty Cardinals Without a Vote</a></h2><p>Fifty cardinals too old to vote still sat with those who will choose the next pope. Anyone planning a retirement could learn from the arrangement.</p><p class="soft"><time datetime="2025-05-05">5 May 2025</time> · <span>4 min read</span> · <a href="columns.html#public-institutions">Public institutions</a></p></li>
+<li data-topic="work-and-money"><h2><a href="column-who-pays-for-fifteen-minutes-of-shade.html">Who Pays for Fifteen Minutes of Shade</a></h2><p>A break in dangerous heat can be paid on paper and still cost the worker who takes it. Employers should check the payslip before the weather turns.</p><p class="soft"><time datetime="2025-04-28">28 April 2025</time> · <span>4 min read</span> · <a href="columns.html#work-and-money">Work and money</a></p></li>
 </ol>
 <p><a class="go" href="columns.html">All columns</a></p></div>
 </div>
@@ -70,8 +86,8 @@
 </main>
 <footer id="contact">
 <div class="in pad"><h2>Let’s work on something together</h2>
-<p class="lead">Write to me about research collaboration, supervision, training or a product idea.</p>
-<a class="mail" href="mailto:adediran.emmanuel@lcu.edu.ng">adediran.emmanuel@lcu.edu.ng</a>
+<p class="lead">Write to me about research collaboration, supervision, a talk or a product idea. <a href="contact.html">What to put in your message</a></p>
+<a class="mail" href="contact.html" data-mail="leunamme.narideda gn.ude.ucl" data-show>adediran.emmanuel at lcu.edu.ng</a>
 <button type="button" class="btn" id="copy" aria-live="polite">Copy address</button>
 <div class="links"><a href="https://scholar.google.com/citations?hl=en&amp;user=i-OIwjIAAAAJ">Google Scholar</a><a href="https://orcid.org/0000-0002-4064-4607">ORCID</a><a href="https://www.researchgate.net/profile/Emmanuel-Adediran-5">ResearchGate</a><a href="https://www.linkedin.com/in/emmanuel-adediran-162160100">LinkedIn</a><a href="https://github.com/phictor">GitHub</a><a href="#top">Back to top</a></div>
 <p class="legal"><span>Dr Emmanuel Adebowale Adediran, Department of Software Engineering, Lead City University, Ibadan, Nigeria</span> <span>Convener, Centre for Technology, Innovation and Advanced Research Development (CTIARD)</span> <span>© 2026 Emmanuel Adediran</span> <a href="privacy.html">Privacy, terms and accessibility</a></p></div>

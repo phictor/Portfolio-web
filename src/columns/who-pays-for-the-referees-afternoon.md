@@ -2,6 +2,8 @@ Title: Who Pays for the Referee’s Afternoon?
 
 Date: 27 July 2026
 
+Topic: Research
+
 Summary: Universities supply much of the labour that makes scholarly publishing credible. The growing difficulty of finding expert referees suggests a need to treat good reviewing as an identifiable responsibility, with time, training and appropriate professional recognition.
 
 In a well-organised university a member of staff may have several hours allotted to teaching a particular group of students. The institution can ascertain that the lectures took place. A researcher responsible for an externally funded project may have time allotted to that project and provide evidence of what the time produced. It is rather less straightforward to discover how universities have allotted time to the scrutiny of thousands of research manuscripts submitted to scientific journals every week.

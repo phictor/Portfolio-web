@@ -2,6 +2,8 @@ Title: Every Benchmark Deserves a Retirement Plan
 
 Date: 20 April 2026
 
+Topic: Technology
+
 Summary: The latest Stanford AI Index describes extraordinary technical progress alongside persistent measurement difficulties. An evaluation that once distinguished capable systems may later cease doing so, creating a responsibility to retire it without erasing the historical record.
 
 In August 2024, OpenAI introduced a revised examination for artificial intelligence systems undertaking software engineering tasks. The benchmark, SWE-bench Verified, used a human-reviewed selection of problems drawn from existing software projects. In February this year, the same company announced that it no longer considered the benchmark an effective means of measuring the coding abilities of the most advanced systems. It pointed to evidence of contamination and weaknesses in the automated tests used to assess proposed solutions. There is something admirable about an institution publicly reconsidering one of the instruments by which its own progress had been judged.

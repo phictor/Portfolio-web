@@ -8,7 +8,21 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta property="og:title" content="The Hours an Employer Does Not Buy | Emmanuel Adediran, PhD">
 <meta property="og:description" content="An unpredictable working week imposes costs beyond the hours an employee actually works. Evidence from retail scheduling experiments suggests that organisations can often improve both operating performance and the lives of their staff by designing for predictability.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23232f86'/%3E%3Cpath d='M3 20 9 10h14l6 10z' fill='%23e0683c'/%3E%3Cpath d='M6 20h20v7H6z' fill='%23fff'/%3E%3C/svg%3E">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://emmaadediran.vercel.app/column-the-hours-an-employer-does-not-buy.html">
+<meta property="og:site_name" content="Emmanuel Adediran">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://emmaadediran.vercel.app/images/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Illustration of Ibadan: terracotta roofs over the hills, with Mapo Hall and Cocoa House">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="article:published_time" content="2026-11-09">
+<link rel="canonical" href="https://emmaadediran.vercel.app/column-the-hours-an-employer-does-not-buy.html">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23232f86'/%3E%3Cpath d='M3 20 9 10h14l6 10z' fill='%23e0683c'/%3E%3Cpath d='M6 20h20v7H6z' fill='%23fff'/%3E%3C/svg%3E" type="image/svg+xml">
+<link rel="apple-touch-icon" href="images/touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="The Adediran Perspective" href="feed.xml">
 <link rel="preload" href="fonts/rethink-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 <link rel="modulepreload" href="js/services/draw.js">
@@ -19,6 +33,8 @@
 <link rel="modulepreload" href="js/hooks/use-copy.js">
 <link rel="modulepreload" href="js/hooks/use-figures.js">
 <link rel="modulepreload" href="js/hooks/use-filter.js">
+<link rel="modulepreload" href="js/hooks/use-finder.js">
+<link rel="modulepreload" href="js/hooks/use-mail.js">
 <link rel="modulepreload" href="js/hooks/use-menu.js">
 <link rel="modulepreload" href="js/hooks/use-old-links.js">
 <link rel="modulepreload" href="js/hooks/use-scene.js">
@@ -29,7 +45,7 @@
 <header class="bar"><div class="pad">
 <a class="home" href="index.html">Emmanuel Adediran</a>
 <button type="button" id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
-<nav id="nav" aria-label="Main"><a href="research.html">Research</a><a href="teaching.html">Teaching</a><a href="publications.html">Publications</a><a href="columns.html" aria-current="page">Columns</a><a href="products.html">Products</a><a href="service.html">Service</a><a href="career.html">Career</a><a href="#contact">Contact</a></nav>
+<nav id="nav" aria-label="Main"><a href="research.html">Research</a><a href="teaching.html">Teaching</a><a href="publications.html">Publications</a><a href="columns.html" aria-current="page">Columns</a><a href="products.html">Products</a><a href="service.html">Service</a><a href="career.html">Career</a><a href="contact.html">Contact</a></nav>
 </div></header>
 <main>
 <div class="hero mini" id="top">
@@ -37,7 +53,7 @@
 <div class="title long pad"><h1>The Hours an Employer Does Not Buy</h1></div>
 <div class="band pad" id="content">
 <article class="article">
-<p class="soft">The Adediran Perspective · <time datetime="2026-11-09">9 November 2026</time> · <span>5 min read</span></p>
+<p class="soft">The Adediran Perspective · <time datetime="2026-11-09">9 November 2026</time> · <span>5 min read</span> · <a href="columns.html#work-and-money">Work and money</a></p>
 <p>A shop manager requires somebody to be available on a Friday afternoon if the morning’s trading suggests the shop will be busy. A member of staff agrees to remain available. By lunchtime the manager has decided that the additional help will not be needed. The company has made a sensible decision concerning the deployment of its workforce. The employee may have lost the greater part of Friday afternoon without having worked or been paid for it.</p>
 <p>One difficulty in assessing the quality of this employment arrangement is that the records held by the employer describe only part of the economic activity. The record of hours worked may be entirely accurate. There will be little reason for that record to include the activities which the employee could not undertake while the employer was deciding whether to summon her.</p>
 <p>An interesting attempt to examine the commercial case for more stable working hours was made a decade ago in the context of a large American clothing retailer. Researchers conducted a trial in 28 Gap stores in the San Francisco and Chicago metropolitan areas between 2015 and 2016. Nineteen stores were assigned to introduce additional measures to make their employees’ working arrangements more stable. The findings, published in 2018, included a seven per cent increase in median sales and a five per cent increase in labour productivity among the results attributed to the intervention.</p>
@@ -58,12 +74,12 @@
 <details class="sources"><summary>Sources and limits</summary><div><ul><li><a href="https://crownschool.uchicago.edu/sites/default/files/2022-12/2018_Stable_Schedules_Study_Report.pdf#page=8">Stable Scheduling Study · Experimental report</a>, 2018. Pilot design, random assignment and additional staffing measures.</li><li><a href="https://news.uchicago.edu/story/stable-scheduling-increases-sales-and-employee-productivity-study-finds?trk=article-ssr-frontend-pulse_little-text-block">University of Chicago · Stable schedules study</a>, 28 March 2018. Reported median sales and productivity effects.</li><li><a href="https://shift.hks.harvard.edu/onsequences-of-routine-work-schedule-instability-for-worker-health-and-well-being/">Schneider and Harknett · American Sociological Review</a>, February 2019. Associations with wellbeing and unpredictable schedules.</li><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9366729/">Schneider and Harknett · Social Forces</a>, 11 August 2020. Relationships between unpredictability and material hardship.</li><li><a href="https://www.mayor.seattle.gov/laborstandards/ordinances/secure-scheduling">City of Seattle · Secure Scheduling Ordinance</a>, 1 July 2017. Coverage and provisions for changes and advance notice.</li><li><a href="https://shift.hks.harvard.edu/improving-health-and-economic-security-by-reducing-work-schedule-uncertainty/">Harknett, Schneider and Irwin · PNAS</a>, October 2021. Evaluation of Seattle’s policy and null distress result.</li><li><a href="https://www.ilo.org/publications/working-time-and-work-life-balance-around-world">ILO · Working Time and Work-Life Balance Around the World</a>, 6 January 2023. Hours, preferences and varying working-time arrangements.</li><li><a href="https://service.betterregulation.com/document/416179">European Union · Directive 2019/1152, Article 10</a>, 20 June 2019. Minimum predictability provisions for largely unpredictable work.</li></ul>
 <p>The Gap trial involved a package of interventions, not one discrete scheduling rule; survey associations do not by themselves establish causality.</p></div></details>
 </article>
-<div class="after"><p><a class="go" href="mailto:adediran.emmanuel@lcu.edu.ng?subject=Re%3A%20The%20Hours%20an%20Employer%20Does%20Not%20Buy">Reply by email</a></p>
+<div class="after"><p><a class="go" href="contact.html" data-mail="leunamme.narideda gn.ude.ucl" data-subject="Re: The Hours an Employer Does Not Buy">Reply by email</a></p>
 <h2>More columns</h2>
 <ol class="columns">
-<li><h2><a href="column-the-climate-project-has-a-third-year.html">The Climate Project Has a Third Year</a></h2><p>Climate adaptation finance remains far short of developing countries’ needs. The negotiations in Antalya should also recognise that a completed project is only the beginning of a continuing obligation to maintain and assess the protection it provides.</p><p class="soft"><time datetime="2026-11-16">16 November 2026</time> · <span>5 min read</span></p></li>
-<li><h2><a href="column-the-ballot-that-can-disagree.html">The Ballot That Can Disagree</a></h2><p>The American midterm elections provide an occasion to examine a valuable principle of electoral technology: an effective independent audit should be capable of detecting a wrong result. That requires evidence which does not merely repeat a computer’s original conclusion.</p><p class="soft"><time datetime="2026-11-02">2 November 2026</time> · <span>5 min read</span></p></li>
-<li><h2><a href="column-save-the-means-of-listening.html">Save the Means of Listening</a></h2><p>Audiovisual archives can retain every digital file and still lose the ability to present their contents faithfully. The approaching international day of audiovisual heritage offers a reason to establish clear, practical preservation obligations before valuable recordings enter a collection.</p><p class="soft"><time datetime="2026-10-26">26 October 2026</time> · <span>5 min read</span></p></li>
+<li data-topic="environment"><h2><a href="column-the-climate-project-has-a-third-year.html">The Climate Project Has a Third Year</a></h2><p>Climate adaptation finance remains far short of developing countries’ needs. The negotiations in Antalya should also recognise that a completed project is only the beginning of a continuing obligation to maintain and assess the protection it provides.</p><p class="soft"><time datetime="2026-11-16">16 November 2026</time> · <span>5 min read</span> · <a href="columns.html#environment">Environment</a></p></li>
+<li data-topic="public-institutions"><h2><a href="column-the-ballot-that-can-disagree.html">The Ballot That Can Disagree</a></h2><p>The American midterm elections provide an occasion to examine a valuable principle of electoral technology: an effective independent audit should be capable of detecting a wrong result. That requires evidence which does not merely repeat a computer’s original conclusion.</p><p class="soft"><time datetime="2026-11-02">2 November 2026</time> · <span>5 min read</span> · <a href="columns.html#public-institutions">Public institutions</a></p></li>
+<li data-topic="culture-and-sport"><h2><a href="column-save-the-means-of-listening.html">Save the Means of Listening</a></h2><p>Audiovisual archives can retain every digital file and still lose the ability to present their contents faithfully. The approaching international day of audiovisual heritage offers a reason to establish clear, practical preservation obligations before valuable recordings enter a collection.</p><p class="soft"><time datetime="2026-10-26">26 October 2026</time> · <span>5 min read</span> · <a href="columns.html#culture-and-sport">Culture and sport</a></p></li>
 </ol>
 <p><a class="go" href="columns.html">All columns</a></p></div>
 </div>
@@ -71,8 +87,8 @@
 </main>
 <footer id="contact">
 <div class="in pad"><h2>Let’s work on something together</h2>
-<p class="lead">Write to me about research collaboration, supervision, training or a product idea.</p>
-<a class="mail" href="mailto:adediran.emmanuel@lcu.edu.ng">adediran.emmanuel@lcu.edu.ng</a>
+<p class="lead">Write to me about research collaboration, supervision, a talk or a product idea. <a href="contact.html">What to put in your message</a></p>
+<a class="mail" href="contact.html" data-mail="leunamme.narideda gn.ude.ucl" data-show>adediran.emmanuel at lcu.edu.ng</a>
 <button type="button" class="btn" id="copy" aria-live="polite">Copy address</button>
 <div class="links"><a href="https://scholar.google.com/citations?hl=en&amp;user=i-OIwjIAAAAJ">Google Scholar</a><a href="https://orcid.org/0000-0002-4064-4607">ORCID</a><a href="https://www.researchgate.net/profile/Emmanuel-Adediran-5">ResearchGate</a><a href="https://www.linkedin.com/in/emmanuel-adediran-162160100">LinkedIn</a><a href="https://github.com/phictor">GitHub</a><a href="#top">Back to top</a></div>
 <p class="legal"><span>Dr Emmanuel Adebowale Adediran, Department of Software Engineering, Lead City University, Ibadan, Nigeria</span> <span>Convener, Centre for Technology, Innovation and Advanced Research Development (CTIARD)</span> <span>© 2026 Emmanuel Adediran</span> <a href="privacy.html">Privacy, terms and accessibility</a></p></div>

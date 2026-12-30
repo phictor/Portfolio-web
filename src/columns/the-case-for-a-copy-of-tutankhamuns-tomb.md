@@ -2,6 +2,8 @@ Title: The Case for a Copy of Tutankhamun’s Tomb
 
 Date: 3 November 2025
 
+Topic: Culture and sport
+
 Summary: Egypt has brought together the extraordinary contents of Tutankhamun’s tomb at Giza. A replica could still teach a visitor something that even a superb arrangement of the originals might struggle to convey.
 
 A rather good way of losing information about the contents of a crowded room is to tidy it.

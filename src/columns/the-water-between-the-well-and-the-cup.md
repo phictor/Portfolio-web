@@ -2,6 +2,8 @@ Title: The Water Between the Well and the Cup
 
 Date: 25 March 2024
 
+Topic: Society
+
 Summary: In Ibadan, clean water can deteriorate on the short journey home. An honest account of supply must follow it all the way to the cup.
 
 A glass of water has a complicated biography. Asked where it came from, a householder might point to a well. Asked where it has been since, the same person might need to consult several members of the family.

@@ -8,7 +8,21 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta property="og:title" content="A Perfect Reference Can Still Be Wrong | Emmanuel Adediran, PhD">
 <meta property="og:description" content="Recent investigations have exposed fabricated references in thousands of scientific papers. An important response is to examine what genuine references are actually being asked to establish, and redesign editorial checks around the claims on which a paper depends.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23232f86'/%3E%3Cpath d='M3 20 9 10h14l6 10z' fill='%23e0683c'/%3E%3Cpath d='M6 20h20v7H6z' fill='%23fff'/%3E%3C/svg%3E">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://emmaadediran.vercel.app/column-a-perfect-reference-can-still-be-wrong.html">
+<meta property="og:site_name" content="Emmanuel Adediran">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://emmaadediran.vercel.app/images/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Illustration of Ibadan: terracotta roofs over the hills, with Mapo Hall and Cocoa House">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="article:published_time" content="2026-06-01">
+<link rel="canonical" href="https://emmaadediran.vercel.app/column-a-perfect-reference-can-still-be-wrong.html">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23232f86'/%3E%3Cpath d='M3 20 9 10h14l6 10z' fill='%23e0683c'/%3E%3Cpath d='M6 20h20v7H6z' fill='%23fff'/%3E%3C/svg%3E" type="image/svg+xml">
+<link rel="apple-touch-icon" href="images/touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="The Adediran Perspective" href="feed.xml">
 <link rel="preload" href="fonts/rethink-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 <link rel="modulepreload" href="js/services/draw.js">
@@ -19,6 +33,8 @@
 <link rel="modulepreload" href="js/hooks/use-copy.js">
 <link rel="modulepreload" href="js/hooks/use-figures.js">
 <link rel="modulepreload" href="js/hooks/use-filter.js">
+<link rel="modulepreload" href="js/hooks/use-finder.js">
+<link rel="modulepreload" href="js/hooks/use-mail.js">
 <link rel="modulepreload" href="js/hooks/use-menu.js">
 <link rel="modulepreload" href="js/hooks/use-old-links.js">
 <link rel="modulepreload" href="js/hooks/use-scene.js">
@@ -29,7 +45,7 @@
 <header class="bar"><div class="pad">
 <a class="home" href="index.html">Emmanuel Adediran</a>
 <button type="button" id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
-<nav id="nav" aria-label="Main"><a href="research.html">Research</a><a href="teaching.html">Teaching</a><a href="publications.html">Publications</a><a href="columns.html" aria-current="page">Columns</a><a href="products.html">Products</a><a href="service.html">Service</a><a href="career.html">Career</a><a href="#contact">Contact</a></nav>
+<nav id="nav" aria-label="Main"><a href="research.html">Research</a><a href="teaching.html">Teaching</a><a href="publications.html">Publications</a><a href="columns.html" aria-current="page">Columns</a><a href="products.html">Products</a><a href="service.html">Service</a><a href="career.html">Career</a><a href="contact.html">Contact</a></nav>
 </div></header>
 <main>
 <div class="hero mini" id="top">
@@ -37,7 +53,7 @@
 <div class="title long pad"><h1>A Perfect Reference Can Still Be Wrong</h1></div>
 <div class="band pad" id="content">
 <article class="article">
-<p class="soft">The Adediran Perspective · <time datetime="2026-06-01">1 June 2026</time> · <span>5 min read</span></p>
+<p class="soft">The Adediran Perspective · <time datetime="2026-06-01">1 June 2026</time> · <span>5 min read</span> · <a href="columns.html#research">Research</a></p>
 <p>An academic reference can satisfy every test routinely applied to it by a computer and still cause considerable damage to an argument. The title can be correct, the authors can be properly identified, the journal can be a respectable one, and the link can take a reader straight to the document. The difficulty may commence with the second sentence of the abstract.</p>
 <p>In May, The Lancet published a letter by Maxim Topaz and colleagues concerning the results of a large examination of biomedical papers for fabricated citations. Nature’s coverage of the work reported that almost three thousand papers containing references that could not be traced to known publications had been identified. The investigators had screened a collection of open-access papers in PubMed Central. The size of the undertaking has brought considerable public attention to something which librarians and editors have had reason to worry about since the widespread availability of generative artificial intelligence.</p>
 <p>There is supporting evidence from controlled experiments. William Walters and Esther Wilder, writing in Scientific Reports in 2023, examined citations generated by ChatGPT and found both invented references and bibliographic errors. A more recent preprint by Zhenyue Zhao and colleagues, dated 8 May this year, investigates the proliferation of non-existent references across several different collections of scientific papers. A rise in errors has emerged alongside the adoption of large language models.</p>
@@ -61,12 +77,12 @@
 <details class="sources"><summary>Sources and limits</summary><div><ul><li><a href="https://pubmed.ncbi.nlm.nih.gov/42107362/">Topaz and colleagues · Fabricated citations, The Lancet</a>, 9 May 2026. Publication and scope of biomedical citation audit.</li><li><a href="https://www.nature.com/articles/d41586-026-00748-w?trk=public_post_comment-text">Nature · Surge in fake citations</a>, 8 May 2026; corrected 13 May 2026. Reported findings and corrected database coverage.</li><li><a href="https://www.the-scientist.com/one-in-277-biomedical-papers-carry-fake-references-74480">The Scientist · One in 277 Biomedical Papers Carry Fake References</a>, 15 May 2026. Verification workflow and independent contemporary reporting.</li><li><a href="https://arxiv.org/abs/2605.07723">Zhao and colleagues · LLM hallucinations in the wild</a>, 8 May 2026. Contemporaneous preprint on non-existent citations across scientific corpora.</li><li><a href="https://pubmed.ncbi.nlm.nih.gov/37679503/">Walters and Wilder · Fabrication and errors in bibliographic citations, Scientific Reports</a>, 7 September 2023. Controlled study of generated references.</li><li><a href="https://www.sciencedirect.com/org/science/article/pii/S1438887124002693">Evaluation of Large Language Model Performance, Journal of Medical Internet Research</a>, 2024. Cross-disciplinary study of citation generation errors.</li><li><a href="https://link.springer.com/article/10.1186/s41073-025-00173-z">Baethge and Jergas · Systematic review and meta-analysis of quotation inaccuracy</a>, 23 July 2025. 46 studies, 32,000 quotations/references; estimate and heterogeneity.</li><li><a href="https://www.princeton.edu/~amoravcs/library/guide_active_citation.pdf#page=14">A Guide to Active Citation</a>, 4 January 2013. Earlier proposal connecting source annotations to interpretive claims.</li></ul>
 <p>The preprint is explicitly identified as such. Study estimates are historical and context-specific; no particular misconduct or exact causal contribution of AI is alleged.</p></div></details>
 </article>
-<div class="after"><p><a class="go" href="mailto:adediran.emmanuel@lcu.edu.ng?subject=Re%3A%20A%20Perfect%20Reference%20Can%20Still%20Be%20Wrong">Reply by email</a></p>
+<div class="after"><p><a class="go" href="contact.html" data-mail="leunamme.narideda gn.ude.ucl" data-subject="Re: A Perfect Reference Can Still Be Wrong">Reply by email</a></p>
 <h2>More columns</h2>
 <ol class="columns">
-<li><h2><a href="column-who-will-ask-the-oceans-next-question.html">Who Will Ask the Ocean’s Next Question?</a></h2><p>The High Seas Treaty offers countries a greater share of the benefits arising from marine genetic research. Its implementation should pay particular attention to who acquires the equipment, time and intellectual independence needed to make their own discoveries.</p><p class="soft"><time datetime="2026-06-08">8 June 2026</time> · <span>5 min read</span></p></li>
-<li><h2><a href="column-the-price-of-calling-africa-back.html">The Price of Calling Africa Back</a></h2><p>Regional roaming agreements can make travel cheaper while leaving the person at home with an expensive decision. A better test of integration would price both directions of an ordinary commercial conversation.</p><p class="soft"><time datetime="2026-05-25">25 May 2026</time> · <span>4 min read</span></p></li>
-<li><h2><a href="column-who-put-the-prickles-on-apollos-crown.html">Who Put the Prickles on Apollo’s Crown?</a></h2><p>A tactile version of a painting involves choices as consequential as those a translator makes in a novel. Museums should let visitors meet the people who make those choices and hear where they disagreed.</p><p class="soft"><time datetime="2026-05-18">18 May 2026</time> · <span>4 min read</span></p></li>
+<li data-topic="research"><h2><a href="column-who-will-ask-the-oceans-next-question.html">Who Will Ask the Ocean’s Next Question?</a></h2><p>The High Seas Treaty offers countries a greater share of the benefits arising from marine genetic research. Its implementation should pay particular attention to who acquires the equipment, time and intellectual independence needed to make their own discoveries.</p><p class="soft"><time datetime="2026-06-08">8 June 2026</time> · <span>5 min read</span> · <a href="columns.html#research">Research</a></p></li>
+<li data-topic="work-and-money"><h2><a href="column-the-price-of-calling-africa-back.html">The Price of Calling Africa Back</a></h2><p>Regional roaming agreements can make travel cheaper while leaving the person at home with an expensive decision. A better test of integration would price both directions of an ordinary commercial conversation.</p><p class="soft"><time datetime="2026-05-25">25 May 2026</time> · <span>4 min read</span> · <a href="columns.html#work-and-money">Work and money</a></p></li>
+<li data-topic="culture-and-sport"><h2><a href="column-who-put-the-prickles-on-apollos-crown.html">Who Put the Prickles on Apollo’s Crown?</a></h2><p>A tactile version of a painting involves choices as consequential as those a translator makes in a novel. Museums should let visitors meet the people who make those choices and hear where they disagreed.</p><p class="soft"><time datetime="2026-05-18">18 May 2026</time> · <span>4 min read</span> · <a href="columns.html#culture-and-sport">Culture and sport</a></p></li>
 </ol>
 <p><a class="go" href="columns.html">All columns</a></p></div>
 </div>
@@ -74,8 +90,8 @@
 </main>
 <footer id="contact">
 <div class="in pad"><h2>Let’s work on something together</h2>
-<p class="lead">Write to me about research collaboration, supervision, training or a product idea.</p>
-<a class="mail" href="mailto:adediran.emmanuel@lcu.edu.ng">adediran.emmanuel@lcu.edu.ng</a>
+<p class="lead">Write to me about research collaboration, supervision, a talk or a product idea. <a href="contact.html">What to put in your message</a></p>
+<a class="mail" href="contact.html" data-mail="leunamme.narideda gn.ude.ucl" data-show>adediran.emmanuel at lcu.edu.ng</a>
 <button type="button" class="btn" id="copy" aria-live="polite">Copy address</button>
 <div class="links"><a href="https://scholar.google.com/citations?hl=en&amp;user=i-OIwjIAAAAJ">Google Scholar</a><a href="https://orcid.org/0000-0002-4064-4607">ORCID</a><a href="https://www.researchgate.net/profile/Emmanuel-Adediran-5">ResearchGate</a><a href="https://www.linkedin.com/in/emmanuel-adediran-162160100">LinkedIn</a><a href="https://github.com/phictor">GitHub</a><a href="#top">Back to top</a></div>
 <p class="legal"><span>Dr Emmanuel Adebowale Adediran, Department of Software Engineering, Lead City University, Ibadan, Nigeria</span> <span>Convener, Centre for Technology, Innovation and Advanced Research Development (CTIARD)</span> <span>© 2026 Emmanuel Adediran</span> <a href="privacy.html">Privacy, terms and accessibility</a></p></div>

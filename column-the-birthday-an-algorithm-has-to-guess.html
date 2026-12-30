@@ -8,7 +8,21 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta property="og:title" content="The Birthday an Algorithm Has to Guess | Emmanuel Adediran, PhD">
 <meta property="og:description" content="Australian social media platforms will soon have to distinguish children under sixteen from older users. Their methods will test whether democratic societies can demand age-appropriate online environments while preserving the privacy and dignity of the people they regulate.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23232f86'/%3E%3Cpath d='M3 20 9 10h14l6 10z' fill='%23e0683c'/%3E%3Cpath d='M6 20h20v7H6z' fill='%23fff'/%3E%3C/svg%3E">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://emmaadediran.vercel.app/column-the-birthday-an-algorithm-has-to-guess.html">
+<meta property="og:site_name" content="Emmanuel Adediran">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://emmaadediran.vercel.app/images/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Illustration of Ibadan: terracotta roofs over the hills, with Mapo Hall and Cocoa House">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="article:published_time" content="2025-12-08">
+<link rel="canonical" href="https://emmaadediran.vercel.app/column-the-birthday-an-algorithm-has-to-guess.html">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23232f86'/%3E%3Cpath d='M3 20 9 10h14l6 10z' fill='%23e0683c'/%3E%3Cpath d='M6 20h20v7H6z' fill='%23fff'/%3E%3C/svg%3E" type="image/svg+xml">
+<link rel="apple-touch-icon" href="images/touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="The Adediran Perspective" href="feed.xml">
 <link rel="preload" href="fonts/rethink-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 <link rel="modulepreload" href="js/services/draw.js">
@@ -19,6 +33,8 @@
 <link rel="modulepreload" href="js/hooks/use-copy.js">
 <link rel="modulepreload" href="js/hooks/use-figures.js">
 <link rel="modulepreload" href="js/hooks/use-filter.js">
+<link rel="modulepreload" href="js/hooks/use-finder.js">
+<link rel="modulepreload" href="js/hooks/use-mail.js">
 <link rel="modulepreload" href="js/hooks/use-menu.js">
 <link rel="modulepreload" href="js/hooks/use-old-links.js">
 <link rel="modulepreload" href="js/hooks/use-scene.js">
@@ -29,7 +45,7 @@
 <header class="bar"><div class="pad">
 <a class="home" href="index.html">Emmanuel Adediran</a>
 <button type="button" id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
-<nav id="nav" aria-label="Main"><a href="research.html">Research</a><a href="teaching.html">Teaching</a><a href="publications.html">Publications</a><a href="columns.html" aria-current="page">Columns</a><a href="products.html">Products</a><a href="service.html">Service</a><a href="career.html">Career</a><a href="#contact">Contact</a></nav>
+<nav id="nav" aria-label="Main"><a href="research.html">Research</a><a href="teaching.html">Teaching</a><a href="publications.html">Publications</a><a href="columns.html" aria-current="page">Columns</a><a href="products.html">Products</a><a href="service.html">Service</a><a href="career.html">Career</a><a href="contact.html">Contact</a></nav>
 </div></header>
 <main>
 <div class="hero mini" id="top">
@@ -37,7 +53,7 @@
 <div class="title long pad"><h1>The Birthday an Algorithm Has to Guess</h1></div>
 <div class="band pad" id="content">
 <article class="article">
-<p class="soft">The Adediran Perspective · <time datetime="2025-12-08">8 December 2025</time> · <span>5 min read</span></p>
+<p class="soft">The Adediran Perspective · <time datetime="2025-12-08">8 December 2025</time> · <span>5 min read</span> · <a href="columns.html#technology">Technology</a></p>
 <p>A business that knows a remarkable amount about your social preferences may still have trouble establishing whether you have celebrated your sixteenth birthday. From Wednesday, that distinction will have significant legal consequences for certain social media platforms operating in Australia. The difficulty is not principally a shortage of ingenious software. It is the conversion of an estimate about a human being into a decision about what that person may do.</p>
 <p>The Australian Parliament passed its social media minimum-age legislation last year. Regulated platforms will be required to take reasonable measures to prevent Australians below sixteen from holding accounts. The responsibility rests with the companies rather than with children or their parents. There is something attractive about this redistribution of responsibility. A family attempting to impose a restriction that none of its neighbours observes faces pressures that a single household is unlikely to resolve.</p>
 <p>Under the government’s policy, providers have been given discretion to choose suitable methods of age assurance. The technology trial commissioned by Australia, whose final report was published at the end of August, examined several approaches, ranging from documentary checks to methods that estimate or infer age. It concluded that workable options exist, although the best approach depends on the circumstances. That is a useful answer to a technical question. The more difficult judgement begins with the distribution of error.</p>
@@ -56,12 +72,12 @@
 <details class="sources"><summary>Sources and limits</summary><div><ul><li><a href="https://www.legislation.gov.au/C2024A00127/latest/details">Federal Register: Online Safety Amendment Act</a>, 10 December 2024. Confirms legislation and assent.</li><li><a href="https://www.pm.gov.au/media/minimum-age-social-media-access-protect-australian-kids">Prime Minister’s minimum-age policy announcement</a>, 8 November 2024. Explains platform responsibility and intent.</li><li><a href="https://www.esafety.gov.au/sites/default/files/2025-09/eSafety-SMMA-Regulatory-Guidance.pdf#page=20">eSafety regulatory guidance</a>, September 2025. Specifies proportionate reasonable steps, continuous evaluation.</li><li><a href="https://www.infrastructure.gov.au/department/media/publications/age-assurance-technology-trial-final-report">Age Assurance Technology Trial, final report</a>, 31 August 2025. Describes evaluated technical approaches; use only original 2025 report, not later revisions.</li><li><a href="https://minister.infrastructure.gov.au/wells/media-release/albanese-government-releases-age-assurance-technology-trial-findings">Ministerial announcement of trial findings</a>, 31 August 2025. Confirms range of approaches and contextual feasibility.</li><li><a href="https://www.oaic.gov.au/privacy/privacy-legislation/related-legislation/social-media-minimum-age">OAIC privacy guidance</a>, 10 October 2025. Sets out contemporaneous privacy obligations.</li><li><a href="https://assets-us-01.kc-usercontent.com/99f113b4-e5f7-00d2-23c0-c83ca2e4cfa2/023fe6cb-8c90-4624-80d8-e19802e067de/UNICEF%20Australia%20submission%20to%20the%20Online%20Safety%20Amendment%20(Social%20Media%20Minimum%20Age">UNICEF Australia submission</a>%20Bill%202024.pdf#page=1), 22 November 2024. Documents objections about participation and displacement.</li><li><a href="https://www.nationalacademies.org/news/to-minimize-harms-and-maximize-benefits-of-social-media-to-adolescent-health-new-report-recommends-setting-industrywide-standards-new-protections-against-harassment">US National Academies report announcement</a>, 13 December 2023. Explains evidence limitations and diverse health effects.</li></ul>
 <p>Implementation effects and measured error distributions are not yet known on 8 December; hypothetical ages illustrate error types only.</p></div></details>
 </article>
-<div class="after"><p><a class="go" href="mailto:adediran.emmanuel@lcu.edu.ng?subject=Re%3A%20The%20Birthday%20an%20Algorithm%20Has%20to%20Guess">Reply by email</a></p>
+<div class="after"><p><a class="go" href="contact.html" data-mail="leunamme.narideda gn.ude.ucl" data-subject="Re: The Birthday an Algorithm Has to Guess">Reply by email</a></p>
 <h2>More columns</h2>
 <ol class="columns">
-<li><h2><a href="column-a-timetable-is-a-contract-in-disguise.html">A Timetable Is a Contract in Disguise</a></h2><p>Europe’s plans for faster railways encounter a stubborn administrative problem: a passenger may buy an apparently seamless journey without obtaining seamless protection. The cost of a missed connection belongs in the economics of a transport network.</p><p class="soft"><time datetime="2025-12-15">15 December 2025</time> · <span>5 min read</span></p></li>
-<li><h2><a href="column-the-clinic-that-lost-its-ears.html">The Clinic That Lost Its Ears</a></h2><p>On World AIDS Day, a funding crisis threatens the institutions that translate medical progress into public health. The people who tell us why services fail deserve a firmer place in health budgets than they have traditionally enjoyed.</p><p class="soft"><time datetime="2025-12-01">1 December 2025</time> · <span>4 min read</span></p></li>
-<li><h2><a href="column-a-factory-for-the-next-battery.html">A Factory for the Next Battery</a></h2><p>Africa has good reasons to process more of its minerals at home. A striking change in the chemistry of electric car batteries suggests that the most valuable industrial skill may be the ability to change the product.</p><p class="soft"><time datetime="2025-11-24">24 November 2025</time> · <span>4 min read</span></p></li>
+<li data-topic="public-institutions"><h2><a href="column-a-timetable-is-a-contract-in-disguise.html">A Timetable Is a Contract in Disguise</a></h2><p>Europe’s plans for faster railways encounter a stubborn administrative problem: a passenger may buy an apparently seamless journey without obtaining seamless protection. The cost of a missed connection belongs in the economics of a transport network.</p><p class="soft"><time datetime="2025-12-15">15 December 2025</time> · <span>5 min read</span> · <a href="columns.html#public-institutions">Public institutions</a></p></li>
+<li data-topic="society"><h2><a href="column-the-clinic-that-lost-its-ears.html">The Clinic That Lost Its Ears</a></h2><p>On World AIDS Day, a funding crisis threatens the institutions that translate medical progress into public health. The people who tell us why services fail deserve a firmer place in health budgets than they have traditionally enjoyed.</p><p class="soft"><time datetime="2025-12-01">1 December 2025</time> · <span>4 min read</span> · <a href="columns.html#society">Society</a></p></li>
+<li data-topic="work-and-money"><h2><a href="column-a-factory-for-the-next-battery.html">A Factory for the Next Battery</a></h2><p>Africa has good reasons to process more of its minerals at home. A striking change in the chemistry of electric car batteries suggests that the most valuable industrial skill may be the ability to change the product.</p><p class="soft"><time datetime="2025-11-24">24 November 2025</time> · <span>4 min read</span> · <a href="columns.html#work-and-money">Work and money</a></p></li>
 </ol>
 <p><a class="go" href="columns.html">All columns</a></p></div>
 </div>
@@ -69,8 +85,8 @@
 </main>
 <footer id="contact">
 <div class="in pad"><h2>Let’s work on something together</h2>
-<p class="lead">Write to me about research collaboration, supervision, training or a product idea.</p>
-<a class="mail" href="mailto:adediran.emmanuel@lcu.edu.ng">adediran.emmanuel@lcu.edu.ng</a>
+<p class="lead">Write to me about research collaboration, supervision, a talk or a product idea. <a href="contact.html">What to put in your message</a></p>
+<a class="mail" href="contact.html" data-mail="leunamme.narideda gn.ude.ucl" data-show>adediran.emmanuel at lcu.edu.ng</a>
 <button type="button" class="btn" id="copy" aria-live="polite">Copy address</button>
 <div class="links"><a href="https://scholar.google.com/citations?hl=en&amp;user=i-OIwjIAAAAJ">Google Scholar</a><a href="https://orcid.org/0000-0002-4064-4607">ORCID</a><a href="https://www.researchgate.net/profile/Emmanuel-Adediran-5">ResearchGate</a><a href="https://www.linkedin.com/in/emmanuel-adediran-162160100">LinkedIn</a><a href="https://github.com/phictor">GitHub</a><a href="#top">Back to top</a></div>
 <p class="legal"><span>Dr Emmanuel Adebowale Adediran, Department of Software Engineering, Lead City University, Ibadan, Nigeria</span> <span>Convener, Centre for Technology, Innovation and Advanced Research Development (CTIARD)</span> <span>© 2026 Emmanuel Adediran</span> <a href="privacy.html">Privacy, terms and accessibility</a></p></div>

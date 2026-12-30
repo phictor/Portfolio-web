@@ -2,6 +2,8 @@ Title: Did Anybody Remember the White Shirt?
 
 Date: 12 January 2026
 
+Topic: Technology
+
 Summary: A robot doing the laundry in Las Vegas has drawn attention to the speed of its arms. The more interesting test of domestic automation concerns the person who remembered, three days earlier, which shirt would be needed on Monday.
 
 A white shirt is an unusually difficult object for a domestic robot to recognise. Its colour and shape are the least of the trouble. The difficulty is that of the six white shirts in the basket only one will do for the school photograph on Monday.

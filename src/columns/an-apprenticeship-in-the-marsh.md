@@ -2,6 +2,8 @@ Title: An Apprenticeship in the Marsh
 
 Date: 2 February 2026
 
+Topic: Environment
+
 Summary: The restoration of a Finnish wetland illustrates a frequently neglected aspect of conservation: people who know how a landscape changes through the seasons. Protecting their capacity to notice and interpret change can be as important as conserving the physical habitat.
 
 Dead fish in a river might first appear in the notebook of a scientist, in a report to a regulatory authority or in the course of somebody making his supper. In the Finnish region of North Karelia in 2010, it was the people who fished the Jukajoki River who were in a position to observe what was going wrong with it.

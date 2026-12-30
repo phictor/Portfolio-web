@@ -4,6 +4,8 @@ Title: What Exactly Are Our Universities Assessing?
 
 Date: 7 December 2026
 
+Topic: Education
+
 Summary: The growing use of generative artificial intelligence in higher education exposes a longstanding weakness in academic assessment. Universities must reconsider the evidence upon which they award marks, certify competence and confer degrees.
 Write here.
 A student submits a beautifully designed software application for assessment. The application runs successfully, its documentation is extensive, and the accompanying technical report demonstrates an impressive familiarity with software engineering terminology. The lecturer examines the submission against an established marking scheme and awards the student an excellent grade.

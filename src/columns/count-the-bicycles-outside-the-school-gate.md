@@ -2,6 +2,8 @@ Title: Count the Bicycles Outside the School Gate
 
 Date: 3 June 2024
 
+Topic: Education
+
 Summary: A scheme that gives bicycles to girls already in school can miss the girls for whom distance matters most.
 
 A head teacher can usually supply the name of the child who arrived late on Friday. To obtain the name of the child who would have enrolled in September had the school been three miles nearer, one must go further afield.

@@ -2,6 +2,8 @@ Title: The Islanders Beyond the Treaty Table
 
 Date: 10 August 2026
 
+Topic: Public institutions
+
 Summary: The proposed transfer of sovereignty over the Chagos Archipelago addresses a serious historical injustice. The prolonged uncertainty also illuminates a distinct responsibility: the people removed from the islands must have meaningful influence over the decisions that shape their lives.
 
 An agreement concerning the Chagos Archipelago can be described as a negotiation between two sovereign governments. Such a description is accurate and incomplete. The negotiations between Britain and Mauritius concern territory from which an entire community was removed. For those who were displaced and their descendants, the eventual outcome will be measured in terms that a diplomatic agreement about sovereignty cannot fully express.

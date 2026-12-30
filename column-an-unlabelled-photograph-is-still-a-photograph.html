@@ -8,7 +8,21 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta property="og:title" content="An Unlabelled Photograph Is Still a Photograph | Emmanuel Adediran, PhD">
 <meta property="og:description" content="Europe’s new requirements for identifying certain AI-generated content establish an important principle of transparency. They should also prompt careful thinking about genuine material without credentials, and the danger of treating an authenticated history as evidence of truth.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23232f86'/%3E%3Cpath d='M3 20 9 10h14l6 10z' fill='%23e0683c'/%3E%3Cpath d='M6 20h20v7H6z' fill='%23fff'/%3E%3C/svg%3E">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://emmaadediran.vercel.app/column-an-unlabelled-photograph-is-still-a-photograph.html">
+<meta property="og:site_name" content="Emmanuel Adediran">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://emmaadediran.vercel.app/images/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Illustration of Ibadan: terracotta roofs over the hills, with Mapo Hall and Cocoa House">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="article:published_time" content="2026-08-03">
+<link rel="canonical" href="https://emmaadediran.vercel.app/column-an-unlabelled-photograph-is-still-a-photograph.html">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23232f86'/%3E%3Cpath d='M3 20 9 10h14l6 10z' fill='%23e0683c'/%3E%3Cpath d='M6 20h20v7H6z' fill='%23fff'/%3E%3C/svg%3E" type="image/svg+xml">
+<link rel="apple-touch-icon" href="images/touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="The Adediran Perspective" href="feed.xml">
 <link rel="preload" href="fonts/rethink-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 <link rel="modulepreload" href="js/services/draw.js">
@@ -19,6 +33,8 @@
 <link rel="modulepreload" href="js/hooks/use-copy.js">
 <link rel="modulepreload" href="js/hooks/use-figures.js">
 <link rel="modulepreload" href="js/hooks/use-filter.js">
+<link rel="modulepreload" href="js/hooks/use-finder.js">
+<link rel="modulepreload" href="js/hooks/use-mail.js">
 <link rel="modulepreload" href="js/hooks/use-menu.js">
 <link rel="modulepreload" href="js/hooks/use-old-links.js">
 <link rel="modulepreload" href="js/hooks/use-scene.js">
@@ -29,7 +45,7 @@
 <header class="bar"><div class="pad">
 <a class="home" href="index.html">Emmanuel Adediran</a>
 <button type="button" id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
-<nav id="nav" aria-label="Main"><a href="research.html">Research</a><a href="teaching.html">Teaching</a><a href="publications.html">Publications</a><a href="columns.html" aria-current="page">Columns</a><a href="products.html">Products</a><a href="service.html">Service</a><a href="career.html">Career</a><a href="#contact">Contact</a></nav>
+<nav id="nav" aria-label="Main"><a href="research.html">Research</a><a href="teaching.html">Teaching</a><a href="publications.html">Publications</a><a href="columns.html" aria-current="page">Columns</a><a href="products.html">Products</a><a href="service.html">Service</a><a href="career.html">Career</a><a href="contact.html">Contact</a></nav>
 </div></header>
 <main>
 <div class="hero mini" id="top">
@@ -37,7 +53,7 @@
 <div class="title long pad"><h1>An Unlabelled Photograph Is Still a Photograph</h1></div>
 <div class="band pad" id="content">
 <article class="article">
-<p class="soft">The Adediran Perspective · <time datetime="2026-08-03">3 August 2026</time> · <span>5 min read</span></p>
+<p class="soft">The Adediran Perspective · <time datetime="2026-08-03">3 August 2026</time> · <span>5 min read</span> · <a href="columns.html#technology">Technology</a></p>
 <p>Suppose two photographers witness the same extraordinary event. The first carries a modern camera capable of adding digitally verifiable credentials to its photographs. The second uses a much older device, with no equivalent function. Each records the event accurately. When their pictures appear on a website, however, only one may arrive with the supporting technical information that enables the website to confirm some aspects of its origin. Should the other photographer’s picture consequently become less worthy of belief?</p>
 <p>Yesterday marked the application of important transparency obligations under the European Union’s Artificial Intelligence Act. Under specified conditions, providers must enable the machine-readable identification of artificially generated or manipulated content. Certain deployers must provide disclosures to the people viewing or reading their output. The European Commission has also supported a voluntary code of practice intended to assist organisations with meeting these obligations.</p>
 <p>The appetite for such measures is understandable. A convincing digital representation of a person apparently doing or saying something now requires relatively little labour to create. The public value of disclosing significant manipulation is considerable. Yet an assumption occasionally creeps into discussions of authenticity technology that deserves examination: that the counterpart to an identified artificial creation will necessarily become the verified genuine article.</p>
@@ -58,12 +74,12 @@
 <details class="sources"><summary>Sources and limits</summary><div><ul><li><a href="https://digital-strategy.ec.europa.eu/en/news/commission-starts-enforcing-ai-act-rules-and-new-transparency-requirements-2-august">European Commission, transparency requirements announcement</a>, 31 July 2026. Confirms 2 August applicability of relevant rules.</li><li><a href="https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?qid=1786197440162&amp;uri=CELEX%3A02024R1689-20260727#page=59">EU AI Act consolidated text, Article 50</a>, 27 July 2026. Sets out differentiated duties and artistic qualification.</li><li><a href="https://digital-strategy.ec.europa.eu/en/library/commission-opinion-assessment-code-practice-transparency-ai-generated-content">Commission assessment of voluntary transparency code</a>, 9 July 2026. Explains compliance support and non-conclusive status.</li><li><a href="https://digital-strategy.ec.europa.eu/en/news/strong-backing-code-practice-transparency-ai-generated-content">European Commission, code support announcement</a>, 31 July 2026. Documents operational preparations.</li><li><a href="https://www.nist.gov/publications/reducing-risks-posed-synthetic-content-overview-technical-approaches-digital-content">NIST AI 100-4, Reducing Risks Posed by Synthetic Content</a>, 20 November 2024. Reviews provenance, marking and detection approaches.</li><li><a href="https://spec.c2pa.org/specifications/specifications/2.2/specs/C2PA_Specification">C2PA technical specification version 2.2</a>, May 2025. Provides documented credential technical conventions.</li><li><a href="https://c2pa.org/wp-content/uploads/sites/33/2025/10/content_credentials_wp_0925.pdf#page=1">C2PA Content Credentials Explained</a>, September 2025. Clarifies limitations of provenance and trust validation.</li><li><a href="https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2026/dnr-executive-summary">Reuters Institute Digital News Report 2026</a>, 16 June 2026. Describes survey findings on trust and concern about misleading news.</li></ul>
 <p>Proposed behavioural effects of interfaces are hypotheses; the legislation has only just begun applying its relevant obligations.</p></div></details>
 </article>
-<div class="after"><p><a class="go" href="mailto:adediran.emmanuel@lcu.edu.ng?subject=Re%3A%20An%20Unlabelled%20Photograph%20Is%20Still%20a%20Photograph">Reply by email</a></p>
+<div class="after"><p><a class="go" href="contact.html" data-mail="leunamme.narideda gn.ude.ucl" data-subject="Re: An Unlabelled Photograph Is Still a Photograph">Reply by email</a></p>
 <h2>More columns</h2>
 <ol class="columns">
-<li><h2><a href="column-the-islanders-beyond-the-treaty-table.html">The Islanders Beyond the Treaty Table</a></h2><p>The proposed transfer of sovereignty over the Chagos Archipelago addresses a serious historical injustice. The prolonged uncertainty also illuminates a distinct responsibility: the people removed from the islands must have meaningful influence over the decisions that shape their lives.</p><p class="soft"><time datetime="2026-08-10">10 August 2026</time> · <span>5 min read</span></p></li>
-<li><h2><a href="column-who-pays-for-the-referees-afternoon.html">Who Pays for the Referee’s Afternoon?</a></h2><p>Universities supply much of the labour that makes scholarly publishing credible. The growing difficulty of finding expert referees suggests a need to treat good reviewing as an identifiable responsibility, with time, training and appropriate professional recognition.</p><p class="soft"><time datetime="2026-07-27">27 July 2026</time> · <span>5 min read</span></p></li>
-<li><h2><a href="column-the-market-for-a-second-life.html">The Market for a Second Life</a></h2><p>European initiatives to make manufactured goods easier to repair could change the economics of maintaining electronics far beyond Europe. Nigeria’s substantial repair expertise offers a useful starting point for considering an industrial policy for product longevity.</p><p class="soft"><time datetime="2026-07-20">20 July 2026</time> · <span>5 min read</span></p></li>
+<li data-topic="public-institutions"><h2><a href="column-the-islanders-beyond-the-treaty-table.html">The Islanders Beyond the Treaty Table</a></h2><p>The proposed transfer of sovereignty over the Chagos Archipelago addresses a serious historical injustice. The prolonged uncertainty also illuminates a distinct responsibility: the people removed from the islands must have meaningful influence over the decisions that shape their lives.</p><p class="soft"><time datetime="2026-08-10">10 August 2026</time> · <span>5 min read</span> · <a href="columns.html#public-institutions">Public institutions</a></p></li>
+<li data-topic="research"><h2><a href="column-who-pays-for-the-referees-afternoon.html">Who Pays for the Referee’s Afternoon?</a></h2><p>Universities supply much of the labour that makes scholarly publishing credible. The growing difficulty of finding expert referees suggests a need to treat good reviewing as an identifiable responsibility, with time, training and appropriate professional recognition.</p><p class="soft"><time datetime="2026-07-27">27 July 2026</time> · <span>5 min read</span> · <a href="columns.html#research">Research</a></p></li>
+<li data-topic="work-and-money"><h2><a href="column-the-market-for-a-second-life.html">The Market for a Second Life</a></h2><p>European initiatives to make manufactured goods easier to repair could change the economics of maintaining electronics far beyond Europe. Nigeria’s substantial repair expertise offers a useful starting point for considering an industrial policy for product longevity.</p><p class="soft"><time datetime="2026-07-20">20 July 2026</time> · <span>5 min read</span> · <a href="columns.html#work-and-money">Work and money</a></p></li>
 </ol>
 <p><a class="go" href="columns.html">All columns</a></p></div>
 </div>
@@ -71,8 +87,8 @@
 </main>
 <footer id="contact">
 <div class="in pad"><h2>Let’s work on something together</h2>
-<p class="lead">Write to me about research collaboration, supervision, training or a product idea.</p>
-<a class="mail" href="mailto:adediran.emmanuel@lcu.edu.ng">adediran.emmanuel@lcu.edu.ng</a>
+<p class="lead">Write to me about research collaboration, supervision, a talk or a product idea. <a href="contact.html">What to put in your message</a></p>
+<a class="mail" href="contact.html" data-mail="leunamme.narideda gn.ude.ucl" data-show>adediran.emmanuel at lcu.edu.ng</a>
 <button type="button" class="btn" id="copy" aria-live="polite">Copy address</button>
 <div class="links"><a href="https://scholar.google.com/citations?hl=en&amp;user=i-OIwjIAAAAJ">Google Scholar</a><a href="https://orcid.org/0000-0002-4064-4607">ORCID</a><a href="https://www.researchgate.net/profile/Emmanuel-Adediran-5">ResearchGate</a><a href="https://www.linkedin.com/in/emmanuel-adediran-162160100">LinkedIn</a><a href="https://github.com/phictor">GitHub</a><a href="#top">Back to top</a></div>
 <p class="legal"><span>Dr Emmanuel Adebowale Adediran, Department of Software Engineering, Lead City University, Ibadan, Nigeria</span> <span>Convener, Centre for Technology, Innovation and Advanced Research Development (CTIARD)</span> <span>© 2026 Emmanuel Adediran</span> <a href="privacy.html">Privacy, terms and accessibility</a></p></div>

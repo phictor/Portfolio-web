@@ -2,6 +2,8 @@ Title: Google Gets the Easy Questions Too
 
 Date: 12 August 2024
 
+Topic: Technology
+
 Summary: A search engine tried only after Google fails gets only the hard questions. Last week’s American judgment is a reason to compare them fairly.
 
 A candidate can be examined unkindly. Allow a rival to sit the paper first. Mark it. Then invite the second man into the room to attempt, in the time remaining, the questions the first man got wrong.

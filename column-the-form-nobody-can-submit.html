@@ -8,7 +8,21 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta property="og:title" content="The Form Nobody Can Submit | Emmanuel Adediran, PhD">
 <meta property="og:description" content="Public institutions can have attractive websites and inaccessible services. A more useful measure of digital inclusion is whether a person can complete an important transaction independently, including the difficult moments which occur after something goes wrong.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23232f86'/%3E%3Cpath d='M3 20 9 10h14l6 10z' fill='%23e0683c'/%3E%3Cpath d='M6 20h20v7H6z' fill='%23fff'/%3E%3C/svg%3E">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://emmaadediran.vercel.app/column-the-form-nobody-can-submit.html">
+<meta property="og:site_name" content="Emmanuel Adediran">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://emmaadediran.vercel.app/images/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Illustration of Ibadan: terracotta roofs over the hills, with Mapo Hall and Cocoa House">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="article:published_time" content="2026-03-02">
+<link rel="canonical" href="https://emmaadediran.vercel.app/column-the-form-nobody-can-submit.html">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23232f86'/%3E%3Cpath d='M3 20 9 10h14l6 10z' fill='%23e0683c'/%3E%3Cpath d='M6 20h20v7H6z' fill='%23fff'/%3E%3C/svg%3E" type="image/svg+xml">
+<link rel="apple-touch-icon" href="images/touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="The Adediran Perspective" href="feed.xml">
 <link rel="preload" href="fonts/rethink-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 <link rel="modulepreload" href="js/services/draw.js">
@@ -19,6 +33,8 @@
 <link rel="modulepreload" href="js/hooks/use-copy.js">
 <link rel="modulepreload" href="js/hooks/use-figures.js">
 <link rel="modulepreload" href="js/hooks/use-filter.js">
+<link rel="modulepreload" href="js/hooks/use-finder.js">
+<link rel="modulepreload" href="js/hooks/use-mail.js">
 <link rel="modulepreload" href="js/hooks/use-menu.js">
 <link rel="modulepreload" href="js/hooks/use-old-links.js">
 <link rel="modulepreload" href="js/hooks/use-scene.js">
@@ -29,7 +45,7 @@
 <header class="bar"><div class="pad">
 <a class="home" href="index.html">Emmanuel Adediran</a>
 <button type="button" id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
-<nav id="nav" aria-label="Main"><a href="research.html">Research</a><a href="teaching.html">Teaching</a><a href="publications.html">Publications</a><a href="columns.html" aria-current="page">Columns</a><a href="products.html">Products</a><a href="service.html">Service</a><a href="career.html">Career</a><a href="#contact">Contact</a></nav>
+<nav id="nav" aria-label="Main"><a href="research.html">Research</a><a href="teaching.html">Teaching</a><a href="publications.html">Publications</a><a href="columns.html" aria-current="page">Columns</a><a href="products.html">Products</a><a href="service.html">Service</a><a href="career.html">Career</a><a href="contact.html">Contact</a></nav>
 </div></header>
 <main>
 <div class="hero mini" id="top">
@@ -37,7 +53,7 @@
 <div class="title long pad"><h1>The Form Nobody Can Submit</h1></div>
 <div class="band pad" id="content">
 <article class="article">
-<p class="soft">The Adediran Perspective · <time datetime="2026-03-02">2 March 2026</time> · <span>4 min read</span></p>
+<p class="soft">The Adediran Perspective · <time datetime="2026-03-02">2 March 2026</time> · <span>4 min read</span> · <a href="columns.html#public-institutions">Public institutions</a></p>
 <p>The most instructive part of an electronic application form may be the page on which something goes wrong. The applicant has not supplied a valid telephone number. The website will not proceed. Somewhere on the screen a message explains the error, perhaps in red, close to the troublesome box. A person using a screen reader may have no indication that the message has appeared. It is entirely possible for such a person to understand every word on the original form and remain incapable of submitting it.</p>
 <p>Last February, WebAIM, an organisation based at Utah State University, examined the home pages of a million prominent websites. Its automated software identified an average of 51 accessibility errors per page. The investigation could not establish whether a particular visitor was able to buy something, obtain information or apply for a service on any of those sites. Nor was that its purpose. There is a considerable distance between finding errors on a page and discovering who can finish the business for which the website exists.</p>
 <p>That distance ought to matter particularly to a government replacing its paper procedures with electronic ones. A disabled person who becomes dependent on somebody else to complete a transaction faces a problem extending well beyond the inconvenience of an inaccessible screen. Sometimes the transaction concerns money. It may involve a confidential declaration or a complaint about the conduct of an official. A service that can only be accessed with assistance makes an unadvertised concession of privacy a condition of participation.</p>
@@ -57,12 +73,12 @@
 <details class="sources"><summary>Sources and limits</summary><div><ul><li><a href="https://webaim.org/projects/million//2025">WebAIM · 2025 WebAIM Million</a>, February 2025. One million home pages, automated scope and average detectable errors.</li><li><a href="https://www.legislation.gov.uk/eudr/2019/882/annex/I/section/IV/adopted/data.xht?view=snippet&amp;wrap=true">European Union · Directive 2019/882</a>, 17 April 2019. Covered services, effective date, financial service accessibility and exemption.</li><li><a href="https://www.un.org/development/desa/disabilities/wp-content/uploads/sites/15/2019/11/Nigeria_Discrimination-Against-Persons-with-Disabilities-Prohibition-Act-2018.pdf#page=4">Nigeria · Disability Act</a>, 2018. National disability protection framework.</li><li><a href="https://fmino.gov.ng/ncpwd-unveils-national-accessibility-compliance-certificates/">Federal Ministry of Information · Compliance certificates</a>, 23 September 2025. Three compliance certificates announced by the NCPWD.</li><li><a href="https://www.un.org/development/desa/disabilities/convention-on-the-rights-of-persons-with%20-disabilities/article-9-accessibility.html">United Nations · Convention, Article 9</a>, 13 December 2006. Accessibility of information and communications.</li><li><a href="https://www.w3.org/TR/2023/REC-WCAG22-20231005/">W3C · WCAG 2.2 recommendation</a>, 5 October 2023. Specific criteria including keyboard access and authentication.</li><li><a href="https://www.w3.org/WAI/test-evaluate/involving-users/">W3C · Involving users in evaluating accessibility</a>, 2024. Rationale for involving people with disabilities in evaluation.</li><li><a href="https://www.who.int/news/item/16-05-2022-almost-one-billion-children-and-adults-with-disabilities-and-older-persons-in-need-of-assistive-technology-denied-access--according-to-new-report">WHO and UNICEF · Assistive technology release</a>, 16 May 2022. Global estimate of needs and unmet access.</li></ul>
 <p>The WebAIM analysis covers detectable home-page errors, not the proportion of inaccessible transactions; the suggested procurement tests are proposals, not existing Nigerian requirements.</p></div></details>
 </article>
-<div class="after"><p><a class="go" href="mailto:adediran.emmanuel@lcu.edu.ng?subject=Re%3A%20The%20Form%20Nobody%20Can%20Submit">Reply by email</a></p>
+<div class="after"><p><a class="go" href="contact.html" data-mail="leunamme.narideda gn.ude.ucl" data-subject="Re: The Form Nobody Can Submit">Reply by email</a></p>
 <h2>More columns</h2>
 <ol class="columns">
-<li><h2><a href="column-a-land-register-for-two.html">A Land Register for Two</a></h2><p>International Women’s Day provides an occasion to examine who enters the land registry and on whose authority. Evidence from East Africa suggests that the apparently mundane design of registration procedures can make a consequential difference to women’s economic security.</p><p class="soft"><time datetime="2026-03-09">9 March 2026</time> · <span>5 min read</span></p></li>
-<li><h2><a href="column-a-train-ticket-is-an-incomplete-reunion.html">A Train Ticket Is an Incomplete Reunion</a></h2><p>China’s vast Spring Festival travel season is a remarkable feat of transport engineering. Its progress also invites examination of the less visible barriers governing how close working families can live to one another, and how often they can afford to meet.</p><p class="soft"><time datetime="2026-02-23">23 February 2026</time> · <span>5 min read</span></p></li>
-<li><h2><a href="column-the-caller-the-computer-never-heard.html">The Caller the Computer Never Heard</a></h2><p>Radio stations are beginning to use artificial intelligence to interpret the voices of their listeners at scale. Before turning thousands of calls into evidence of public opinion, they must investigate who and what their transcription systems have failed to understand.</p><p class="soft"><time datetime="2026-02-16">16 February 2026</time> · <span>5 min read</span></p></li>
+<li data-topic="public-institutions"><h2><a href="column-a-land-register-for-two.html">A Land Register for Two</a></h2><p>International Women’s Day provides an occasion to examine who enters the land registry and on whose authority. Evidence from East Africa suggests that the apparently mundane design of registration procedures can make a consequential difference to women’s economic security.</p><p class="soft"><time datetime="2026-03-09">9 March 2026</time> · <span>5 min read</span> · <a href="columns.html#public-institutions">Public institutions</a></p></li>
+<li data-topic="society"><h2><a href="column-a-train-ticket-is-an-incomplete-reunion.html">A Train Ticket Is an Incomplete Reunion</a></h2><p>China’s vast Spring Festival travel season is a remarkable feat of transport engineering. Its progress also invites examination of the less visible barriers governing how close working families can live to one another, and how often they can afford to meet.</p><p class="soft"><time datetime="2026-02-23">23 February 2026</time> · <span>5 min read</span> · <a href="columns.html#society">Society</a></p></li>
+<li data-topic="technology"><h2><a href="column-the-caller-the-computer-never-heard.html">The Caller the Computer Never Heard</a></h2><p>Radio stations are beginning to use artificial intelligence to interpret the voices of their listeners at scale. Before turning thousands of calls into evidence of public opinion, they must investigate who and what their transcription systems have failed to understand.</p><p class="soft"><time datetime="2026-02-16">16 February 2026</time> · <span>5 min read</span> · <a href="columns.html#technology">Technology</a></p></li>
 </ol>
 <p><a class="go" href="columns.html">All columns</a></p></div>
 </div>
@@ -70,8 +86,8 @@
 </main>
 <footer id="contact">
 <div class="in pad"><h2>Let’s work on something together</h2>
-<p class="lead">Write to me about research collaboration, supervision, training or a product idea.</p>
-<a class="mail" href="mailto:adediran.emmanuel@lcu.edu.ng">adediran.emmanuel@lcu.edu.ng</a>
+<p class="lead">Write to me about research collaboration, supervision, a talk or a product idea. <a href="contact.html">What to put in your message</a></p>
+<a class="mail" href="contact.html" data-mail="leunamme.narideda gn.ude.ucl" data-show>adediran.emmanuel at lcu.edu.ng</a>
 <button type="button" class="btn" id="copy" aria-live="polite">Copy address</button>
 <div class="links"><a href="https://scholar.google.com/citations?hl=en&amp;user=i-OIwjIAAAAJ">Google Scholar</a><a href="https://orcid.org/0000-0002-4064-4607">ORCID</a><a href="https://www.researchgate.net/profile/Emmanuel-Adediran-5">ResearchGate</a><a href="https://www.linkedin.com/in/emmanuel-adediran-162160100">LinkedIn</a><a href="https://github.com/phictor">GitHub</a><a href="#top">Back to top</a></div>
 <p class="legal"><span>Dr Emmanuel Adebowale Adediran, Department of Software Engineering, Lead City University, Ibadan, Nigeria</span> <span>Convener, Centre for Technology, Innovation and Advanced Research Development (CTIARD)</span> <span>© 2026 Emmanuel Adediran</span> <a href="privacy.html">Privacy, terms and accessibility</a></p></div>

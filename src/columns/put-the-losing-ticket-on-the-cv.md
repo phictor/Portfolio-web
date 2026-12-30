@@ -2,6 +2,8 @@ Title: Put the Losing Ticket on the CV
 
 Date: 10 November 2025
 
+Topic: Research
+
 Summary: Some research funders have begun drawing lots among proposals that pass expert review. The difficult part comes later, when a university treats the money received by the winner as independent evidence of superior scholarship.
 
 Two lecturers apply for a small research grant. Both proposals survive scientific review. A committee finds no defensible reason to prefer one to the other and, under rules published in advance, draws lots. One lecturer receives the money.

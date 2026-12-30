@@ -2,6 +2,8 @@ Title: The Seeds That Must Leave the Vault
 
 Date: 29 June 2026
 
+Topic: Environment
+
 Summary: Svalbard’s seed vault has passed 1.4 million seed samples. The achievement deserves celebration, but saving agricultural diversity requires much more than refrigeration: national collections must remain viable, accessible and connected to farmers who can test their possibilities.
 
 Earlier this month, a remarkable consignment arrived on the Norwegian island of Spitsbergen. Among the institutions represented were genebanks from Burkina Faso and Niger, depositing material in the Svalbard Global Seed Vault for the first time. The June deposit strengthened a collection that has now passed 1.4 million seed samples. Some of the most consequential investments in agricultural development thus involve preserving materials that we may be quite unable to value at the time of their collection.

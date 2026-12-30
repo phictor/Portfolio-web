@@ -8,7 +8,21 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta property="og:title" content="Google Gets the Easy Questions Too | Emmanuel Adediran">
 <meta property="og:description" content="A search engine tried only after Google fails gets only the hard questions. Last week’s American judgment is a reason to compare them fairly.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23232f86'/%3E%3Cpath d='M3 20 9 10h14l6 10z' fill='%23e0683c'/%3E%3Cpath d='M6 20h20v7H6z' fill='%23fff'/%3E%3C/svg%3E">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://emmaadediran.vercel.app/column-google-gets-the-easy-questions-too.html">
+<meta property="og:site_name" content="Emmanuel Adediran">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://emmaadediran.vercel.app/images/share-before-phd.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Illustration of Ibadan: terracotta roofs over the hills, with Mapo Hall and Cocoa House">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="article:published_time" content="2024-08-12">
+<link rel="canonical" href="https://emmaadediran.vercel.app/column-google-gets-the-easy-questions-too.html">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23232f86'/%3E%3Cpath d='M3 20 9 10h14l6 10z' fill='%23e0683c'/%3E%3Cpath d='M6 20h20v7H6z' fill='%23fff'/%3E%3C/svg%3E" type="image/svg+xml">
+<link rel="apple-touch-icon" href="images/touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="The Adediran Perspective" href="feed.xml">
 <link rel="preload" href="fonts/rethink-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 <link rel="modulepreload" href="js/services/draw.js">
@@ -19,6 +33,8 @@
 <link rel="modulepreload" href="js/hooks/use-copy.js">
 <link rel="modulepreload" href="js/hooks/use-figures.js">
 <link rel="modulepreload" href="js/hooks/use-filter.js">
+<link rel="modulepreload" href="js/hooks/use-finder.js">
+<link rel="modulepreload" href="js/hooks/use-mail.js">
 <link rel="modulepreload" href="js/hooks/use-menu.js">
 <link rel="modulepreload" href="js/hooks/use-old-links.js">
 <link rel="modulepreload" href="js/hooks/use-scene.js">
@@ -29,7 +45,7 @@
 <header class="bar"><div class="pad">
 <a class="home" href="index.html">Emmanuel Adediran</a>
 <button type="button" id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
-<nav id="nav" aria-label="Main"><a href="research.html">Research</a><a href="teaching.html">Teaching</a><a href="publications.html">Publications</a><a href="columns.html" aria-current="page">Columns</a><a href="products.html">Products</a><a href="service.html">Service</a><a href="career.html">Career</a><a href="#contact">Contact</a></nav>
+<nav id="nav" aria-label="Main"><a href="research.html">Research</a><a href="teaching.html">Teaching</a><a href="publications.html">Publications</a><a href="columns.html" aria-current="page">Columns</a><a href="products.html">Products</a><a href="service.html">Service</a><a href="career.html">Career</a><a href="contact.html">Contact</a></nav>
 </div></header>
 <main>
 <div class="hero mini" id="top">
@@ -37,7 +53,7 @@
 <div class="title long pad"><h1>Google Gets the Easy Questions Too</h1></div>
 <div class="band pad" id="content">
 <article class="article">
-<p class="soft">The Adediran Perspective · <time datetime="2024-08-12">12 August 2024</time> · <span>4 min read</span></p>
+<p class="soft">The Adediran Perspective · <time datetime="2024-08-12">12 August 2024</time> · <span>4 min read</span> · <a href="columns.html#technology">Technology</a></p>
 <p>A candidate can be examined unkindly. Allow a rival to sit the paper first. Mark it. Then invite the second man into the room to attempt, in the time remaining, the questions the first man got wrong.</p>
 <p>If you have ever turned to another search engine in exasperation after an unsuccessful encounter with Google, you may have conducted a small version of this examination. I doubt that many of us, having finally located the address of a restaurant on the first attempt, feel a professional obligation to establish how quickly three other search engines could have done it.</p>
 <p>This is one reason to take seriously a distinction made in Washington last Monday by Judge Amit Mehta. In a judgment running to several hundred pages, he found ample room for praise of the quality of Google’s search engine and for a finding that the company had unlawfully maintained a monopoly.</p>
@@ -60,12 +76,12 @@
 <details class="sources"><summary>Sources and limits</summary><div><ul><li><a href="https://www.ebglaw.com/assets/htmldocuments/noindex/U.S.A.%20%20v.%20Google%20Case%20No.%2020-cv-05671%20%20August%205%202024%20-%20Memorandum%20Opinion%20by%20Hon.%20Amit%20P.%20Mehta.pdf#page=8">US District Court · United States v Google, opinion</a>, 5 August 2024. Judge Mehta’s findings on markets, distribution agreements and liability.</li><li><a href="https://www.justice.gov/archives/opa/pr/justice-department-statements-us-district-court-district-columbias-decision-us-v-google">US Department of Justice · Statement on the decision</a>, 5 August 2024. The government’s interpretation of the result.</li><li><a href="https://www.reuters.com/legal/us-judge-describes-how-google-built-defended-illegal-search-monopoly-2024-08-05/">Reuters · The judge’s assessment of Google</a>, 5 August 2024. The quality finding and the commercial value of default status.</li><li><a href="https://www.androidauthority.com/google-loses-antitrust-case-for-search-3468147/">Android Authority · Kent Walker’s response</a>, 5 August 2024. Google’s emphasis on the court’s praise for search quality.</li><li><a href="https://assets.publishing.service.gov.uk/media/5fa557668fa8f5788db46efc/Final_report_Digital_ALT_TEXT.pdf#page=101">Competition and Markets Authority · Digital advertising study</a>, 1 July 2020. Evidence on the influence of search defaults, chapter 3.</li><li><a href="https://www.nber.org/papers/w28091">Michael Ostrovsky · Choice Screen Auctions</a>, November 2020. Pricing rules and incentives in the European Android auction.</li><li><a href="https://blog.mozilla.org/press/2014/11/yahoo-and-mozilla-form-strategic-partnership/">Mozilla and Yahoo · US search partnership</a>, 19 November 2014. The partners’ announcement of the change in Firefox.</li><li><a href="https://blog.mozilla.org/futurereleases/2014/12/02/changes-to-search-in-firefox/">Mozilla · Changes to Search in Firefox</a>, 2 December 2014. The option of directing a single query to another provider.</li></ul>
 <p>The examination is a thought experiment. No estimate of selection bias is claimed. The court had decided liability, leaving remedies for later proceedings.</p></div></details>
 </article>
-<div class="after"><p><a class="go" href="mailto:adediran.emmanuel@lcu.edu.ng?subject=Re%3A%20Google%20Gets%20the%20Easy%20Questions%20Too">Reply by email</a></p>
+<div class="after"><p><a class="go" href="contact.html" data-mail="leunamme.narideda gn.ude.ucl" data-subject="Re: Google Gets the Easy Questions Too">Reply by email</a></p>
 <h2>More columns</h2>
 <ol class="columns">
-<li><h2><a href="column-the-astronomer-at-the-other-end.html">The Astronomer at the Other End</a></h2><p>A conference poster in Cape Town let a remote visitor interrupt. That is a better test of what African researchers gain than a list of attendees.</p><p class="soft"><time datetime="2024-08-19">19 August 2024</time> · <span>4 min read</span></p></li>
-<li><h2><a href="column-a-landing-right-has-a-time-of-day.html">A Landing Right Has a Time of Day</a></h2><p>A Lagos to London flight depends on journeys that never appear on its ticket. The hour of a landing right matters as much as the airport.</p><p class="soft"><time datetime="2024-08-05">5 August 2024</time> · <span>4 min read</span></p></li>
-<li><h2><a href="column-forty-minutes-in-the-water.html">Forty Minutes in the Water</a></h2><p>France has built a fine Olympic pool in a district short of them. The better test is how long each child actually spends in the water.</p><p class="soft"><time datetime="2024-07-29">29 July 2024</time> · <span>4 min read</span></p></li>
+<li data-topic="research"><h2><a href="column-the-astronomer-at-the-other-end.html">The Astronomer at the Other End</a></h2><p>A conference poster in Cape Town let a remote visitor interrupt. That is a better test of what African researchers gain than a list of attendees.</p><p class="soft"><time datetime="2024-08-19">19 August 2024</time> · <span>4 min read</span> · <a href="columns.html#research">Research</a></p></li>
+<li data-topic="work-and-money"><h2><a href="column-a-landing-right-has-a-time-of-day.html">A Landing Right Has a Time of Day</a></h2><p>A Lagos to London flight depends on journeys that never appear on its ticket. The hour of a landing right matters as much as the airport.</p><p class="soft"><time datetime="2024-08-05">5 August 2024</time> · <span>4 min read</span> · <a href="columns.html#work-and-money">Work and money</a></p></li>
+<li data-topic="education"><h2><a href="column-forty-minutes-in-the-water.html">Forty Minutes in the Water</a></h2><p>France has built a fine Olympic pool in a district short of them. The better test is how long each child actually spends in the water.</p><p class="soft"><time datetime="2024-07-29">29 July 2024</time> · <span>4 min read</span> · <a href="columns.html#education">Education</a></p></li>
 </ol>
 <p><a class="go" href="columns.html">All columns</a></p></div>
 </div>
@@ -73,8 +89,8 @@
 </main>
 <footer id="contact">
 <div class="in pad"><h2>Let’s work on something together</h2>
-<p class="lead">Write to me about research collaboration, supervision, training or a product idea.</p>
-<a class="mail" href="mailto:adediran.emmanuel@lcu.edu.ng">adediran.emmanuel@lcu.edu.ng</a>
+<p class="lead">Write to me about research collaboration, supervision, a talk or a product idea. <a href="contact.html">What to put in your message</a></p>
+<a class="mail" href="contact.html" data-mail="leunamme.narideda gn.ude.ucl" data-show>adediran.emmanuel at lcu.edu.ng</a>
 <button type="button" class="btn" id="copy" aria-live="polite">Copy address</button>
 <div class="links"><a href="https://scholar.google.com/citations?hl=en&amp;user=i-OIwjIAAAAJ">Google Scholar</a><a href="https://orcid.org/0000-0002-4064-4607">ORCID</a><a href="https://www.researchgate.net/profile/Emmanuel-Adediran-5">ResearchGate</a><a href="https://www.linkedin.com/in/emmanuel-adediran-162160100">LinkedIn</a><a href="https://github.com/phictor">GitHub</a><a href="#top">Back to top</a></div>
 <p class="legal"><span>Dr Emmanuel Adebowale Adediran, Department of Software Engineering, Lead City University, Ibadan, Nigeria</span> <span>Convener, Centre for Technology, Innovation and Advanced Research Development (CTIARD)</span> <span>© 2026 Emmanuel Adediran</span> <a href="privacy.html">Privacy, terms and accessibility</a></p></div>

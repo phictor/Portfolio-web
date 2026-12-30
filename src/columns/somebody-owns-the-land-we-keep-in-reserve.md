@@ -2,6 +2,8 @@ Title: Somebody Owns the Land We Keep in Reserve
 
 Date: 23 September 2024
 
+Topic: Public institutions
+
 Summary: The UN has adopted a declaration on future generations. A strip of land kept for a railway shows who may be asked to pay for tomorrow’s choices.
 
 The youngest child born yesterday has already lost the distinction of belonging to a future generation. Under the definition adopted in New York on the same day, the term is reserved for generations that have yet to come into existence. The infant joins the rest of us on the crowded side of the negotiation.

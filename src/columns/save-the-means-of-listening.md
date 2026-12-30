@@ -2,6 +2,8 @@ Title: Save the Means of Listening
 
 Date: 26 October 2026
 
+Topic: Culture and sport
+
 Summary: Audiovisual archives can retain every digital file and still lose the ability to present their contents faithfully. The approaching international day of audiovisual heritage offers a reason to establish clear, practical preservation obligations before valuable recordings enter a collection.
 
 In forty years, somebody examining a recording of a town meeting made this afternoon may encounter an unexpected difficulty. The file will have survived every event that threatened its existence. Its contents will be identical to those deposited in the archive, and the people responsible for looking after it may be able to demonstrate that fact beyond reasonable doubt. Nobody will have a convenient way of playing it.

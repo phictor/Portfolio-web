@@ -2,6 +2,8 @@ Title: The Fish Nobody Wanted at Noon
 
 Date: 9 June 2025
 
+Topic: Environment
+
 Summary: In West Africa the same small fish can feed a family or a fish farm. Before we call it waste, we should ask what time of day it became waste.
 
 If an onion begins to rot on the way to market, the merchant has a problem. If a lorry load of fish begins to deteriorate on the way to market, the owner may have a second customer. A factory can turn the consignment into a protein-rich ingredient for animal feed.

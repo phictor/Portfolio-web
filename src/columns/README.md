@@ -11,6 +11,7 @@ Each file here is one column. Save it and the site publishes it within about a m
 ```
 title: Who checks the code?
 date: 15 January 2027
+topic: Technology
 summary: One sentence for the list of columns.
 
 Your first paragraph.
@@ -29,8 +30,9 @@ Leave a blank line between paragraphs. A short line on its own with no full stop
 
 This repository is public, so anyone can read a file here, and its old versions, once you save it. Keep drafts somewhere else.
 
-## Sources and earlier columns
+## Topics, sources and earlier columns
 
+- The topic is one of: Education, Technology, Public institutions, Research, Work and money, Environment, Culture and sport, Society. You can leave it out; the column then shows only under "All". The list, and the three "Start here" columns, are in `src/content/site.mjs`.
 - Put `## Sources` on its own line near the end, then a list of links. The site folds everything after it under "Sources and limits".
 - The newest months are listed in full, at least four columns. The rest fold away by year and month under "Earlier columns".
 - Every column dated September 2025 or later ends with these two paragraphs, after a line holding only `⸻` and before any sources:

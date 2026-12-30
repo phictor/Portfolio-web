@@ -2,6 +2,8 @@ Title: Rice Is Ready. The Stew Is Waiting.
 
 Date: 7 September 2026
 
+Topic: Society
+
 Summary: A stove designed to cook one dish efficiently can leave a household lighting charcoal every evening. For clean cooking programmes, the awkward business of getting dinner ready at the same time deserves serious attention.
 
 It is possible to cook rice in twenty minutes and make a sauce in twenty minutes and still fail to serve dinner in half an hour. A child with a sound grasp of arithmetic will be able to explain why, provided somebody lets the child look at the cooker.

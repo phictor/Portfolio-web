@@ -2,6 +2,8 @@ Title: The Power Station for an Unbuilt Computer
 
 Date: 19 October 2026
 
+Topic: Technology
+
 Summary: Demand for artificial intelligence is reshaping electricity infrastructure, but building the infrastructure ahead of actual demand creates financial risks. Communities should examine who will pay if the anticipated customers arrive late, use less power or never arrive.
 
 The cheapest electricity customer may be a very large one that has yet to appear. In the plans presented to a utility company, it will acquire an extraordinary amount of power every day for many years. The utility can imagine sharing the cost of important infrastructure among a much larger volume of sales. There is a considerable danger in setting those plans in concrete while the customer is still deciding whether to build.

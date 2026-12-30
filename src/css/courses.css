@@ -22,3 +22,10 @@
   .codes,.more { padding-left:0 }
   .codes div { font-size:16px; grid-template-columns:6.9em minmax(0,1fr); gap:4px 10px }
 }
+.lab { display:grid; gap:18px }
+.lab h2 { margin-top:10px }
+.lab .glance { grid-template-columns:repeat(4,minmax(0,1fr)) }
+.lab .cards { --card:var(--bg) }
+.catalogue .groups { padding-top:10px }
+
+@media (max-width:1000px) { .lab .glance { grid-template-columns:repeat(2,minmax(0,1fr)) } }

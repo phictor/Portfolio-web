@@ -2,6 +2,8 @@ Title: The Plastic Waiting in the Walls
 
 Date: 2 December 2024
 
+Topic: Environment
+
 Summary: The plastics talks in Busan ended without a treaty. Much of the waste we must deal with next is already in our walls, still doing its job.
 
 The plumber who takes a length of plastic pipe out of an old building has only a slight connection with the factory that made it. He may well be younger than the pipe.

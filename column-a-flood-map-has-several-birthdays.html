@@ -8,7 +8,21 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta property="og:title" content="A Flood Map Has Several Birthdays | Emmanuel Adediran">
 <meta property="og:description" content="Free radar images can show where floodwater has spread. Cyclone Idai shows why every claim on a map needs its own date.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23232f86'/%3E%3Cpath d='M3 20 9 10h14l6 10z' fill='%23e0683c'/%3E%3Cpath d='M6 20h20v7H6z' fill='%23fff'/%3E%3C/svg%3E">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://emmaadediran.vercel.app/column-a-flood-map-has-several-birthdays.html">
+<meta property="og:site_name" content="Emmanuel Adediran">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://emmaadediran.vercel.app/images/share-before-phd.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Illustration of Ibadan: terracotta roofs over the hills, with Mapo Hall and Cocoa House">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="article:published_time" content="2024-04-15">
+<link rel="canonical" href="https://emmaadediran.vercel.app/column-a-flood-map-has-several-birthdays.html">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23232f86'/%3E%3Cpath d='M3 20 9 10h14l6 10z' fill='%23e0683c'/%3E%3Cpath d='M6 20h20v7H6z' fill='%23fff'/%3E%3C/svg%3E" type="image/svg+xml">
+<link rel="apple-touch-icon" href="images/touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="The Adediran Perspective" href="feed.xml">
 <link rel="preload" href="fonts/rethink-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 <link rel="modulepreload" href="js/services/draw.js">
@@ -19,6 +33,8 @@
 <link rel="modulepreload" href="js/hooks/use-copy.js">
 <link rel="modulepreload" href="js/hooks/use-figures.js">
 <link rel="modulepreload" href="js/hooks/use-filter.js">
+<link rel="modulepreload" href="js/hooks/use-finder.js">
+<link rel="modulepreload" href="js/hooks/use-mail.js">
 <link rel="modulepreload" href="js/hooks/use-menu.js">
 <link rel="modulepreload" href="js/hooks/use-old-links.js">
 <link rel="modulepreload" href="js/hooks/use-scene.js">
@@ -29,7 +45,7 @@
 <header class="bar"><div class="pad">
 <a class="home" href="index.html">Emmanuel Adediran</a>
 <button type="button" id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
-<nav id="nav" aria-label="Main"><a href="research.html">Research</a><a href="teaching.html">Teaching</a><a href="publications.html">Publications</a><a href="columns.html" aria-current="page">Columns</a><a href="products.html">Products</a><a href="service.html">Service</a><a href="career.html">Career</a><a href="#contact">Contact</a></nav>
+<nav id="nav" aria-label="Main"><a href="research.html">Research</a><a href="teaching.html">Teaching</a><a href="publications.html">Publications</a><a href="columns.html" aria-current="page">Columns</a><a href="products.html">Products</a><a href="service.html">Service</a><a href="career.html">Career</a><a href="contact.html">Contact</a></nav>
 </div></header>
 <main>
 <div class="hero mini" id="top">
@@ -37,7 +53,7 @@
 <div class="title long pad"><h1>A Flood Map Has Several Birthdays</h1></div>
 <div class="band pad" id="content">
 <article class="article">
-<p class="soft">The Adediran Perspective · <time datetime="2024-04-15">15 April 2024</time> · <span>4 min read</span></p>
+<p class="soft">The Adediran Perspective · <time datetime="2024-04-15">15 April 2024</time> · <span>4 min read</span> · <a href="columns.html#environment">Environment</a></p>
 <p>The two shades of blue on a map of Mozambique issued in March 2019 have a significance easily missed by anyone in a hurry. The lighter blue belonged to Saturday. The brighter blue belonged to Tuesday.</p>
 <p>Cyclone Idai had made landfall near Beira on 14 March. An Italian satellite, COSMO-SkyMed, supplied an observation of the flooding on the 16th. Europe’s Sentinel-1 mission supplied another on the 19th. The map, prepared through the Copernicus Emergency Management Service, brought them together on the same sheet. Its makers took the trouble to distinguish the dates. The distinction deserves to survive the journey from a cartographer’s desk to the telephone of a man trying to get a lorry through.</p>
 <p>Ten years ago this month, a Soyuz rocket lifted Sentinel-1A into orbit from French Guiana. The humanitarian argument was sound for putting a radar instrument on board. The weather that makes an aerial view of a district indispensable can also make it difficult to see. Radar can observe the ground through cloud and in darkness. A decision announced before the launch made Copernicus data freely available, giving people far beyond Europe an interest in the success of the enterprise.</p>
@@ -56,12 +72,12 @@
 <details class="sources"><summary>Sources and limits</summary><div><ul><li><a href="https://www.esa.int/ESA_Multimedia/Images/2019/03/Copernicus_Sentinel-1_maps_floods_from_Idai">ESA · Mapping the Idai floods</a>, 20 March 2019. Two colours distinguish observations on 16 and 19 March near Beira.</li><li><a href="https://www.esa.int/Newsroom/Press_Releases/Europe_lofts_first_Copernicus_environmental_satellite">ESA · First Copernicus satellite launched</a>, 3 April 2014. Sentinel-1A launch site, vehicle and radar capability.</li><li><a href="https://www.esa.int/Applications/Observing_the_Earth/Copernicus/Free_access_to_Copernicus_Sentinel_satellite_data">ESA · Free access to Sentinel data</a>, 15 November 2013. The open data policy preceded the first launch.</li><li><a href="https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/copernicus/sentinel-1/copernicus-sentinel-1-maps-floods-in-wake-of-idai">ESA · Radar in the wake of Idai</a>, 20 March 2019. Radar coverage through cloud and the activation of emergency mapping.</li><li><a href="https://science.nasa.gov/photojournal/satellites-image-mozambique-flooding-after-cyclone-idai/">NASA · Satellite images of Mozambique flooding</a>, 1 April 2019. Analysts cross-checked several radar acquisitions from 18 to 23 March.</li><li><a href="https://www.unicef.org/media/75266/file/Mozambique-SitRep-Cyclone-Idai-29-March-2019.pdf">UNICEF · Mozambique situation report 3</a>, 29 March 2019. The N6 status, constraints at Dombe and shortages of medicines.</li><li><a href="https://www.esa.int/ESA_Multimedia/Images/2019/03/Floods_imaged_by_Copernicus_Sentinel-1">ESA · Floods imaged by Sentinel-1</a>, 20 March 2019. The single observation around Beira acquired on 19 March.</li><li><a href="https://eo4society.esa.int/event/eoafrica-webinar-flood-mapping-with-sentinel-1-data/">EO AFRICA · Flood mapping webinar</a>, 6 December 2022. Dated training session on interpreting Sentinel data in inaccessible areas.</li></ul>
 <p>The route example illustrates a possibility and makes no allegation of error in Mozambique.</p></div></details>
 </article>
-<div class="after"><p><a class="go" href="mailto:adediran.emmanuel@lcu.edu.ng?subject=Re%3A%20A%20Flood%20Map%20Has%20Several%20Birthdays">Reply by email</a></p>
+<div class="after"><p><a class="go" href="contact.html" data-mail="leunamme.narideda gn.ude.ucl" data-subject="Re: A Flood Map Has Several Birthdays">Reply by email</a></p>
 <h2>More columns</h2>
 <ol class="columns">
-<li><h2><a href="column-the-rent-on-an-empty-bottle.html">The Rent on an Empty Bottle</a></h2><p>A returnable bottle takes up space between drinks. The shopkeeper’s crowded storeroom explains why reuse succeeds or fails.</p><p class="soft"><time datetime="2024-04-22">22 April 2024</time> · <span>4 min read</span></p></li>
-<li><h2><a href="column-the-cricket-that-missed-the-eclipse.html">The Cricket That Missed the Eclipse</a></h2><p>An eclipse gives amateur scientists a few minutes of darkness. Their best evidence may be the ordinary daylight they record on either side.</p><p class="soft"><time datetime="2024-04-08">8 April 2024</time> · <span>4 min read</span></p></li>
-<li><h2><a href="column-the-goldsmith-at-the-museum-door.html">The Goldsmith at the Museum Door</a></h2><p>Asante regalia are returning to Kumasi. British designers once studied them for inspiration. What will Ghana’s goldsmiths be able to learn now?</p><p class="soft"><time datetime="2024-04-01">1 April 2024</time> · <span>4 min read</span></p></li>
+<li data-topic="work-and-money"><h2><a href="column-the-rent-on-an-empty-bottle.html">The Rent on an Empty Bottle</a></h2><p>A returnable bottle takes up space between drinks. The shopkeeper’s crowded storeroom explains why reuse succeeds or fails.</p><p class="soft"><time datetime="2024-04-22">22 April 2024</time> · <span>4 min read</span> · <a href="columns.html#work-and-money">Work and money</a></p></li>
+<li data-topic="research"><h2><a href="column-the-cricket-that-missed-the-eclipse.html">The Cricket That Missed the Eclipse</a></h2><p>An eclipse gives amateur scientists a few minutes of darkness. Their best evidence may be the ordinary daylight they record on either side.</p><p class="soft"><time datetime="2024-04-08">8 April 2024</time> · <span>4 min read</span> · <a href="columns.html#research">Research</a></p></li>
+<li data-topic="culture-and-sport"><h2><a href="column-the-goldsmith-at-the-museum-door.html">The Goldsmith at the Museum Door</a></h2><p>Asante regalia are returning to Kumasi. British designers once studied them for inspiration. What will Ghana’s goldsmiths be able to learn now?</p><p class="soft"><time datetime="2024-04-01">1 April 2024</time> · <span>4 min read</span> · <a href="columns.html#culture-and-sport">Culture and sport</a></p></li>
 </ol>
 <p><a class="go" href="columns.html">All columns</a></p></div>
 </div>
@@ -69,8 +85,8 @@
 </main>
 <footer id="contact">
 <div class="in pad"><h2>Let’s work on something together</h2>
-<p class="lead">Write to me about research collaboration, supervision, training or a product idea.</p>
-<a class="mail" href="mailto:adediran.emmanuel@lcu.edu.ng">adediran.emmanuel@lcu.edu.ng</a>
+<p class="lead">Write to me about research collaboration, supervision, a talk or a product idea. <a href="contact.html">What to put in your message</a></p>
+<a class="mail" href="contact.html" data-mail="leunamme.narideda gn.ude.ucl" data-show>adediran.emmanuel at lcu.edu.ng</a>
 <button type="button" class="btn" id="copy" aria-live="polite">Copy address</button>
 <div class="links"><a href="https://scholar.google.com/citations?hl=en&amp;user=i-OIwjIAAAAJ">Google Scholar</a><a href="https://orcid.org/0000-0002-4064-4607">ORCID</a><a href="https://www.researchgate.net/profile/Emmanuel-Adediran-5">ResearchGate</a><a href="https://www.linkedin.com/in/emmanuel-adediran-162160100">LinkedIn</a><a href="https://github.com/phictor">GitHub</a><a href="#top">Back to top</a></div>
 <p class="legal"><span>Dr Emmanuel Adebowale Adediran, Department of Software Engineering, Lead City University, Ibadan, Nigeria</span> <span>Convener, Centre for Technology, Innovation and Advanced Research Development (CTIARD)</span> <span>© 2026 Emmanuel Adediran</span> <a href="privacy.html">Privacy, terms and accessibility</a></p></div>

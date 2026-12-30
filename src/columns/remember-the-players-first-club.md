@@ -2,6 +2,8 @@ Title: Remember the Player’s First Club
 
 Date: 6 July 2026
 
+Topic: Culture and sport
+
 Summary: As the World Cup makes the achievements of exceptional footballers visible, a quieter revolution in transfer administration is changing the economics of their early training. It deserves attention from the small clubs that helped develop them.
 
 In November 2024 FIFA drew attention to a Ghanaian football club called Tamale Zaytuna. The club had received a training reward following the transfer of Abdul Fatawu Issahaku from Sporting CP to Leicester City. Its president described the difference that a new arrangement for settling such payments was making. This is an interesting story in finance largely because the club receiving the money was neither the club that sold the footballer to Leicester nor the club that bought him.

@@ -2,6 +2,8 @@ Title: A Seat and the People Behind It
 
 Date: 15 June 2026
 
+Topic: Public institutions
+
 Summary: Nigeria’s continuing debate about legislative seats reserved for women should encompass the electoral arrangements through which the new representatives would acquire authority. Improving representation is an important constitutional ambition; designing meaningful relationships between legislators and citizens is an essential part of achieving it.
 
 There was a demonstration at the National Assembly complex in Abuja last Thursday. Women’s organisations and their allies had gathered to urge legislators to proceed with the constitutional amendment that would create special seats for women. As TheCable reported the following day, the proposal remained on the order paper even though it had not been taken during Thursday’s plenary.

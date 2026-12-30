@@ -2,6 +2,8 @@ Title: The Court Cannot Hear Its Interpreter
 
 Date: 13 July 2026
 
+Topic: Public institutions
+
 Summary: The right to understand a criminal trial depends upon more than the presence of somebody who speaks two languages. Court interpreting is a precise professional responsibility, and its quality should be both demonstrable and open to challenge.
 
 There are occasions in a courtroom when a witness’s hesitation is of considerable interest. It may be the hesitation of somebody recalling something with difficulty. It may signify uncertainty concerning the meaning of a question. If those in the court hear the witness through an interpreter who conveys the statement without its hesitation, they may form a different impression of the evidence. The interpreter may have translated every substantial word correctly.

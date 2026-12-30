@@ -2,6 +2,8 @@ Title: Somebody at the Table Knew the Chorus
 
 Date: 10 February 2025
 
+Topic: Culture and sport
+
 Summary: Before Tems won a Grammy with Love Me JeJe, a friend remembered an old tune in the studio. Songs survive in the people who know when to join in.
 
 The most interesting person in the history of this year’s Grammy for Best African Music Performance may be a woman who went out to dinner with two friends.

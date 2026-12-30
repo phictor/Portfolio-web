@@ -2,6 +2,8 @@ Title: A River Can Spend Its Inheritance
 
 Date: 24 March 2025
 
+Topic: Environment
+
 Summary: A river running unusually full may be spending ice stored over generations. Water authorities must decide how much of it they dare to promise.
 
 How many years would a river have to keep a promise before you felt comfortable building a town on the strength of it?

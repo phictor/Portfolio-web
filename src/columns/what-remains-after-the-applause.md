@@ -2,6 +2,8 @@ Title: What Remains After the Applause
 
 Date: 23 June 2025
 
+Topic: Research
+
 Summary: Mathematicians are rewriting the proof of Fermat’s Last Theorem for a computer that takes nothing for granted. Explaining the obvious pays.
 
 ‘The rest is clear’ is one of the most expensive sentences in a mathematics lecture. Its author can deliver it in a second. Members of the audience have been known to spend the weekend establishing the precise extent of their agreement.

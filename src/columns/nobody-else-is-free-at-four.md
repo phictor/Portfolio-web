@@ -2,6 +2,8 @@ Title: Nobody Else Is Free at Four
 
 Date: 17 March 2025
 
+Topic: Education
+
 Summary: An English study found little difference in total phone use under different school rules. The better argument is about having the same break together.
 
 Suppose a school could give every child forty minutes a day in which to do much as they pleased. The first proposal is to distribute the minutes individually, whenever a child has a convenient gap in the timetable. The second is to ring a bell and let everybody out at once.

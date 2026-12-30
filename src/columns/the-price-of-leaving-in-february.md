@@ -2,6 +2,8 @@ Title: The Price of Leaving in February
 
 Date: 30 November 2026
 
+Topic: Work and money
+
 Summary: Seasonal discounts are particularly attractive when they promise a year of inexpensive entertainment or software. The practical difficulty of ending a recurring subscription, however, is an important part of the price and deserves comparable visibility before purchase.
 
 A customer who joins an online service during the November sales may discover the true value of the offer several months later. By February, there may be fewer opportunities to use it, a better service may have appeared, or the household may simply have decided to spend its money elsewhere. The usefulness of the original bargain will depend partly on how readily the customer can bring the financial commitment to an end.

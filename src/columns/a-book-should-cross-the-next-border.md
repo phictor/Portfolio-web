@@ -2,6 +2,8 @@ Title: A Book Should Cross the Next Border
 
 Date: 27 April 2026
 
+Topic: Culture and sport
+
 Summary: African literature enjoys substantial international recognition, yet readers across the continent can struggle to acquire its books. Greater investment in regional publishing rights, distribution and library acquisition could turn literary achievements into a shared intellectual life.
 
 A reader in Harare looking for a novel by a Zimbabwean author may encounter a surprising difficulty. The book exists, international critics have discussed it, and copies can be purchased in other countries. Yet acquiring one locally requires considerable ingenuity. The Guardian described such a difficulty in an article last year about the availability of African literature, including the work of Tsitsi Dangarembga. Its account makes an important distinction between the international prominence of a writer and the geographical distribution of the writer’s readers.

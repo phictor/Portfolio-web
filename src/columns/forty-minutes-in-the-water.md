@@ -2,6 +2,8 @@ Title: Forty Minutes in the Water
 
 Date: 29 July 2024
 
+Topic: Education
+
 Summary: France has built a fine Olympic pool in a district short of them. The better test is how long each child actually spends in the water.
 
 Among the more interesting times to look out for at the Paris Olympics is one set by the French Ministry of Education two years ago. It is somewhere between forty and forty-five minutes. Finishing any sooner has no particular merit.

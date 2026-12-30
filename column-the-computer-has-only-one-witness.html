@@ -8,7 +8,21 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta property="og:title" content="The Computer Has Only One Witness | Emmanuel Adediran">
 <meta property="og:description" content="One wrong entry can appear on a receipt, a screen and an audit report. The Post Office cases show why three copies are still one witness.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23232f86'/%3E%3Cpath d='M3 20 9 10h14l6 10z' fill='%23e0683c'/%3E%3Cpath d='M6 20h20v7H6z' fill='%23fff'/%3E%3C/svg%3E">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://emmaadediran.vercel.app/column-the-computer-has-only-one-witness.html">
+<meta property="og:site_name" content="Emmanuel Adediran">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://emmaadediran.vercel.app/images/share-before-phd.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Illustration of Ibadan: terracotta roofs over the hills, with Mapo Hall and Cocoa House">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="article:published_time" content="2024-01-08">
+<link rel="canonical" href="https://emmaadediran.vercel.app/column-the-computer-has-only-one-witness.html">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23232f86'/%3E%3Cpath d='M3 20 9 10h14l6 10z' fill='%23e0683c'/%3E%3Cpath d='M6 20h20v7H6z' fill='%23fff'/%3E%3C/svg%3E" type="image/svg+xml">
+<link rel="apple-touch-icon" href="images/touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="The Adediran Perspective" href="feed.xml">
 <link rel="preload" href="fonts/rethink-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 <link rel="modulepreload" href="js/services/draw.js">
@@ -19,6 +33,8 @@
 <link rel="modulepreload" href="js/hooks/use-copy.js">
 <link rel="modulepreload" href="js/hooks/use-figures.js">
 <link rel="modulepreload" href="js/hooks/use-filter.js">
+<link rel="modulepreload" href="js/hooks/use-finder.js">
+<link rel="modulepreload" href="js/hooks/use-mail.js">
 <link rel="modulepreload" href="js/hooks/use-menu.js">
 <link rel="modulepreload" href="js/hooks/use-old-links.js">
 <link rel="modulepreload" href="js/hooks/use-scene.js">
@@ -29,7 +45,7 @@
 <header class="bar"><div class="pad">
 <a class="home" href="index.html">Emmanuel Adediran</a>
 <button type="button" id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
-<nav id="nav" aria-label="Main"><a href="research.html">Research</a><a href="teaching.html">Teaching</a><a href="publications.html">Publications</a><a href="columns.html" aria-current="page">Columns</a><a href="products.html">Products</a><a href="service.html">Service</a><a href="career.html">Career</a><a href="#contact">Contact</a></nav>
+<nav id="nav" aria-label="Main"><a href="research.html">Research</a><a href="teaching.html">Teaching</a><a href="publications.html">Publications</a><a href="columns.html" aria-current="page">Columns</a><a href="products.html">Products</a><a href="service.html">Service</a><a href="career.html">Career</a><a href="contact.html">Contact</a></nav>
 </div></header>
 <main>
 <div class="hero mini" id="top">
@@ -37,7 +53,7 @@
 <div class="title long pad"><h1>The Computer Has Only One Witness</h1></div>
 <div class="band pad" id="content">
 <article class="article">
-<p class="soft">The Adediran Perspective · <time datetime="2024-01-08">8 January 2024</time> · <span>4 min read</span></p>
+<p class="soft">The Adediran Perspective · <time datetime="2024-01-08">8 January 2024</time> · <span>4 min read</span> · <a href="columns.html#technology">Technology</a></p>
 <p>A single transaction can give evidence against you several times.</p>
 <p>It appears on a statement sent to your email address. The officer at the counter calls up the transaction on her screen. Her supervisor, anxious to be fair, obtains a report from head office. All three agree, down to the last kobo. It would take some courage at this point to insist that the money never arrived.</p>
 <p>Where did the three documents get their information?</p>
@@ -62,12 +78,12 @@
 <details class="sources"><summary>Sources and limits</summary><div><ul><li><a href="https://www.itv.com/presscentre/ep1weekweek-01-2024-sat-30-dec-fri-05-jan/mr-bates-vs-post-office">ITV · Mr Bates vs the Post Office, episode one</a>, 1 January 2024. Broadcast date and dramatised subject.</li><li><a href="https://www.judiciary.uk/wp-content/uploads/2019/03/bates-v-post-office-judgment-no3-15-mar-19.pdf">High Court · Bates, common issues</a>, 15 March 2019. Contractual setting of branch accounting disputes.</li><li><a href="https://www.judiciary.uk/judgments/bates-others-v-post-office/">High Court · Bates, Horizon issues</a>, 16 December 2019. Judicial examination of faults and reliability.</li><li><a href="https://journals.sas.ac.uk/deeslr/article/view/5226">James Christie · Dependability of computer evidence</a>, 2 November 2020. An IT auditor’s critique of investigation and testing.</li><li><a href="https://www.judiciary.uk/judgments/hamilton-others-v-post-office-limited/">Court of Appeal · Hamilton and others</a>, 23 April 2021. Evidential dependence, disclosure and the appeals.</li><li><a href="https://publications.parliament.uk/pa/cm5802/cmselect/cmbeis/1129/report.html">House of Commons · Compensation interim report</a>, 17 February 2022. Branch shortfalls and the 39 convictions quashed.</li><li><a href="https://www.gov.uk/government/news/government-announces-600000-of-new-compensation-for-every-wrongfully-convicted-postmaster">UK Government · Compensation announcement</a>, 18 September 2023. Scope of the optional redress offer, distinct from an appeal.</li><li><a href="https://ccrc.gov.uk/news/the-ccrc-and-post-office-horizon-cases/">Criminal Cases Review Commission · Horizon cases</a>, 3 January 2024. Why three appeals failed and the information imbalance.</li></ul>
 <p>The transfer is hypothetical. The essay addresses evidence design and draws no conclusions about individual cases beyond the judgments.</p></div></details>
 </article>
-<div class="after"><p><a class="go" href="mailto:adediran.emmanuel@lcu.edu.ng?subject=Re%3A%20The%20Computer%20Has%20Only%20One%20Witness">Reply by email</a></p>
+<div class="after"><p><a class="go" href="contact.html" data-mail="leunamme.narideda gn.ude.ucl" data-subject="Re: The Computer Has Only One Witness">Reply by email</a></p>
 <h2>More columns</h2>
 <ol class="columns">
-<li><h2><a href="column-the-hour-that-costs-a-career.html">The Hour That Costs a Career</a></h2><p>Two employees can work equally long weeks and have very different prospects. What matters is who can give up a particular hour at short notice.</p><p class="soft"><time datetime="2024-01-22">22 January 2024</time> · <span>4 min read</span></p></li>
-<li><h2><a href="column-the-match-belongs-to-the-uninvited-guest.html">The Match Belongs to the Uninvited Guest</a></h2><p>A football tournament’s future depends partly on people who would never buy a ticket. They need ordinary group matches on ordinary television.</p><p class="soft"><time datetime="2024-01-15">15 January 2024</time> · <span>4 min read</span></p></li>
-<li><h2><a href="column-a-song-can-outlive-its-listeners-twice.html">A Song Can Outlive Its Listeners Twice</a></h2><p>A song can be lost twice: once when the last singer dies, and again when a good recording sits under a description nobody can search.</p><p class="soft"><time datetime="2024-01-01">1 January 2024</time> · <span>4 min read</span></p></li>
+<li data-topic="work-and-money"><h2><a href="column-the-hour-that-costs-a-career.html">The Hour That Costs a Career</a></h2><p>Two employees can work equally long weeks and have very different prospects. What matters is who can give up a particular hour at short notice.</p><p class="soft"><time datetime="2024-01-22">22 January 2024</time> · <span>4 min read</span> · <a href="columns.html#work-and-money">Work and money</a></p></li>
+<li data-topic="culture-and-sport"><h2><a href="column-the-match-belongs-to-the-uninvited-guest.html">The Match Belongs to the Uninvited Guest</a></h2><p>A football tournament’s future depends partly on people who would never buy a ticket. They need ordinary group matches on ordinary television.</p><p class="soft"><time datetime="2024-01-15">15 January 2024</time> · <span>4 min read</span> · <a href="columns.html#culture-and-sport">Culture and sport</a></p></li>
+<li data-topic="culture-and-sport"><h2><a href="column-a-song-can-outlive-its-listeners-twice.html">A Song Can Outlive Its Listeners Twice</a></h2><p>A song can be lost twice: once when the last singer dies, and again when a good recording sits under a description nobody can search.</p><p class="soft"><time datetime="2024-01-01">1 January 2024</time> · <span>4 min read</span> · <a href="columns.html#culture-and-sport">Culture and sport</a></p></li>
 </ol>
 <p><a class="go" href="columns.html">All columns</a></p></div>
 </div>
@@ -75,8 +91,8 @@
 </main>
 <footer id="contact">
 <div class="in pad"><h2>Let’s work on something together</h2>
-<p class="lead">Write to me about research collaboration, supervision, training or a product idea.</p>
-<a class="mail" href="mailto:adediran.emmanuel@lcu.edu.ng">adediran.emmanuel@lcu.edu.ng</a>
+<p class="lead">Write to me about research collaboration, supervision, a talk or a product idea. <a href="contact.html">What to put in your message</a></p>
+<a class="mail" href="contact.html" data-mail="leunamme.narideda gn.ude.ucl" data-show>adediran.emmanuel at lcu.edu.ng</a>
 <button type="button" class="btn" id="copy" aria-live="polite">Copy address</button>
 <div class="links"><a href="https://scholar.google.com/citations?hl=en&amp;user=i-OIwjIAAAAJ">Google Scholar</a><a href="https://orcid.org/0000-0002-4064-4607">ORCID</a><a href="https://www.researchgate.net/profile/Emmanuel-Adediran-5">ResearchGate</a><a href="https://www.linkedin.com/in/emmanuel-adediran-162160100">LinkedIn</a><a href="https://github.com/phictor">GitHub</a><a href="#top">Back to top</a></div>
 <p class="legal"><span>Dr Emmanuel Adebowale Adediran, Department of Software Engineering, Lead City University, Ibadan, Nigeria</span> <span>Convener, Centre for Technology, Innovation and Advanced Research Development (CTIARD)</span> <span>© 2026 Emmanuel Adediran</span> <a href="privacy.html">Privacy, terms and accessibility</a></p></div>

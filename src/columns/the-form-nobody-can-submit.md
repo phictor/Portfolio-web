@@ -2,6 +2,8 @@ Title: The Form Nobody Can Submit
 
 Date: 2 March 2026
 
+Topic: Public institutions
+
 Summary: Public institutions can have attractive websites and inaccessible services. A more useful measure of digital inclusion is whether a person can complete an important transaction independently, including the difficult moments which occur after something goes wrong.
 
 The most instructive part of an electronic application form may be the page on which something goes wrong. The applicant has not supplied a valid telephone number. The website will not proceed. Somewhere on the screen a message explains the error, perhaps in red, close to the troublesome box. A person using a screen reader may have no indication that the message has appeared. It is entirely possible for such a person to understand every word on the original form and remain incapable of submitting it.

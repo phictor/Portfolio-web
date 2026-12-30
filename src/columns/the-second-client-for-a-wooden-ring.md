@@ -2,6 +2,8 @@ Title: The Second Client for a Wooden Ring
 
 Date: 14 April 2025
 
+Topic: Culture and sport
+
 Summary: The great timber ring at the Osaka Expo was built for six months of use. Its second life depends on inviting the next buyer to the first meeting.
 
 The roof of the Grand Ring in Osaka will offer an excellent view. From ground level the view is more useful, above all on a rainy afternoon. You can see the work that so much timber does simply by keeping the rain off people.

@@ -2,6 +2,8 @@ Title: Who Gets the Sunshine at Noon?
 
 Date: 26 January 2026
 
+Topic: Environment
+
 Summary: Once a block of flats acquires solar panels, its residents face a small constitutional problem. The people who contributed equally to the installation may have very different opportunities to be at home while the investment is earning its keep.
 
 The night watchman has a persuasive case for doing his ironing at noon. He is at home, the sun is high and he will need a clean uniform at six. His neighbour, who teaches mathematics across town, has an equally persuasive objection to paying half the cost of the electricity with which he irons it.

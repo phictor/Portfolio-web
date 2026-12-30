@@ -2,6 +2,8 @@ Title: Sixteen Mornings and One Bereavement
 
 Date: 18 November 2024
 
+Topic: Culture and sport
+
 Summary: Samantha Harvey’s Orbital gives its astronauts sixteen sunrises a day. News of one death on Earth shows what the view from far away cannot do.
 
 The residents of the International Space Station are prodigiously well supplied with mornings. In the course of a day they can see the Sun rise sixteen times. An extravagant arrangement, one might think, for anybody who has ever wanted a day to begin again.

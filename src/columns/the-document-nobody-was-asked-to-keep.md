@@ -2,6 +2,8 @@ Title: The Document Nobody Was Asked to Keep
 
 Date: 28 September 2026
 
+Topic: Public institutions
+
 Summary: Access to information is most useful when public institutions preserve evidence of their decisions. As Sierra Leone hosts an international conference on the subject, Nigeria should make the quality of record-keeping a more visible part of public accountability.
 
 Imagine that a contract to repair a public building has been amended. The cost of the work has increased, the completion date has changed, and the reasons for those changes are of considerable interest to the people whose money will pay for them. A citizen requests the evidence considered when the amendment was approved. The institution replies that it does not hold the requested information. The most interesting question has now shifted. What evidence should the institution have been keeping in the course of its ordinary business?

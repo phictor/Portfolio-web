@@ -1,13 +1,14 @@
-/* Writes the pages and style.css from src/. Run: node build.mjs
+/* Writes the pages, style.css, sitemap.xml, robots.txt and feed.xml from src/. Run: node build.mjs
    With --check it writes nothing and fails if a page is out of date. */
 import { readFileSync, writeFileSync, readdirSync, existsSync, unlinkSync } from 'node:fs';
 import { layout } from './src/components/layout.mjs';
+import { discovery } from './src/services/discovery.mjs';
 
 const at = path => new URL(path, import.meta.url), check = process.argv.includes('--check');
 const scripts = ['services', 'hooks'].flatMap(dir => readdirSync(at(`js/${dir}/`)).sort().map(f => `js/${dir}/${f}`));
 
 /* Order matters: shared rules first, then the frame, then the parts of each page. */
-const styles = ['base', 'scene', 'hero', 'layout', 'text', 'home', 'research', 'publications', 'products', 'growth', 'career', 'doc', 'courses', 'columns'];
+const styles = ['base', 'scene', 'hero', 'layout', 'text', 'cards', 'home', 'research', 'diagrams', 'publications', 'products', 'growth', 'career', 'doc', 'courses', 'columns'];
 const missed = readdirSync(at('src/css/')).map(f => f.replace('.css', '')).filter(f => !styles.includes(f));
 if (missed.length) throw new Error('Add to the styles list in build.mjs: ' + missed.join(', '));
 
@@ -16,6 +17,7 @@ for (const f of readdirSync(at('src/pages/'))) {
   const { default: made } = await import(at(`src/pages/${f}`)); // one page, or a list of them
   for (const page of [made].flat()) { const file = page.file || f.replace('.mjs', '.html'); files[file] = layout({ ...page, file, scripts }); }
 }
+Object.assign(files, discovery(Object.keys(files).filter(f => f.endsWith('.html'))));
 const gone = readdirSync(at('./')).filter(f => /^columns?(-.*)?\.html$/.test(f) && !files[f]); // columns taken down
 
 const stale = Object.keys(files).filter(f => !existsSync(at(f)) || readFileSync(at(f), 'utf8') !== files[f]);

@@ -2,6 +2,8 @@ Title: Africa Needs a Difficult Credit Rating Agency
 
 Date: 17 February 2025
 
+Topic: Work and money
+
 Summary: An African rating agency could correct expensive mistakes about our debts. It will earn trust the day it publishes something a finance minister dislikes.
 
 Sooner or later an African finance minister will have to explain to parliament why a continent that went to the trouble of acquiring its own credit rating agency has been rewarded with a downgrade. I hope a little time was set aside in Addis Ababa for the preparation of that speech.

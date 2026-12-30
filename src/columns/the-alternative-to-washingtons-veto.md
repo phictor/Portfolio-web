@@ -2,6 +2,8 @@ Title: The Alternative to Washington’s Veto
 
 Date: 29 April 2024
 
+Topic: Public institutions
+
 Summary: Britain abstained on Palestine’s UN membership and America vetoed it. A veto should come with a reason why abstaining was not enough.
 
 The most illuminating vote on Palestine at the United Nations this month may have been Britain’s abstention. It gives us a fairly exact idea of what the United States could have done while declining to endorse a word of the resolution before it.

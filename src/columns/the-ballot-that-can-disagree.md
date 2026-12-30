@@ -2,6 +2,8 @@ Title: The Ballot That Can Disagree
 
 Date: 2 November 2026
 
+Topic: Public institutions
+
 Summary: The American midterm elections provide an occasion to examine a valuable principle of electoral technology: an effective independent audit should be capable of detecting a wrong result. That requires evidence which does not merely repeat a computer’s original conclusion.
 
 The most reassuring property of an electronic vote-counting machine is one that the machine itself cannot possess. If a fault in its software causes the wrong contestant to be declared the winner, the election should have produced evidence independently of the faulty software from which the correct winner can still be established.

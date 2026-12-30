@@ -8,7 +8,21 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta property="og:title" content="The Price of Leaving in February | Emmanuel Adediran, PhD">
 <meta property="og:description" content="Seasonal discounts are particularly attractive when they promise a year of inexpensive entertainment or software. The practical difficulty of ending a recurring subscription, however, is an important part of the price and deserves comparable visibility before purchase.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23232f86'/%3E%3Cpath d='M3 20 9 10h14l6 10z' fill='%23e0683c'/%3E%3Cpath d='M6 20h20v7H6z' fill='%23fff'/%3E%3C/svg%3E">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://emmaadediran.vercel.app/column-the-price-of-leaving-in-february.html">
+<meta property="og:site_name" content="Emmanuel Adediran">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://emmaadediran.vercel.app/images/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Illustration of Ibadan: terracotta roofs over the hills, with Mapo Hall and Cocoa House">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="article:published_time" content="2026-11-30">
+<link rel="canonical" href="https://emmaadediran.vercel.app/column-the-price-of-leaving-in-february.html">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23232f86'/%3E%3Cpath d='M3 20 9 10h14l6 10z' fill='%23e0683c'/%3E%3Cpath d='M6 20h20v7H6z' fill='%23fff'/%3E%3C/svg%3E" type="image/svg+xml">
+<link rel="apple-touch-icon" href="images/touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="The Adediran Perspective" href="feed.xml">
 <link rel="preload" href="fonts/rethink-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 <link rel="modulepreload" href="js/services/draw.js">
@@ -19,6 +33,8 @@
 <link rel="modulepreload" href="js/hooks/use-copy.js">
 <link rel="modulepreload" href="js/hooks/use-figures.js">
 <link rel="modulepreload" href="js/hooks/use-filter.js">
+<link rel="modulepreload" href="js/hooks/use-finder.js">
+<link rel="modulepreload" href="js/hooks/use-mail.js">
 <link rel="modulepreload" href="js/hooks/use-menu.js">
 <link rel="modulepreload" href="js/hooks/use-old-links.js">
 <link rel="modulepreload" href="js/hooks/use-scene.js">
@@ -29,7 +45,7 @@
 <header class="bar"><div class="pad">
 <a class="home" href="index.html">Emmanuel Adediran</a>
 <button type="button" id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
-<nav id="nav" aria-label="Main"><a href="research.html">Research</a><a href="teaching.html">Teaching</a><a href="publications.html">Publications</a><a href="columns.html" aria-current="page">Columns</a><a href="products.html">Products</a><a href="service.html">Service</a><a href="career.html">Career</a><a href="#contact">Contact</a></nav>
+<nav id="nav" aria-label="Main"><a href="research.html">Research</a><a href="teaching.html">Teaching</a><a href="publications.html">Publications</a><a href="columns.html" aria-current="page">Columns</a><a href="products.html">Products</a><a href="service.html">Service</a><a href="career.html">Career</a><a href="contact.html">Contact</a></nav>
 </div></header>
 <main>
 <div class="hero mini" id="top">
@@ -37,7 +53,7 @@
 <div class="title long pad"><h1>The Price of Leaving in February</h1></div>
 <div class="band pad" id="content">
 <article class="article">
-<p class="soft">The Adediran Perspective · <time datetime="2026-11-30">30 November 2026</time> · <span>5 min read</span></p>
+<p class="soft">The Adediran Perspective · <time datetime="2026-11-30">30 November 2026</time> · <span>5 min read</span> · <a href="columns.html#work-and-money">Work and money</a></p>
 <p>A customer who joins an online service during the November sales may discover the true value of the offer several months later. By February, there may be fewer opportunities to use it, a better service may have appeared, or the household may simply have decided to spend its money elsewhere. The usefulness of the original bargain will depend partly on how readily the customer can bring the financial commitment to an end.</p>
 <p>The distinction matters because a conventional price comparison describes the terms on which people enter into transactions. The cost of leaving an arrangement can receive considerably less attention. Two competing online services might charge the same amount each month and offer broadly equivalent features, while imposing very different demands on a customer who no longer wants to use them.</p>
 <p>There is substantial evidence that the renewal arrangements associated with subscriptions can affect the financial performance of the businesses selling them. In a working paper issued by the National Bureau of Economic Research in 2023, economists Liran Einav, Benjamin Klopack and Neale Mahoney investigated cancellations associated with payment-card replacement. Replacing a card occasioned an active renewal decision for subscriptions in their study. The probability of cancellation increased markedly when customers encountered this occasion for a fresh decision.</p>
@@ -60,12 +76,12 @@
 <details class="sources"><summary>Sources and limits</summary><div><ul><li><a href="https://www.nber.org/papers/w31547">Einav, Klopack and Mahoney, Selling Subscriptions</a>, August 2023. Identifies cancellation increases when payment cards are replaced.</li><li><a href="https://www.ftc.gov/news-events/news/press-releases/2024/07/ftc-icpen-gpen-announce-results-review-use-dark-patterns-affecting-subscription-services-privacy">FTC, ICPEN and GPEN subscription review announcement</a>, July 2024. Reports 642 sites surveyed and limitations of the review.</li><li><a href="https://media.ca8.uscourts.gov/opndir/25/07/243137P.pdf#page=1">US Court of Appeals for the Eighth Circuit, Custom Communications v FTC</a>, 8 July 2025. Original judicial decision on the FTC rule.</li><li><a href="https://www.ftc.gov/policy/public-comments/revision-negative-option-rule-withdrawal-cars-rule-removal-non-compete-rule-conform-these-rules-0">FTC revision conforming the Negative Option Rule to court decision</a>, 11 February 2026. Confirms restoration of prior regulatory text.</li><li><a href="https://www.ftc.gov/policy/public-comments/rule-concerning-use-prenotification-negative-option-plans-2">FTC public comment on Negative Option Rule</a>, 12 March 2026. Confirms renewed consideration of amendments.</li><li><a href="https://www.ftc.gov/news-events/news/press-releases/2025/09/ftc-secures-historic-25-billion-settlement-against-amazon">FTC Amazon settlement announcement</a>, 25 September 2025. Describes resolution of enrolment and cancellation allegations.</li><li><a href="https://www.gov.uk/government/news/consumers-to-save-around-400-million-every-year-from-government-crackdown-on-costly-subscription-traps">UK Department for Business and Trade subscription proposals</a>, 2 April 2026. Describes planned consumer protections.</li><li><a href="https://www.pinsentmasons.com/en-gb/out-law/news/uk-issues-draft-consumer-subscription-rules-amidst-active-cma-enforcement">Pinsent Masons, UK draft subscription rules</a>, 30 October 2026. Confirms draft status and intended commencement.</li><li><a href="https://www.oecd.org/en/publications/dark-commercial-patterns_44f5e846-en.html?trk=public_post_comment-text">OECD Dark Commercial Patterns</a>, 26 October 2022. Provides conceptual evidence base on online interface practices.</li></ul>
 <p>UK implementing rules remained in process on the column date; the NBER study is context-specific and model-dependent.</p></div></details>
 </article>
-<div class="after"><p><a class="go" href="mailto:adediran.emmanuel@lcu.edu.ng?subject=Re%3A%20The%20Price%20of%20Leaving%20in%20February">Reply by email</a></p>
+<div class="after"><p><a class="go" href="contact.html" data-mail="leunamme.narideda gn.ude.ucl" data-subject="Re: The Price of Leaving in February">Reply by email</a></p>
 <h2>More columns</h2>
 <ol class="columns">
-<li><h2><a href="column-what-exactly-are-our-universities-assessing.html">What Exactly Are Our Universities Assessing?</a></h2><p>The growing use of generative artificial intelligence in higher education exposes a longstanding weakness in academic assessment. Universities must reconsider the evidence upon which they award marks, certify competence and confer degrees.</p><p class="soft"><time datetime="2026-12-07">7 December 2026</time> · <span>6 min read</span></p></li>
-<li><h2><a href="column-give-the-pupil-a-second-opinion.html">Give the Pupil a Second Opinion</a></h2><p>World Philosophy Day offers an opportunity to reconsider what reasoning exercises in schools should achieve. The ability to change a defensible judgement in response to evidence deserves attention alongside the confidence to present an original opinion.</p><p class="soft"><time datetime="2026-11-23">23 November 2026</time> · <span>5 min read</span></p></li>
-<li><h2><a href="column-the-climate-project-has-a-third-year.html">The Climate Project Has a Third Year</a></h2><p>Climate adaptation finance remains far short of developing countries’ needs. The negotiations in Antalya should also recognise that a completed project is only the beginning of a continuing obligation to maintain and assess the protection it provides.</p><p class="soft"><time datetime="2026-11-16">16 November 2026</time> · <span>5 min read</span></p></li>
+<li data-topic="education"><h2><a href="column-what-exactly-are-our-universities-assessing.html">What Exactly Are Our Universities Assessing?</a></h2><p>The growing use of generative artificial intelligence in higher education exposes a longstanding weakness in academic assessment. Universities must reconsider the evidence upon which they award marks, certify competence and confer degrees.</p><p class="soft"><time datetime="2026-12-07">7 December 2026</time> · <span>6 min read</span> · <a href="columns.html#education">Education</a></p></li>
+<li data-topic="education"><h2><a href="column-give-the-pupil-a-second-opinion.html">Give the Pupil a Second Opinion</a></h2><p>World Philosophy Day offers an opportunity to reconsider what reasoning exercises in schools should achieve. The ability to change a defensible judgement in response to evidence deserves attention alongside the confidence to present an original opinion.</p><p class="soft"><time datetime="2026-11-23">23 November 2026</time> · <span>5 min read</span> · <a href="columns.html#education">Education</a></p></li>
+<li data-topic="environment"><h2><a href="column-the-climate-project-has-a-third-year.html">The Climate Project Has a Third Year</a></h2><p>Climate adaptation finance remains far short of developing countries’ needs. The negotiations in Antalya should also recognise that a completed project is only the beginning of a continuing obligation to maintain and assess the protection it provides.</p><p class="soft"><time datetime="2026-11-16">16 November 2026</time> · <span>5 min read</span> · <a href="columns.html#environment">Environment</a></p></li>
 </ol>
 <p><a class="go" href="columns.html">All columns</a></p></div>
 </div>
@@ -73,8 +89,8 @@
 </main>
 <footer id="contact">
 <div class="in pad"><h2>Let’s work on something together</h2>
-<p class="lead">Write to me about research collaboration, supervision, training or a product idea.</p>
-<a class="mail" href="mailto:adediran.emmanuel@lcu.edu.ng">adediran.emmanuel@lcu.edu.ng</a>
+<p class="lead">Write to me about research collaboration, supervision, a talk or a product idea. <a href="contact.html">What to put in your message</a></p>
+<a class="mail" href="contact.html" data-mail="leunamme.narideda gn.ude.ucl" data-show>adediran.emmanuel at lcu.edu.ng</a>
 <button type="button" class="btn" id="copy" aria-live="polite">Copy address</button>
 <div class="links"><a href="https://scholar.google.com/citations?hl=en&amp;user=i-OIwjIAAAAJ">Google Scholar</a><a href="https://orcid.org/0000-0002-4064-4607">ORCID</a><a href="https://www.researchgate.net/profile/Emmanuel-Adediran-5">ResearchGate</a><a href="https://www.linkedin.com/in/emmanuel-adediran-162160100">LinkedIn</a><a href="https://github.com/phictor">GitHub</a><a href="#top">Back to top</a></div>
 <p class="legal"><span>Dr Emmanuel Adebowale Adediran, Department of Software Engineering, Lead City University, Ibadan, Nigeria</span> <span>Convener, Centre for Technology, Innovation and Advanced Research Development (CTIARD)</span> <span>© 2026 Emmanuel Adediran</span> <a href="privacy.html">Privacy, terms and accessibility</a></p></div>

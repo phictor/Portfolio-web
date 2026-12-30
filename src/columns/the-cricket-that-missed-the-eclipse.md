@@ -2,6 +2,8 @@ Title: The Cricket That Missed the Eclipse
 
 Date: 8 April 2024
 
+Topic: Research
+
 Summary: An eclipse gives amateur scientists a few minutes of darkness. Their best evidence may be the ordinary daylight they record on either side.
 
 Two scientists have given the American public deliciously different reasons to listen for crickets this afternoon. Brent Pease of Southern Illinois University wonders whether, as the Moon blots out the Sun, the insects will take the gathering darkness for twilight and start to sing. Marc Branham, an entomologist at the University of Florida, recalls an eclipse during which the crickets already singing fell silent.

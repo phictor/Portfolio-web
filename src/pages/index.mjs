@@ -1,4 +1,5 @@
 import { clock } from '../components/layout.mjs';
+import { cards } from '../components/cards.mjs';
 import { link } from '../components/text.mjs';
 import { papers } from '../content/papers.mjs';
 import { courseCount } from '../content/courses.mjs';
@@ -7,15 +8,30 @@ import { columns } from '../content/columns.mjs';
 
 const years = papers.map(p => p.year);
 
-/* One link for each page: [address, title, text]. */
+/* The three main ways in. */
+const paths = [
+  {
+    kind: 'For researchers', title: link('Papers, data and results', 'research.html'),
+    text: 'BugsplorerPy found 80.1% of faulty lines in the riskiest 20% of the code, in a time-based evaluation. Each project comes with its limits.',
+    links: [link('See the research', 'research.html'), link(`Browse ${papers.length} publications, ${Math.min(...years)}–${Math.max(...years)}`, 'publications.html')]
+  },
+  {
+    kind: 'For students', title: link('Supervision and teaching', 'teaching.html'),
+    text: `Research supervision from undergraduate to doctoral level, three laboratory exercises to download, and ${courseCount} course codes across computing.`,
+    links: [link('See what I supervise', 'teaching.html#research-supervision'), link('Get the lab exercises', 'teaching.html')]
+  },
+  {
+    kind: 'For organisations and software teams', title: link('Products, talks and collaboration', 'products.html'),
+    text: 'Provenir scores how far an AI-assisted software change can be trusted. Bytechain turns research on code and AI into software people can use.',
+    links: [link('See the products', 'products.html'), link('Invite me to speak, or work with me', 'contact.html')]
+  }
+];
+
+/* The rest: [address, title, text]. */
 const doors = [
-  ['research.html', 'Research', 'BugsplorerPy achieved 80.1% defect recall within the highest-risk 20% of code lines in a time-based evaluation.'],
-  ['publications.html', 'Publications', `${papers.length} scholarly outputs across journal articles, conference papers, preprints and research publications, ${Math.min(...years)}–${Math.max(...years)}.`],
-  ['products.html', 'Products and companies', 'Provenir, AI agents for documents, AgriSense, EA Hub and Bytechain.'],
-  ['teaching.html', 'Teaching and supervision', `${courseCount} undergraduate and postgraduate course codes across computing, with sample laboratory exercises.`],
+  ...(columns.length ? [['columns.html', column.name, `Latest column: ${columns[0].title}`]] : []),
   ['service.html', 'Leadership and service', 'Convener of CTIARD, journal founder and faculty service.'],
-  ['career.html', 'Education and career', 'PhD in Software Engineering, 2025. Lecturer since 2021.'],
-  ...(columns.length ? [['columns.html', column.name, `Latest column: ${columns[0].title}`]] : [])
+  ['career.html', 'Education and career', 'PhD in Software Engineering, 2025. Lecturer since 2021.']
 ];
 
 export default {
@@ -29,12 +45,14 @@ export default {
 <h1><span>Emmanuel</span> <span>Adediran, <small>PhD</small></span></h1>
 <p class="who">Software Engineering Researcher · Lecturer · Technology Entrepreneur</p>
 <p class="lead">I investigate the reliability of AI-assisted software engineering, with particular interests in software fault prediction, automated code verification, trustworthy AI and the evaluation of intelligent systems.</p>
-<div class="acts">${link('See the research', 'research.html', 'btn main')}${link('Get in touch', '#contact', 'btn alt')}${clock}</div>
+<div class="acts">${link('See the research', 'research.html', 'btn main')}${link('Work with me', 'contact.html', 'btn alt')}${clock}</div>
 </div>
 <div class="scene" id="scene" role="img" aria-label="Illustration of Ibadan: terracotta roofs over the hills, with Mapo Hall and Cocoa House"></div>
 </div>
 </div>
-<nav class="doors pad" id="content" aria-label="Sections">
+<section class="paths pad" id="content"><h2>What brings you here?</h2>
+${cards(paths, '', 3)}</section>
+<nav class="doors pad" aria-label="More">
 ${doors.map(([url, title, text]) => `<a href="${url}"><strong>${title}</strong><span>${text}</span></a>`).join('\n')}
 </nav>`
 };

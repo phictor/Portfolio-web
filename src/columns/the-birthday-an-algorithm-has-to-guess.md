@@ -2,6 +2,8 @@ Title: The Birthday an Algorithm Has to Guess
 
 Date: 8 December 2025
 
+Topic: Technology
+
 Summary: Australian social media platforms will soon have to distinguish children under sixteen from older users. Their methods will test whether democratic societies can demand age-appropriate online environments while preserving the privacy and dignity of the people they regulate.
 
 A business that knows a remarkable amount about your social preferences may still have trouble establishing whether you have celebrated your sixteenth birthday. From Wednesday, that distinction will have significant legal consequences for certain social media platforms operating in Australia. The difficulty is not principally a shortage of ingenious software. It is the conversion of an estimate about a human being into a decision about what that person may do.

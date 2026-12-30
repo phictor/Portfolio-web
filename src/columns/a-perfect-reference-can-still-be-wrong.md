@@ -2,6 +2,8 @@ Title: A Perfect Reference Can Still Be Wrong
 
 Date: 1 June 2026
 
+Topic: Research
+
 Summary: Recent investigations have exposed fabricated references in thousands of scientific papers. An important response is to examine what genuine references are actually being asked to establish, and redesign editorial checks around the claims on which a paper depends.
 
 An academic reference can satisfy every test routinely applied to it by a computer and still cause considerable damage to an argument. The title can be correct, the authors can be properly identified, the journal can be a respectable one, and the link can take a reader straight to the document. The difficulty may commence with the second sentence of the abstract.

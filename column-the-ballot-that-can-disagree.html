@@ -8,7 +8,21 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta property="og:title" content="The Ballot That Can Disagree | Emmanuel Adediran, PhD">
 <meta property="og:description" content="The American midterm elections provide an occasion to examine a valuable principle of electoral technology: an effective independent audit should be capable of detecting a wrong result. That requires evidence which does not merely repeat a computer’s original conclusion.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23232f86'/%3E%3Cpath d='M3 20 9 10h14l6 10z' fill='%23e0683c'/%3E%3Cpath d='M6 20h20v7H6z' fill='%23fff'/%3E%3C/svg%3E">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://emmaadediran.vercel.app/column-the-ballot-that-can-disagree.html">
+<meta property="og:site_name" content="Emmanuel Adediran">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://emmaadediran.vercel.app/images/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Illustration of Ibadan: terracotta roofs over the hills, with Mapo Hall and Cocoa House">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="article:published_time" content="2026-11-02">
+<link rel="canonical" href="https://emmaadediran.vercel.app/column-the-ballot-that-can-disagree.html">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23232f86'/%3E%3Cpath d='M3 20 9 10h14l6 10z' fill='%23e0683c'/%3E%3Cpath d='M6 20h20v7H6z' fill='%23fff'/%3E%3C/svg%3E" type="image/svg+xml">
+<link rel="apple-touch-icon" href="images/touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="The Adediran Perspective" href="feed.xml">
 <link rel="preload" href="fonts/rethink-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 <link rel="modulepreload" href="js/services/draw.js">
@@ -19,6 +33,8 @@
 <link rel="modulepreload" href="js/hooks/use-copy.js">
 <link rel="modulepreload" href="js/hooks/use-figures.js">
 <link rel="modulepreload" href="js/hooks/use-filter.js">
+<link rel="modulepreload" href="js/hooks/use-finder.js">
+<link rel="modulepreload" href="js/hooks/use-mail.js">
 <link rel="modulepreload" href="js/hooks/use-menu.js">
 <link rel="modulepreload" href="js/hooks/use-old-links.js">
 <link rel="modulepreload" href="js/hooks/use-scene.js">
@@ -29,7 +45,7 @@
 <header class="bar"><div class="pad">
 <a class="home" href="index.html">Emmanuel Adediran</a>
 <button type="button" id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
-<nav id="nav" aria-label="Main"><a href="research.html">Research</a><a href="teaching.html">Teaching</a><a href="publications.html">Publications</a><a href="columns.html" aria-current="page">Columns</a><a href="products.html">Products</a><a href="service.html">Service</a><a href="career.html">Career</a><a href="#contact">Contact</a></nav>
+<nav id="nav" aria-label="Main"><a href="research.html">Research</a><a href="teaching.html">Teaching</a><a href="publications.html">Publications</a><a href="columns.html" aria-current="page">Columns</a><a href="products.html">Products</a><a href="service.html">Service</a><a href="career.html">Career</a><a href="contact.html">Contact</a></nav>
 </div></header>
 <main>
 <div class="hero mini" id="top">
@@ -37,7 +53,7 @@
 <div class="title long pad"><h1>The Ballot That Can Disagree</h1></div>
 <div class="band pad" id="content">
 <article class="article">
-<p class="soft">The Adediran Perspective · <time datetime="2026-11-02">2 November 2026</time> · <span>5 min read</span></p>
+<p class="soft">The Adediran Perspective · <time datetime="2026-11-02">2 November 2026</time> · <span>5 min read</span> · <a href="columns.html#public-institutions">Public institutions</a></p>
 <p>The most reassuring property of an electronic vote-counting machine is one that the machine itself cannot possess. If a fault in its software causes the wrong contestant to be declared the winner, the election should have produced evidence independently of the faulty software from which the correct winner can still be established.</p>
 <p>Voters across the United States go to the polls tomorrow for the country’s midterm elections. The preparations in thousands of communities offer an opportunity to discuss how electronic technology can contribute to the conduct of an election without becoming the sole source of information about what happened.</p>
 <p>In 2018 the National Academies of Sciences, Engineering and Medicine published a report called Securing the Vote. Two of its recommendations deserve consideration together. The first was to use paper ballots which human beings can read. The second was to develop the practice of post-election auditing based on statistical examination of the paper records. Counting the votes electronically remained compatible with those recommendations.</p>
@@ -59,12 +75,12 @@
 <details class="sources"><summary>Sources and limits</summary><div><ul><li><a href="https://www.fec.gov/resources/cms-content/documents/2026pdates.pdf#page=1">Federal Election Commission · 2026 congressional election dates</a>, 2026. Federal election calendar.</li><li><a href="https://www.nationalacademies.org/news/securing-the-vote-new-report">National Academies · Securing the Vote</a>, 6 September 2018. Paper ballots and risk-limiting audit recommendations.</li><li><a href="https://www.nationalacademies.org/read/25120/chapter/7">National Academies · Ensuring the integrity of elections</a>, 2018. Post-election audit guidance and predetermined risk limit.</li><li><a href="https://www.nist.gov/system/files/documents/2025/03/31/A_Gentle_Introduction_to_Risk-Limiting_Audits.pdf#page=1">Lindeman and Stark · A gentle introduction to risk-limiting audits</a>, 2012. Statistical assurance, sampling and escalation.</li><li><a href="https://www.coloradosos.gov/pubs/newsRoom/pressReleases/2017/PR20171122ElectionAudit.html">Colorado Secretary of State · First statewide audit</a>, 22 November 2017. Completion of first Colorado exercise.</li><li><a href="https://content.govdelivery.com/accounts/COSOS/bulletins/37c36d4">Colorado Secretary of State · 2023 audit</a>, November 2023. Public generation of the basis for ballot selection.</li><li><a href="https://www.ifes.org/sites/default/files/2024-06/Risk%20Limiting%20Audits%20-%20A%20Guide%20for%20Global%20Use%5B91%5D.pdf#page=16">IFES · Risk-limiting audits guide for global use</a>, 2023. Ballot verification, custody and manifest prerequisites.</li><li><a href="https://www.nist.gov/itl/voting/auditing-use-case">NIST · Auditing use case</a>, 2020. Ballot reconciliation and separate election audit aims.</li><li><a href="https://www.eac.gov/sites/default/files/2024-11/Post_Election_Tabulation_Audit_Guide_508.pdf#page=22">US Election Assistance Commission · Post-election tabulation audit guide</a>, 2024. Different post-election audit approaches.</li></ul>
 <p>Audit procedures vary by jurisdiction; the five-per-cent example is a definition under appropriate assumptions, not evidence about a particular contest.</p></div></details>
 </article>
-<div class="after"><p><a class="go" href="mailto:adediran.emmanuel@lcu.edu.ng?subject=Re%3A%20The%20Ballot%20That%20Can%20Disagree">Reply by email</a></p>
+<div class="after"><p><a class="go" href="contact.html" data-mail="leunamme.narideda gn.ude.ucl" data-subject="Re: The Ballot That Can Disagree">Reply by email</a></p>
 <h2>More columns</h2>
 <ol class="columns">
-<li><h2><a href="column-the-hours-an-employer-does-not-buy.html">The Hours an Employer Does Not Buy</a></h2><p>An unpredictable working week imposes costs beyond the hours an employee actually works. Evidence from retail scheduling experiments suggests that organisations can often improve both operating performance and the lives of their staff by designing for predictability.</p><p class="soft"><time datetime="2026-11-09">9 November 2026</time> · <span>5 min read</span></p></li>
-<li><h2><a href="column-save-the-means-of-listening.html">Save the Means of Listening</a></h2><p>Audiovisual archives can retain every digital file and still lose the ability to present their contents faithfully. The approaching international day of audiovisual heritage offers a reason to establish clear, practical preservation obligations before valuable recordings enter a collection.</p><p class="soft"><time datetime="2026-10-26">26 October 2026</time> · <span>5 min read</span></p></li>
-<li><h2><a href="column-the-power-station-for-an-unbuilt-computer.html">The Power Station for an Unbuilt Computer</a></h2><p>Demand for artificial intelligence is reshaping electricity infrastructure, but building the infrastructure ahead of actual demand creates financial risks. Communities should examine who will pay if the anticipated customers arrive late, use less power or never arrive.</p><p class="soft"><time datetime="2026-10-19">19 October 2026</time> · <span>5 min read</span></p></li>
+<li data-topic="work-and-money"><h2><a href="column-the-hours-an-employer-does-not-buy.html">The Hours an Employer Does Not Buy</a></h2><p>An unpredictable working week imposes costs beyond the hours an employee actually works. Evidence from retail scheduling experiments suggests that organisations can often improve both operating performance and the lives of their staff by designing for predictability.</p><p class="soft"><time datetime="2026-11-09">9 November 2026</time> · <span>5 min read</span> · <a href="columns.html#work-and-money">Work and money</a></p></li>
+<li data-topic="culture-and-sport"><h2><a href="column-save-the-means-of-listening.html">Save the Means of Listening</a></h2><p>Audiovisual archives can retain every digital file and still lose the ability to present their contents faithfully. The approaching international day of audiovisual heritage offers a reason to establish clear, practical preservation obligations before valuable recordings enter a collection.</p><p class="soft"><time datetime="2026-10-26">26 October 2026</time> · <span>5 min read</span> · <a href="columns.html#culture-and-sport">Culture and sport</a></p></li>
+<li data-topic="technology"><h2><a href="column-the-power-station-for-an-unbuilt-computer.html">The Power Station for an Unbuilt Computer</a></h2><p>Demand for artificial intelligence is reshaping electricity infrastructure, but building the infrastructure ahead of actual demand creates financial risks. Communities should examine who will pay if the anticipated customers arrive late, use less power or never arrive.</p><p class="soft"><time datetime="2026-10-19">19 October 2026</time> · <span>5 min read</span> · <a href="columns.html#technology">Technology</a></p></li>
 </ol>
 <p><a class="go" href="columns.html">All columns</a></p></div>
 </div>
@@ -72,8 +88,8 @@
 </main>
 <footer id="contact">
 <div class="in pad"><h2>Let’s work on something together</h2>
-<p class="lead">Write to me about research collaboration, supervision, training or a product idea.</p>
-<a class="mail" href="mailto:adediran.emmanuel@lcu.edu.ng">adediran.emmanuel@lcu.edu.ng</a>
+<p class="lead">Write to me about research collaboration, supervision, a talk or a product idea. <a href="contact.html">What to put in your message</a></p>
+<a class="mail" href="contact.html" data-mail="leunamme.narideda gn.ude.ucl" data-show>adediran.emmanuel at lcu.edu.ng</a>
 <button type="button" class="btn" id="copy" aria-live="polite">Copy address</button>
 <div class="links"><a href="https://scholar.google.com/citations?hl=en&amp;user=i-OIwjIAAAAJ">Google Scholar</a><a href="https://orcid.org/0000-0002-4064-4607">ORCID</a><a href="https://www.researchgate.net/profile/Emmanuel-Adediran-5">ResearchGate</a><a href="https://www.linkedin.com/in/emmanuel-adediran-162160100">LinkedIn</a><a href="https://github.com/phictor">GitHub</a><a href="#top">Back to top</a></div>
 <p class="legal"><span>Dr Emmanuel Adebowale Adediran, Department of Software Engineering, Lead City University, Ibadan, Nigeria</span> <span>Convener, Centre for Technology, Innovation and Advanced Research Development (CTIARD)</span> <span>© 2026 Emmanuel Adediran</span> <a href="privacy.html">Privacy, terms and accessibility</a></p></div>

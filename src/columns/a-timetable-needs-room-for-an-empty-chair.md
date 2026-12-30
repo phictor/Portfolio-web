@@ -2,6 +2,8 @@ Title: A Timetable Needs Room for an Empty Chair
 
 Date: 5 October 2026
 
+Topic: Education
+
 Summary: Counting teachers employed by a school reveals remarkably little about whether lessons continue when somebody is away. On World Teachers’ Day, there is a case for treating replacement capacity as an educational resource in its own right.
 
 A school head can return an impressive staffing report on Friday afternoon and face an impossible timetable on Monday morning. Every permanent teaching post may be filled. A mathematics teacher has fallen ill; another member of the department is attending an essential training course. A colleague will have to take the mathematics class, abandon another responsibility or find an arrangement for the pupils that offers rather less education than they were expecting.

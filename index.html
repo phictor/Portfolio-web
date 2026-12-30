@@ -9,7 +9,20 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta property="og:title" content="Emmanuel Adediran, PhD">
 <meta property="og:description" content="Software Engineering Researcher, Lecturer and Technology Entrepreneur in Ibadan, Nigeria.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23232f86'/%3E%3Cpath d='M3 20 9 10h14l6 10z' fill='%23e0683c'/%3E%3Cpath d='M6 20h20v7H6z' fill='%23fff'/%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://emmaadediran.vercel.app/">
+<meta property="og:site_name" content="Emmanuel Adediran">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://emmaadediran.vercel.app/images/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Illustration of Ibadan: terracotta roofs over the hills, with Mapo Hall and Cocoa House">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://emmaadediran.vercel.app/">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23232f86'/%3E%3Cpath d='M3 20 9 10h14l6 10z' fill='%23e0683c'/%3E%3Cpath d='M6 20h20v7H6z' fill='%23fff'/%3E%3C/svg%3E" type="image/svg+xml">
+<link rel="apple-touch-icon" href="images/touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="The Adediran Perspective" href="feed.xml">
 <link rel="preload" href="fonts/rethink-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 <link rel="modulepreload" href="js/services/draw.js">
@@ -20,18 +33,20 @@
 <link rel="modulepreload" href="js/hooks/use-copy.js">
 <link rel="modulepreload" href="js/hooks/use-figures.js">
 <link rel="modulepreload" href="js/hooks/use-filter.js">
+<link rel="modulepreload" href="js/hooks/use-finder.js">
+<link rel="modulepreload" href="js/hooks/use-mail.js">
 <link rel="modulepreload" href="js/hooks/use-menu.js">
 <link rel="modulepreload" href="js/hooks/use-old-links.js">
 <link rel="modulepreload" href="js/hooks/use-scene.js">
 <link rel="modulepreload" href="js/hooks/use-swipe.js">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Emmanuel Adebowale Adediran","honorificPrefix":"Dr","jobTitle":["Lecturer","Convener, CTIARD"],"worksFor":{"@type":"CollegeOrUniversity","name":"Lead City University"},"sameAs":["https://scholar.google.com/citations?user=i-OIwjIAAAAJ","https://orcid.org/0000-0002-4064-4607","https://www.researchgate.net/profile/Emmanuel-Adediran-5","https://www.linkedin.com/in/emmanuel-adediran-162160100","https://github.com/phictor"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Emmanuel Adebowale Adediran","url":"https://emmaadediran.vercel.app/","honorificPrefix":"Dr","jobTitle":["Lecturer","Convener, CTIARD"],"worksFor":{"@type":"CollegeOrUniversity","name":"Lead City University"},"sameAs":["https://scholar.google.com/citations?user=i-OIwjIAAAAJ","https://orcid.org/0000-0002-4064-4607","https://www.researchgate.net/profile/Emmanuel-Adediran-5","https://www.linkedin.com/in/emmanuel-adediran-162160100","https://github.com/phictor"]}</script>
 </head>
 <body>
 <a class="skip" href="#content">Skip to content</a>
 <header class="bar"><div class="pad">
 <a class="home" href="index.html">Emmanuel Adediran</a>
 <button type="button" id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
-<nav id="nav" aria-label="Main"><a href="research.html">Research</a><a href="teaching.html">Teaching</a><a href="publications.html">Publications</a><a href="columns.html">Columns</a><a href="products.html">Products</a><a href="service.html">Service</a><a href="career.html">Career</a><a href="#contact">Contact</a></nav>
+<nav id="nav" aria-label="Main"><a href="research.html">Research</a><a href="teaching.html">Teaching</a><a href="publications.html">Publications</a><a href="columns.html">Columns</a><a href="products.html">Products</a><a href="service.html">Service</a><a href="career.html">Career</a><a href="contact.html">Contact</a></nav>
 </div></header>
 <main>
 <div class="film">
@@ -40,25 +55,27 @@
 <h1><span>Emmanuel</span> <span>Adediran, <small>PhD</small></span></h1>
 <p class="who">Software Engineering Researcher · Lecturer · Technology Entrepreneur</p>
 <p class="lead">I investigate the reliability of AI-assisted software engineering, with particular interests in software fault prediction, automated code verification, trustworthy AI and the evaluation of intelligent systems.</p>
-<div class="acts"><a class="btn main" href="research.html">See the research</a><a class="btn alt" href="#contact">Get in touch</a><button type="button" id="clock" title="Change the light">Ibadan</button></div>
+<div class="acts"><a class="btn main" href="research.html">See the research</a><a class="btn alt" href="contact.html">Work with me</a><button type="button" id="clock" title="Change the light">Ibadan</button></div>
 </div>
 <div class="scene" id="scene" role="img" aria-label="Illustration of Ibadan: terracotta roofs over the hills, with Mapo Hall and Cocoa House"></div>
 </div>
 </div>
-<nav class="doors pad" id="content" aria-label="Sections">
-<a href="research.html"><strong>Research</strong><span>BugsplorerPy achieved 80.1% defect recall within the highest-risk 20% of code lines in a time-based evaluation.</span></a>
-<a href="publications.html"><strong>Publications</strong><span>22 scholarly outputs across journal articles, conference papers, preprints and research publications, 2022–2026.</span></a>
-<a href="products.html"><strong>Products and companies</strong><span>Provenir, AI agents for documents, AgriSense, EA Hub and Bytechain.</span></a>
-<a href="teaching.html"><strong>Teaching and supervision</strong><span>50 undergraduate and postgraduate course codes across computing, with sample laboratory exercises.</span></a>
+<section class="paths pad" id="content"><h2>What brings you here?</h2>
+<ul class="cards">
+<li><p class="kind">For researchers</p><h3><a href="research.html">Papers, data and results</a></h3><p>BugsplorerPy found 80.1% of faulty lines in the riskiest 20% of the code, in a time-based evaluation. Each project comes with its limits.</p><p class="ways"><a href="research.html">See the research</a> <a href="publications.html">Browse 22 publications, 2022–2026</a></p></li>
+<li><p class="kind">For students</p><h3><a href="teaching.html">Supervision and teaching</a></h3><p>Research supervision from undergraduate to doctoral level, three laboratory exercises to download, and 50 course codes across computing.</p><p class="ways"><a href="teaching.html#research-supervision">See what I supervise</a> <a href="teaching.html">Get the lab exercises</a></p></li>
+<li><p class="kind">For organisations and software teams</p><h3><a href="products.html">Products, talks and collaboration</a></h3><p>Provenir scores how far an AI-assisted software change can be trusted. Bytechain turns research on code and AI into software people can use.</p><p class="ways"><a href="products.html">See the products</a> <a href="contact.html">Invite me to speak, or work with me</a></p></li>
+</ul></section>
+<nav class="doors pad" aria-label="More">
+<a href="columns.html"><strong>The Adediran Perspective</strong><span>Latest column: The Missing Column in Our Annual Reports</span></a>
 <a href="service.html"><strong>Leadership and service</strong><span>Convener of CTIARD, journal founder and faculty service.</span></a>
 <a href="career.html"><strong>Education and career</strong><span>PhD in Software Engineering, 2025. Lecturer since 2021.</span></a>
-<a href="columns.html"><strong>The Adediran Perspective</strong><span>Latest column: The Missing Column in Our Annual Reports</span></a>
 </nav>
 </main>
 <footer id="contact">
 <div class="in pad"><h2>Let’s work on something together</h2>
-<p class="lead">Write to me about research collaboration, supervision, training or a product idea.</p>
-<a class="mail" href="mailto:adediran.emmanuel@lcu.edu.ng">adediran.emmanuel@lcu.edu.ng</a>
+<p class="lead">Write to me about research collaboration, supervision, a talk or a product idea. <a href="contact.html">What to put in your message</a></p>
+<a class="mail" href="contact.html" data-mail="leunamme.narideda gn.ude.ucl" data-show>adediran.emmanuel at lcu.edu.ng</a>
 <button type="button" class="btn" id="copy" aria-live="polite">Copy address</button>
 <div class="links"><a href="https://scholar.google.com/citations?hl=en&amp;user=i-OIwjIAAAAJ">Google Scholar</a><a href="https://orcid.org/0000-0002-4064-4607">ORCID</a><a href="https://www.researchgate.net/profile/Emmanuel-Adediran-5">ResearchGate</a><a href="https://www.linkedin.com/in/emmanuel-adediran-162160100">LinkedIn</a><a href="https://github.com/phictor">GitHub</a><a href="#top">Back to top</a></div>
 <p class="legal"><span>Dr Emmanuel Adebowale Adediran, Department of Software Engineering, Lead City University, Ibadan, Nigeria</span> <span>Convener, Centre for Technology, Innovation and Advanced Research Development (CTIARD)</span> <span>© 2026 Emmanuel Adediran</span> <a href="privacy.html">Privacy, terms and accessibility</a></p></div>

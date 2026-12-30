@@ -8,7 +8,21 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta property="og:title" content="Keep the Clock Running After the Fall | Emmanuel Adediran">
 <meta property="og:description" content="At Beijing’s robot games a handler could lift a fallen runner while the clock kept running. Buyers of robots should count the helper’s minutes too.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23232f86'/%3E%3Cpath d='M3 20 9 10h14l6 10z' fill='%23e0683c'/%3E%3Cpath d='M6 20h20v7H6z' fill='%23fff'/%3E%3C/svg%3E">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://emmaadediran.vercel.app/column-keep-the-clock-running-after-the-fall.html">
+<meta property="og:site_name" content="Emmanuel Adediran">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://emmaadediran.vercel.app/images/share-before-phd.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Illustration of Ibadan: terracotta roofs over the hills, with Mapo Hall and Cocoa House">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="article:published_time" content="2025-08-18">
+<link rel="canonical" href="https://emmaadediran.vercel.app/column-keep-the-clock-running-after-the-fall.html">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23232f86'/%3E%3Cpath d='M3 20 9 10h14l6 10z' fill='%23e0683c'/%3E%3Cpath d='M6 20h20v7H6z' fill='%23fff'/%3E%3C/svg%3E" type="image/svg+xml">
+<link rel="apple-touch-icon" href="images/touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="The Adediran Perspective" href="feed.xml">
 <link rel="preload" href="fonts/rethink-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 <link rel="modulepreload" href="js/services/draw.js">
@@ -19,6 +33,8 @@
 <link rel="modulepreload" href="js/hooks/use-copy.js">
 <link rel="modulepreload" href="js/hooks/use-figures.js">
 <link rel="modulepreload" href="js/hooks/use-filter.js">
+<link rel="modulepreload" href="js/hooks/use-finder.js">
+<link rel="modulepreload" href="js/hooks/use-mail.js">
 <link rel="modulepreload" href="js/hooks/use-menu.js">
 <link rel="modulepreload" href="js/hooks/use-old-links.js">
 <link rel="modulepreload" href="js/hooks/use-scene.js">
@@ -29,7 +45,7 @@
 <header class="bar"><div class="pad">
 <a class="home" href="index.html">Emmanuel Adediran</a>
 <button type="button" id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
-<nav id="nav" aria-label="Main"><a href="research.html">Research</a><a href="teaching.html">Teaching</a><a href="publications.html">Publications</a><a href="columns.html" aria-current="page">Columns</a><a href="products.html">Products</a><a href="service.html">Service</a><a href="career.html">Career</a><a href="#contact">Contact</a></nav>
+<nav id="nav" aria-label="Main"><a href="research.html">Research</a><a href="teaching.html">Teaching</a><a href="publications.html">Publications</a><a href="columns.html" aria-current="page">Columns</a><a href="products.html">Products</a><a href="service.html">Service</a><a href="career.html">Career</a><a href="contact.html">Contact</a></nav>
 </div></header>
 <main>
 <div class="hero mini" id="top">
@@ -37,7 +53,7 @@
 <div class="title long pad"><h1>Keep the Clock Running After the Fall</h1></div>
 <div class="band pad" id="content">
 <article class="article">
-<p class="soft">The Adediran Perspective · <time datetime="2025-08-18">18 August 2025</time> · <span>4 min read</span></p>
+<p class="soft">The Adediran Perspective · <time datetime="2025-08-18">18 August 2025</time> · <span>4 min read</span> · <a href="columns.html#technology">Technology</a></p>
 <p>In the rules for a running race in Beijing last weekend, there was a provision for what would happen if a competitor fell down and needed to be put back on its feet. A handler could ask the referee for permission to go on to the track. The clock would keep running.</p>
 <p>Nobody who has spent a morning trying to make a new piece of equipment work will regard that last detail as trivial.</p>
 <p>The World Humanoid Robot Games ended yesterday at the National Speed Skating Oval. The programme included football and boxing as well as races. Reuters reported on a runner that collapsed in the 1,500 metres and on the applause for machines that managed to get up without assistance. Xinhua reported a winning time of 21.50 seconds in the 100 metres for Tiangong Ultra. One could spend an enjoyable afternoon debating which performance gave the better indication of progress.</p>
@@ -57,12 +73,12 @@
 <details class="sources"><summary>Sources and limits</summary><div><ul><li><a href="https://english.beijing.gov.cn/latest/news/202506/t20250609_4108567.html">City of Beijing · Games registration announcement</a>, 9 June 2025. Dates, venue and event categories.</li><li><a href="https://www.whrgoc.com/resources/uploads/20250721/1753067255047059923.pdf#page=16">World Humanoid Robot Games · Track rules</a>, July 2025. Referee permission and continued timing during assisted recovery.</li><li><a href="https://www.reuters.com/sports/robots-race-play-football-crash-collapse-chinas-robot-olympics-2025-08-15/">Reuters · Robots race and fall in Beijing</a>, 15 August 2025. Falls in racing and instances of independent recovery.</li><li><a href="https://apnews.com/article/98acfd5ca24cd5fe331af8a7ab51ddec">Associated Press · The human touch at the Games</a>, 17 August 2025. Duration, location and examples of human help.</li><li><a href="https://www.news.cn/tech/20250818/c2411976604144eca2c1b48db5c2293e/c.html">Xinhua · The humanoid 100 metres final</a>, 18 August 2025. The winner and reported winning time.</li><li><a href="https://english.news.cn/20250817/f52c114fecba4127b0317575674e7c8a/c.html">Xinhua · Final day report</a>, 17 August 2025. Conclusion of the Games and the football final.</li><li><a href="https://www.darpa.mil/research/programs/darpa-robotics-challenge-a">DARPA · Robotics Challenge programme archive</a>, 2015 competition, undated page. The goal of human-supervised work in degraded environments.</li><li><a href="https://www.cs.cmu.edu/~cga/drc/ICHR15_0131_FI.pdf#page=3">WPI–CMU team · No Falls, No Resets</a>, 2015. Human-assisted recognition and recovery from a bad step.</li></ul>
 <p>The packing task is hypothetical. Competition reports do not establish industrial reliability.</p></div></details>
 </article>
-<div class="after"><p><a class="go" href="mailto:adediran.emmanuel@lcu.edu.ng?subject=Re%3A%20Keep%20the%20Clock%20Running%20After%20the%20Fall">Reply by email</a></p>
+<div class="after"><p><a class="go" href="contact.html" data-mail="leunamme.narideda gn.ude.ucl" data-subject="Re: Keep the Clock Running After the Fall">Reply by email</a></p>
 <h2>More columns</h2>
 <ol class="columns">
-<li><h2><a href="column-the-show-before-the-show.html">The Show Before the Show</a></h2><p>The Edinburgh Fringe ends today. Artists would gamble more wisely if somebody paid for the rough first showing that comes long before August.</p><p class="soft"><time datetime="2025-08-25">25 August 2025</time> · <span>4 min read</span></p></li>
-<li><h2><a href="column-the-forecast-begins-in-somebody-elses-field.html">The Forecast Begins in Somebody Else’s Field</a></h2><p>Europe wants to rely less on American science. A weather balloon launched far away shows how much independence a forecaster can really have.</p><p class="soft"><time datetime="2025-08-11">11 August 2025</time> · <span>4 min read</span></p></li>
-<li><h2><a href="column-the-other-readers-of-the-helsinki-agreement.html">The Other Readers of the Helsinki Agreement</a></h2><p>Fifty years ago diplomats signed the Helsinki agreement. Some of its closest readers were citizens nobody had invited to the talks.</p><p class="soft"><time datetime="2025-08-04">4 August 2025</time> · <span>4 min read</span></p></li>
+<li data-topic="culture-and-sport"><h2><a href="column-the-show-before-the-show.html">The Show Before the Show</a></h2><p>The Edinburgh Fringe ends today. Artists would gamble more wisely if somebody paid for the rough first showing that comes long before August.</p><p class="soft"><time datetime="2025-08-25">25 August 2025</time> · <span>4 min read</span> · <a href="columns.html#culture-and-sport">Culture and sport</a></p></li>
+<li data-topic="research"><h2><a href="column-the-forecast-begins-in-somebody-elses-field.html">The Forecast Begins in Somebody Else’s Field</a></h2><p>Europe wants to rely less on American science. A weather balloon launched far away shows how much independence a forecaster can really have.</p><p class="soft"><time datetime="2025-08-11">11 August 2025</time> · <span>4 min read</span> · <a href="columns.html#research">Research</a></p></li>
+<li data-topic="public-institutions"><h2><a href="column-the-other-readers-of-the-helsinki-agreement.html">The Other Readers of the Helsinki Agreement</a></h2><p>Fifty years ago diplomats signed the Helsinki agreement. Some of its closest readers were citizens nobody had invited to the talks.</p><p class="soft"><time datetime="2025-08-04">4 August 2025</time> · <span>4 min read</span> · <a href="columns.html#public-institutions">Public institutions</a></p></li>
 </ol>
 <p><a class="go" href="columns.html">All columns</a></p></div>
 </div>
@@ -70,8 +86,8 @@
 </main>
 <footer id="contact">
 <div class="in pad"><h2>Let’s work on something together</h2>
-<p class="lead">Write to me about research collaboration, supervision, training or a product idea.</p>
-<a class="mail" href="mailto:adediran.emmanuel@lcu.edu.ng">adediran.emmanuel@lcu.edu.ng</a>
+<p class="lead">Write to me about research collaboration, supervision, a talk or a product idea. <a href="contact.html">What to put in your message</a></p>
+<a class="mail" href="contact.html" data-mail="leunamme.narideda gn.ude.ucl" data-show>adediran.emmanuel at lcu.edu.ng</a>
 <button type="button" class="btn" id="copy" aria-live="polite">Copy address</button>
 <div class="links"><a href="https://scholar.google.com/citations?hl=en&amp;user=i-OIwjIAAAAJ">Google Scholar</a><a href="https://orcid.org/0000-0002-4064-4607">ORCID</a><a href="https://www.researchgate.net/profile/Emmanuel-Adediran-5">ResearchGate</a><a href="https://www.linkedin.com/in/emmanuel-adediran-162160100">LinkedIn</a><a href="https://github.com/phictor">GitHub</a><a href="#top">Back to top</a></div>
 <p class="legal"><span>Dr Emmanuel Adebowale Adediran, Department of Software Engineering, Lead City University, Ibadan, Nigeria</span> <span>Convener, Centre for Technology, Innovation and Advanced Research Development (CTIARD)</span> <span>© 2026 Emmanuel Adediran</span> <a href="privacy.html">Privacy, terms and accessibility</a></p></div>

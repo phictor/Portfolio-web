@@ -2,6 +2,8 @@ Title: The Most Important Employee in the Office Is on Leave
 
 Date: 21 December 2026
 
+Topic: Work and money
+
 Summary: An organisation that struggles whenever one person goes on leave has mistaken individual competence for institutional capacity.
 
 “Please, can we call her? It will only take five minutes.”

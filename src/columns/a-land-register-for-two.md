@@ -2,6 +2,8 @@ Title: A Land Register for Two
 
 Date: 9 March 2026
 
+Topic: Public institutions
+
 Summary: International Women’s Day provides an occasion to examine who enters the land registry and on whose authority. Evidence from East Africa suggests that the apparently mundane design of registration procedures can make a consequential difference to women’s economic security.
 
 Last year, in the course of examining economic opportunities for women in Nigeria, the World Bank drew attention to an important feature of the country’s land economy. Family inheritance was a major source of farmland managed by men and women alike. Relatively little of the land in the figures it presented had been purchased by the person managing it. We should therefore be wary of discussing the land market as though most holdings had originated in an impersonal commercial transaction.

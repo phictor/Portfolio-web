@@ -8,7 +8,21 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta property="og:title" content="A Rainy-Day Fund Needs a Postman | Emmanuel Adediran, PhD">
 <meta property="og:description" content="Higher oil prices expose the uncomfortable distinction between Nigeria’s public revenues and the expenses of its households. A durable response to economic shocks requires a delivery system that can turn financial resources into timely assistance.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23232f86'/%3E%3Cpath d='M3 20 9 10h14l6 10z' fill='%23e0683c'/%3E%3Cpath d='M6 20h20v7H6z' fill='%23fff'/%3E%3C/svg%3E">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://emmaadediran.vercel.app/column-a-rainy-day-fund-needs-a-postman.html">
+<meta property="og:site_name" content="Emmanuel Adediran">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://emmaadediran.vercel.app/images/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Illustration of Ibadan: terracotta roofs over the hills, with Mapo Hall and Cocoa House">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="article:published_time" content="2026-04-13">
+<link rel="canonical" href="https://emmaadediran.vercel.app/column-a-rainy-day-fund-needs-a-postman.html">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23232f86'/%3E%3Cpath d='M3 20 9 10h14l6 10z' fill='%23e0683c'/%3E%3Cpath d='M6 20h20v7H6z' fill='%23fff'/%3E%3C/svg%3E" type="image/svg+xml">
+<link rel="apple-touch-icon" href="images/touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="The Adediran Perspective" href="feed.xml">
 <link rel="preload" href="fonts/rethink-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 <link rel="modulepreload" href="js/services/draw.js">
@@ -19,6 +33,8 @@
 <link rel="modulepreload" href="js/hooks/use-copy.js">
 <link rel="modulepreload" href="js/hooks/use-figures.js">
 <link rel="modulepreload" href="js/hooks/use-filter.js">
+<link rel="modulepreload" href="js/hooks/use-finder.js">
+<link rel="modulepreload" href="js/hooks/use-mail.js">
 <link rel="modulepreload" href="js/hooks/use-menu.js">
 <link rel="modulepreload" href="js/hooks/use-old-links.js">
 <link rel="modulepreload" href="js/hooks/use-scene.js">
@@ -29,7 +45,7 @@
 <header class="bar"><div class="pad">
 <a class="home" href="index.html">Emmanuel Adediran</a>
 <button type="button" id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
-<nav id="nav" aria-label="Main"><a href="research.html">Research</a><a href="teaching.html">Teaching</a><a href="publications.html">Publications</a><a href="columns.html" aria-current="page">Columns</a><a href="products.html">Products</a><a href="service.html">Service</a><a href="career.html">Career</a><a href="#contact">Contact</a></nav>
+<nav id="nav" aria-label="Main"><a href="research.html">Research</a><a href="teaching.html">Teaching</a><a href="publications.html">Publications</a><a href="columns.html" aria-current="page">Columns</a><a href="products.html">Products</a><a href="service.html">Service</a><a href="career.html">Career</a><a href="contact.html">Contact</a></nav>
 </div></header>
 <main>
 <div class="hero mini" id="top">
@@ -37,7 +53,7 @@
 <div class="title long pad"><h1>A Rainy-Day Fund Needs a Postman</h1></div>
 <div class="band pad" id="content">
 <article class="article">
-<p class="soft">The Adediran Perspective · <time datetime="2026-04-13">13 April 2026</time> · <span>5 min read</span></p>
+<p class="soft">The Adediran Perspective · <time datetime="2026-04-13">13 April 2026</time> · <span>5 min read</span> · <a href="columns.html#public-institutions">Public institutions</a></p>
 <p>In the national accounts of an oil-exporting country, an increase in the international price of crude can be welcome news. In a household that pays for transport, cooking and the goods delivered to its neighbourhood, much the same event can be unwelcome. The fiscal advantages and household disadvantages arise through different channels and arrive at different times. It is possible for both to be considerable without either account being a distortion of economic reality.</p>
 <p>Nigeria’s finance minister, Wale Edun, has drawn attention to these circumstances ahead of this week’s meetings of the International Monetary Fund and World Bank. Higher oil prices can strengthen foreign-exchange earnings while increases in domestic fuel prices put businesses and families under renewed pressure. The shock comes after a difficult period of economic reforms. Last week the World Bank likewise emphasised the importance of providing targeted support to vulnerable Nigerians.</p>
 <p>Much of the ensuing public debate will concern how much money a government should spend and where it should find that money. These are serious questions. A government with additional oil revenue ought to be careful about using uncertain income to finance permanent commitments. But I would add a consideration that is often neglected in discussions of fiscal responsibility. An institution with funds reserved for an emergency may still lack the operational capacity necessary to deliver assistance when an emergency occurs.</p>
@@ -57,12 +73,12 @@
 <details class="sources"><summary>Sources and limits</summary><div><ul><li><a href="https://www.reuters.com/business/energy/nigeria-seeks-imf-world-bank-support-iran-shock-hits-reforms-2026-04-13/">Reuters, Nigeria seeks international support</a>, 13 April 2026. Reports ministerial statement on oil prices, household costs and meetings.</li><li><a href="https://www.worldbank.org/en/news/statement/2026/04/09/world-bank-group-statement-on-the-nigeria-development-update?hl=en-US">World Bank statement on Nigeria Development Update</a>, 9 April 2026. Confirms current emphasis on targeted support and revision of fuel-import recommendation.</li><li><a href="https://www.imf.org/en/news/articles/2026/04/13/sp041326-nigel-clarke-africa-fiscal-forum-13th">IMF African Fiscal Forum remarks</a>, 13 April 2026. Provides fiscal policy context and constraints.</li><li><a href="https://www.worldbank.org/en/news/press-release/2025/10/08/positive-economic-momentum-in-nigeria-now-time-to-bring-home-the-gains">World Bank October Nigeria Development Update announcement</a>, 8 October 2025. Describes macro progress and persistent hardship.</li><li><a href="https://documents1.worldbank.org/curated/en/099100825010038474/pdf/P513192-b0cb6210-6cdc-423f-b0eb-834a44a28494.pdf#page=57">World Bank October 2025 Nigeria Development Update</a>, October 2025. Evaluates transfer programme implementation and benefits.</li><li><a href="https://www.imf.org/-/media/files/publications/cr/2025/english/1ngaea2025001-print-pdf.pdf#page=11">IMF Nigeria 2025 Article IV report</a>, 2025. Documents scale-up progress through March 2025.</li><li><a href="https://www.worldbank.org/en/news/press-release/2021/12/16/nigeria-to-scale-up-delivery-of-social-assistance-to-10-2-million-households">World Bank safety net scale-up financing</a>, 16 December 2021. Establishes existing programme and delivery-system objectives.</li><li><a href="https://www.worldbank.org/en/publication/human-capital/publication/adaptive-social-protection-building-resilience-to-shocks-key-findings">World Bank Adaptive Social Protection report</a>, 2020. Describes preparation of financing, data and institutions.</li><li><a href="https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099209105052527084">Papineni et al., Cash Is Queen, WPS11112</a>, 5 May 2025. Evaluates local entrepreneurship and spillovers.</li></ul>
 <p>Impact of present oil shock is unfolding; individual examples illustrative, working paper findings not necessarily generalisable.</p></div></details>
 </article>
-<div class="after"><p><a class="go" href="mailto:adediran.emmanuel@lcu.edu.ng?subject=Re%3A%20A%20Rainy-Day%20Fund%20Needs%20a%20Postman">Reply by email</a></p>
+<div class="after"><p><a class="go" href="contact.html" data-mail="leunamme.narideda gn.ude.ucl" data-subject="Re: A Rainy-Day Fund Needs a Postman">Reply by email</a></p>
 <h2>More columns</h2>
 <ol class="columns">
-<li><h2><a href="column-every-benchmark-deserves-a-retirement-plan.html">Every Benchmark Deserves a Retirement Plan</a></h2><p>The latest Stanford AI Index describes extraordinary technical progress alongside persistent measurement difficulties. An evaluation that once distinguished capable systems may later cease doing so, creating a responsibility to retire it without erasing the historical record.</p><p class="soft"><time datetime="2026-04-20">20 April 2026</time> · <span>5 min read</span></p></li>
-<li><h2><a href="column-who-will-answer-on-the-moon.html">Who Will Answer on the Moon?</a></h2><p>As Artemis II travels around the Moon, plans for lunar telecommunications invite attention to an overlooked form of exploration. Shared technical standards could determine which nations and institutions participate in future lunar activity without depending upon a single provider.</p><p class="soft"><time datetime="2026-04-06">6 April 2026</time> · <span>5 min read</span></p></li>
-<li><h2><a href="column-the-forest-absent-from-the-database.html">The Forest Absent from the Database</a></h2><p>A worldwide increase in digital biodiversity records need not produce a correspondingly complete picture of nature. African scientific institutions should be equipped to influence which evidence is collected, curated and made available for consequential conservation decisions.</p><p class="soft"><time datetime="2026-03-30">30 March 2026</time> · <span>5 min read</span></p></li>
+<li data-topic="technology"><h2><a href="column-every-benchmark-deserves-a-retirement-plan.html">Every Benchmark Deserves a Retirement Plan</a></h2><p>The latest Stanford AI Index describes extraordinary technical progress alongside persistent measurement difficulties. An evaluation that once distinguished capable systems may later cease doing so, creating a responsibility to retire it without erasing the historical record.</p><p class="soft"><time datetime="2026-04-20">20 April 2026</time> · <span>5 min read</span> · <a href="columns.html#technology">Technology</a></p></li>
+<li data-topic="technology"><h2><a href="column-who-will-answer-on-the-moon.html">Who Will Answer on the Moon?</a></h2><p>As Artemis II travels around the Moon, plans for lunar telecommunications invite attention to an overlooked form of exploration. Shared technical standards could determine which nations and institutions participate in future lunar activity without depending upon a single provider.</p><p class="soft"><time datetime="2026-04-06">6 April 2026</time> · <span>5 min read</span> · <a href="columns.html#technology">Technology</a></p></li>
+<li data-topic="environment"><h2><a href="column-the-forest-absent-from-the-database.html">The Forest Absent from the Database</a></h2><p>A worldwide increase in digital biodiversity records need not produce a correspondingly complete picture of nature. African scientific institutions should be equipped to influence which evidence is collected, curated and made available for consequential conservation decisions.</p><p class="soft"><time datetime="2026-03-30">30 March 2026</time> · <span>5 min read</span> · <a href="columns.html#environment">Environment</a></p></li>
 </ol>
 <p><a class="go" href="columns.html">All columns</a></p></div>
 </div>
@@ -70,8 +86,8 @@
 </main>
 <footer id="contact">
 <div class="in pad"><h2>Let’s work on something together</h2>
-<p class="lead">Write to me about research collaboration, supervision, training or a product idea.</p>
-<a class="mail" href="mailto:adediran.emmanuel@lcu.edu.ng">adediran.emmanuel@lcu.edu.ng</a>
+<p class="lead">Write to me about research collaboration, supervision, a talk or a product idea. <a href="contact.html">What to put in your message</a></p>
+<a class="mail" href="contact.html" data-mail="leunamme.narideda gn.ude.ucl" data-show>adediran.emmanuel at lcu.edu.ng</a>
 <button type="button" class="btn" id="copy" aria-live="polite">Copy address</button>
 <div class="links"><a href="https://scholar.google.com/citations?hl=en&amp;user=i-OIwjIAAAAJ">Google Scholar</a><a href="https://orcid.org/0000-0002-4064-4607">ORCID</a><a href="https://www.researchgate.net/profile/Emmanuel-Adediran-5">ResearchGate</a><a href="https://www.linkedin.com/in/emmanuel-adediran-162160100">LinkedIn</a><a href="https://github.com/phictor">GitHub</a><a href="#top">Back to top</a></div>
 <p class="legal"><span>Dr Emmanuel Adebowale Adediran, Department of Software Engineering, Lead City University, Ibadan, Nigeria</span> <span>Convener, Centre for Technology, Innovation and Advanced Research Development (CTIARD)</span> <span>© 2026 Emmanuel Adediran</span> <a href="privacy.html">Privacy, terms and accessibility</a></p></div>

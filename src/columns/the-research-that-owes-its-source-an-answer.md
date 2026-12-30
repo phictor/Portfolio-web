@@ -2,6 +2,8 @@ Title: The Research That Owes Its Source an Answer
 
 Date: 31 August 2026
 
+Topic: Research
+
 Summary: African Traditional Medicine Day prompts consideration of the relationships through which traditional knowledge becomes scientific evidence. Communities that contribute to an investigation deserve access to its findings and a meaningful role in deciding how their knowledge is used.
 
 Consider a research team investigating a medicinal practice documented among the members of a rural community. Its initial inquiries are promising enough to justify a more rigorous investigation, but the subsequent results provide little support for the researchers’ original expectations. From the perspective of the scientific team, the matter appears largely resolved. The resulting study may receive a modest amount of professional attention. There is, however, another audience for the research. The people whose knowledge made the investigation possible have a considerable interest in understanding what the team has discovered.

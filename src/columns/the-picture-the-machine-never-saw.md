@@ -2,6 +2,8 @@ Title: The Picture the Machine Never Saw
 
 Date: 14 October 2024
 
+Topic: Technology
+
 Summary: A dozen black and white squares are enough to explore an idea behind this year’s physics Nobel, and to see a machine ‘remember’ something it was never shown.
 
 Give a machine three pictures to remember. Test it on each in turn and it remembers them perfectly. Now show it a fourth, which it has never seen in its life. It remembers that one perfectly too.

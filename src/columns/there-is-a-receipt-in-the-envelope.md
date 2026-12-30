@@ -2,6 +2,8 @@ Title: There Is a Receipt in the Envelope
 
 Date: 23 December 2024
 
+Topic: Society
+
 Summary: A Christmas present can oblige someone to keep a thing they dislike. The kindest part of the gift may be the receipt.
 
 A book bought for a friend ought to contain a few words in the purchaser’s handwriting. On reflection, I would put them on a card.

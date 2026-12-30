@@ -2,6 +2,8 @@ Title: A Coffee Has More Votes Than a Refrigerator
 
 Date: 5 January 2026
 
+Topic: Work and money
+
 Summary: Bulgaria’s adoption of the euro offers an opportunity to examine a recurring quarrel between shoppers and statisticians. One counts the money spent on a purchase. The other may remember how often there was occasion to complain about it.
 
 A refrigerator can suffer a spectacular increase in price without giving its owner the slightest offence for several years. A cup of coffee can go up by a few coins and provoke a fresh outbreak of indignation at eight o’clock every morning.

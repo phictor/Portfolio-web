@@ -2,6 +2,8 @@ Title: The Price of Calling Africa Back
 
 Date: 25 May 2026
 
+Topic: Work and money
+
 Summary: Regional roaming agreements can make travel cheaper while leaving the person at home with an expensive decision. A better test of integration would price both directions of an ordinary commercial conversation.
 
 ‘Call me back’ is a serviceable instruction in international economics. It establishes that a conversation is worth having and opens negotiations over which of two people will pay for it.

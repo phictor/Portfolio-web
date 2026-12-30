@@ -2,6 +2,8 @@ Title: The Correspondent Who Lives There
 
 Date: 6 May 2024
 
+Topic: Culture and sport
+
 Summary: When an investigation ends, one reporter flies home and another already lives there. Editors should plan for the second before the work begins.
 
 Manuel Calloquispe has to live in Puerto Maldonado on the day the newspaper comes out.

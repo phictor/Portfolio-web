@@ -2,6 +2,8 @@ Title: One Drain, Three Names and a Missing Link
 
 Date: 29 September 2025
 
+Topic: Public institutions
+
 Summary: A ministry can publish every document a citizen requests and still leave her unable to establish what happened to the money voted for her street. Some of the most valuable public information consists of the connections between records.
 
 A woman living beside an open drain has been given three documents by her government. The first shows that money was voted for drainage in her ward. The second names the successful bidder for the rehabilitation of a road. The third certifies the satisfactory completion of civil works in a district which includes her street.

@@ -2,6 +2,8 @@ Title: DeepSeek and the Price of Knowing How
 
 Date: 3 February 2025
 
+Topic: Technology
+
 Summary: The most instructive line in DeepSeek’s account of its training costs lists what was left out. A rival, a university and a government should read it differently.
 
 Two million seven hundred and eighty-eight thousand, multiplied by two, gives five million five hundred and seventy-six thousand. Almost everyone can do the most disputed piece of arithmetic in artificial intelligence.

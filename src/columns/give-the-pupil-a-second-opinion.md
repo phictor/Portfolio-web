@@ -2,6 +2,8 @@ Title: Give the Pupil a Second Opinion
 
 Date: 23 November 2026
 
+Topic: Education
+
 Summary: World Philosophy Day offers an opportunity to reconsider what reasoning exercises in schools should achieve. The ability to change a defensible judgement in response to evidence deserves attention alongside the confidence to present an original opinion.
 
 Imagine a class discussing whether a school should give every pupil the same amount of reading time. One child argues that equality requires identical arrangements for everyone. A classmate observes that some pupils are still learning the language in which lessons are taught and may need longer to complete a passage. The first child acknowledges the difficulty and modifies the original proposal. An assessment concerned chiefly with the fluency of the two contributions may overlook the most interesting intellectual event in the exchange. Somebody has allowed another person’s reasoning to alter a judgement.

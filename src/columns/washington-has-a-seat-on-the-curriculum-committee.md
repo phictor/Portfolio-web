@@ -2,6 +2,8 @@ Title: Washington Has a Seat on the Curriculum Committee
 
 Date: 6 October 2025
 
+Topic: Education
+
 Summary: An American visa decision may influence what a teenager chooses to study thousands of miles away. Countries hoping to retain skilled workers should pay attention to the people who have yet to decide whether to acquire the skills.
 
 When a rich country makes it harder to recruit a foreign engineer, the immediate beneficiary may be the engineer’s present employer. It will be some years before anybody notices what happened to the mathematics pupil who had been thinking of becoming an engineer.

@@ -8,7 +8,20 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta property="og:title" content="Teaching and supervision | Emmanuel Adediran, PhD">
 <meta property="og:description" content="Undergraduate and postgraduate courses, laboratory exercises, downloadable materials, research supervision, curriculum work and teaching philosophy in software engineering and AI.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23232f86'/%3E%3Cpath d='M3 20 9 10h14l6 10z' fill='%23e0683c'/%3E%3Cpath d='M6 20h20v7H6z' fill='%23fff'/%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://emmaadediran.vercel.app/teaching.html">
+<meta property="og:site_name" content="Emmanuel Adediran">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://emmaadediran.vercel.app/images/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Illustration of Ibadan: terracotta roofs over the hills, with Mapo Hall and Cocoa House">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://emmaadediran.vercel.app/teaching.html">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23232f86'/%3E%3Cpath d='M3 20 9 10h14l6 10z' fill='%23e0683c'/%3E%3Cpath d='M6 20h20v7H6z' fill='%23fff'/%3E%3C/svg%3E" type="image/svg+xml">
+<link rel="apple-touch-icon" href="images/touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="The Adediran Perspective" href="feed.xml">
 <link rel="preload" href="fonts/rethink-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 <link rel="modulepreload" href="js/services/draw.js">
@@ -19,6 +32,8 @@
 <link rel="modulepreload" href="js/hooks/use-copy.js">
 <link rel="modulepreload" href="js/hooks/use-figures.js">
 <link rel="modulepreload" href="js/hooks/use-filter.js">
+<link rel="modulepreload" href="js/hooks/use-finder.js">
+<link rel="modulepreload" href="js/hooks/use-mail.js">
 <link rel="modulepreload" href="js/hooks/use-menu.js">
 <link rel="modulepreload" href="js/hooks/use-old-links.js">
 <link rel="modulepreload" href="js/hooks/use-scene.js">
@@ -29,7 +44,7 @@
 <header class="bar"><div class="pad">
 <a class="home" href="index.html">Emmanuel Adediran</a>
 <button type="button" id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
-<nav id="nav" aria-label="Main"><a href="research.html">Research</a><a href="teaching.html" aria-current="page">Teaching</a><a href="publications.html">Publications</a><a href="columns.html">Columns</a><a href="products.html">Products</a><a href="service.html">Service</a><a href="career.html">Career</a><a href="#contact">Contact</a></nav>
+<nav id="nav" aria-label="Main"><a href="research.html">Research</a><a href="teaching.html" aria-current="page">Teaching</a><a href="publications.html">Publications</a><a href="columns.html">Columns</a><a href="products.html">Products</a><a href="service.html">Service</a><a href="career.html">Career</a><a href="contact.html">Contact</a></nav>
 </div></header>
 <main>
 <div class="hero mini" id="top">
@@ -37,11 +52,27 @@
 <div class="title pad"><h1>Teaching and supervision</h1><p class="lead">I want students to build software, test it, and show that someone else can repeat the result.</p></div>
 <div class="blush band pad" id="content">
 <div class="doc">
-<section><h2>Teaching portfolio</h2><div><p>My teaching at Lead City University spans undergraduate and postgraduate programmes in computer science, software engineering, information technology, information systems and applied computing. My teaching interests include artificial intelligence, software architecture, programming languages, computational methods, mobile application development and empirical software engineering.</p><p>I integrate theoretical foundations with practical implementation, experimental evaluation and reproducible research. My academic responsibilities also include curriculum development, postgraduate supervision, laboratory instruction and assessment design.</p><dl class="glance"><div><dt>University teaching since</dt><dd>2021</dd></div>
-<div><dt>Course codes listed below</dt><dd>50</dd></div>
-<div><dt>Teaching levels</dt><dd>Undergraduate and postgraduate</dd></div>
-<div><dt>Research supervision</dt><dd>Undergraduate, master’s and doctoral</dd></div></dl></div></section>
-<section><h2>Courses</h2><div><p>Open a group to see its courses.</p><div class="groups"><details><summary><span><strong>Computer Science and Artificial Intelligence</strong> <span>First steps in computing, programming in Java and C++, how computers work, and AI.</span> <small>13 courses</small></span></summary>
+<div class="lab"><dl class="glance"><div><dt>University teaching since</dt><dd>2021</dd></div>
+<div><dt>Levels taught</dt><dd>Undergraduate and postgraduate</dd></div>
+<div><dt>Research supervision</dt><dd>Undergraduate, master’s and doctoral</dd></div>
+<div><dt>Free to download</dt><dd>Three laboratory exercises</dd></div></dl>
+<p><strong>Teaching interests:</strong> artificial intelligence, software architecture, programming languages, computational methods, mobile application development and empirical software engineering.</p>
+<h2>Try a laboratory exercise</h2>
+<ul class="cards">
+<li><p class="kind">Laboratory 1</p><h3>Find the faulty line</h3><p>Show a fault with a test before repairing it.</p></li>
+<li><p class="kind">Laboratory 2</p><h3>Does the split change the answer?</h3><p>Compare a random split with a split by time, and explain why a fault predictor scores differently.</p></li>
+<li><p class="kind">Laboratory 3</p><h3>Make a result repeatable</h3><p>Remove every source of chance, then have a classmate reproduce the number from a one-page README.</p></li>
+</ul>
+<p>All three come as one printable sheet with a marking guide, and a Python starter file that needs nothing installed.</p>
+<p class="actions"><a class="go" href="downloads/software-engineering-labs.pdf" download>Download the lab sheet (PDF)</a> <a class="go" href="downloads/labs.py" download>Download the starter code (Python)</a></p></div>
+<section id="research-supervision"><h2>Research supervision</h2><div><p>I supervise undergraduate, master’s and doctoral research, from research methods and experimental evaluation to implementation and thesis writing. Areas I supervise:</p><ul class="ticks">
+<li>Software fault prediction and program analysis</li>
+<li>Verification of AI-written code</li>
+<li>Trustworthy AI and responsible machine learning</li>
+<li>Benchmark design and the evaluation of AI models</li>
+<li>Software testing, architecture and reproducibility</li>
+</ul><p><a class="go" href="contact.html" data-mail="leunamme.narideda gn.ude.ucl" data-subject="Research supervision">Ask about supervision</a></p></div></section>
+<section id="courses"><h2>Courses</h2><div><p>My teaching at Lead City University spans programmes in computer science, software engineering, information technology, information systems and applied computing.</p><details class="catalogue"><summary>See all 50 course codes</summary><div class="groups"><details><summary><span><strong>Computer Science and Artificial Intelligence</strong> <span>First steps in computing, programming in Java and C++, how computers work, and AI.</span> <small>13 courses</small></span></summary>
 <dl class="codes"><div><dt>COS 101</dt><dd>Introduction to Computing Sciences</dd></div>
 <div><dt>COS 111</dt><dd>Problem Solving</dd></div>
 <div><dt>COS 201</dt><dd>Computer Programming I (Java)</dd></div>
@@ -85,7 +116,7 @@
 <div><dt>MTH 112</dt><dd>Calculus</dd></div>
 <div><dt>CSC 404</dt><dd>Computer Simulation and Modelling</dd></div>
 <div><dt>SEN 306</dt><dd>Algorithm and Complexity Analysis</dd></div></dl></details>
-<details><summary><span><strong>Postgraduate Teaching and Research Supervision</strong> <span>Advanced courses in software engineering and computing, and the research I supervise.</span> <small>11 courses</small></span></summary>
+<details><summary><span><strong>Postgraduate Teaching</strong> <span>Advanced courses in software engineering and computing.</span> <small>11 courses</small></span></summary>
 <dl class="codes"><div><dt>CSC 602</dt><dd>Compiler Design</dd></div>
 <div><dt>CSC 612</dt><dd>Computer Architecture and Organisation</dd></div>
 <div><dt>CSC 700</dt><dd>Computational Methods</dd></div>
@@ -96,30 +127,20 @@
 <div><dt>SEN 613</dt><dd>Mobile Application and Development</dd></div>
 <div><dt>SEN 708</dt><dd>Software Engineering</dd></div>
 <div><dt>SEN 808</dt><dd>Software Engineering</dd></div>
-<div><dt>RDG 703</dt><dd>Advanced Computing in Health Sciences</dd></div></dl>
-<div class="more"><h3>Research supervision</h3><p>I supervise undergraduate, master’s and doctoral research, from research methods and experimental evaluation to implementation and thesis writing. Areas I supervise:</p><ul class="ticks">
-<li>Software fault prediction and program analysis</li>
-<li>Verification of AI-written code</li>
-<li>Trustworthy AI and responsible machine learning</li>
-<li>Benchmark design and the evaluation of AI models</li>
-<li>Software testing, architecture and reproducibility</li>
-</ul></div></details></div></div></section>
-<section><h2>Teaching philosophy</h2><div><p>Software engineering is learned by building something, watching it fail and finding out why. So practical work comes early, and an answer counts when the evidence for it is there: a test, a measurement, or steps that a classmate can follow to the same result.</p><p>AI tools make this matter more. Students need to be able to check code they didn’t write.</p></div></section>
-<section><h2>Sample laboratory exercises</h2><div><dl class="duties"><div><dt>Find the faulty line</dt><dd>Show a fault with a test before repairing it.</dd></div>
-<div><dt>Does the split change the answer?</dt><dd>Compare a random split with a split by time, and explain why a fault predictor scores differently.</dd></div>
-<div><dt>Make a result repeatable</dt><dd>Remove every source of chance, then have a classmate reproduce the number from a one-page README.</dd></div></dl></div></section>
-<section><h2>Teaching materials</h2><div><p>The three exercises come as a printable sheet with a marking guide, and a Python starter file that needs nothing installed.</p><p class="actions"><a class="go" href="downloads/software-engineering-labs.pdf" download>Download the lab sheet (PDF)</a> <a class="go" href="downloads/labs.py" download>Download the starter code (Python)</a></p><p>I’m also writing a computing textbook for students across eight faculties.</p></div></section>
-<section><h2>Curriculum development</h2><div><dl class="duties"><div><dt>Course design</dt><dd>Coursework, examinations, laboratory activities and marking rubrics.</dd></div>
+<div><dt>RDG 703</dt><dd>Advanced Computing in Health Sciences</dd></div></dl></details></div></details></div></section>
+<section id="teaching-philosophy"><h2>Teaching philosophy</h2><div><p>Software engineering is learned by building something, watching it fail and finding out why. So practical work comes early, and an answer counts when the evidence for it is there: a test, a measurement, or steps that a classmate can follow to the same result.</p><p>AI tools make this matter more. Students need to be able to check code they didn’t write.</p></div></section>
+<section id="curriculum-development"><h2>Curriculum development</h2><div><dl class="duties"><div><dt>Course design</dt><dd>Coursework, examinations, laboratory activities and marking rubrics.</dd></div>
 <div><dt>Accreditation</dt><dd>Key member of the department’s 2022 accreditation exercise.</dd></div>
-<div><dt>Postgraduate</dt><dd>PGD Coordinator since 2026 for Computer Science, Software Engineering, Cybersecurity and Information Technology.</dd></div></dl></div></section>
+<div><dt>Postgraduate</dt><dd>PGD Coordinator since 2026 for Computer Science, Software Engineering, Cybersecurity and Information Technology.</dd></div>
+<div><dt>Textbook</dt><dd>I’m writing a computing textbook for students across eight faculties.</dd></div></dl></div></section>
 </div>
 </div>
 </div>
 </main>
 <footer id="contact">
 <div class="in pad"><h2>Let’s work on something together</h2>
-<p class="lead">Write to me about research collaboration, supervision, training or a product idea.</p>
-<a class="mail" href="mailto:adediran.emmanuel@lcu.edu.ng">adediran.emmanuel@lcu.edu.ng</a>
+<p class="lead">Write to me about research collaboration, supervision, a talk or a product idea. <a href="contact.html">What to put in your message</a></p>
+<a class="mail" href="contact.html" data-mail="leunamme.narideda gn.ude.ucl" data-show>adediran.emmanuel at lcu.edu.ng</a>
 <button type="button" class="btn" id="copy" aria-live="polite">Copy address</button>
 <div class="links"><a href="https://scholar.google.com/citations?hl=en&amp;user=i-OIwjIAAAAJ">Google Scholar</a><a href="https://orcid.org/0000-0002-4064-4607">ORCID</a><a href="https://www.researchgate.net/profile/Emmanuel-Adediran-5">ResearchGate</a><a href="https://www.linkedin.com/in/emmanuel-adediran-162160100">LinkedIn</a><a href="https://github.com/phictor">GitHub</a><a href="#top">Back to top</a></div>
 <p class="legal"><span>Dr Emmanuel Adebowale Adediran, Department of Software Engineering, Lead City University, Ibadan, Nigeria</span> <span>Convener, Centre for Technology, Innovation and Advanced Research Development (CTIARD)</span> <span>© 2026 Emmanuel Adediran</span> <a href="privacy.html">Privacy, terms and accessibility</a></p></div>

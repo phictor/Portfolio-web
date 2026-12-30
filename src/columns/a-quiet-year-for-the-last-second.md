@@ -2,6 +2,8 @@ Title: A Quiet Year for the Last Second
 
 Date: 30 December 2024
 
+Topic: Technology
+
 Summary: No extra second will be added to the end of 2024. The people who gave us that news in July could teach anyone who sets a midnight deadline.
 
 On 4 July, in Paris, the International Earth Rotation and Reference Systems Service announced that nothing unusual would happen to the last minute of December. Bulletin C, number 68, is a document of exemplary brevity. It gives us nearly six months’ notice that we shall have the usual sixty seconds in which to finish the year.

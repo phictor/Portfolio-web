@@ -8,7 +8,21 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta property="og:title" content="A Camera That Has to Catch Up | Emmanuel Adediran">
 <meta property="og:description" content="The makers of Flow could put a virtual camera anywhere. Their most interesting choice was to let it struggle to keep up with a cat.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23232f86'/%3E%3Cpath d='M3 20 9 10h14l6 10z' fill='%23e0683c'/%3E%3Cpath d='M6 20h20v7H6z' fill='%23fff'/%3E%3C/svg%3E">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://emmaadediran.vercel.app/column-a-camera-that-has-to-catch-up.html">
+<meta property="og:site_name" content="Emmanuel Adediran">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://emmaadediran.vercel.app/images/share-before-phd.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Illustration of Ibadan: terracotta roofs over the hills, with Mapo Hall and Cocoa House">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="article:published_time" content="2025-03-03">
+<link rel="canonical" href="https://emmaadediran.vercel.app/column-a-camera-that-has-to-catch-up.html">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23232f86'/%3E%3Cpath d='M3 20 9 10h14l6 10z' fill='%23e0683c'/%3E%3Cpath d='M6 20h20v7H6z' fill='%23fff'/%3E%3C/svg%3E" type="image/svg+xml">
+<link rel="apple-touch-icon" href="images/touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="The Adediran Perspective" href="feed.xml">
 <link rel="preload" href="fonts/rethink-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 <link rel="modulepreload" href="js/services/draw.js">
@@ -19,6 +33,8 @@
 <link rel="modulepreload" href="js/hooks/use-copy.js">
 <link rel="modulepreload" href="js/hooks/use-figures.js">
 <link rel="modulepreload" href="js/hooks/use-filter.js">
+<link rel="modulepreload" href="js/hooks/use-finder.js">
+<link rel="modulepreload" href="js/hooks/use-mail.js">
 <link rel="modulepreload" href="js/hooks/use-menu.js">
 <link rel="modulepreload" href="js/hooks/use-old-links.js">
 <link rel="modulepreload" href="js/hooks/use-scene.js">
@@ -29,7 +45,7 @@
 <header class="bar"><div class="pad">
 <a class="home" href="index.html">Emmanuel Adediran</a>
 <button type="button" id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
-<nav id="nav" aria-label="Main"><a href="research.html">Research</a><a href="teaching.html">Teaching</a><a href="publications.html">Publications</a><a href="columns.html" aria-current="page">Columns</a><a href="products.html">Products</a><a href="service.html">Service</a><a href="career.html">Career</a><a href="#contact">Contact</a></nav>
+<nav id="nav" aria-label="Main"><a href="research.html">Research</a><a href="teaching.html">Teaching</a><a href="publications.html">Publications</a><a href="columns.html" aria-current="page">Columns</a><a href="products.html">Products</a><a href="service.html">Service</a><a href="career.html">Career</a><a href="contact.html">Contact</a></nav>
 </div></header>
 <main>
 <div class="hero mini" id="top">
@@ -37,7 +53,7 @@
 <div class="title long pad"><h1>A Camera That Has to Catch Up</h1></div>
 <div class="band pad" id="content">
 <article class="article">
-<p class="soft">The Adediran Perspective · <time datetime="2025-03-03">3 March 2025</time> · <span>4 min read</span></p>
+<p class="soft">The Adediran Perspective · <time datetime="2025-03-03">3 March 2025</time> · <span>4 min read</span> · <a href="columns.html#culture-and-sport">Culture and sport</a></p>
 <p>Gints Zilbalodis tried walking about with a telephone to record the sort of movement he wanted for the camera in his animated film <em>Flow</em>. The results were insufficiently precise. He settled on a more laborious method of controlling the camera by computer, then took great trouble to put some of the imprecision back.</p>
 <p>The Latvian director has just won the Academy Award for best animated feature. An audience disposed to draw lessons from the adventures of a cat obliged by a flood to share a boat with several other animals will find plenty to say about cooperation. Another creature aboard deserves a little attention. Imperceptibly, the camera has acquired a body.</p>
 <p>In a conversation with Joe Fordham of Cartoon Brew in December, Zilbalodis described how he specified successive positions for his camera, a procedure animators call keyframing. Over the resulting movement he could lay the small disturbances associated with a camera held by somebody standing still, walking or running. He wanted the impression of an operator trying to keep up with events and occasionally failing to anticipate them.</p>
@@ -58,12 +74,12 @@
 <details class="sources"><summary>Sources and limits</summary><div><ul><li><a href="https://www.theguardian.com/film/2025/mar/03/oscar-flow-best-animated-feature">The Guardian · Animated feature Oscar</a>, 2 March 2025. The award, director and premise of the film.</li><li><a href="https://www.cartoonbrew.com/feature-film/gints-zilbalodis-on-the-improvisational-filmmaking-style-of-flow-244052.html">Cartoon Brew · Joe Fordham interviews Zilbalodis</a>, 4 December 2024. The phone experiment, keyframed camera motion and use of the script.</li><li><a href="https://www.festival-cannes.com/en/2024/flow-as-seen-by-gints-zilbalodis/">Festival de Cannes · Flow in the director’s words</a>, 22 May 2024. Three-dimensional exploration in place of drawn storyboards.</li><li><a href="https://www.awn.com/animationworld/flow-cat-aloging-gints-zilbalodis-journey-teamwork-and-self-discovery">Animation World Network · Making Flow</a>, 22 November 2024. The director’s interest in a camera immersed in the action.</li><li><a href="https://www.theskinny.co.uk/film/interviews/gints-zilbalodis-on-flow">The Skinny · Interview with Zilbalodis</a>, 28 February 2025. The director connects the cat’s experience with creative collaboration.</li><li><a href="https://www.thewrap.com/flow-review-latvia-movie-oscar-entry/">TheWrap · Film review</a>, 22 November 2024. An independent account of the animals’ predicament and its dramatic effect.</li><li><a href="https://www.cartoonbrew.com/feature-film/flow-an-edge-of-your-seat-survival-film-gets-u-s-trailer-release-date-243175.html">Cartoon Brew · US trailer</a>, 1 October 2024. Contemporary synopsis and international release context.</li><li><a href="https://goldenglobes.com/video/filmmakers-of-flow-winner-interview/">Golden Globes · Filmmaker interview</a>, 6 January 2025. Contemporary public discussion with the team behind Flow.</li></ul>
 <p>The dog entering a room illustrates a choice of camera position and is not described as a scene from Flow.</p></div></details>
 </article>
-<div class="after"><p><a class="go" href="mailto:adediran.emmanuel@lcu.edu.ng?subject=Re%3A%20A%20Camera%20That%20Has%20to%20Catch%20Up">Reply by email</a></p>
+<div class="after"><p><a class="go" href="contact.html" data-mail="leunamme.narideda gn.ude.ucl" data-subject="Re: A Camera That Has to Catch Up">Reply by email</a></p>
 <h2>More columns</h2>
 <ol class="columns">
-<li><h2><a href="column-a-lease-longer-than-the-treaty.html">A Lease Longer Than the Treaty</a></h2><p>West Africans can still cross the border after three countries left ECOWAS. The harder test comes when a tailor in Kano wants a longer lease.</p><p class="soft"><time datetime="2025-03-10">10 March 2025</time> · <span>4 min read</span></p></li>
-<li><h2><a href="column-in-praise-of-an-imperfect-reference.html">In Praise of an Imperfect Reference</a></h2><p>In a South African experiment, a reference with top marks for everything did nothing for the applicant. Employers should write more honest ones.</p><p class="soft"><time datetime="2025-02-24">24 February 2025</time> · <span>4 min read</span></p></li>
-<li><h2><a href="column-africa-needs-a-difficult-credit-rating-agency.html">Africa Needs a Difficult Credit Rating Agency</a></h2><p>An African rating agency could correct expensive mistakes about our debts. It will earn trust the day it publishes something a finance minister dislikes.</p><p class="soft"><time datetime="2025-02-17">17 February 2025</time> · <span>4 min read</span></p></li>
+<li data-topic="public-institutions"><h2><a href="column-a-lease-longer-than-the-treaty.html">A Lease Longer Than the Treaty</a></h2><p>West Africans can still cross the border after three countries left ECOWAS. The harder test comes when a tailor in Kano wants a longer lease.</p><p class="soft"><time datetime="2025-03-10">10 March 2025</time> · <span>4 min read</span> · <a href="columns.html#public-institutions">Public institutions</a></p></li>
+<li data-topic="work-and-money"><h2><a href="column-in-praise-of-an-imperfect-reference.html">In Praise of an Imperfect Reference</a></h2><p>In a South African experiment, a reference with top marks for everything did nothing for the applicant. Employers should write more honest ones.</p><p class="soft"><time datetime="2025-02-24">24 February 2025</time> · <span>4 min read</span> · <a href="columns.html#work-and-money">Work and money</a></p></li>
+<li data-topic="work-and-money"><h2><a href="column-africa-needs-a-difficult-credit-rating-agency.html">Africa Needs a Difficult Credit Rating Agency</a></h2><p>An African rating agency could correct expensive mistakes about our debts. It will earn trust the day it publishes something a finance minister dislikes.</p><p class="soft"><time datetime="2025-02-17">17 February 2025</time> · <span>4 min read</span> · <a href="columns.html#work-and-money">Work and money</a></p></li>
 </ol>
 <p><a class="go" href="columns.html">All columns</a></p></div>
 </div>
@@ -71,8 +87,8 @@
 </main>
 <footer id="contact">
 <div class="in pad"><h2>Let’s work on something together</h2>
-<p class="lead">Write to me about research collaboration, supervision, training or a product idea.</p>
-<a class="mail" href="mailto:adediran.emmanuel@lcu.edu.ng">adediran.emmanuel@lcu.edu.ng</a>
+<p class="lead">Write to me about research collaboration, supervision, a talk or a product idea. <a href="contact.html">What to put in your message</a></p>
+<a class="mail" href="contact.html" data-mail="leunamme.narideda gn.ude.ucl" data-show>adediran.emmanuel at lcu.edu.ng</a>
 <button type="button" class="btn" id="copy" aria-live="polite">Copy address</button>
 <div class="links"><a href="https://scholar.google.com/citations?hl=en&amp;user=i-OIwjIAAAAJ">Google Scholar</a><a href="https://orcid.org/0000-0002-4064-4607">ORCID</a><a href="https://www.researchgate.net/profile/Emmanuel-Adediran-5">ResearchGate</a><a href="https://www.linkedin.com/in/emmanuel-adediran-162160100">LinkedIn</a><a href="https://github.com/phictor">GitHub</a><a href="#top">Back to top</a></div>
 <p class="legal"><span>Dr Emmanuel Adebowale Adediran, Department of Software Engineering, Lead City University, Ibadan, Nigeria</span> <span>Convener, Centre for Technology, Innovation and Advanced Research Development (CTIARD)</span> <span>© 2026 Emmanuel Adediran</span> <a href="privacy.html">Privacy, terms and accessibility</a></p></div>

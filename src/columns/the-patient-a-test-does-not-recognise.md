@@ -2,6 +2,8 @@ Title: The Patient a Test Does Not Recognise
 
 Date: 21 September 2026
 
+Topic: Research
+
 Summary: On World Alzheimer’s Day, a new international report examines dementia research. Its ambitions depend partly on the quality of culturally appropriate cognitive assessments, because exclusion can begin long before a patient is invited to join a trial.
 
 A person who has spent decades trading successfully in a market may encounter a cognitive assessment devised for people whose earliest experiences of formal instruction were different. Some of the activities used to assess cognition may be less familiar to that person than to a retired schoolteacher. A researcher must take considerable care in interpreting the difference between their results. The difference may concern the ability the assessment is intended to investigate, exposure to particular activities over a lifetime, or some combination of the two.

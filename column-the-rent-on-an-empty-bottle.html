@@ -8,7 +8,21 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta property="og:title" content="The Rent on an Empty Bottle | Emmanuel Adediran">
 <meta property="og:description" content="A returnable bottle takes up space between drinks. The shopkeeper’s crowded storeroom explains why reuse succeeds or fails.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23232f86'/%3E%3Cpath d='M3 20 9 10h14l6 10z' fill='%23e0683c'/%3E%3Cpath d='M6 20h20v7H6z' fill='%23fff'/%3E%3C/svg%3E">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://emmaadediran.vercel.app/column-the-rent-on-an-empty-bottle.html">
+<meta property="og:site_name" content="Emmanuel Adediran">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://emmaadediran.vercel.app/images/share-before-phd.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Illustration of Ibadan: terracotta roofs over the hills, with Mapo Hall and Cocoa House">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="article:published_time" content="2024-04-22">
+<link rel="canonical" href="https://emmaadediran.vercel.app/column-the-rent-on-an-empty-bottle.html">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23232f86'/%3E%3Cpath d='M3 20 9 10h14l6 10z' fill='%23e0683c'/%3E%3Cpath d='M6 20h20v7H6z' fill='%23fff'/%3E%3C/svg%3E" type="image/svg+xml">
+<link rel="apple-touch-icon" href="images/touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="The Adediran Perspective" href="feed.xml">
 <link rel="preload" href="fonts/rethink-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 <link rel="modulepreload" href="js/services/draw.js">
@@ -19,6 +33,8 @@
 <link rel="modulepreload" href="js/hooks/use-copy.js">
 <link rel="modulepreload" href="js/hooks/use-figures.js">
 <link rel="modulepreload" href="js/hooks/use-filter.js">
+<link rel="modulepreload" href="js/hooks/use-finder.js">
+<link rel="modulepreload" href="js/hooks/use-mail.js">
 <link rel="modulepreload" href="js/hooks/use-menu.js">
 <link rel="modulepreload" href="js/hooks/use-old-links.js">
 <link rel="modulepreload" href="js/hooks/use-scene.js">
@@ -29,7 +45,7 @@
 <header class="bar"><div class="pad">
 <a class="home" href="index.html">Emmanuel Adediran</a>
 <button type="button" id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
-<nav id="nav" aria-label="Main"><a href="research.html">Research</a><a href="teaching.html">Teaching</a><a href="publications.html">Publications</a><a href="columns.html" aria-current="page">Columns</a><a href="products.html">Products</a><a href="service.html">Service</a><a href="career.html">Career</a><a href="#contact">Contact</a></nav>
+<nav id="nav" aria-label="Main"><a href="research.html">Research</a><a href="teaching.html">Teaching</a><a href="publications.html">Publications</a><a href="columns.html" aria-current="page">Columns</a><a href="products.html">Products</a><a href="service.html">Service</a><a href="career.html">Career</a><a href="contact.html">Contact</a></nav>
 </div></header>
 <main>
 <div class="hero mini" id="top">
@@ -37,7 +53,7 @@
 <div class="title long pad"><h1>The Rent on an Empty Bottle</h1></div>
 <div class="band pad" id="content">
 <article class="article">
-<p class="soft">The Adediran Perspective · <time datetime="2024-04-22">22 April 2024</time> · <span>4 min read</span></p>
+<p class="soft">The Adediran Perspective · <time datetime="2024-04-22">22 April 2024</time> · <span>4 min read</span> · <a href="columns.html#work-and-money">Work and money</a></p>
 <p>A full bottle pays its way on a shopkeeper’s shelf. The empty one at the back of the shop is a tenant whose rent nobody has agreed to meet.</p>
 <p>Tomorrow in Ottawa, governments are due to begin a fourth round of negotiations towards an international agreement on plastic pollution. They have reasons to be ambitious. On the OECD’s projections, carrying on much as we are could leave the world producing nearly three times as much plastic waste in 2060 as it did in 2019. Much interest surrounds getting a single container to do the work of many.</p>
 <p>One country’s novel idea can be another’s childhood errand. Anyone who has been sent to buy a soft drink with an empty bottle in hand will have a fair grasp of the mechanics of a return system. An adult who has tried to get the deposit back on a bottle bought elsewhere may also have an appreciation of its politics.</p>
@@ -58,12 +74,12 @@
 <details class="sources"><summary>Sources and limits</summary><div><ul><li><a href="https://www.canada.ca/en/environment-climate-change/news/2024/04/canada-brings-the-world-together-in-pursuit-of-an-ambitious-global-deal-to-end-plastic-pollution.html">Environment and Climate Change Canada · Ottawa talks</a>, 18 April 2024. Canada announced the fourth round for 23–29 April.</li><li><a href="https://www.oecd.org/en/about/news/press-releases/2022/06/global-plastic-waste-set-to-almost-triple-by-2060.html">OECD · Plastic waste to 2060</a>, 3 June 2022. The near tripling is a baseline projection relative to 2019.</li><li><a href="https://wedocs.unep.org/items/2a7e54a6-e579-4ef7-a27a-013cc153a28f">UNEP · Turning off the Tap</a>, 16 May 2023. The report distinguishes reuse from material recycling.</li><li><a href="https://www.unep.org/en/news-and-stories/press-release/un-roadmap-outlines-solutions-cut-global-plastic-pollution">UNEP · Roadmap for plastic pollution</a>, 16 May 2023. Refills, deposits and take-back schemes are among the proposed measures.</li><li><a href="https://www.ellenmacarthurfoundation.org/circular-examples/a-reusable-drinks-bottle-design-for-multiple-brands-universal-bottle">Ellen MacArthur Foundation · Universal Bottle</a>, 7 October 2021. Shared designs, removable labels and collection at delivery in Latin America.</li><li><a href="https://www.ellenmacarthurfoundation.org/press-release-unlocking-a-reuse-revolution-scaling-returnable-packaging">Ellen MacArthur Foundation · Returnable packaging study</a>, 22 November 2023. Shared infrastructure, common designs and high return rates are conditions for scale.</li><li><a href="https://www.unep.org/en/news-and-stories/story/how-reduce-impacts-single-use-plastic-products">UNEP · Single-use products and their alternatives</a>, 15 June 2021. Local conditions and repeated use affect comparative environmental performance.</li><li><a href="https://www.ellenmacarthurfoundation.org/videos/reuse-as-a-solution-to-tackle-plastic-pollution">Ellen MacArthur Foundation · Reuse and plastic pollution</a>, 18 December 2023. A supplementary account of reuse as a packaging strategy.</li></ul>
 <p>Illustrative return probabilities and assumed lifetimes are independent of any manufacturer’s reported results.</p></div></details>
 </article>
-<div class="after"><p><a class="go" href="mailto:adediran.emmanuel@lcu.edu.ng?subject=Re%3A%20The%20Rent%20on%20an%20Empty%20Bottle">Reply by email</a></p>
+<div class="after"><p><a class="go" href="contact.html" data-mail="leunamme.narideda gn.ude.ucl" data-subject="Re: The Rent on an Empty Bottle">Reply by email</a></p>
 <h2>More columns</h2>
 <ol class="columns">
-<li><h2><a href="column-the-alternative-to-washingtons-veto.html">The Alternative to Washington’s Veto</a></h2><p>Britain abstained on Palestine’s UN membership and America vetoed it. A veto should come with a reason why abstaining was not enough.</p><p class="soft"><time datetime="2024-04-29">29 April 2024</time> · <span>4 min read</span></p></li>
-<li><h2><a href="column-a-flood-map-has-several-birthdays.html">A Flood Map Has Several Birthdays</a></h2><p>Free radar images can show where floodwater has spread. Cyclone Idai shows why every claim on a map needs its own date.</p><p class="soft"><time datetime="2024-04-15">15 April 2024</time> · <span>4 min read</span></p></li>
-<li><h2><a href="column-the-cricket-that-missed-the-eclipse.html">The Cricket That Missed the Eclipse</a></h2><p>An eclipse gives amateur scientists a few minutes of darkness. Their best evidence may be the ordinary daylight they record on either side.</p><p class="soft"><time datetime="2024-04-08">8 April 2024</time> · <span>4 min read</span></p></li>
+<li data-topic="public-institutions"><h2><a href="column-the-alternative-to-washingtons-veto.html">The Alternative to Washington’s Veto</a></h2><p>Britain abstained on Palestine’s UN membership and America vetoed it. A veto should come with a reason why abstaining was not enough.</p><p class="soft"><time datetime="2024-04-29">29 April 2024</time> · <span>4 min read</span> · <a href="columns.html#public-institutions">Public institutions</a></p></li>
+<li data-topic="environment"><h2><a href="column-a-flood-map-has-several-birthdays.html">A Flood Map Has Several Birthdays</a></h2><p>Free radar images can show where floodwater has spread. Cyclone Idai shows why every claim on a map needs its own date.</p><p class="soft"><time datetime="2024-04-15">15 April 2024</time> · <span>4 min read</span> · <a href="columns.html#environment">Environment</a></p></li>
+<li data-topic="research"><h2><a href="column-the-cricket-that-missed-the-eclipse.html">The Cricket That Missed the Eclipse</a></h2><p>An eclipse gives amateur scientists a few minutes of darkness. Their best evidence may be the ordinary daylight they record on either side.</p><p class="soft"><time datetime="2024-04-08">8 April 2024</time> · <span>4 min read</span> · <a href="columns.html#research">Research</a></p></li>
 </ol>
 <p><a class="go" href="columns.html">All columns</a></p></div>
 </div>
@@ -71,8 +87,8 @@
 </main>
 <footer id="contact">
 <div class="in pad"><h2>Let’s work on something together</h2>
-<p class="lead">Write to me about research collaboration, supervision, training or a product idea.</p>
-<a class="mail" href="mailto:adediran.emmanuel@lcu.edu.ng">adediran.emmanuel@lcu.edu.ng</a>
+<p class="lead">Write to me about research collaboration, supervision, a talk or a product idea. <a href="contact.html">What to put in your message</a></p>
+<a class="mail" href="contact.html" data-mail="leunamme.narideda gn.ude.ucl" data-show>adediran.emmanuel at lcu.edu.ng</a>
 <button type="button" class="btn" id="copy" aria-live="polite">Copy address</button>
 <div class="links"><a href="https://scholar.google.com/citations?hl=en&amp;user=i-OIwjIAAAAJ">Google Scholar</a><a href="https://orcid.org/0000-0002-4064-4607">ORCID</a><a href="https://www.researchgate.net/profile/Emmanuel-Adediran-5">ResearchGate</a><a href="https://www.linkedin.com/in/emmanuel-adediran-162160100">LinkedIn</a><a href="https://github.com/phictor">GitHub</a><a href="#top">Back to top</a></div>
 <p class="legal"><span>Dr Emmanuel Adebowale Adediran, Department of Software Engineering, Lead City University, Ibadan, Nigeria</span> <span>Convener, Centre for Technology, Innovation and Advanced Research Development (CTIARD)</span> <span>© 2026 Emmanuel Adediran</span> <a href="privacy.html">Privacy, terms and accessibility</a></p></div>

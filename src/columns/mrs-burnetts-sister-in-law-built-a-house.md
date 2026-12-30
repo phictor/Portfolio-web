@@ -2,6 +2,8 @@ Title: Mrs Burnett’s Sister-in-Law Built a House
 
 Date: 6 January 2025
 
+Topic: Society
+
 Summary: A Peckham woman could build her house because her sister-in-law minded the children. That shift deserves a place in Jimmy Carter’s legacy.
 
 It takes a little patience to find Mrs Burnett’s sister-in-law in the literature on affordable housing. She makes a brief appearance in a newspaper article published in March 2003, in the middle of a sentence describing somebody else’s working day. The report gives her no name. I should like to enter her on the list of people who helped to build a house in Peckham.
