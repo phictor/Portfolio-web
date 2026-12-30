@@ -10,7 +10,7 @@ const head = p => `<head>
 <title>${p.home ? site.name : `${p.title} | ${site.name}`}</title>
 ${p.search ? `<meta name="claude:search" content="${p.search}">\n` : ''}<meta name="description" content="${p.description}">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta property="og:title" content="${p.home ? '' : `${p.title} | `}${site.name}, PhD">
+<meta property="og:title" content="${p.home ? '' : `${p.title} | `}${site.name}${p.beforePhD ? '' : ', PhD'}">
 <meta property="og:description" content="${p.share || p.description}">
 <link rel="icon" href="${site.icon}">
 <link rel="preload" href="fonts/rethink-sans.woff2" as="font" type="font/woff2" crossorigin>

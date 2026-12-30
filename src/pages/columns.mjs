@@ -25,6 +25,7 @@ ${archive(earlier)}</section>` : ''}`
     part: 'columns.html',
     title: c.title,
     long: true,
+    beforePhD: c.iso < '2025-09-01', // the PhD dates from September 2025
     description: c.summary,
     content: article(c, near(columns, c))
   }))
