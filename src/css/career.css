@@ -1,4 +1,8 @@
-/* Career: a vertical timeline in five parts */
+/* Career: the degrees side by side, then a vertical timeline in four parts */
+.degrees { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:24px }
+.degrees li { border-top:2px solid var(--ink); padding-top:18px; display:grid; gap:6px; align-content:start }
+.degrees h2 { font-size:clamp(28px,3.4vw,46px); line-height:1 }
+.degrees .when { font-weight:700; color:var(--link) }
 .spine { display:grid }
 .spine li { position:relative; padding:0 0 22px 32px; display:grid; gap:2px }
 .spine li:last-child { padding-bottom:0 }
@@ -14,3 +18,8 @@
 .key { display:flex; flex-wrap:wrap; gap:4px 24px; font-size:16px }
 .key span::before { content:""; display:inline-block; width:13px; height:13px; margin-right:9px; vertical-align:-1px; border-radius:50%; border:3px solid var(--clay) }
 .key span:first-child::before { background:var(--clay) }
+
+@media (max-width:640px) {
+  .degrees { grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px 20px }
+  .degrees p { line-height:1.4 }
+}

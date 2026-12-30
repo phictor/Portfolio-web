@@ -1,20 +1,19 @@
 import { doc } from '../components/doc.mjs';
-import { spine } from '../components/career.mjs';
+import { degrees, spine } from '../components/career.mjs';
+
+/* [when, degree, where] */
+const studies = [
+  ['Ongoing', 'MBA', 'Ahmadu Bello University, Zaria'],
+  ['2025', 'PhD', 'Software Engineering, Lead City University'],
+  ['2022', 'MSc', 'Software Engineering, Lead City University'],
+  ['2019', 'BSc', 'Computer Information Science, Lead City University']
+];
 
 /* Each entry: [when, title, text, still going]. Newest first. */
 const sections = [
   [
-    'Education',
-    { html: '<p class="key"><span>Continuing</span> <span>Completed</span></p>' },
-    { html: spine([
-      ['Ongoing', 'MBA', 'Ahmadu Bello University, Zaria', true],
-      ['2025', 'PhD, Software Engineering', 'Lead City University'],
-      ['2022', 'MSc, Software Engineering', 'Lead City University'],
-      ['2019', 'BSc, Computer Information Science', 'Lead City University']
-    ]) }
-  ],
-  [
     'Academic appointments',
+    { html: '<p class="key"><span>Continuing</span> <span>Completed</span></p>' },
     { html: spine([
       ['Since October 2021', 'Lecturer, Software Engineering', 'Board of computing departments, Lead City University', true]
     ]) }
@@ -55,5 +54,5 @@ export default {
   description: 'Degrees, academic appointments, administrative leadership, industry roles, honours and professional development.',
   lead: 'From building apps and websites to a PhD in Software Engineering, and lecturing at Lead City University since 2021.',
   scene: 'road',
-  content: doc(sections)
+  content: doc(sections, degrees(studies))
 };
