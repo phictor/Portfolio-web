@@ -33,3 +33,10 @@ This repository is public, so anyone can read a file here, and its old versions,
 
 - Put `## Sources` on its own line near the end, then a list of links. The site folds everything after it under "Sources and limits".
 - The newest year is listed in full. Earlier years fold away by month under "Earlier columns".
+- Every column dated September 2025 or later ends with these two paragraphs, after a line holding only `⸻` and before any sources:
+
+```
+Emmanuel Adediran, PhD, is a software engineering researcher, lecturer and technology entrepreneur.
+
+The Adediran Perspective is a weekly column exploring technology, education, governance, research and contemporary society. The opinions expressed are personal.
+```
