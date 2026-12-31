@@ -3,7 +3,7 @@
 .explore .hint { font-size:16px; color:var(--soft); margin-top:4px }
 .web { position:relative; height:min(560px,74svh); touch-action:pan-y; user-select:none; -webkit-user-select:none }
 .web svg { position:absolute; inset:0; width:100%; height:100%; overflow:visible }
-.web line { stroke:color-mix(in srgb,var(--soft) 55%,var(--bg)); stroke-width:1.2; transition:stroke .2s,opacity .2s }
+.web line { stroke:color-mix(in srgb,var(--soft) 55%,var(--bg)); stroke-width:1; transition:stroke .2s,opacity .2s }
 .point { cursor:pointer; transition:opacity .2s }
 .point circle { fill:var(--soft) }
 .point.theme circle { fill:var(--vivid) }

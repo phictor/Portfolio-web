@@ -60,6 +60,5 @@ export default {
   description: 'Undergraduate and postgraduate courses, laboratory exercises, downloadable materials, research supervision, curriculum work and teaching philosophy in software engineering and AI.',
   lead: 'I want students to build software, test it, and show that someone else can repeat the result.',
   scene: 'campus',
-  tone: 'blush',
   content: doc(sections, top)
 };

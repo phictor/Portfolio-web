@@ -4,25 +4,25 @@ footer .in { display:grid; position:relative; z-index:1; justify-items:start; ga
 .mail { font-size:clamp(20px,4.9vw,64px); font-weight:800; letter-spacing:-.02em; line-height:1.05; text-decoration-thickness:.05em }
 .links { display:flex; flex-wrap:wrap; gap:0 28px; font-weight:500 }
 .links a { min-height:44px; display:flex; align-items:center }
-.legal { display:flex; flex-wrap:wrap; gap:4px 28px; max-width:none; font-size:15.5px; align-items:center }
+.legal { display:flex; flex-wrap:wrap; gap:4px 28px; max-width:none; font-size:var(--fine); align-items:center }
 .legal a { min-height:44px; display:flex; align-items:center }
 #copy { background:#fff; color:#171d4d }
 .roofs { position:relative; height:clamp(130px,18vw,260px); margin-top:24px; --haze:#2a2f78; --dark:#0b1040; --d:52%; --w:#fff3ea; --win:#171b52; --lit:#ffcf7a }
-.bar { position:sticky; top:0; z-index:5; background:var(--bg); border-bottom:1px solid var(--rule) }
+.bar { position:sticky; top:0; z-index:5; background:var(--bg); border-bottom:var(--hair) }
 .bar>div { display:flex; align-items:center; justify-content:space-between; gap:0 24px; min-height:56px }
 .bar a { color:inherit; text-decoration:none; min-height:44px; display:flex; align-items:center }
 .bar a:hover { text-decoration:underline }
 .home { font-weight:800; letter-spacing:-.01em; white-space:nowrap }
-.bar nav { margin-left:auto; display:flex; gap:0 24px; font-weight:500; font-size:16px }
+.bar nav { margin-left:auto; display:flex; gap:0 24px; font-weight:500; font-size:var(--small) }
 /* The button that changes the look: a moon by day, a sun by night */
-#look { display:none; flex:none; width:44px; height:44px; padding:0; border:1.5px solid var(--rule); border-radius:50%; background:none; place-items:center }
+#look { display:none; flex:none; width:44px; height:44px; padding:0; border:var(--hair); border-radius:50%; background:none; place-items:center }
 #look:hover { border-color:currentColor }
 #look svg { width:20px; height:20px }
 [data-theme] #look { display:grid }
 [data-theme=light] .sun,[data-theme=dark] .moon { display:none }
-#menu { display:none; min-height:44px; padding:0 18px; border-radius:99px; border:1.5px solid currentColor; background:none; font-weight:700; font-size:16px }
+#menu { display:none; min-height:44px; padding:0 18px; border-radius:99px; border:1px solid currentColor; background:none; font-weight:700; font-size:var(--small) }
 .bar [aria-current] { text-decoration:underline; text-decoration-thickness:2px; text-underline-offset:.35em }
-footer h2 { line-height:1; font-size:clamp(24px,2.6vw,34px) }
+footer h2 { line-height:1; font-size:var(--h2) }
 footer .mail { font-size:clamp(20px,2.6vw,34px) }
 footer:has(.roofs) { padding-bottom:0 }
 footer .roofs { height:clamp(110px,13vw,190px); margin-top:12px }
@@ -31,10 +31,10 @@ footer .roofs { height:clamp(110px,13vw,190px); margin-top:12px }
 @media (max-width:900px) {
   #menu { display:block; margin-left:auto }
   .bar>div { gap:0 10px }
-  .bar nav { display:none; position:absolute; inset:100% 0 auto; background:var(--bg); border-bottom:1px solid var(--rule); padding:8px max(5vw,18px) 16px; grid-template-columns:repeat(2,minmax(0,1fr)); font-size:18px; max-height:calc(100svh - 56px); overflow:auto }
+  .bar nav { display:none; position:absolute; inset:100% 0 auto; background:var(--bg); border-bottom:var(--hair); padding:8px max(5vw,18px) 16px; grid-template-columns:repeat(2,minmax(0,1fr)); font-size:18px; max-height:calc(100svh - 56px); overflow:auto }
   .bar nav.open { display:grid }
 }
 
 @media (max-width:560px) {
-  .legal { font-size:14.5px }
+  .legal { font-size:var(--fine) }
 }

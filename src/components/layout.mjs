@@ -52,7 +52,7 @@ export const clock = '<button type="button" id="clock" title="Change the light">
 const picturePage = p => `<div class="hero mini" id="top">
 <div class="view"><div class="scene" id="scene" data-scene="${p.scene}" aria-hidden="true"></div>${clock}</div>
 <div class="title${p.long ? ' long' : ''} pad"><h1>${p.title}</h1>${p.lead ? `<p class="lead">${p.lead}</p>` : ''}</div>
-<div class="${p.tone ? p.tone + ' ' : ''}band pad" id="content">
+<div class="band pad" id="content">
 ${p.content}
 </div>
 </div>`;

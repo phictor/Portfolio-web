@@ -1,23 +1,23 @@
 /* Career: the degrees side by side, then a vertical timeline in four parts */
 .degrees { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:24px }
-.degrees li { border-top:2px solid var(--ink); padding-top:18px; display:grid; gap:6px; align-content:start }
-.degrees h2 { font-size:clamp(28px,3.4vw,46px); line-height:1 }
-.degrees .when { font-weight:700; color:var(--accent) }
+.degrees li { border-top:var(--hair); padding-top:18px; display:grid; gap:6px; align-content:start }
+.doc .degrees h2 { font-size:var(--big); line-height:1 }
+.degrees .when { font-weight:700; font-size:var(--fine); color:var(--accent) }
 .spine { display:grid; position:relative }
-.spine::before { content:""; position:absolute; z-index:1; left:6px; top:12px; width:3px; height:var(--h,0); border-radius:3px; background:linear-gradient(var(--clay),var(--vivid)); transform:scaleY(var(--p,0)); transform-origin:0 0 }
+.spine::before { content:""; position:absolute; z-index:1; left:6px; top:12px; width:1px; height:var(--h,0); border-radius:3px; background:linear-gradient(var(--clay),var(--vivid)); transform:scaleY(var(--p,0)); transform-origin:0 0 }
 .spine li { position:relative; padding:0 0 22px 32px; display:grid; gap:2px }
 .spine li:last-child { padding-bottom:0 }
-.spine li::before { content:""; position:absolute; left:0; top:5px; width:15px; height:15px; border-radius:50%; border:3px solid var(--clay); background:var(--bg); z-index:2 }
+.spine li::before { content:""; position:absolute; left:0; top:6px; width:13px; height:13px; border-radius:50%; border:1.5px solid var(--clay); background:var(--bg); z-index:2 }
 .spine .now::before { background:var(--clay) }
-.spine li::after { content:""; position:absolute; left:6.5px; top:10px; bottom:-10px; width:2px; background:var(--rule) }
+.spine li::after { content:""; position:absolute; left:6px; top:10px; bottom:-10px; width:1px; background:var(--line) }
 .spine li:last-child::after { display:none }
-.spine .when { font-weight:700; font-size:16px; line-height:1.5; color:var(--accent) }
-.spine h3 { font-size:clamp(19px,1.7vw,22px); line-height:1.25; font-weight:800 }
-.spine h3+p { font-size:16px; line-height:1.45; color:var(--soft) }
+.spine .when { font-weight:700; font-size:var(--fine); line-height:1.5; color:var(--accent) }
+.spine h3 { font-size:var(--h3); line-height:1.25; font-weight:800 }
+.spine h3+p { font-size:var(--small); line-height:1.45; color:var(--soft) }
 .spine+details { margin-top:4px }
 .spine+details .spine { padding-top:12px }
-.key { display:flex; flex-wrap:wrap; gap:4px 24px; font-size:16px }
-.key span::before { content:""; display:inline-block; width:13px; height:13px; margin-right:9px; vertical-align:-1px; border-radius:50%; border:3px solid var(--clay) }
+.key { display:flex; flex-wrap:wrap; gap:4px 24px; font-size:var(--small) }
+.key span::before { content:""; display:inline-block; width:13px; height:13px; margin-right:9px; vertical-align:-1px; border-radius:50%; border:1.5px solid var(--clay) }
 .key span:first-child::before { background:var(--clay) }
 
 @media (max-width:640px) {

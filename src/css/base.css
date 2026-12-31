@@ -1,7 +1,10 @@
 /* Shared rules: colours, type, spacing and buttons */
 @font-face { font-family:"Rethink Sans"; font-weight:400 800; font-display:swap; src:url(fonts/rethink-sans.woff2) format("woff2") }
 /* Each colour is light-dark(by day, by night). Without scripts the visitor's device decides which. */
-:root { color-scheme:light dark; --bg:light-dark(#fff,#17161c); --ink:light-dark(#171d4d,#eceaf4); --soft:light-dark(#4a5079,#b5b1c8); --rule:light-dark(#d3d7ee,#383545); --link:light-dark(#a83c14,#b9a2ff); --accent:light-dark(#a83c14,#ff8f63); --vivid:light-dark(#4d5cc9,#a88bff); --clay:light-dark(#c4502a,#ff8f63); --blush:light-dark(#ffe9dc,#211f2a); --panel:light-dark(#232f86,#29253d); --card:light-dark(#eef0fb,#211f2a) }
+:root { color-scheme:light dark; --bg:light-dark(#fff,#17161c); --ink:light-dark(#171d4d,#eceaf4); --soft:light-dark(#4a5079,#b5b1c8); --link:light-dark(#a83c14,#b9a2ff); --accent:light-dark(#a83c14,#ff8f63); --vivid:light-dark(#4d5cc9,#a88bff); --clay:light-dark(#c4502a,#ff8f63); --panel:light-dark(#232f86,#29253d); --card:light-dark(#eef0fb,#211f2a) }
+/* One system for every page. Lines: one hairline. Corners: --r for boxes, 99px for buttons.
+   Sizes: --big for figures and years, --h2 for sections, --h3 for items, 18px for list titles, --small for supporting text, --fine for labels. */
+:root { --line:color-mix(in srgb,var(--ink) 26%,transparent); --hair:1px solid var(--line); --r:16px; --big:clamp(30px,3.5vw,48px); --h2:clamp(24px,2.3vw,32px); --h3:clamp(19px,1.6vw,22px); --small:16px; --fine:15px }
 :root[data-theme=light] { color-scheme:light }
 :root[data-theme=dark] { color-scheme:dark }
 * { box-sizing:border-box; min-width:0 }
@@ -10,7 +13,7 @@ body { margin:0; background:var(--bg); color:var(--ink); font:17px/1.6 "Rethink 
 h1,h2,h3,p,ul,ol,dl,dd,figure,figcaption { margin:0; padding:0 }
 ul,ol { list-style:none }
 h1,h2 { font-weight:800; letter-spacing:-.02em; text-wrap:balance }
-h2 { font-size:clamp(22px,2.2vw,29px); line-height:1.12; letter-spacing:-.01em; font-weight:800; text-wrap:balance }
+h2 { font-size:var(--h2); line-height:1.14; letter-spacing:-.01em; font-weight:800; text-wrap:balance }
 h3 { font-size:18px; line-height:1.35; text-wrap:balance }
 p { max-width:62ch; text-wrap:pretty }
 a { color:var(--link); text-underline-offset:.2em; text-decoration-thickness:1px }
@@ -26,10 +29,9 @@ button { font:inherit; color:inherit; cursor:pointer }
 h1 { font-size:clamp(46px,min(8vw,13svh),112px); line-height:.9; letter-spacing:-.03em; margin-left:-.04em }
 .btn { display:inline-flex; align-items:center; min-height:52px; padding:0 26px; border-radius:99px; border:0; font-weight:700; text-decoration:none; background:var(--hi); color:var(--s1); transition:transform .2s }
 .btn:hover { transform:translateY(-2px) }
-.btn.alt { background:none; color:inherit; box-shadow:inset 0 0 0 1.5px currentColor }
+.btn.alt { background:none; color:inherit; box-shadow:inset 0 0 0 1px currentColor }
 .roofs svg { position:absolute; inset:0; width:100%; height:100%; overflow:visible; will-change:transform }
 [hidden] { display:none!important }
-.blush { background:var(--blush) }
 .btn.main { color:var(--btn,var(--s1))!important }
 
 @media (prefers-reduced-motion:reduce) {

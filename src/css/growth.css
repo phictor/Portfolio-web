@@ -1,7 +1,7 @@
 /* Bars that compare totals */
 .grow { display:grid; gap:18px; margin-top:8px }
 .grow div { display:grid; gap:6px }
-.grow dt { font-size:16px }
-.grow dd { order:-1; font-size:clamp(30px,3.4vw,46px); font-weight:800; letter-spacing:-.02em; line-height:1 }
-.grow div::after { content:""; height:14px; border-radius:5px; width:var(--v); background:var(--ink) }
+.grow dt { font-size:var(--small) }
+.grow dd { order:-1; font-size:var(--big); font-weight:800; letter-spacing:-.02em; line-height:1 }
+.grow div::after { content:""; height:8px; border-radius:99px; width:var(--v); background:var(--ink) }
 .grow div:last-child::after { background:var(--clay) }

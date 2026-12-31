@@ -35,6 +35,7 @@ The `.html` files, `style.css`, `sitemap.xml`, `robots.txt` and `feed.xml` in th
 - **Change the "Start here" columns or the topics:** edit `column` in `src/content/site.mjs`.
 - **Search engines and sharing:** `sitemap.xml`, `robots.txt` and `feed.xml` are built by `src/services/discovery.mjs`. The picture shown when a page is shared is `images/share.png`.
 - **Change the web of work on the home page:** edit `src/content/web.mjs`.
+- **Lines, corners and text sizes:** set once at the top of `src/css/base.css` (`--hair`, `--r`, `--big`, `--h2`, `--h3`, `--small`, `--fine`). Use these names in new styles so that every page matches.
 - **Colours:** each one in `base.css` is `light-dark(by day, by night)`. The hours are in `js/services/theme.js`, and again in the short script in `layout.mjs`.
 - **Change the menu, email or profiles:** edit `src/content/site.mjs`. Every page follows.
 - **Add a page:** copy a file in `src/pages/`, choose a `scene` from `js/services/scenes.js`, and add it to the menu.
