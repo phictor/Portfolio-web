@@ -18,6 +18,7 @@ export default columns.length ? [
     content: `<section class="start"><h2>Start here</h2>
 ${startHere(start)}</section>
 <section class="all"><h2>All columns</h2>
+<p class="soft">Columns dated before December 2026 began as my reflections at the time. I edited them and first published them here in December 2026.</p>
 ${finder(columns)}
 <div id="browse">
 ${columnList(recent)}${earlier.length ? `
