@@ -51,6 +51,10 @@ export function useScene() {
   tick();
   setInterval(tick, 20000);
 
+  /* On wide screens the clock steps aside once the page's panel reaches it. */
+  const panel = $('content');
+  if (!home && panel) new IntersectionObserver(([e]) => clock.classList.toggle('away', e.isIntersecting), { rootMargin: '0px 0px -' + Math.max(0, innerHeight - 130) + 'px' }).observe(panel);
+
   /* The layers slide apart a little with the pointer and the scroll. */
   const sheets = [...scene.children];
   let px = 0;

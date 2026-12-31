@@ -28,7 +28,7 @@
 .earlier .columns>li { padding:14px 0 18px }
 .earlier .columns>li:first-child { padding-top:0 }
 .after { display:grid; gap:22px }
-.mini .band:has(.article) { gap:clamp(24px,4svh,48px) }
+
 .after .columns h2 { font-size:var(--h3) }
 .after .columns>li { padding:14px 0 18px }
 .after .columns>li:first-child { padding-top:0 }

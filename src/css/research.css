@@ -1,5 +1,5 @@
 /* Research: themes, projects and their figures */
-.feature { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.25fr); gap:32px clamp(32px,6vw,96px); align-items:center; margin-top:clamp(44px,5.5vw,80px) }
+.feature { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.25fr); gap:32px clamp(32px,6vw,96px); align-items:start; margin-top:clamp(44px,5.5vw,80px) }
 .feature>div { display:grid; gap:18px }
 .feature.flip>figure { order:-1 }
 .feature.flip { grid-template-columns:minmax(0,1.25fr) minmax(0,1fr) }

@@ -5,7 +5,7 @@ import { growth } from '../components/growth.mjs';
 const sections = [
   [
     'Research leadership',
-    'I became Convener of the university’s Centre for Technology, Innovation and Advanced Research Development (CTIARD) in May 2025, with the approval of the university council, and I’m its Director. I’m launching its research incubator, with tracks in AI and software engineering.'
+    'I’ve led the university’s Centre for Technology, Innovation and Advanced Research Development (CTIARD) as Convener and Director since May 2025, with the approval of the university council. I’m launching its research incubator, with tracks in AI and software engineering.'
   ],
   [
     'Editorial leadership',

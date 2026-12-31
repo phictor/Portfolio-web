@@ -107,7 +107,7 @@ h1 small { font-size:.5em; letter-spacing:-.01em }
 .mini h1 { font-size:clamp(38px,5.4vw,76px); line-height:1; letter-spacing:-.02em; margin:0; max-width:16em }
 .mini .title .lead { max-width:44ch; font-size:clamp(18px,1.6vw,22px) }
 .mini .title a { color:inherit }
-.mini .band { position:relative; z-index:1; pointer-events:none; background:none; display:grid; grid-template-columns:minmax(0,1120px); justify-content:center; gap:clamp(72px,20svh,190px); padding-block:0 clamp(110px,34svh,320px) }
+.mini .band { position:relative; z-index:1; pointer-events:none; background:none; display:grid; grid-template-columns:minmax(0,1120px); justify-content:center; gap:clamp(20px,5svh,48px); padding-block:0 clamp(48px,14svh,130px) }
 .mini .band>* { pointer-events:auto; margin-top:0; background:var(--bg); color:var(--ink); border-radius:var(--r); padding:clamp(20px,3.4vw,48px) }
 .mini #clock { position:absolute; top:18px; right:max(5vw,18px,calc(50vw - 640px)); min-height:44px; background:var(--s1); color:var(--nav,inherit) }
 .cine .film::after { content:""; display:block; height:110svh }
@@ -125,6 +125,8 @@ h1 small { font-size:.5em; letter-spacing:-.01em }
 @media (prefers-reduced-motion:reduce) { .film .hero::before,.film .btn.main::before { animation:none!important } }
 
 @media (min-width:901px) {
+  .mini #clock { transition:opacity .2s,visibility .2s }
+  .mini #clock.away { opacity:0; visibility:hidden }
   #clock { position:absolute; top:18px; right:max(5vw,18px,calc(50vw - 640px)); color:var(--nav,inherit); min-height:44px }
 }
 
@@ -306,7 +308,7 @@ summary::before { content:""; width:9px; height:9px; border:solid currentColor; 
 }
 
 /* Research: themes, projects and their figures */
-.feature { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.25fr); gap:32px clamp(32px,6vw,96px); align-items:center; margin-top:clamp(44px,5.5vw,80px) }
+.feature { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.25fr); gap:32px clamp(32px,6vw,96px); align-items:start; margin-top:clamp(44px,5.5vw,80px) }
 .feature>div { display:grid; gap:18px }
 .feature.flip>figure { order:-1 }
 .feature.flip { grid-template-columns:minmax(0,1.25fr) minmax(0,1fr) }
@@ -594,7 +596,7 @@ td:nth-child(2) { font-weight:800; font-size:22px }
 .earlier .columns>li { padding:14px 0 18px }
 .earlier .columns>li:first-child { padding-top:0 }
 .after { display:grid; gap:22px }
-.mini .band:has(.article) { gap:clamp(24px,4svh,48px) }
+
 .after .columns h2 { font-size:var(--h3) }
 .after .columns>li { padding:14px 0 18px }
 .after .columns>li:first-child { padding-top:0 }
