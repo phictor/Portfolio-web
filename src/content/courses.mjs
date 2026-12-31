@@ -22,10 +22,11 @@ export const courseGroups = [
   },
   {
     title: 'Software Engineering and Architecture',
-    text: 'How software is specified, designed, built, managed and kept working.',
+    text: 'How software is specified, designed, built, tested, managed and kept working.',
     courses: [
       ['SEN 201', 'Software Engineering I'],
       ['SEN 205', 'Software Requirement and Design'],
+      ['SEN 304', 'Software Testing and Quality Assurance'],
       ['SEN 312', 'Software Engineering Innovation and New Technology'],
       ['SEN 401', 'Software Engineering II'],
       ['SEN 405', 'Computer Software Architecture and Design'],
@@ -37,9 +38,8 @@ export const courseGroups = [
     text: 'Websites, servers and phone apps, from a first web page to pervasive computing.',
     courses: [
       ['LCU-CSC 109', 'Introduction to Web Computing'],
-      ['CSC 102', 'Introduction to Web Computing'],
+      ['CSC 102', 'Introduction to Web Technologies'],
       ['CSC 403', 'Web Development'],
-      ['LCU-IFT 201', 'Introduction to Web Development'],
       ['IFT 301', 'Mobile Application Development'],
       ['LCU-IFT 306', 'Integrative Programming and Technologies'],
       ['IFT 311', 'Web Server Administration'],
@@ -52,6 +52,7 @@ export const courseGroups = [
     title: 'Information Systems and Multimedia',
     text: 'Games, 3D modelling, speech and intelligent systems, with software for health records.',
     courses: [
+      ['LCU-IFT 201', 'Introduction to Information Technology'],
       ['ISM 301', 'Game Development I'],
       ['ISM 401', '3D Modelling and Technology'],
       ['ISM 404', 'Digital Speech Processing'],
