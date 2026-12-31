@@ -10,10 +10,11 @@ export function useWeb() {
   const { points, joins } = JSON.parse(data.textContent), svg = make('svg', box);
   let W, H, held = null, moved = 0, heat = 1, running = false;
 
-  const nodes = points.map(([id, name, page, kind, across, down]) => ({ id, name, page, kind, across, down, x: 0, y: 0, vx: 0, vy: 0 }));
+  const nodes = points.map(([id, name, page, kind, ...at]) => ({ id, name, page, kind, at, x: 0, y: 0, vx: 0, vy: 0 }));
   const lines = joins.map(([a, b]) => ({ a: nodes.find(n => n.id === a), b: nodes.find(n => n.id === b), el: make('line', svg) }));
   const beside = (n, m) => lines.some(l => (l.a === n && l.b === m) || (l.b === n && l.a === m));
-  const home = n => [W / 2 + n.across * (W / 2 - 62), H / 2 - 8 + n.down * (H / 2 - 40)];
+  /* Narrow screens have their own places, in rows, so that no two names touch. */
+  const home = n => { const phone = W < 480, [across, down] = n.at.slice(phone ? 2 : 0); return [W / 2 + across * (W / 2 - (phone ? 48 : 62)), H / 2 - 8 + down * (H / 2 - 40)]; };
 
   function light(n) {
     box.classList.toggle('on', !!n);

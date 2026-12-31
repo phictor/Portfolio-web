@@ -25,7 +25,7 @@ footer .in { display:grid; position:relative; z-index:1; justify-items:start; ga
 footer h2 { line-height:1; font-size:var(--h2) }
 footer .mail { font-size:clamp(20px,2.6vw,34px) }
 footer:has(.roofs) { padding-bottom:0 }
-footer .roofs { height:clamp(110px,13vw,190px); margin-top:12px }
+footer .roofs { height:max(110px,16.5vw); margin-top:12px }
 .cine .roofs { will-change:transform }
 
 @media (max-width:900px) {
@@ -37,4 +37,12 @@ footer .roofs { height:clamp(110px,13vw,190px); margin-top:12px }
 
 @media (max-width:560px) {
   .legal { font-size:var(--fine) }
+}
+
+/* Folding phones and other very narrow screens */
+@media (max-width:319px) {
+  .bar>div { gap:0 6px }
+  .home { font-size:14px }
+  #menu { padding:0 11px }
+  footer .mail { font-size:17px }
 }

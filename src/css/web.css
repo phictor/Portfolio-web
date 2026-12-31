@@ -1,6 +1,6 @@
 /* The web of my work, on the home page */
 .explore { padding-block:clamp(20px,3vw,40px) }
-.explore .hint { font-size:16px; color:var(--soft); margin-top:4px }
+.explore .hint { font-size:var(--small); color:var(--soft); margin-top:4px }
 .web { position:relative; height:min(560px,74svh); touch-action:pan-y; user-select:none; -webkit-user-select:none }
 .web svg { position:absolute; inset:0; width:100%; height:100%; overflow:visible }
 .web line { stroke:color-mix(in srgb,var(--soft) 55%,var(--bg)); stroke-width:1; transition:stroke .2s,opacity .2s }
@@ -18,6 +18,10 @@
   .web { height:440px }
   .point text { font-size:12.5px }
   .point.theme text,.point.me text { font-size:13px }
+}
+
+@media (max-width:520px) {
+  .web { height:520px }
 }
 
 @media (max-width:374px) {

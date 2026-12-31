@@ -1,0 +1,28 @@
+/* Very big screens: the page grows, so the text can be read from further back */
+@media (min-width:2200px) {
+  :root { --half:800px; --text:20px; --item:22px; --small:19px; --fine:17px; --big:58px; --h2:40px; --h3:27px }
+  h1 { font-size:min(136px,13svh) }
+  .mini h1 { font-size:96px }
+  .who,.lead,.title .lead,.mini .title .lead { font-size:26px }
+  .btn { min-height:60px; padding:0 32px }
+  .article { font-size:23px }
+  .article>*,.after>* { max-width:830px }
+  .web { height:min(700px,74svh) }
+  .point text { font-size:18px; transform:translateY(4px) }
+  .point.theme text,.point.me text { font-size:19.5px }
+}
+
+@media (min-width:3200px) {
+  :root { --half:1100px; --text:27px; --item:30px; --small:25px; --fine:22px; --big:80px; --h2:54px; --h3:36px }
+  h1 { font-size:min(190px,13svh) }
+  .mini h1 { font-size:132px }
+  .who,.lead,.title .lead,.mini .title .lead { font-size:35px }
+  .btn { min-height:78px; padding:0 42px }
+  #clock,.mini #clock { min-height:60px; padding:0 28px }
+  footer .mail { font-size:48px }
+  .article { font-size:31px }
+  .article>*,.after>* { max-width:1120px }
+  .web { height:min(940px,74svh) }
+  .point text { font-size:24px; transform:translateY(10px) }
+  .point.theme text,.point.me text { font-size:26px }
+}

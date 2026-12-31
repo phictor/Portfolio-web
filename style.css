@@ -4,18 +4,19 @@
 /* Each colour is light-dark(by day, by night). Without scripts the visitor's device decides which. */
 :root { color-scheme:light dark; --bg:light-dark(#fff,#17161c); --ink:light-dark(#171d4d,#eceaf4); --soft:light-dark(#4a5079,#b5b1c8); --link:light-dark(#a83c14,#b9a2ff); --accent:light-dark(#a83c14,#ff8f63); --vivid:light-dark(#4d5cc9,#a88bff); --clay:light-dark(#c4502a,#ff8f63); --panel:light-dark(#232f86,#29253d); --card:light-dark(#eef0fb,#211f2a) }
 /* One system for every page. Lines: one hairline. Corners: --r for boxes, 99px for buttons.
-   Sizes: --big for figures and years, --h2 for sections, --h3 for items, 18px for list titles, --small for supporting text, --fine for labels. */
-:root { --line:color-mix(in srgb,var(--ink) 26%,transparent); --hair:1px solid var(--line); --r:16px; --big:clamp(30px,3.5vw,48px); --h2:clamp(24px,2.3vw,32px); --h3:clamp(19px,1.6vw,22px); --small:16px; --fine:15px }
+   Sizes: --big for figures and years, --h2 for sections, --h3 for items, 18px for list titles, --small for supporting text, --fine for labels.
+   --half is half the width of the page's middle column. wide.css makes these larger on very big screens. */
+:root { --line:color-mix(in srgb,var(--ink) 26%,transparent); --hair:1px solid var(--line); --r:16px; --big:clamp(30px,3.5vw,48px); --h2:clamp(24px,2.3vw,32px); --h3:clamp(19px,1.6vw,22px); --small:16px; --fine:15px; --item:18px; --text:17px; --half:640px }
 :root[data-theme=light] { color-scheme:light }
 :root[data-theme=dark] { color-scheme:dark }
 * { box-sizing:border-box; min-width:0 }
 html { scroll-behavior:smooth; scroll-padding-top:72px; -webkit-text-size-adjust:100% }
-body { margin:0; background:var(--bg); color:var(--ink); font:17px/1.6 "Rethink Sans",system-ui,sans-serif; font-variant-ligatures:none; font-feature-settings:"liga" 0,"calt" 0; overflow-x:clip }
+body { margin:0; background:var(--bg); color:var(--ink); font:var(--text)/1.6 "Rethink Sans",system-ui,sans-serif; font-variant-ligatures:none; font-feature-settings:"liga" 0,"calt" 0; overflow-x:clip; overflow-wrap:break-word }
 h1,h2,h3,p,ul,ol,dl,dd,figure,figcaption { margin:0; padding:0 }
 ul,ol { list-style:none }
 h1,h2 { font-weight:800; letter-spacing:-.02em; text-wrap:balance }
 h2 { font-size:var(--h2); line-height:1.14; letter-spacing:-.01em; font-weight:800; text-wrap:balance }
-h3 { font-size:18px; line-height:1.35; text-wrap:balance }
+h3 { font-size:var(--item); line-height:1.35; text-wrap:balance }
 p { max-width:62ch; text-wrap:pretty }
 a { color:var(--link); text-underline-offset:.2em; text-decoration-thickness:1px }
 a:hover { text-decoration-thickness:2px }
@@ -23,7 +24,7 @@ button { font:inherit; color:inherit; cursor:pointer }
 :focus-visible { outline:3px solid currentColor; outline-offset:3px; border-radius:2px }
 .skip { position:absolute; left:-999px; top:8px; z-index:9; background:#fff; color:#171d4d; padding:12px }
 .skip:focus { left:16px }
-.pad { padding-inline:max(5vw,18px,calc(50vw - 640px)) }
+.pad { padding-inline:max(5vw,18px,calc(50vw - var(--half))) }
 .band { padding-block:clamp(48px,6.5vw,96px) }
 .soft { color:var(--soft) }
 .lead { font-size:clamp(19px,1.8vw,23px); line-height:1.45; max-width:46ch }
@@ -88,7 +89,7 @@ h1 { font-size:clamp(46px,min(8vw,13svh),112px); line-height:.9; letter-spacing:
 
 /* The picture behind each page, its title, the clock and the film */
 .hero { --s1:#86adff; --s2:#cfdcff; --s3:#ffe7d8; --hi:#171d4d; --haze:#c3cffa; --dark:#232f86; --d:0%; --orb:#fffaf0; --w:#fff3ea; --win:#39408a; --lit:#39408a; --star:0; --cloud:#fff; position:relative; display:flex; flex-direction:column; min-height:min(calc(100svh - 56px),860px); overflow:clip; isolation:isolate; color:var(--hi); background:linear-gradient(var(--s1),var(--s2) 52%,var(--s3) 82%) }
-#clock { background:none; border:1px solid currentColor; border-radius:99px; min-height:52px; padding:0 20px; font-weight:500; font-size:15px; white-space:nowrap; font-variant-numeric:tabular-nums }
+#clock { background:none; border:1px solid currentColor; border-radius:99px; min-height:52px; padding:0 20px; font-weight:500; font-size:var(--fine); white-space:nowrap; font-variant-numeric:tabular-nums }
 #clock:hover { background:color-mix(in srgb,currentColor 12%,transparent) }
 .title { position:relative; z-index:2; padding-block:clamp(16px,4vh,52px) 0; display:grid; gap:clamp(16px,2.6vh,26px); justify-items:start; pointer-events:none }
 .title>* { pointer-events:auto }
@@ -107,9 +108,9 @@ h1 small { font-size:.5em; letter-spacing:-.01em }
 .mini h1 { font-size:clamp(38px,5.4vw,76px); line-height:1; letter-spacing:-.02em; margin:0; max-width:16em }
 .mini .title .lead { max-width:44ch; font-size:clamp(18px,1.6vw,22px) }
 .mini .title a { color:inherit }
-.mini .band { position:relative; z-index:1; pointer-events:none; background:none; display:grid; grid-template-columns:minmax(0,1120px); justify-content:center; gap:clamp(20px,5svh,48px); padding-block:0 clamp(48px,14svh,130px) }
+.mini .band { position:relative; z-index:1; pointer-events:none; background:none; display:grid; grid-template-columns:minmax(0,calc(2*var(--half) - 160px)); justify-content:center; gap:clamp(20px,5svh,48px); padding-block:0 clamp(48px,14svh,130px) }
 .mini .band>* { pointer-events:auto; margin-top:0; background:var(--bg); color:var(--ink); border-radius:var(--r); padding:clamp(20px,3.4vw,48px) }
-.mini #clock { position:absolute; top:18px; right:max(5vw,18px,calc(50vw - 640px)); min-height:44px; background:var(--s1); color:var(--nav,inherit) }
+.mini #clock { position:absolute; top:18px; right:max(5vw,18px,calc(50vw - var(--half))); min-height:44px; background:var(--s1); color:var(--nav,inherit) }
 .cine .film::after { content:""; display:block; height:110svh }
 .film .hero { min-height:calc(100svh - 56px) }
 .cine .film .hero { position:sticky; top:56px }
@@ -127,7 +128,7 @@ h1 small { font-size:.5em; letter-spacing:-.01em }
 @media (min-width:901px) {
   .mini #clock { transition:opacity .2s,visibility .2s }
   .mini #clock.away { opacity:0; visibility:hidden }
-  #clock { position:absolute; top:18px; right:max(5vw,18px,calc(50vw - 640px)); color:var(--nav,inherit); min-height:44px }
+  #clock { position:absolute; top:18px; right:max(5vw,18px,calc(50vw - var(--half))); color:var(--nav,inherit); min-height:44px }
 }
 
 @media (max-width:640px) {
@@ -190,7 +191,7 @@ footer .in { display:grid; position:relative; z-index:1; justify-items:start; ga
 footer h2 { line-height:1; font-size:var(--h2) }
 footer .mail { font-size:clamp(20px,2.6vw,34px) }
 footer:has(.roofs) { padding-bottom:0 }
-footer .roofs { height:clamp(110px,13vw,190px); margin-top:12px }
+footer .roofs { height:max(110px,16.5vw); margin-top:12px }
 .cine .roofs { will-change:transform }
 
 @media (max-width:900px) {
@@ -202,6 +203,14 @@ footer .roofs { height:clamp(110px,13vw,190px); margin-top:12px }
 
 @media (max-width:560px) {
   .legal { font-size:var(--fine) }
+}
+
+/* Folding phones and other very narrow screens */
+@media (max-width:319px) {
+  .bar>div { gap:0 6px }
+  .home { font-size:14px }
+  #menu { padding:0 11px }
+  footer .mail { font-size:17px }
 }
 
 /* Lists of facts, links and folding details, used on several pages */
@@ -267,7 +276,7 @@ summary::before { content:""; width:9px; height:9px; border:solid currentColor; 
 
 /* The web of my work, on the home page */
 .explore { padding-block:clamp(20px,3vw,40px) }
-.explore .hint { font-size:16px; color:var(--soft); margin-top:4px }
+.explore .hint { font-size:var(--small); color:var(--soft); margin-top:4px }
 .web { position:relative; height:min(560px,74svh); touch-action:pan-y; user-select:none; -webkit-user-select:none }
 .web svg { position:absolute; inset:0; width:100%; height:100%; overflow:visible }
 .web line { stroke:color-mix(in srgb,var(--soft) 55%,var(--bg)); stroke-width:1; transition:stroke .2s,opacity .2s }
@@ -285,6 +294,10 @@ summary::before { content:""; width:9px; height:9px; border:solid currentColor; 
   .web { height:440px }
   .point text { font-size:12.5px }
   .point.theme text,.point.me text { font-size:13px }
+}
+
+@media (max-width:520px) {
+  .web { height:520px }
 }
 
 @media (max-width:374px) {
@@ -607,4 +620,33 @@ td:nth-child(2) { font-weight:800; font-size:22px }
   .finder .tabs { width:calc(100% + 36px); max-width:none; margin-inline:-18px }
   .start .cards p:not(.kind) { display:none }
   .start .cards>li { padding:14px 16px }
+}
+
+/* Very big screens: the page grows, so the text can be read from further back */
+@media (min-width:2200px) {
+  :root { --half:800px; --text:20px; --item:22px; --small:19px; --fine:17px; --big:58px; --h2:40px; --h3:27px }
+  h1 { font-size:min(136px,13svh) }
+  .mini h1 { font-size:96px }
+  .who,.lead,.title .lead,.mini .title .lead { font-size:26px }
+  .btn { min-height:60px; padding:0 32px }
+  .article { font-size:23px }
+  .article>*,.after>* { max-width:830px }
+  .web { height:min(700px,74svh) }
+  .point text { font-size:18px; transform:translateY(4px) }
+  .point.theme text,.point.me text { font-size:19.5px }
+}
+
+@media (min-width:3200px) {
+  :root { --half:1100px; --text:27px; --item:30px; --small:25px; --fine:22px; --big:80px; --h2:54px; --h3:36px }
+  h1 { font-size:min(190px,13svh) }
+  .mini h1 { font-size:132px }
+  .who,.lead,.title .lead,.mini .title .lead { font-size:35px }
+  .btn { min-height:78px; padding:0 42px }
+  #clock,.mini #clock { min-height:60px; padding:0 28px }
+  footer .mail { font-size:48px }
+  .article { font-size:31px }
+  .article>*,.after>* { max-width:1120px }
+  .web { height:min(940px,74svh) }
+  .point text { font-size:24px; transform:translateY(10px) }
+  .point.theme text,.point.me text { font-size:26px }
 }

@@ -3,18 +3,19 @@
 /* Each colour is light-dark(by day, by night). Without scripts the visitor's device decides which. */
 :root { color-scheme:light dark; --bg:light-dark(#fff,#17161c); --ink:light-dark(#171d4d,#eceaf4); --soft:light-dark(#4a5079,#b5b1c8); --link:light-dark(#a83c14,#b9a2ff); --accent:light-dark(#a83c14,#ff8f63); --vivid:light-dark(#4d5cc9,#a88bff); --clay:light-dark(#c4502a,#ff8f63); --panel:light-dark(#232f86,#29253d); --card:light-dark(#eef0fb,#211f2a) }
 /* One system for every page. Lines: one hairline. Corners: --r for boxes, 99px for buttons.
-   Sizes: --big for figures and years, --h2 for sections, --h3 for items, 18px for list titles, --small for supporting text, --fine for labels. */
-:root { --line:color-mix(in srgb,var(--ink) 26%,transparent); --hair:1px solid var(--line); --r:16px; --big:clamp(30px,3.5vw,48px); --h2:clamp(24px,2.3vw,32px); --h3:clamp(19px,1.6vw,22px); --small:16px; --fine:15px }
+   Sizes: --big for figures and years, --h2 for sections, --h3 for items, 18px for list titles, --small for supporting text, --fine for labels.
+   --half is half the width of the page's middle column. wide.css makes these larger on very big screens. */
+:root { --line:color-mix(in srgb,var(--ink) 26%,transparent); --hair:1px solid var(--line); --r:16px; --big:clamp(30px,3.5vw,48px); --h2:clamp(24px,2.3vw,32px); --h3:clamp(19px,1.6vw,22px); --small:16px; --fine:15px; --item:18px; --text:17px; --half:640px }
 :root[data-theme=light] { color-scheme:light }
 :root[data-theme=dark] { color-scheme:dark }
 * { box-sizing:border-box; min-width:0 }
 html { scroll-behavior:smooth; scroll-padding-top:72px; -webkit-text-size-adjust:100% }
-body { margin:0; background:var(--bg); color:var(--ink); font:17px/1.6 "Rethink Sans",system-ui,sans-serif; font-variant-ligatures:none; font-feature-settings:"liga" 0,"calt" 0; overflow-x:clip }
+body { margin:0; background:var(--bg); color:var(--ink); font:var(--text)/1.6 "Rethink Sans",system-ui,sans-serif; font-variant-ligatures:none; font-feature-settings:"liga" 0,"calt" 0; overflow-x:clip; overflow-wrap:break-word }
 h1,h2,h3,p,ul,ol,dl,dd,figure,figcaption { margin:0; padding:0 }
 ul,ol { list-style:none }
 h1,h2 { font-weight:800; letter-spacing:-.02em; text-wrap:balance }
 h2 { font-size:var(--h2); line-height:1.14; letter-spacing:-.01em; font-weight:800; text-wrap:balance }
-h3 { font-size:18px; line-height:1.35; text-wrap:balance }
+h3 { font-size:var(--item); line-height:1.35; text-wrap:balance }
 p { max-width:62ch; text-wrap:pretty }
 a { color:var(--link); text-underline-offset:.2em; text-decoration-thickness:1px }
 a:hover { text-decoration-thickness:2px }
@@ -22,7 +23,7 @@ button { font:inherit; color:inherit; cursor:pointer }
 :focus-visible { outline:3px solid currentColor; outline-offset:3px; border-radius:2px }
 .skip { position:absolute; left:-999px; top:8px; z-index:9; background:#fff; color:#171d4d; padding:12px }
 .skip:focus { left:16px }
-.pad { padding-inline:max(5vw,18px,calc(50vw - 640px)) }
+.pad { padding-inline:max(5vw,18px,calc(50vw - var(--half))) }
 .band { padding-block:clamp(48px,6.5vw,96px) }
 .soft { color:var(--soft) }
 .lead { font-size:clamp(19px,1.8vw,23px); line-height:1.45; max-width:46ch }
