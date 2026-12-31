@@ -16,8 +16,8 @@ export const site = {
     "@id": "https://emmaadediran.vercel.app/#person",
     "name": "Emmanuel Adediran",
     "alternateName": ["Emmanuel Adebowale Adediran", "Dr Emmanuel Adediran"],
-    "description": "Director of the Centre for Technology, Innovation and Advanced Research Development (CTIARD) at Lead City University, Ibadan, Nigeria, and Editor-in-Chief of the Journal of Technology, Innovation and Advanced Research Development (JTIARD). Works in software engineering and computer science.",
-    "knowsAbout": ["Software engineering", "Computer science", "Software fault prediction", "Trustworthy AI", "Automated code verification"],
+    "description": "Director of the Centre for Technology, Innovation and Advanced Research Development (CTIARD) at Lead City University, Ibadan, Nigeria, and Editor-in-Chief of the Journal of Technology, Innovation and Advanced Research Development (JTIARD). Research interests include software engineering, robotics and EEG research.",
+    "knowsAbout": ["Software engineering", "Computer science", "Software fault prediction", "Trustworthy AI", "Automated code verification", "Robotics", "Electroencephalography (EEG)"],
     "url": "https://emmaadediran.vercel.app/",
     "honorificPrefix": "Dr",
     "jobTitle": [

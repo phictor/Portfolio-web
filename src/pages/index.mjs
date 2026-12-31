@@ -37,7 +37,7 @@ const doors = [
 
 export default {
   home: true,
-  description: 'Dr Emmanuel Adediran is the Director of CTIARD at Lead City University, Ibadan, and Editor-in-Chief of JTIARD, working in software engineering and computer science.',
+  description: 'Dr Emmanuel Adediran is the Director of CTIARD at Lead City University, Ibadan, and Editor-in-Chief of JTIARD. Research interests include software engineering, robotics and EEG research.',
   share: 'Software Engineering Researcher, Lecturer and Technology Entrepreneur in Ibadan, Nigeria.',
   search: 'Personal portfolio website of a software engineering researcher, lecturer and technology entrepreneur in Ibadan, Nigeria. Shows research themes with results and limits, teaching, a filterable publications list, products, service, a career timeline and contact details, under an illustrated skyline lit by the hour in Ibadan.',
   content: `<div class="film">
