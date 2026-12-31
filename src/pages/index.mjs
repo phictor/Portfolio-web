@@ -14,7 +14,7 @@ const paths = [
   {
     kind: 'For researchers', title: link('Papers, data and results', 'research.html'),
     text: 'BugsplorerPy found 80.1% of faulty lines in the riskiest 20% of the code, in a time-based evaluation. Each project comes with its limits.',
-    links: [link('See the research', 'research.html'), link(`Browse ${papers.length} publications, ${Math.min(...years)}–${Math.max(...years)}`, 'publications.html')]
+    links: [link('See the research', 'research.html'), link(`Browse ${papers.length} papers and reports, ${Math.min(...years)}–${Math.max(...years)}`, 'publications.html')]
   },
   {
     kind: 'For students', title: link('Supervision and teaching', 'teaching.html'),
@@ -23,7 +23,7 @@ const paths = [
   },
   {
     kind: 'For organisations and software teams', title: link('Products, talks and collaboration', 'products.html'),
-    text: 'Provenir scores how far an AI-assisted software change can be trusted. Bytechain turns research on code and AI into software people can use.',
+    text: 'Provenir scores how far an AI-assisted software change can be trusted. Bytechain is where I turn research on code and AI into software. Both are still being built.',
     links: [link('See the products', 'products.html'), link('Invite me to speak, or work with me', 'contact.html')]
   }
 ];
@@ -37,14 +37,14 @@ const doors = [
 
 export default {
   home: true,
-  description: 'Dr Emmanuel Adediran is a software engineering researcher and lecturer at Lead City University, Ibadan, Nigeria. Research on AI-assisted software, publications, teaching and columns.',
-  share: 'Software Engineering Researcher, Lecturer and Technology Entrepreneur in Ibadan, Nigeria.',
+  description: 'Dr Emmanuel Adediran directs the Centre for Technology, Innovation and Advanced Research Development (CTIARD) at Lead City University, Ibadan. Research, teaching and columns.',
+  share: 'Director of CTIARD, Software Engineering Researcher, Lecturer and Technology Entrepreneur in Ibadan, Nigeria.',
   search: 'Personal portfolio website of a software engineering researcher, lecturer and technology entrepreneur in Ibadan, Nigeria. Shows research themes with results and limits, teaching, a filterable publications list, products, service, a career timeline and contact details, under an illustrated skyline lit by the hour in Ibadan.',
   content: `<div class="film">
 <div class="hero" id="top">
 <div class="title pad">
 <h1><span>Emmanuel</span> <span>Adediran, <small>PhD</small></span></h1>
-<p class="who">Software Engineering Researcher · Lecturer · Technology Entrepreneur</p>
+<p class="who">Director, CTIARD · Software Engineering Researcher · Lecturer · Technology Entrepreneur</p>
 <p class="lead">I investigate the reliability of AI-assisted software engineering, with particular interests in software fault prediction, automated code verification, trustworthy AI and the evaluation of intelligent systems.</p>
 <div class="acts">${link('See the research', 'research.html', 'btn main')}${link('Work with me', 'contact.html', 'btn alt')}${clock}</div>
 </div>

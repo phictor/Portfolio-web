@@ -11,7 +11,7 @@ const address = p => p.home ? `${site.url}/` : `${site.url}/${p.file}`;
 /* Sets the look before the page is drawn, so it never flashes. The rest is in js/services/theme.js. Ibadan is an hour ahead of UTC all year. */
 const look = `<script>{let l;try{l=localStorage.getItem('look')}catch{}const h=(new Date().getUTCHours()+1)%24;document.documentElement.dataset.theme=l==='dark'||l==='light'?l:h>=19||h<6?'dark':'light'}</script>`;
 
-/* What search engines read about a page: who I am on the home page, and the author and date on a column. */
+/* What search engines read about a page: who I am on the home page, and the author of a column. */
 const me = { '@type': 'Person', '@id': site.person['@id'], name: site.name, url: `${site.url}/` };
 const facts = p => p.home
   ? { '@context': 'https://schema.org', '@graph': [
@@ -19,7 +19,7 @@ const facts = p => p.home
     { '@type': 'ProfilePage', url: `${site.url}/`, name: site.homeTitle, isPartOf: { '@id': `${site.url}/#site` }, mainEntity: { '@id': me['@id'] } },
     site.person
   ] }
-  : p.published && { '@context': 'https://schema.org', '@type': 'Article', headline: p.title, description: p.description, datePublished: p.published, inLanguage: 'en-GB', mainEntityOfPage: address(p), image: `${site.url}/images/${p.beforePhD ? 'share-before-phd' : 'share'}.png`, author: me, publisher: me };
+  : p.published && { '@context': 'https://schema.org', '@type': 'Article', headline: p.title, description: p.description, inLanguage: 'en-GB', mainEntityOfPage: address(p), image: `${site.url}/images/${p.beforePhD ? 'share-before-phd' : 'share'}.png`, author: me, publisher: me };
 const structured = p => facts(p) ? `<script type="application/ld+json">${JSON.stringify(facts(p)).replace(/</g, '\\u003c')}</script>\n` : '';
 
 const head = p => `<head>

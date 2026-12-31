@@ -36,14 +36,14 @@ const products = [
 
 /* [name, role, text] */
 const companies = [
-  ['EA Hub', 'Founder and CEO', 'Founded in 2016. A software company, now limited by shares.'],
-  ['Bytechain Technologies', 'Founder', 'Turns my research on code and AI into software people can use.']
+  ['EA Hub', 'Founder and CEO', 'A software company I founded in 2016. It’s now a company limited by shares.'],
+  ['Bytechain Technologies', 'Founder', 'Builds software from my research on code and AI.']
 ];
 
 export default {
   title: 'Products and companies',
   description: 'Provenir, document and spreadsheet agents, AgriSense, EA Hub and Bytechain Technologies.',
-  lead: 'I’m the founder of EA Hub and Bytechain Technologies, and I turn this kind of research into software people can use.',
+  lead: 'I’m the founder of EA Hub and Bytechain Technologies, where I’m turning my research into software. Two products are prototypes and one is a concept.',
   scene: 'bridge',
   content: tiles(products) + '\n' + firms(companies)
 };

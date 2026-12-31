@@ -72,6 +72,7 @@ export const papers = [
     type: 'o',
     kind: 'Handbook',
     title: 'Research and Publication Handbook',
+    url: 'https://doi.org/10.5281/zenodo.25178983',
     authors: 'E. Adediran',
     venue: 'CTIARD'
   },
