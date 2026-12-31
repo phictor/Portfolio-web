@@ -37,7 +37,7 @@ const doors = [
 
 export default {
   home: true,
-  description: 'Emmanuel Adediran, PhD, is a software engineering researcher, lecturer and technology entrepreneur in Ibadan, Nigeria, working on the reliability of AI-assisted software engineering.',
+  description: 'Dr Emmanuel Adediran is a software engineering researcher and lecturer at Lead City University, Ibadan, Nigeria. Research on AI-assisted software, publications, teaching and columns.',
   share: 'Software Engineering Researcher, Lecturer and Technology Entrepreneur in Ibadan, Nigeria.',
   search: 'Personal portfolio website of a software engineering researcher, lecturer and technology entrepreneur in Ibadan, Nigeria. Shows research themes with results and limits, teaching, a filterable publications list, products, service, a career timeline and contact details, under an illustrated skyline lit by the hour in Ibadan.',
   content: `<div class="film">

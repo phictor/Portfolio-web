@@ -1,6 +1,7 @@
 /* Details that appear on every page. */
 export const site = {
   name: 'Emmanuel Adediran',
+  homeTitle: 'Dr Emmanuel Adediran | Software Engineering, Lead City University, Ibadan', // what Google shows for the home page
   url: 'https://emmaadediran.vercel.app', // if the site gets its own domain, change it here and in `person` below
   email: 'adediran.emmanuel@lcu.edu.ng',
   legal: [
@@ -12,7 +13,11 @@ export const site = {
   person: {
     "@context": "https://schema.org",
     "@type": "Person",
-    "name": "Emmanuel Adebowale Adediran",
+    "@id": "https://emmaadediran.vercel.app/#person",
+    "name": "Emmanuel Adediran",
+    "alternateName": ["Emmanuel Adebowale Adediran", "Dr Emmanuel Adediran"],
+    "description": "Software engineering researcher and lecturer at Lead City University, Ibadan, Nigeria.",
+    "knowsAbout": ["Software engineering", "Software fault prediction", "Trustworthy AI", "Automated code verification"],
     "url": "https://emmaadediran.vercel.app/",
     "honorificPrefix": "Dr",
     "jobTitle": [
