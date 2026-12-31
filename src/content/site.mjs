@@ -36,6 +36,7 @@ export const site = {
     "sameAs": [
       "https://scholar.google.com/citations?user=i-OIwjIAAAAJ",
       "https://orcid.org/0000-0002-4064-4607",
+      "https://openalex.org/A5137002956",
       "https://www.researchgate.net/profile/Emmanuel-Adediran-5",
       "https://www.linkedin.com/in/emmanuel-adediran-162160100",
       "https://github.com/phictor"
