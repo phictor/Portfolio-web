@@ -1,7 +1,7 @@
 /* Details that appear on every page. */
 export const site = {
   name: 'Emmanuel Adediran',
-  homeTitle: 'Dr Emmanuel Adediran | Director, CTIARD, Lead City University', // what Google shows for the home page
+  homeTitle: 'Dr Emmanuel Adediran | Software Engineering and Computer Science, Lead City University', // what Google shows for the home page
   url: 'https://emmaadediran.vercel.app', // if the site gets its own domain, change it here and in `person` below
   email: 'adediran.emmanuel@lcu.edu.ng',
   legal: [
@@ -16,13 +16,13 @@ export const site = {
     "@id": "https://emmaadediran.vercel.app/#person",
     "name": "Emmanuel Adediran",
     "alternateName": ["Emmanuel Adebowale Adediran", "Dr Emmanuel Adediran"],
-    "description": "Director of the Centre for Technology, Innovation and Advanced Research Development (CTIARD) and software engineering lecturer at Lead City University, Ibadan, Nigeria.",
+    "description": "Software engineering and computer science researcher and lecturer at Lead City University, Ibadan, Nigeria.",
     "knowsAbout": ["Software engineering", "Software fault prediction", "Trustworthy AI", "Automated code verification"],
     "url": "https://emmaadediran.vercel.app/",
     "honorificPrefix": "Dr",
     "jobTitle": [
-      "Convener and Director, CTIARD",
       "Lecturer",
+      "Convener and Director, CTIARD",
       "Editor-in-Chief, JTIARD"
     ],
     "affiliation": {

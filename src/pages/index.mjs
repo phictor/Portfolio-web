@@ -37,7 +37,7 @@ const doors = [
 
 export default {
   home: true,
-  description: 'Dr Emmanuel Adediran directs the Centre for Technology, Innovation and Advanced Research Development (CTIARD) at Lead City University, Ibadan. Research, teaching and columns.',
+  description: 'Dr Emmanuel Adediran is a software engineering and computer science researcher and lecturer at Lead City University, Ibadan, Nigeria. Research, publications, teaching and columns.',
   share: 'Software Engineering Researcher, Lecturer and Technology Entrepreneur in Ibadan, Nigeria.',
   search: 'Personal portfolio website of a software engineering researcher, lecturer and technology entrepreneur in Ibadan, Nigeria. Shows research themes with results and limits, teaching, a filterable publications list, products, service, a career timeline and contact details, under an illustrated skyline lit by the hour in Ibadan.',
   content: `<div class="film">
