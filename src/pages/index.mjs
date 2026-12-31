@@ -3,36 +3,21 @@ import { cards } from '../components/cards.mjs';
 import { link } from '../components/text.mjs';
 import { points, joins } from '../content/web.mjs';
 import { papers } from '../content/papers.mjs';
-import { courseCount } from '../content/courses.mjs';
-import { column } from '../content/site.mjs';
-import { columns } from '../content/columns.mjs';
 
-const years = papers.map(p => p.year);
-
-/* The three main ways in. */
+/* The three main ways in. The menu lists every page, so nothing here repeats it. */
 const paths = [
   {
     kind: 'For researchers', title: link('Papers, data and results', 'research.html'),
-    text: 'BugsplorerPy found 80.1% of faulty lines in the riskiest 20% of the code, in a time-based evaluation. Each project comes with its limits.',
-    links: [link('See the research', 'research.html'), link(`Browse ${papers.length} papers and reports, ${Math.min(...years)}–${Math.max(...years)}`, 'publications.html')]
+    text: `BugsplorerPy, three other lines of research, and ${papers.length} papers and reports.`
   },
   {
     kind: 'For students', title: link('Supervision and teaching', 'teaching.html'),
-    text: `Research supervision from undergraduate to doctoral level, three laboratory exercises to download, and ${courseCount} course codes across computing.`,
-    links: [link('See what I supervise', 'teaching.html#research-supervision'), link('Get the lab exercises', 'teaching.html')]
+    text: 'Research supervision up to doctoral level, and three laboratory exercises to download.'
   },
   {
     kind: 'For organisations and software teams', title: link('Products, talks and collaboration', 'products.html'),
-    text: 'Provenir scores how far an AI-assisted software change can be trusted. Bytechain is where I turn research on code and AI into software. Both are still being built.',
-    links: [link('See the products', 'products.html'), link('Invite me to speak, or work with me', 'contact.html')]
+    text: 'Software I’m building to check AI-assisted code, with talks and training on request.'
   }
-];
-
-/* The rest: [address, title, text]. */
-const doors = [
-  ...(columns.length ? [['columns.html', column.name, `Latest column: ${columns[0].title}`]] : []),
-  ['service.html', 'Leadership and service', 'Director of CTIARD, Editor-in-Chief of JTIARD, and faculty service.'],
-  ['career.html', 'Education and career', 'PhD in Software Engineering, 2025. Lecturer since 2021.']
 ];
 
 export default {
@@ -56,8 +41,5 @@ ${cards(paths, '', 3)}</section>
 <section class="explore pad" aria-hidden="true" hidden><h2>Explore my work</h2>
 <p class="hint">Drag a point, or choose one to open its page.</p>
 <div class="web" id="web"></div>
-<script type="application/json" id="web-data">${JSON.stringify({ points, joins })}</script></section>
-<nav class="doors pad" aria-label="More">
-${doors.map(([url, title, text]) => `<a href="${url}"><strong>${title}</strong><span>${text}</span></a>`).join('\n')}
-</nav>`
+<script type="application/json" id="web-data">${JSON.stringify({ points, joins })}</script></section>`
 };
