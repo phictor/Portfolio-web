@@ -36,14 +36,14 @@ export const courseGroups = [
     title: 'Mobile and Web Technologies',
     text: 'Websites, servers and phone apps, from a first web page to pervasive computing.',
     courses: [
-      ['LCU-COS 109', 'Introduction to Web Computing'],
+      ['LCU-CSC 109', 'Introduction to Web Computing'],
       ['CSC 102', 'Introduction to Web Computing'],
       ['CSC 403', 'Web Development'],
       ['LCU-IFT 201', 'Introduction to Web Development'],
       ['IFT 301', 'Mobile Application Development'],
       ['LCU-IFT 306', 'Integrative Programming and Technologies'],
       ['IFT 311', 'Web Server Administration'],
-      ['IFT 312', 'Web Development and Content Management Systems'],
+      ['IFT 312', 'Web Development Using Content Management Systems'],
       ['IFT 403', 'Mobile and Pervasive Computing'],
       ['IFT 404', 'Mobile Application Development']
     ]
