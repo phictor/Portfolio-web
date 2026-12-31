@@ -31,7 +31,7 @@ const paths = [
 /* The rest: [address, title, text]. */
 const doors = [
   ...(columns.length ? [['columns.html', column.name, `Latest column: ${columns[0].title}`]] : []),
-  ['service.html', 'Leadership and service', 'Convener of CTIARD, journal founder and faculty service.'],
+  ['service.html', 'Leadership and service', 'Director of CTIARD, Editor-in-Chief of JTIARD, and faculty service.'],
   ['career.html', 'Education and career', 'PhD in Software Engineering, 2025. Lecturer since 2021.']
 ];
 

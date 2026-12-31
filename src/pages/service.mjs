@@ -5,11 +5,12 @@ import { growth } from '../components/growth.mjs';
 const sections = [
   [
     'Research leadership',
-    'I became Convener of the university’s Centre for Technology, Innovation and Advanced Research Development (CTIARD) in May 2025, with the approval of the university council. I’m launching its research incubator, with tracks in AI and software engineering.'
+    'I became Convener of the university’s Centre for Technology, Innovation and Advanced Research Development (CTIARD) in May 2025, with the approval of the university council, and I’m its Director. I’m launching its research incubator, with tracks in AI and software engineering.'
   ],
   [
     'Editorial leadership',
-    'I founded the Journal of Technology Innovation and Advanced Research Development (JTIARD), CTIARD’s journal, and I’m its Editor-in-Chief.',
+    'I’m the founder and Editor-in-Chief of the Journal of Technology, Innovation and Advanced Research Development (JTIARD), which CTIARD publishes.',
+    'Its NSE Ibadan 2026 conference special issue came out on 29 December 2026, with 27 papers from the Ibadan Branch conference of the Nigerian Society of Engineers. I wrote the editorial, “What Happens After the Design?”',
     'I was also a pioneering Associate Editor of Bridges, now the faculty journal.'
   ],
   [

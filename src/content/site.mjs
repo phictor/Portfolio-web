@@ -5,7 +5,7 @@ export const site = {
   email: 'adediran.emmanuel@lcu.edu.ng',
   legal: [
     'Dr Emmanuel Adebowale Adediran, Department of Software Engineering, Lead City University, Ibadan, Nigeria',
-    'Convener, Centre for Technology, Innovation and Advanced Research Development (CTIARD)',
+    'Convener and Director, Centre for Technology, Innovation and Advanced Research Development (CTIARD)',
     '© 2026 Emmanuel Adediran'
   ],
   icon: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23232f86'/%3E%3Cpath d='M3 20 9 10h14l6 10z' fill='%23e0683c'/%3E%3Cpath d='M6 20h20v7H6z' fill='%23fff'/%3E%3C/svg%3E",
@@ -17,7 +17,8 @@ export const site = {
     "honorificPrefix": "Dr",
     "jobTitle": [
       "Lecturer",
-      "Convener, CTIARD"
+      "Convener and Director, CTIARD",
+      "Editor-in-Chief, JTIARD"
     ],
     "worksFor": {
       "@type": "CollegeOrUniversity",

@@ -7,7 +7,7 @@ const updated = '30 December 2026';
 const sections = [
   [
     'Who runs this site',
-    'This is the personal website of Dr Emmanuel Adebowale Adediran, Department of Software Engineering, Lead City University, Ibadan, Nigeria. I’m also Convener of the university’s Centre for Technology, Innovation and Advanced Research Development (CTIARD).',
+    'This is the personal website of Dr Emmanuel Adebowale Adediran, Department of Software Engineering, Lead City University, Ibadan, Nigeria. I’m also Convener and Director of the university’s Centre for Technology, Innovation and Advanced Research Development (CTIARD).',
     `For anything on this page, write to ${mail()}.`
   ],
   [
