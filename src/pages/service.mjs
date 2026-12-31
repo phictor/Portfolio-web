@@ -47,7 +47,7 @@ const sections = [
 
 export default {
   title: 'Leadership and service',
-  description: 'Research leadership at CTIARD, journal editing, programme coordination, compliance, examinations, peer review and memberships.',
+  description: 'Dr Emmanuel Adediran is the Director of CTIARD at Lead City University and founder and Editor-in-Chief of JTIARD. Leadership, editing and service.',
   lead: 'I convene a research centre, founded its journal, and help run and safeguard the computing programmes at Lead City University.',
   scene: 'hall',
   content: doc(sections)
