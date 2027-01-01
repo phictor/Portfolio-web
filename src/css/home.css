@@ -1,2 +1,5 @@
 /* Home page: three ways in */
 .paths { padding-block:clamp(28px,4vw,56px) 8px }
+
+/* One line of evidence under the introduction */
+.proof { display:grid; gap:2px; font-size:var(--small); font-weight:700; line-height:1.4; text-wrap:balance }

@@ -15,6 +15,7 @@ export default {
   title: 'Contact',
   description: 'Write to Emmanuel Adediran about research collaboration, supervision, talks and training, or software.',
   lead: 'Pick the reason that fits. Each one opens an email with the subject filled in.',
+  read: true,
   scene: 'bridge',
   content: stack(block('What is it about?', cards(reasons, 'two'), `<p>To view code, go to ${link('GitHub', 'https://github.com/phictor')}. For anything else, write to ${mail()}.</p>`))
 };

@@ -1,16 +1,19 @@
-import { pair, block, stack } from '../components/cards.mjs';
+import { cards, pair, block, stack } from '../components/cards.mjs';
 import { growth } from '../components/growth.mjs';
 import { link } from '../components/text.mjs';
 
 const journal = 'https://doi.org/10.66555/jtiard'; // the journal's DOI, which follows it to a new address
 const issue = 'https://jtiard-jrn-geafpvot.manus.space/issues/nse-ibadan-2026-conference-special-issue';
 
-/* Two stacks of cards, the most significant first. */
-const leading = [
+/* The most significant role, then two stacks of cards. */
+const first = [
   {
     kind: 'Since May 2025', title: 'Research leadership',
     text: 'I’ve led the university’s Centre for Technology, Innovation and Advanced Research Development (CTIARD) as Convener and Director since May 2025, with the approval of the university council. I’m launching its research incubator, with tracks in AI and software engineering.'
-  },
+  }
+];
+
+const leading = [
   {
     kind: 'Current', title: 'Editorial leadership',
     text: [
@@ -26,6 +29,10 @@ const leading = [
       'Reviewer for Elsevier, 2024, and Springer Nature, 2024 and 2025.',
       'I served on the faculty conference committees in 2022, 2024 and 2026, reviewed papers and chaired a session.'
     ]
+  },
+  {
+    kind: '2026', title: 'Public lecture',
+    text: 'AI adoption, for the Lagos State Records and Archives Bureau (LASRAB).'
   },
   {
     kind: 'Current', title: 'Professional memberships',
@@ -52,10 +59,6 @@ const serving = [
       ['Students in 2021', '300+', 300],
       ['Students at handover, September 2026', '1,850', 1850]
     ])
-  },
-  {
-    kind: '2026', title: 'Public lecture',
-    text: 'AI adoption, for the Lagos State Records and Archives Bureau (LASRAB).'
   }
 ];
 
@@ -64,5 +67,5 @@ export default {
   description: 'Dr Emmanuel Adediran is the Director of CTIARD at Lead City University and founder and Editor-in-Chief of JTIARD. Leadership, editing and service.',
   lead: 'I convene a research centre, founded its journal, and help run and safeguard the computing programmes at Lead City University.',
   scene: 'hall',
-  content: stack(block('What I lead and how I serve', pair(leading, serving, 3)))
+  content: stack(block('What I lead and how I serve', cards(first, 'main'), pair(leading, serving, 3)))
 };

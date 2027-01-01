@@ -5,7 +5,7 @@ import { list } from './text.mjs';
 
 const card = (c, level) => `<li${c.id ? ` id="${c.id}"` : ''}${c.data || ''}>${c.art || ''}${c.kind ? `<p class="kind">${c.kind}</p>` : ''}<h${level}>${c.title}</h${level}>${[c.text || []].flat().map(t => `<p class="text">${t}</p>`).join('')}${c.html || ''}${c.foot ? `<p class="soft">${c.foot}</p>` : ''}${c.links?.length ? `<p class="ways">${c.links.join(' ')}</p>` : ''}</li>`;
 
-/* A row of three. `cls` changes that: 'two', or 'four' for short facts in large type. */
+/* A row of three. `cls` changes that: 'two', 'four' for short facts in large type, or 'main' for the one that matters most. */
 export const cards = (items, cls = '', level = 3, label) => list(items.map(c => card(c, level)), `cards${cls ? ' ' + cls : ''}`, label);
 
 /* Two stacks side by side, for cards of very different heights. */

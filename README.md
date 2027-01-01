@@ -17,6 +17,7 @@ Personal website of Dr Emmanuel A. Adediran: plain HTML, CSS and JavaScript, wit
 | `js/site.js` | Starts the hooks |
 | `downloads/` | Files visitors can download. The lab sheet is printed to PDF from `src/downloads/labs.html` |
 | `images/` | The sharing pictures and the phone icon |
+| `tests/` | Checks that GitHub runs after every push: links, security settings, accessibility and the two searches |
 | `fonts/` | Rethink Sans, served from this site, with its licence |
 
 The `.html` files, `style.css`, `sitemap.xml`, `robots.txt` and `feed.xml` in the main folder are built from `src/`. Don't edit them by hand.
@@ -41,4 +42,4 @@ The `.html` files, `style.css`, `sitemap.xml`, `robots.txt` and `feed.xml` in th
 - **Add a page:** copy a file in `src/pages/`, choose a `scene` from `js/services/scenes.js`, and add it to the menu.
 - **Privacy page:** update `src/pages/privacy.mjs` before adding analytics, a form or embedded content.
 
-On Vercel, `vercel.json` sets the build: `node build.mjs`, with nothing to install. If a file has a mistake, the build stops with a message and the live site stays as it was.
+On Vercel, `vercel.json` sets the build: `node build.mjs`, with nothing to install. Its security settings allow only this site's own scripts, and one short script in `layout.mjs` by its fingerprint: if you change that script, `node tests/files.mjs` prints the new one. If a file has a mistake, the build stops with a message and the live site stays as it was.

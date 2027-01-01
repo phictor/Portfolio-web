@@ -147,13 +147,15 @@ const other = [
   }
 ];
 
+const themes = areas.map(a => ({ ...a, html: list(a.work.map(([name, url, note]) => `<li>${link(name, url)} <small>${note}</small></li>`), 'work') }));
+
 export default {
   title: 'Research',
   description: 'Research on AI-augmented software engineering, trustworthy AI, empirical software engineering and neuro-symbolic reasoning, with results and limits.',
   lead: 'A model’s output is a proposal. Someone must be able to verify it. Four themes follow from that idea.',
   scene: 'graph',
   content: stack(
-    block('Four questions about one change to the code', cards(areas.map(a => ({ ...a, html: list(a.work.map(([name, url, note]) => `<li>${link(name, url)} <small>${note}</small></li>`), 'work') })), 'two')),
+    block('Four questions about one change to the code', cards(themes.slice(0, 1), 'main'), cards(themes.slice(1))),
     ...projects.map(feature),
     block('Interdisciplinary research', cards(other.map(o => ({ ...o, links: [link(...o.link)] }))))
   )

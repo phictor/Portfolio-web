@@ -16,6 +16,11 @@
 .cards b { font-weight:700 }
 .cards.two { grid-template-columns:repeat(2,minmax(0,1fr)) }
 .cards.one { grid-template-columns:minmax(0,1fr) }
+.cards.main { grid-template-columns:minmax(0,1fr) }
+.cards.main>li { padding:clamp(20px,3vw,40px); gap:12px }
+.cards.main h3 { font-size:var(--h2); line-height:1.08; letter-spacing:-.02em }
+.cards.main .text { font-size:clamp(17px,1.45vw,20px); max-width:46em }
+.cards.main .work { display:flex; flex-wrap:wrap; gap:8px 36px }
 .cards.four { grid-template-columns:repeat(4,minmax(0,1fr)) }
 .cards.four h3 { font-size:var(--big); line-height:1 }
 .cards .art { display:block; width:calc(100% + 2*clamp(18px,2vw,28px)); height:180px; margin:calc(-1*clamp(18px,2vw,28px)) calc(-1*clamp(18px,2vw,28px)) 8px; border-radius:calc(var(--r) - 1px) calc(var(--r) - 1px) 0 0 }
@@ -34,7 +39,7 @@
 .cards.near>li::before,.cards>li:hover::after { opacity:1 }
 
 @media (max-width:900px) {
-  .cards,.cards.two,.pair { grid-template-columns:minmax(0,1fr) }
+  .cards,.cards.two,.cards.main,.pair { grid-template-columns:minmax(0,1fr) }
   .cards.four { grid-template-columns:repeat(2,minmax(0,1fr)) }
   .cards .art { height:150px }
   .cards>li { gap:6px }
