@@ -126,7 +126,6 @@ export const papers = [
     type: 'j',
     kind: 'Journal article',
     title: 'Advancing Robotics: Harmonizing Designs, Concepts, and Method',
-    url: 'https://doi.org/10.35629/5252-0604242250',
     authors: 'E. Adediran, T. Ogunyinka, W. Sakpere',
     venue: 'International Journal of Advances in Engineering and Management, 6(4), 242–250'
   },

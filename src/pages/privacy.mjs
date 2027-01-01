@@ -32,7 +32,7 @@ const sections = [
   ],
   [
     'Copyright',
-    'The text, page design and illustrations are © 2026 Emmanuel Adediran. You’re welcome to link to the site and to quote short passages with credit. Published papers belong to their authors or publishers, under the terms on each paper’s page.',
+    'The text, page design and illustrations are © 2026–2027 Emmanuel Adediran. You’re welcome to link to the site and to quote short passages with credit. Published papers belong to their authors or publishers, under the terms on each paper’s page.',
     'The illustrations were drawn for this site, with no stock photos. The typeface is Rethink Sans, used under the <a href="fonts/OFL.txt">SIL Open Font License</a>. Product and company names belong to their owners.'
   ],
   [

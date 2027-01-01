@@ -14,7 +14,7 @@ const sections = [
   [
     'Editorial leadership',
     'I’m the founder and Editor-in-Chief of the Journal of Technology, Innovation and Advanced Research Development (JTIARD), which CTIARD publishes. ' + link('Visit the journal website', journal),
-    'Its inaugural issue, the NSE Ibadan 2026 conference special issue, came out on 29 December 2026 with 27 open-access papers from the Ibadan Branch conference of the Nigerian Society of Engineers. I wrote the editorial, “What Happens After the Design?” ' + link('Read the inaugural issue', issue),
+    'Its first special issue came out on 29 December 2026, with 27 open-access papers from the 2026 conference of the Nigerian Society of Engineers, Ibadan Branch. I wrote the editorial, “What Happens After the Design?” ' + link('Read the special issue', issue),
     'I was also a pioneering Associate Editor of Bridges, now the faculty journal.'
   ],
   [
