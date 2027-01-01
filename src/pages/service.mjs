@@ -2,7 +2,8 @@ import { doc } from '../components/doc.mjs';
 import { growth } from '../components/growth.mjs';
 import { link } from '../components/text.mjs';
 
-const journal = 'https://jtiard-jrn-geafpvot.manus.space/'; // change it here when the journal gets its own address
+const journal = 'https://doi.org/10.66555/jtiard'; // the journal's DOI, which follows it to a new address
+const issue = 'https://jtiard-jrn-geafpvot.manus.space/issues/nse-ibadan-2026-conference-special-issue';
 
 /* In order of professional significance. */
 const sections = [
@@ -13,7 +14,7 @@ const sections = [
   [
     'Editorial leadership',
     'I’m the founder and Editor-in-Chief of the Journal of Technology, Innovation and Advanced Research Development (JTIARD), which CTIARD publishes. ' + link('Visit the journal website', journal),
-    'Its NSE Ibadan 2026 conference special issue came out on 29 December 2026, with 27 papers from the Ibadan Branch conference of the Nigerian Society of Engineers. I wrote the editorial, “What Happens After the Design?”',
+    'Its inaugural issue, the NSE Ibadan 2026 conference special issue, came out on 29 December 2026 with 27 open-access papers from the Ibadan Branch conference of the Nigerian Society of Engineers. I wrote the editorial, “What Happens After the Design?” ' + link('Read the inaugural issue', issue),
     'I was also a pioneering Associate Editor of Bridges, now the faculty journal.'
   ],
   [

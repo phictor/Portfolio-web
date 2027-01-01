@@ -30,7 +30,7 @@ const sections = [
   [
     'Editorial leadership',
     { html: spine([
-      ['Current', 'Founder and Editor-in-Chief, JTIARD', 'Journal of Technology, Innovation and Advanced Research Development. First special issue, December 2026', true]
+      ['Current', 'Founder and Editor-in-Chief, JTIARD', 'Journal of Technology, Innovation and Advanced Research Development. Inaugural issue, December 2026', true]
     ]) }
   ],
   [
