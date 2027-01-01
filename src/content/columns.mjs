@@ -51,12 +51,12 @@ const all = readdirSync(folder).filter(f => /\.md$/i.test(f) && f !== 'README.md
 const twice = all.find((c, i) => all.findIndex(d => d.file === c.file) !== i);
 if (twice) throw new Error(`Two files in src/columns make the same address, ${twice.file}. Rename one.`);
 
-// The newest months are listed in full, at least four columns; the rest fold away by year and month.
+// This month's columns are listed in full; the rest fold away by year and month. Ibadan is an hour ahead of UTC.
+const thisMonth = new Date(Date.now() + 36e5).toISOString().slice(0, 7);
 const month = c => c.iso.slice(0, 7);
-const last = all[3] || all.at(-1);
 export const columns = all;
-export const recent = all.filter(c => month(c) >= month(last));
-export const earlier = all.filter(c => month(c) < month(last));
+export const recent = all.filter(c => month(c) >= thisMonth);
+export const earlier = all.filter(c => month(c) < thisMonth);
 
 // The "Start here" columns, named in site.mjs.
 export const start = column.start.map(name => {

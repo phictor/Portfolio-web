@@ -34,7 +34,7 @@ This repository is public, so anyone can read a file here, and its old versions,
 
 - The topic is one of: Education, Technology, Public institutions, Research, Work and money, Environment, Culture and sport, Society. You can leave it out; the column then shows only under "All". The list, and the three "Start here" columns, are in `src/content/site.mjs`.
 - Put `## Sources` on its own line near the end, then a list of links. The site folds everything after it under "Sources and limits".
-- The newest months are listed in full, at least four columns. The rest fold away by year and month under "Earlier columns".
+- This month's columns are listed in full. When a new month starts, the next update to the site folds the last month's columns away under their year and month.
 - Every column dated September 2025 or later ends with these two paragraphs, after a line holding only `⸻` and before any sources:
 
 ```

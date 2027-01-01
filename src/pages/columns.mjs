@@ -21,9 +21,8 @@ export default columns.length ? [
       block('All columns', `<p class="soft">Columns dated before December 2026 began as my reflections at the time. I edited them and first published them here in December 2026.</p>
 ${finder(columns)}
 <div id="browse">
-${columnList(recent)}
-${earlier.length ? `<h3>Earlier columns</h3>
-<p>Open a year, then a month.</p>
+${recent.length ? columnList(recent) : ''}
+${earlier.length ? `${recent.length ? '<h3>Earlier columns</h3>\n' : ''}<p>Open a year, then a month.</p>
 ${archive(earlier)}` : ''}
 </div>
 <p>New columns also arrive by ${link('RSS feed', 'feed.xml')}, if you use a feed reader.</p>`)
