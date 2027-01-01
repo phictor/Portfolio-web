@@ -1,4 +1,4 @@
-import { cards } from '../components/cards.mjs';
+import { cards, block, stack } from '../components/cards.mjs';
 import { mail } from '../components/mail.mjs';
 import { link } from '../components/text.mjs';
 
@@ -16,6 +16,5 @@ export default {
   description: 'Write to Emmanuel Adediran about research collaboration, supervision, talks and training, or software.',
   lead: 'Pick the reason that fits. Each one opens an email with the subject filled in.',
   scene: 'bridge',
-  content: `<section class="reach">${cards(reasons, 'two')}
-<p>To view code, go to ${link('GitHub', 'https://github.com/phictor')}. For anything else, write to ${mail()}.</p></section>`
+  content: stack(block('What is it about?', cards(reasons, 'two'), `<p>To view code, go to ${link('GitHub', 'https://github.com/phictor')}. For anything else, write to ${mail()}.</p>`))
 };

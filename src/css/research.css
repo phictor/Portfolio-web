@@ -1,5 +1,5 @@
 /* Research: themes, projects and their figures */
-.feature { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.25fr); gap:32px clamp(32px,6vw,96px); align-items:start; margin-top:clamp(44px,5.5vw,80px) }
+.feature { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.25fr); gap:32px clamp(32px,6vw,96px); align-items:start; margin-top:0 }
 .feature>div { display:grid; gap:18px }
 .feature.flip>figure { order:-1 }
 .feature.flip { grid-template-columns:minmax(0,1.25fr) minmax(0,1fr) }
@@ -19,13 +19,6 @@
 .nums div { display:grid }
 .nums dt { order:2; font-size:var(--fine); color:#cdd3ff }
 .nums dd { font-size:var(--big); font-weight:800; letter-spacing:-.02em; line-height:1 }
-.themes { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:28px clamp(20px,2.6vw,36px); margin-top:clamp(28px,3.6vw,52px) }
-.themes>li { border-top:var(--hair); padding-top:16px; display:grid; gap:10px; align-content:start }
-.themes h2 { font-size:var(--h3); line-height:1.2 }
-.themes p { font-size:var(--small); line-height:1.5 }
-.themes li li { padding:5px 0; line-height:1.35 }
-.themes li a { font-weight:700 }
-.themes small { display:block; font-size:var(--fine); color:var(--soft) }
 table { border-collapse:collapse; width:100%; font-variant-numeric:tabular-nums }
 caption { text-align:start; font-weight:700; padding-bottom:8px }
 th,td { text-align:end; padding:9px 0 9px 12px; border-top:1px solid #ffffff38; font-weight:500; line-height:1.3 }
@@ -33,13 +26,8 @@ th:first-child { text-align:start; padding-left:0 }
 thead th { border:0; font-size:var(--fine); color:#cdd3ff; padding-block:2px 6px }
 td { font-size:18px }
 td:nth-child(2) { font-weight:800; font-size:22px }
-.inter { margin-top:clamp(44px,5.5vw,80px) }
-.trio { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:22px clamp(20px,3vw,44px); margin-top:18px }
-.trio li { border-top:var(--hair); padding-top:14px; display:grid; gap:6px; align-content:start }
-.trio p { font-size:var(--small); line-height:1.5 }
 .nums:has(div:nth-child(4)) { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:20px 28px }
 .fig .note { font-size:var(--small); line-height:1.5; color:#fff; border-top:1px solid #ffffff38; padding-top:14px }
-.mini .inter h2 { margin-bottom:18px }
 .mini .feature { gap:32px clamp(28px,4vw,56px) }
 .cine .code i::before { transform:scaleX(var(--q,0)); transform-origin:0 50% }
 .cine .code li { transition:background .25s,color .25s }
@@ -54,23 +42,15 @@ td:nth-child(2) { font-weight:800; font-size:22px }
 @media (max-width:900px) {
   .feature,.feature.flip { grid-template-columns:minmax(0,1fr) }
   .feature.flip>figure { order:0 }
-  .trio { grid-template-columns:minmax(0,1fr) }
 }
 
 @media (max-width:640px) {
   .code li { padding:10px 6px; gap:8px }
-  .themes { display:flex; gap:14px; overflow-x:auto; scroll-snap-type:x proximity; scrollbar-width:thin; margin-inline:calc(-1*max(5vw,18px)); padding-inline:max(5vw,18px); padding-bottom:14px; scroll-padding-inline:max(5vw,18px) }
-  .themes>li { flex:0 0 82%; scroll-snap-align:start; background:var(--card); border:var(--hair); border-radius:var(--r); padding:18px }
-  .feature { gap:22px; margin-top:36px }
+  .feature { gap:22px }
   .feature>div { gap:10px }
   .nums { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px 20px }
   .nums dt { line-height:1.3 }
   .code,.code~figcaption,.fig .hd { display:none }
-  .mini .band>.themes { background:none; border-radius:0; margin-inline:-12px; padding:0 18px 14px }
-}
-
-@media (max-width:1100px) {
-  .themes { grid-template-columns:repeat(2,minmax(0,1fr)) }
 }
 
 @media (max-width:374px) {

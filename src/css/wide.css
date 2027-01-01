@@ -6,7 +6,7 @@
   .who,.lead,.title .lead,.mini .title .lead { font-size:26px }
   .btn { min-height:60px; padding:0 32px }
   .article { font-size:23px }
-  .article>*,.after>* { max-width:830px }
+  .article>* { max-width:830px }
   .web { height:min(700px,74svh) }
   .point text { font-size:18px; transform:translateY(4px) }
   .point.theme text,.point.me text { font-size:19.5px }
@@ -21,7 +21,7 @@
   #clock,.mini #clock { min-height:60px; padding:0 28px }
   footer .mail { font-size:48px }
   .article { font-size:31px }
-  .article>*,.after>* { max-width:1120px }
+  .article>* { max-width:1120px }
   .web { height:min(940px,74svh) }
   .point text { font-size:24px; transform:translateY(10px) }
   .point.theme text,.point.me text { font-size:26px }

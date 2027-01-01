@@ -41,7 +41,6 @@
 <link rel="modulepreload" href="js/hooks/use-old-links.js">
 <link rel="modulepreload" href="js/hooks/use-scene.js">
 <link rel="modulepreload" href="js/hooks/use-spine.js">
-<link rel="modulepreload" href="js/hooks/use-swipe.js">
 <link rel="modulepreload" href="js/hooks/use-theme.js">
 <link rel="modulepreload" href="js/hooks/use-web.js">
 </head>
@@ -58,28 +57,36 @@
 <div class="view"><div class="scene" id="scene" data-scene="campus" aria-hidden="true"></div><button type="button" id="clock" title="Change the light">Ibadan</button></div>
 <div class="title pad"><h1>Teaching and supervision</h1><p class="lead">I want students to build software, test it, and show that someone else can repeat the result.</p></div>
 <div class="band pad" id="content">
-<div class="doc">
-<div class="lab"><dl class="glance"><div><dt>University teaching since</dt><dd>2021</dd></div>
-<div><dt>Levels taught</dt><dd>Undergraduate and postgraduate</dd></div>
-<div><dt>Students supervised</dt><dd>65+</dd></div>
-<div><dt>Free to download</dt><dd>Three laboratory exercises</dd></div></dl>
-<p><strong>Teaching interests:</strong> artificial intelligence, software architecture, programming languages, computational methods, mobile application development and empirical software engineering.</p>
-<h2>Try a laboratory exercise</h2>
+<div class="stack"><section class="block" id="at-a-glance"><h2>At a glance</h2>
+<ul class="cards four">
+<li><p class="kind">University teaching</p><h3>2021</h3><p class="text">The year I began</p></li>
+<li><p class="kind">Levels taught</p><h3>2</h3><p class="text">Undergraduate and postgraduate</p></li>
+<li><p class="kind">Students supervised</p><h3>65+</h3><p class="text">50+ undergraduate, 15+ postgraduate</p></li>
+<li><p class="kind">Courses taught</p><h3>51</h3><p class="text">Listed below by subject</p></li>
+</ul>
+<p><strong>Teaching interests:</strong> artificial intelligence, software architecture, programming languages, computational methods, mobile application development and empirical software engineering.</p></section>
+<section class="block" id="try-a-laboratory-exercise"><h2>Try a laboratory exercise</h2>
 <ul class="cards">
-<li><p class="kind">Laboratory 1</p><h3>Find the faulty line</h3><p>Show a fault with a test before repairing it.</p></li>
-<li><p class="kind">Laboratory 2</p><h3>Does the split change the answer?</h3><p>Compare a random split with a split by time, and explain why a fault predictor scores differently.</p></li>
-<li><p class="kind">Laboratory 3</p><h3>Make a result repeatable</h3><p>Remove every source of chance, then have a classmate reproduce the number from a one-page README.</p></li>
+<li><p class="kind">Laboratory 1</p><h3>Find the faulty line</h3><p class="text">Show a fault with a test before repairing it.</p></li>
+<li><p class="kind">Laboratory 2</p><h3>Does the split change the answer?</h3><p class="text">Compare a random split with a split by time, and explain why a fault predictor scores differently.</p></li>
+<li><p class="kind">Laboratory 3</p><h3>Make a result repeatable</h3><p class="text">Remove every source of chance, then have a classmate reproduce the number from a one-page README.</p></li>
 </ul>
 <p>All three come as one printable sheet with a marking guide, and a Python starter file that needs nothing installed.</p>
-<p class="actions"><a class="go" href="downloads/software-engineering-labs.pdf" download>Download the lab sheet (PDF)</a> <a class="go" href="downloads/labs.py" download>Download the starter code (Python)</a></p></div>
-<section id="research-supervision"><h2>Research supervision</h2><div><p>I’ve supervised more than 50 undergraduate students, and seen more than 15 postgraduate students through to graduation.</p><p>I supervise undergraduate, master’s and doctoral research, from research methods and experimental evaluation to implementation and thesis writing. Areas I supervise:</p><ul class="ticks">
+<p class="actions"><a class="go" href="downloads/software-engineering-labs.pdf" download>Download the lab sheet (PDF)</a> <a class="go" href="downloads/labs.py" download>Download the starter code (Python)</a></p></section>
+<section class="block" id="how-i-teach-and-supervise"><h2>How I teach and supervise</h2>
+<ul class="cards two">
+<li id="research-supervision"><h3>Research supervision</h3><p class="text">I’ve supervised more than 50 undergraduate students, and seen more than 15 postgraduate students through to graduation.</p><p class="text">I supervise undergraduate, master’s and doctoral research, from research methods to thesis writing, in these areas:</p><ul class="ticks">
 <li>Software fault prediction and program analysis</li>
 <li>Verification of AI-written code</li>
 <li>Trustworthy AI and responsible machine learning</li>
 <li>Benchmark design and the evaluation of AI models</li>
 <li>Software testing, architecture and reproducibility</li>
-</ul><p><a class="go" href="contact.html" data-mail="leunamme.narideda gn.ude.ucl" data-subject="Research supervision">Ask about supervision</a></p></div></section>
-<section id="courses"><h2>Courses</h2><div><p>My teaching at Lead City University spans programmes in computer science, software engineering, information technology, information systems and applied computing.</p><details class="catalogue"><summary>See all 51 course codes</summary><div class="groups"><details><summary><span><strong>Computer Science and Artificial Intelligence</strong> <span>First steps in computing, programming in Java and C++, how computers work, and AI.</span> <small>13 courses</small></span></summary>
+</ul><p class="ways"><a href="contact.html" data-mail="leunamme.narideda gn.ude.ucl" data-subject="Research supervision">Ask about supervision</a></p></li>
+<li><h3>Teaching philosophy</h3><p class="text">Software engineering is learned by building something, watching it fail and finding out why. So practical work comes early, and an answer counts when the evidence for it is there: a test, a measurement, or steps that a classmate can follow to the same result.</p><p class="text">AI tools make this matter more. Students need to be able to check code they didn’t write.</p></li>
+</ul></section>
+<section class="block" id="courses"><h2>Courses</h2>
+<p>My teaching at Lead City University spans programmes in computer science, software engineering, information technology, information systems and applied computing.</p>
+<details class="catalogue"><summary>See all 51 course codes</summary><div class="groups"><details><summary><span><strong>Computer Science and Artificial Intelligence</strong> <span>First steps in computing, programming in Java and C++, how computers work, and AI.</span> <small>13 courses</small></span></summary>
 <dl class="codes"><div><dt>COS 101</dt><dd>Introduction to Computing Sciences</dd></div>
 <div><dt>COS 111</dt><dd>Problem Solving</dd></div>
 <div><dt>COS 201</dt><dd>Computer Programming I (Java)</dd></div>
@@ -135,13 +142,14 @@
 <div><dt>SEN 613</dt><dd>Mobile Application and Development</dd></div>
 <div><dt>SEN 708</dt><dd>Software Engineering</dd></div>
 <div><dt>SEN 808</dt><dd>Software Engineering</dd></div>
-<div><dt>RDG 703</dt><dd>Advanced Computing in Health Sciences</dd></div></dl></details></div></details></div></section>
-<section id="teaching-philosophy"><h2>Teaching philosophy</h2><div><p>Software engineering is learned by building something, watching it fail and finding out why. So practical work comes early, and an answer counts when the evidence for it is there: a test, a measurement, or steps that a classmate can follow to the same result.</p><p>AI tools make this matter more. Students need to be able to check code they didn’t write.</p></div></section>
-<section id="curriculum-development"><h2>Curriculum development</h2><div><dl class="duties"><div><dt>Course design</dt><dd>Coursework, examinations, laboratory activities and marking rubrics.</dd></div>
-<div><dt>Accreditation</dt><dd>Key member of the department’s 2022 accreditation exercise.</dd></div>
-<div><dt>Postgraduate</dt><dd>PGD Coordinator since 2026 for Computer Science, Software Engineering, Cybersecurity and Information Technology.</dd></div>
-<div><dt>Textbook</dt><dd>I’m writing a computing textbook for students across eight faculties.</dd></div></dl></div></section>
-</div>
+<div><dt>RDG 703</dt><dd>Advanced Computing in Health Sciences</dd></div></dl></details></div></details></section>
+<section class="block" id="curriculum-development"><h2>Curriculum development</h2>
+<ul class="cards two">
+<li><h3>Course design</h3><p class="text">Coursework, examinations, laboratory activities and marking rubrics.</p></li>
+<li><h3>Accreditation</h3><p class="text">Key member of the department’s 2022 accreditation exercise.</p></li>
+<li><h3>Postgraduate</h3><p class="text">PGD Coordinator since 2026 for Computer Science, Software Engineering, Cybersecurity and Information Technology.</p></li>
+<li><h3>Textbook</h3><p class="text">I’m writing a computing textbook for students across eight faculties.</p></li>
+</ul></section></div>
 </div>
 </div>
 </main>

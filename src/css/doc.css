@@ -5,9 +5,6 @@
 .doc h2 { font-size:var(--h2); line-height:1.12 }
 .doc section:first-of-type { margin-top:28px }
 .doc>section:first-child { margin-top:0; border-top:0; padding-top:0 }
-.doc .duties { grid-template-columns:minmax(0,1fr); margin-top:0 }
-.doc .duties div { padding:12px 0 }
-.doc .duties div:first-child { border-top:0; padding-top:0 }
 .ticks { display:grid; gap:6px }
 .ticks li { padding-left:20px; text-indent:-20px; line-height:1.45 }
 .ticks li::before { content:""; display:inline-block; width:8px; height:8px; margin-right:12px; border-radius:2px; background:var(--clay) }
@@ -20,4 +17,3 @@
   .doc { padding-block:0 }
   .doc section { margin-top:28px; padding-top:16px; gap:10px }
 }
-.reach { display:grid; gap:22px }

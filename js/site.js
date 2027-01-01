@@ -8,11 +8,10 @@ import { useWeb } from './hooks/use-web.js';
 import { useScene } from './hooks/use-scene.js';
 import { useFigures } from './hooks/use-figures.js';
 import { useFilter } from './hooks/use-filter.js';
-import { useSwipe } from './hooks/use-swipe.js';
 import { useMenu } from './hooks/use-menu.js';
 import { useMail } from './hooks/use-mail.js';
 import { useFinder } from './hooks/use-finder.js';
 import { useCopy } from './hooks/use-copy.js';
 
 root.classList.toggle('cine', motion);
-[useOldLinks, useTheme, useMenu, useMail, useCopy, useFilter, useFinder, useScene, useFigures, useSwipe, useGlow, useSpine, useWeb].forEach(use => use());
+[useOldLinks, useTheme, useMenu, useMail, useCopy, useFilter, useFinder, useScene, useFigures, useGlow, useSpine, useWeb].forEach(use => use());

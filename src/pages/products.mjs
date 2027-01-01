@@ -1,4 +1,5 @@
-import { tiles, firms } from '../components/products.mjs';
+import { product } from '../components/products.mjs';
+import { cards, block, stack } from '../components/cards.mjs';
 
 const products = [
   {
@@ -34,10 +35,9 @@ const products = [
   }
 ];
 
-/* [name, role, text] */
 const companies = [
-  ['EA Hub', 'Founder and CEO', 'A software company I founded in 2016. It’s now a company limited by shares.'],
-  ['Bytechain Technologies', 'Founder', 'Builds software from my research on code and AI.']
+  { kind: 'Founder and CEO', title: 'EA Hub', text: 'A software company I founded in 2016. It’s now a company limited by shares.' },
+  { kind: 'Founder', title: 'Bytechain Technologies', text: 'Builds software from my research on code and AI.' }
 ];
 
 export default {
@@ -45,5 +45,5 @@ export default {
   description: 'Provenir, document and spreadsheet agents, AgriSense, EA Hub and Bytechain Technologies.',
   lead: 'I’m the founder of EA Hub and Bytechain Technologies, where I’m turning my research into software. Two products are prototypes and one is a concept.',
   scene: 'bridge',
-  content: tiles(products) + '\n' + firms(companies)
+  content: stack(block('Products', cards(products.map(product))), block('Companies', cards(companies, 'two')))
 };

@@ -1,2 +1,2 @@
 /* Home page: three ways in */
-.paths { display:grid; gap:18px; padding-block:clamp(28px,4vw,56px) 8px }
+.paths { padding-block:clamp(28px,4vw,56px) 8px }

@@ -1,4 +1,5 @@
-import { columnList, archive, article, startHere, finder } from '../components/columns.mjs';
+import { columnList, archive, article, finder } from '../components/columns.mjs';
+import { block, stack } from '../components/cards.mjs';
 import { link } from '../components/text.mjs';
 import { column } from '../content/site.mjs';
 import { columns, recent, earlier, start } from '../content/columns.mjs';
@@ -15,18 +16,18 @@ export default columns.length ? [
     title: column.name,
     description: `${column.about} By Emmanuel Adediran.`,
     lead: column.about,
-    content: `<section class="start"><h2>Start here</h2>
-${startHere(start)}</section>
-<section class="all"><h2>All columns</h2>
-<p class="soft">Columns dated before December 2026 began as my reflections at the time. I edited them and first published them here in December 2026.</p>
+    content: stack(
+      block('Start here', columnList(start, '')),
+      block('All columns', `<p class="soft">Columns dated before December 2026 began as my reflections at the time. I edited them and first published them here in December 2026.</p>
 ${finder(columns)}
 <div id="browse">
-${columnList(recent)}${earlier.length ? `
-<section class="earlier"><h2>Earlier columns</h2>
+${columnList(recent)}
+${earlier.length ? `<h3>Earlier columns</h3>
 <p>Open a year, then a month.</p>
-${archive(earlier)}</section>` : ''}
+${archive(earlier)}` : ''}
 </div>
-<p>New columns also arrive by ${link('RSS feed', 'feed.xml')}, if you use a feed reader.</p></section>`
+<p>New columns also arrive by ${link('RSS feed', 'feed.xml')}, if you use a feed reader.</p>`)
+    )
   },
   ...columns.map(c => ({
     ...look,

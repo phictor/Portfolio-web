@@ -1,7 +1,11 @@
-import { path, process, bars, themes, feature, numbers, note, codeRisk, table, trio } from '../components/research.mjs';
+import { process, bars, feature, numbers, note, codeRisk, table } from '../components/research.mjs';
+import { cards, block, stack } from '../components/cards.mjs';
+import { link, list } from '../components/text.mjs';
 
+/* Each theme answers one question about a change to the code. */
 const areas = [
   {
+    kind: 'Where is it likely to fail?',
     title: 'AI-augmented software engineering',
     text: 'Models that read code and point to where it is likely to fail.',
     work: [
@@ -10,6 +14,16 @@ const areas = [
     ]
   },
   {
+    kind: 'Can the answer be proved?',
+    title: 'Neuro-symbolic reasoning',
+    text: 'Systems that answer questions about code only when the proof holds.',
+    work: [
+      ['Bytechain-KG', 'https://doi.org/10.2139/ssrn.7315789', 'Preprint, 2026'],
+      ['BytechainBench', 'https://doi.org/10.5281/zenodo.21792316', 'Software, 2026']
+    ]
+  },
+  {
+    kind: 'Was the change authorised?',
     title: 'Trustworthy AI and agent oversight',
     text: 'Ways to check changes that AI agents propose, and to test whether human review really works.',
     work: [
@@ -18,20 +32,13 @@ const areas = [
     ]
   },
   {
+    kind: 'Can we trust the tests behind all three?',
     title: 'Empirical software engineering',
     text: 'Audits of the benchmarks and test suites that software research depends on.',
     work: [
       ['ORACLETRUST-SE', 'https://doi.org/10.5281/zenodo.21797810', 'Software, 2026'],
       ['RCAEval conformance audit', 'https://doi.org/10.5281/zenodo.22162243', 'Software, 2026'],
       ['CoherencyGuard', 'https://doi.org/10.5281/zenodo.21967274', 'Software, 2026']
-    ]
-  },
-  {
-    title: 'Neuro-symbolic reasoning',
-    text: 'Systems that answer questions about code only when the proof holds.',
-    work: [
-      ['Bytechain-KG', 'https://doi.org/10.2139/ssrn.7315789', 'Preprint, 2026'],
-      ['BytechainBench', 'https://doi.org/10.5281/zenodo.21792316', 'Software, 2026']
     ]
   }
 ];
@@ -140,21 +147,14 @@ const other = [
   }
 ];
 
-/* How the four themes fit together. */
-const map = {
-  title: 'Four questions about one change to the code',
-  steps: [
-    ['Where is it likely to fail?', 'AI-augmented software engineering', 'BugsplorerPy'],
-    ['Can the answer be proved?', 'Neuro-symbolic reasoning', 'Bytechain-KG'],
-    ['Was the change authorised?', 'Trustworthy AI and agent oversight', 'AssuranceMesh']
-  ],
-  base: ['Can we trust the tests behind all three?', 'Empirical software engineering', 'ORACLETRUST-SE, RCAEval audit and CoherencyGuard']
-};
-
 export default {
   title: 'Research',
   description: 'Research on AI-augmented software engineering, trustworthy AI, empirical software engineering and neuro-symbolic reasoning, with results and limits.',
   lead: 'A model’s output is a proposal. Someone must be able to verify it. Four themes follow from that idea.',
   scene: 'graph',
-  content: [`<div>${path(map)}${themes(areas)}</div>`, ...projects.map(feature), trio('Interdisciplinary research', other)].join('\n')
+  content: stack(
+    block('Four questions about one change to the code', cards(areas.map(a => ({ ...a, html: list(a.work.map(([name, url, note]) => `<li>${link(name, url)} <small>${note}</small></li>`), 'work') })), 'two')),
+    ...projects.map(feature),
+    block('Interdisciplinary research', cards(other.map(o => ({ ...o, links: [link(...o.link)] }))))
+  )
 };

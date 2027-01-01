@@ -41,7 +41,6 @@
 <link rel="modulepreload" href="js/hooks/use-old-links.js">
 <link rel="modulepreload" href="js/hooks/use-scene.js">
 <link rel="modulepreload" href="js/hooks/use-spine.js">
-<link rel="modulepreload" href="js/hooks/use-swipe.js">
 <link rel="modulepreload" href="js/hooks/use-theme.js">
 <link rel="modulepreload" href="js/hooks/use-web.js">
 </head>
@@ -58,14 +57,26 @@
 <div class="view"><div class="scene" id="scene" data-scene="graph" aria-hidden="true"></div><button type="button" id="clock" title="Change the light">Ibadan</button></div>
 <div class="title pad"><h1>Research</h1><p class="lead">A model’s output is a proposal. Someone must be able to verify it. Four themes follow from that idea.</p></div>
 <div class="band pad" id="content">
-<div><div class="path-map"><h2>Four questions about one change to the code</h2>
-<ol class="flow"><li><strong>Where is it likely to fail?</strong><span>AI-augmented software engineering</span><small>BugsplorerPy</small></li><li><strong>Can the answer be proved?</strong><span>Neuro-symbolic reasoning</span><small>Bytechain-KG</small></li><li><strong>Was the change authorised?</strong><span>Trustworthy AI and agent oversight</span><small>AssuranceMesh</small></li></ol>
-<p class="base"><strong>Can we trust the tests behind all three?</strong><span>Empirical software engineering</span><small>ORACLETRUST-SE, RCAEval audit and CoherencyGuard</small></p></div><ul class="themes">
-<li><h2>AI-augmented software engineering</h2><p>Models that read code and point to where it is likely to fail.</p><ul><li><a href="https://journals.ui.edu.ng/index.php/uijslictr/article/view/2026">BugsplorerPy</a> <small>Journal article, 2025</small></li><li><a href="https://safertea.eai-conferences.org/2026/accepted-papers/">AI-native technical debt review</a> <small>Conference paper, accepted 2026</small></li></ul></li>
-<li><h2>Trustworthy AI and agent oversight</h2><p>Ways to check changes that AI agents propose, and to test whether human review really works.</p><ul><li><a href="https://doi.org/10.21227/hw18-2e63">AssuranceMesh</a> <small>Software and data, 2026</small></li><li><a href="https://doi.org/10.21227/7r96-bx19">Auditing human oversight</a> <small>Dataset, 2026</small></li></ul></li>
-<li><h2>Empirical software engineering</h2><p>Audits of the benchmarks and test suites that software research depends on.</p><ul><li><a href="https://doi.org/10.5281/zenodo.21797810">ORACLETRUST-SE</a> <small>Software, 2026</small></li><li><a href="https://doi.org/10.5281/zenodo.22162243">RCAEval conformance audit</a> <small>Software, 2026</small></li><li><a href="https://doi.org/10.5281/zenodo.21967274">CoherencyGuard</a> <small>Software, 2026</small></li></ul></li>
-<li><h2>Neuro-symbolic reasoning</h2><p>Systems that answer questions about code only when the proof holds.</p><ul><li><a href="https://doi.org/10.2139/ssrn.7315789">Bytechain-KG</a> <small>Preprint, 2026</small></li><li><a href="https://doi.org/10.5281/zenodo.21792316">BytechainBench</a> <small>Software, 2026</small></li></ul></li>
-</ul></div>
+<div class="stack"><section class="block" id="four-questions-about-one-change-to-the-code"><h2>Four questions about one change to the code</h2>
+<ul class="cards two">
+<li><p class="kind">Where is it likely to fail?</p><h3>AI-augmented software engineering</h3><p class="text">Models that read code and point to where it is likely to fail.</p><ul class="work">
+<li><a href="https://journals.ui.edu.ng/index.php/uijslictr/article/view/2026">BugsplorerPy</a> <small>Journal article, 2025</small></li>
+<li><a href="https://safertea.eai-conferences.org/2026/accepted-papers/">AI-native technical debt review</a> <small>Conference paper, accepted 2026</small></li>
+</ul></li>
+<li><p class="kind">Can the answer be proved?</p><h3>Neuro-symbolic reasoning</h3><p class="text">Systems that answer questions about code only when the proof holds.</p><ul class="work">
+<li><a href="https://doi.org/10.2139/ssrn.7315789">Bytechain-KG</a> <small>Preprint, 2026</small></li>
+<li><a href="https://doi.org/10.5281/zenodo.21792316">BytechainBench</a> <small>Software, 2026</small></li>
+</ul></li>
+<li><p class="kind">Was the change authorised?</p><h3>Trustworthy AI and agent oversight</h3><p class="text">Ways to check changes that AI agents propose, and to test whether human review really works.</p><ul class="work">
+<li><a href="https://doi.org/10.21227/hw18-2e63">AssuranceMesh</a> <small>Software and data, 2026</small></li>
+<li><a href="https://doi.org/10.21227/7r96-bx19">Auditing human oversight</a> <small>Dataset, 2026</small></li>
+</ul></li>
+<li><p class="kind">Can we trust the tests behind all three?</p><h3>Empirical software engineering</h3><p class="text">Audits of the benchmarks and test suites that software research depends on.</p><ul class="work">
+<li><a href="https://doi.org/10.5281/zenodo.21797810">ORACLETRUST-SE</a> <small>Software, 2026</small></li>
+<li><a href="https://doi.org/10.5281/zenodo.22162243">RCAEval conformance audit</a> <small>Software, 2026</small></li>
+<li><a href="https://doi.org/10.5281/zenodo.21967274">CoherencyGuard</a> <small>Software, 2026</small></li>
+</ul></li>
+</ul></section>
 <div class="feature">
 <div><h2>BugsplorerPy finds the line most likely to break</h2>
 <p>My doctoral research built a Transformer model that predicts faults in Python code, line by line. In a time-based evaluation, it achieved 80.1% defect recall within the highest-risk 20% of code lines.</p>
@@ -106,12 +117,12 @@
 <div><dt>protocol and adversarial tests</dt><dd>33</dd></div>
 <div><dt>statement coverage</dt><dd>94.2%</dd></div></dl><figcaption class="note"><strong>Size of the evaluation.</strong> These figures describe what was tested, not what was found. The manuscript isn’t published yet.</figcaption></figure>
 </div>
-<div class="inter"><h2>Interdisciplinary research</h2>
-<ul class="trio">
-<li><h3>Hearing sarcasm</h3><p>How much tone of voice adds when a model detects sarcasm. <a href="https://doi.org/10.21203/rs.3.rs-10514016/v1">Preprint, 2026</a></p></li>
-<li><h3>Health misinformation in Nigeria</h3><p>A social media corpus in which every source was individually checked. <a href="https://github.com/phictor/hmd-nigeria-health-misinformation">Code and materials</a></p></li>
-<li><h3>Brain signals</h3><p>A reproducible benchmark that decodes imagined movement from the EEG of 109 people. <a href="https://doi.org/10.5281/zenodo.22758082">Analysis code, 2026</a></p></li>
-</ul></div>
+<section class="block" id="interdisciplinary-research"><h2>Interdisciplinary research</h2>
+<ul class="cards">
+<li><h3>Hearing sarcasm</h3><p class="text">How much tone of voice adds when a model detects sarcasm.</p><p class="ways"><a href="https://doi.org/10.21203/rs.3.rs-10514016/v1">Preprint, 2026</a></p></li>
+<li><h3>Health misinformation in Nigeria</h3><p class="text">A social media corpus in which every source was individually checked.</p><p class="ways"><a href="https://github.com/phictor/hmd-nigeria-health-misinformation">Code and materials</a></p></li>
+<li><h3>Brain signals</h3><p class="text">A reproducible benchmark that decodes imagined movement from the EEG of 109 people.</p><p class="ways"><a href="https://doi.org/10.5281/zenodo.22758082">Analysis code, 2026</a></p></li>
+</ul></section></div>
 </div>
 </div>
 </main>

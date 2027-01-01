@@ -1,4 +1,7 @@
-/* Cards used on the home, teaching, columns and contact pages */
+/* Every page is a stack of blocks: a heading, then cards. The card is the same everywhere. */
+.stack { display:grid; gap:clamp(40px,5vw,72px) }
+.block { display:grid; gap:18px }
+.pair { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:clamp(14px,1.6vw,22px); align-items:start }
 .cards { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:clamp(14px,1.6vw,22px) }
 .cards>li { display:flex; flex-direction:column; gap:10px; border-radius:var(--r); padding:clamp(18px,2vw,28px); background:var(--card); color:var(--ink); border:var(--hair) }
 .cards h2,.cards h3 { font-size:var(--h3); line-height:1.18; font-weight:800; letter-spacing:-.01em }
@@ -8,7 +11,20 @@
 .cards .kind { font-size:var(--fine); font-weight:700; color:var(--accent) }
 .cards .ways { display:grid; justify-items:start; margin-top:auto; padding-top:6px }
 .cards .ways a { min-height:44px; display:flex; align-items:center; font-weight:700 }
+.cards .soft { font-size:var(--fine); margin-top:auto; padding-top:4px }
+.cards .soft span { white-space:nowrap }
+.cards b { font-weight:700 }
 .cards.two { grid-template-columns:repeat(2,minmax(0,1fr)) }
+.cards.one { grid-template-columns:minmax(0,1fr) }
+.cards.four { grid-template-columns:repeat(4,minmax(0,1fr)) }
+.cards.four h3 { font-size:var(--big); line-height:1 }
+.cards .art { display:block; width:calc(100% + 2*clamp(18px,2vw,28px)); height:180px; margin:calc(-1*clamp(18px,2vw,28px)) calc(-1*clamp(18px,2vw,28px)) 8px; border-radius:calc(var(--r) - 1px) calc(var(--r) - 1px) 0 0 }
+.cards dl:not(.grow) { display:grid; gap:6px; font-size:var(--fine); line-height:1.4 }
+.cards dl:not(.grow) div { display:grid; grid-template-columns:5.6em minmax(0,1fr); gap:12px }
+.cards dl:not(.grow) dt { font-weight:800 }
+.cards .work { display:grid; gap:8px }
+.cards .work a { font-weight:700 }
+.cards .work small { display:block; font-size:var(--fine); line-height:1.35; color:var(--soft) }
 
 /* The glow follows the pointer: js/hooks/use-glow.js */
 .cards>li { position:relative }
@@ -18,10 +34,17 @@
 .cards.near>li::before,.cards>li:hover::after { opacity:1 }
 
 @media (max-width:900px) {
-  .cards,.cards.two { grid-template-columns:minmax(0,1fr) }
+  .cards,.cards.two,.pair { grid-template-columns:minmax(0,1fr) }
+  .cards.four { grid-template-columns:repeat(2,minmax(0,1fr)) }
+  .cards .art { height:150px }
   .cards>li { gap:6px }
 }
 
 @media (max-width:640px) {
   .cards .ways { display:flex; flex-wrap:wrap; gap:0 20px; padding-top:0 }
+}
+
+/* On phones the three columns to start with show their titles only, to keep the page short */
+@media (max-width:640px) {
+  #start-here .text { display:none }
 }

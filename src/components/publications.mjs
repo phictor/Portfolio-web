@@ -1,11 +1,17 @@
 import { link } from './text.mjs';
+import { cards } from './cards.mjs';
 
 const filters = [['j', 'Journal articles'], ['c', 'Conference papers'], ['p', 'Preprints and reports'], ['o', 'Handbook and university serials']];
 
-const paper = (p, withYear) => `<li data-t="${p.type}"><h3>${p.url ? link(p.title, p.url) : p.title}</h3><p class="type">${p.kind}${withYear ? `, ${p.year}` : ''}</p><p>${p.authors.replace('E. Adediran', '<b>E. Adediran</b>')}<br>${p.venue}</p></li>`;
-const group = (title, items, id) => `<div class="year"${id ? ` id="${id}"` : ''}><h2>${title}</h2><ul>
-${items.map(p => paper(p, id)).join('\n')}
-</ul></div>`;
+const paper = (p, withYear) => ({
+  data: ` data-t="${p.type}"`,
+  kind: `${p.kind}${withYear ? `, ${p.year}` : ''}`,
+  title: p.url ? link(p.title, p.url) : p.title,
+  text: p.authors.replace('E. Adediran', '<b>E. Adediran</b>'),
+  foot: p.venue
+});
+const group = (title, items, id) => `<div class="year"${id ? ` id="${id}"` : ''}><h2>${title}</h2>
+${cards(items.map(p => paper(p, id)), 'two')}</div>`;
 
 /* The filter counts, the selection and the years all come from the one list of papers. */
 export function publicationList(papers) {

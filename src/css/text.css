@@ -1,9 +1,5 @@
 /* Lists of facts, links and folding details, used on several pages */
 .go { font-weight:700 }
-.duties { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:0 clamp(32px,6vw,96px); margin-top:clamp(28px,3.6vw,52px) }
-.duties div { border-top:var(--hair); padding:16px 0 22px; display:grid; grid-template-columns:minmax(0,9.5em) minmax(0,1fr); gap:4px 20px }
-.duties dt { font-weight:800; line-height:1.4 }
-.duties dd { line-height:1.5; text-wrap:pretty }
 summary { cursor:pointer; font-weight:700; min-height:44px; display:flex; align-items:center; gap:10px; width:fit-content }
 summary::-webkit-details-marker { display:none }
 summary::before { content:""; width:9px; height:9px; border:solid currentColor; border-width:0 1.5px 1.5px 0; transform:rotate(-45deg); transition:transform .2s; flex:none }
@@ -14,16 +10,6 @@ summary::before { content:""; width:9px; height:9px; border:solid currentColor; 
 .facts dd { font-size:var(--small); line-height:1.5 }
 .actions { display:flex; flex-wrap:wrap; gap:6px 24px }
 
-@media (max-width:900px) {
-  .duties { grid-template-columns:minmax(0,1fr) }
-}
-
-@media (max-width:480px) {
-  .duties div { grid-template-columns:minmax(0,1fr) }
-}
-
 @media (max-width:640px) {
-  .duties div { padding:10px 0 12px; gap:2px }
-  .duties dd { font-size:var(--small); line-height:1.45 }
   .facts dl div { grid-template-columns:minmax(0,1fr) }
 }

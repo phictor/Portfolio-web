@@ -8,7 +8,7 @@ const at = path => new URL(path, import.meta.url), check = process.argv.includes
 const scripts = ['services', 'hooks'].flatMap(dir => readdirSync(at(`js/${dir}/`)).sort().map(f => `js/${dir}/${f}`));
 
 /* Order matters: shared rules first, then the frame, then the parts of each page. */
-const styles = ['base', 'scene', 'hero', 'layout', 'text', 'cards', 'home', 'web', 'research', 'diagrams', 'publications', 'products', 'growth', 'career', 'doc', 'courses', 'columns', 'wide'];
+const styles = ['base', 'scene', 'hero', 'layout', 'text', 'cards', 'home', 'web', 'research', 'diagrams', 'publications', 'growth', 'career', 'doc', 'courses', 'columns', 'wide'];
 const missed = readdirSync(at('src/css/')).map(f => f.replace('.css', '')).filter(f => !styles.includes(f));
 if (missed.length) throw new Error('Add to the styles list in build.mjs: ' + missed.join(', '));
 

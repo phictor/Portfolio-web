@@ -9,7 +9,7 @@ export function useFinder() {
   if (!box || !browse) return;
   const input = $('find'), found = $('found'), count = $('count'), more = $('more');
   const tabs = [...box.querySelectorAll('.tabs button')];
-  const all = [...browse.querySelectorAll('.columns>li')].map(li => ({ li, topic: li.dataset.topic, text: simple(li.querySelector('h2').textContent + ' ' + li.querySelector('p').textContent) }));
+  const all = [...browse.querySelectorAll('.cards>li')].map(li => ({ li, topic: li.dataset.topic, text: simple(li.querySelector('h3').textContent + ' ' + li.querySelector('.text').textContent) }));
   let topic = '', shown = STEP;
 
   function show() {

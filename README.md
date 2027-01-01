@@ -10,9 +10,9 @@ Personal website of Dr Emmanuel A. Adediran: plain HTML, CSS and JavaScript, wit
 | `src/pages/` | One file per page: its title, description, picture (`scene`) and content |
 | `src/columns/` | One text file per column. How to write one is in its own README |
 | `src/services/` | Helpers for the builder, such as the formatting used in columns |
-| `src/components/` | Reusable parts: the page frame (`layout.mjs`), lists of facts, research projects, publications, product cards, the timeline |
+| `src/components/` | Reusable parts: the page frame (`layout.mjs`), the one card and the layouts that hold it (`cards.mjs`: `cards`, `pair`, `block`, `stack`), lists of facts, research projects, publications, the timeline |
 | `src/css/` | One style file per part. Colours are at the top of `base.css` |
-| `js/hooks/` | What moves or responds: the scene and clock, figures, look (light or dark), glowing cards, career lines, web of work, publication filter, column search, email address, menu, copy button, swipe rows |
+| `js/hooks/` | What moves or responds: the scene and clock, figures, look (light or dark), glowing cards, career lines, web of work, publication filter, column search, email address, menu, copy button |
 | `js/services/` | What the hooks rely on: the drawing kit and pictures, the light for each hour, the time in Ibadan, page helpers |
 | `js/site.js` | Starts the hooks |
 | `downloads/` | Files visitors can download. The lab sheet is printed to PDF from `src/downloads/labs.html` |

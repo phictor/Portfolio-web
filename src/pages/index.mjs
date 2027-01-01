@@ -1,5 +1,5 @@
 import { clock } from '../components/layout.mjs';
-import { cards } from '../components/cards.mjs';
+import { cards, block } from '../components/cards.mjs';
 import { link } from '../components/text.mjs';
 import { points, joins } from '../content/web.mjs';
 import { papers } from '../content/papers.mjs';
@@ -36,8 +36,7 @@ export default {
 <div class="scene" id="scene" role="img" aria-label="Illustration of Ibadan: terracotta roofs over the hills, with Mapo Hall and Cocoa House"></div>
 </div>
 </div>
-<section class="paths pad" id="content"><h2>What brings you here?</h2>
-${cards(paths, '', 3)}</section>
+<div class="paths pad" id="content">${block('What brings you here?', cards(paths))}</div>
 <section class="explore pad" aria-hidden="true" hidden><h2>Explore my work</h2>
 <p class="hint">Drag a point, or choose one to open its page.</p>
 <div class="web" id="web"></div>
