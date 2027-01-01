@@ -9,7 +9,7 @@ import { courseGroups, courseCount, supervision } from '../content/courses.mjs';
 const glance = facts([
   ['University teaching since', '2021'],
   ['Levels taught', 'Undergraduate and postgraduate'],
-  ['Research supervision', 'Undergraduate, master’s and doctoral'],
+  ['Students supervised', '65+'],
   ['Free to download', 'Three laboratory exercises']
 ], 'glance');
 
@@ -30,6 +30,7 @@ ${cards(labs, '', 3)}
 const sections = [
   [
     'Research supervision',
+    'I’ve supervised more than 50 undergraduate students, and seen more than 15 postgraduate students through to graduation.',
     'I supervise undergraduate, master’s and doctoral research, from research methods and experimental evaluation to implementation and thesis writing. Areas I supervise:',
     { html: list(supervision.map(a => `<li>${a}</li>`), 'ticks') },
     { html: `<p>${mail({ text: 'Ask about supervision', subject: 'Research supervision', cls: 'go' })}</p>` }
