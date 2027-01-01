@@ -36,7 +36,7 @@ A decade from now there will doubtless be far more digital records available to 
 
 ⸻
 
-Emmanuel Adediran, PhD, is a software engineering researcher, lecturer and technology entrepreneur.
+Emmanuel Adediran, PhD, is a software engineering researcher, academic and technology entrepreneur.
 
 The Adediran Perspective is a weekly column exploring technology, education, governance, research and contemporary society. The opinions expressed are personal.
 

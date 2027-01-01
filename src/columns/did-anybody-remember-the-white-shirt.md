@@ -38,7 +38,7 @@ As a measure of progress I would suggest a photograph of a different kind. It sh
 
 ⸻
 
-Emmanuel Adediran, PhD, is a software engineering researcher, lecturer and technology entrepreneur.
+Emmanuel Adediran, PhD, is a software engineering researcher, academic and technology entrepreneur.
 
 The Adediran Perspective is a weekly column exploring technology, education, governance, research and contemporary society. The opinions expressed are personal.
 

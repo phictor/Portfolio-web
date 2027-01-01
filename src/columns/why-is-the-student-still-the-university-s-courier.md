@@ -159,6 +159,6 @@ The student came to the university to acquire knowledge. It should hardly be his
 
 ⸻
 
-Emmanuel Adediran, PhD, is a software engineering researcher, lecturer and technology entrepreneur with interests in intelligent systems, software reliability, digital transformation and higher education.
+Emmanuel Adediran, PhD, is a software engineering researcher, academic and technology entrepreneur with interests in intelligent systems, software reliability, digital transformation and higher education.
 
 The Adediran Perspective is a weekly column examining technology, education, research, institutional development and contemporary society. The views expressed are personal.

@@ -170,6 +170,6 @@ An institution should be proud to employ exceptional people. Its greater achieve
 
 ⸻
 
-Emmanuel Adediran, PhD, is a software engineering researcher, lecturer and technology entrepreneur. His interests include intelligent systems, software reliability, organisational technology and institutional development.
+Emmanuel Adediran, PhD, is a software engineering researcher, academic and technology entrepreneur. His interests include intelligent systems, software reliability, organisational technology and institutional development.
 
 The Adediran Perspective is a weekly column exploring technology, education, management, research and contemporary society. The opinions expressed are personal.

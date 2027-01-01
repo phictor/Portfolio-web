@@ -38,7 +38,7 @@ There is a temptation on an anniversary to count the articles in an encyclopaedi
 
 ⸻
 
-Emmanuel Adediran, PhD, is a software engineering researcher, lecturer and technology entrepreneur.
+Emmanuel Adediran, PhD, is a software engineering researcher, academic and technology entrepreneur.
 
 The Adediran Perspective is a weekly column exploring technology, education, governance, research and contemporary society. The opinions expressed are personal.
 
