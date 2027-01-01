@@ -1,6 +1,6 @@
 /* The picture, its light, the clock and the film.
-   Scrolling moves the hour on: by one whole day in the light look, through the night in the dark one. On the home page the city holds still until the day has passed;
-   on the others it lasts the length of the page. */
+   Scrolling moves the hour on: by one whole day in the light look, through the night in the dark one. The day has passed
+   by the time the content covers the picture. */
 import { $, root, clamp, mix, motion, onScroll, redraw } from '../services/page.js';
 import { ibadanHour, clockText } from '../services/time.js';
 import { theme, sceneHour } from '../services/theme.js';
@@ -11,7 +11,7 @@ const BAR = 56; // height of the top bar
 const stops = [['Dawn', 6.4], ['Daytime', 12], ['Dusk', 18.2], ['Night', 22]];
 
 export function useScene() {
-  const hero = $('top'), scene = $('scene'), clock = $('clock'), roofs = $('roofs');
+  const hero = $('top'), scene = $('scene'), clock = $('clock'), panel = $('content'), roofs = $('roofs');
   if (!hero || !scene || !clock) return;
   const home = !hero.classList.contains('mini'), small = innerWidth < 641;
 
@@ -32,7 +32,7 @@ export function useScene() {
   }
 
   let chosen = -1, now = 12, label = '';
-  const passed = () => { const end = root.scrollHeight - innerHeight; return clamp(scrollY / Math.max(1, home ? Math.min(end, hero.parentElement.offsetHeight - hero.offsetHeight) : end)); };
+  const passed = () => { const end = root.scrollHeight - innerHeight; return clamp(scrollY / Math.max(1, Math.min(end, home ? hero.parentElement.offsetHeight - hero.offsetHeight : panel.offsetTop))); };
   /* Hours that pass while scrolling: a whole day in the light look; in the dark one, only what is left of the night. */
   const span = () => { const left = (28.5 - now) % 24; return theme() === 'light' ? 24 : left < 10 ? left : 0; };
   function film() {
@@ -52,7 +52,6 @@ export function useScene() {
   setInterval(tick, 20000);
 
   /* On wide screens the clock steps aside once the page's panel reaches it. */
-  const panel = $('content');
   if (!home && panel) new IntersectionObserver(([e]) => clock.classList.toggle('away', e.isIntersecting), { rootMargin: '0px 0px -' + Math.max(0, innerHeight - 130) + 'px' }).observe(panel);
 
   /* The layers slide apart a little with the pointer and the scroll. */

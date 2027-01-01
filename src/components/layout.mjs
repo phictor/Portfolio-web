@@ -59,10 +59,10 @@ const topBar = p => `<a class="skip" href="#content">Skip to content</a>
 
 export const clock = '<button type="button" id="clock" title="Change the light">Ibadan</button>';
 
-/* Every page but home: the picture fills the screen and stays while the content passes over it. */
+/* Every page but home: like home, it opens on the whole picture, holds there while the light changes, then the content passes over it. */
 const picturePage = p => `<div class="hero mini" id="top">
 <div class="view"><div class="scene" id="scene" data-scene="${p.scene}" aria-hidden="true"></div>${clock}</div>
-<div class="title${p.long ? ' long' : ''} pad"><h1>${p.title}</h1>${p.lead ? `<p class="lead">${p.lead}</p>` : ''}</div>
+<div class="open${p.long || p.read ? ' read' : ''}"><div class="title${p.long ? ' long' : ''} pad"><h1>${p.title}</h1>${p.lead ? `<p class="lead">${p.lead}</p>` : ''}</div></div>
 <div class="band pad" id="content">
 ${p.content}
 </div>

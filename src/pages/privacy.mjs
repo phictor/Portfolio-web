@@ -45,6 +45,7 @@ const sections = [
 export default {
   title: 'Privacy, terms and accessibility',
   description: 'How Emmanuel Adediran’s website handles privacy, cookies, copyright and accessibility.',
+  read: true,
   scene: 'woods',
   content: doc(sections, updatedOn(updated))
 };
