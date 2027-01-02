@@ -6,7 +6,7 @@ function skyLayers() {
   let sky = '';
   for (let i = 0; i < 90; i++) sky += `<circle cx="${f(rnd() * 1700 - 50)}" cy="${f(rnd() * 760 - 480)}" r="${f(.8 + rnd() * 1.7)}" class="star"/>`;
   for (const id of ['sun', 'moon']) sky += `<g id="${id}"><circle r="${id === 'sun' ? 128 : 84}" class="glow"/><circle r="${id === 'sun' ? 82 : 50}" class="orb"/></g>`;
-  return [[.02, sky], [.05, cloud(1230, 96, 58) + cloud(720, 128, 34) + '<path d="M1262 176q12-13 22 0q10-13 22 0M1322 150q9-10 17 0q8-10 17 0M1306 206q8-9 15 0q7-9 15 0" class="bird"/>']];
+  return [[.02, sky], [.05, cloud(1230, 96, 58) + cloud(720, 128, 34) + '<g class="birds"><path d="M1262 176q12-13 22 0q10-13 22 0" class="bird"/><path d="M1322 150q9-10 17 0q8-10 17 0" class="bird"/><path d="M1306 206q8-9 15 0q7-9 15 0" class="bird"/></g>']];
 }
 const hills = [.1, hill(330, 30, 1, 'h1') + hill(382, 26, 3.2, 'h2')];
 
@@ -56,8 +56,8 @@ const scenes = {
     for (const [x, c] of [[300, 'c1'], [520, 'b1'], [900, 'c2'], [1330, 'c0']]) b += box(x, 488, 34, 9, c) + box(x + 7, 481, 18, 8, c);
     let wave = box(-300, 520, 2300, 200, 'sea');
     for (let n = 0; n < 46; n++) { const x = rnd() * 1800 - 100, y = 532 + rnd() * 84; wave += line(`M${f(x)} ${f(y)}h${f(20 + rnd() * 70)}`, 3, 'wave'); }
-    const boat = '<path d="M690 576h120l-18 24h-84z" class="c1"/><path d="M746 570v-66l46 60z" class="w"/><path d="M740 570v-54l-34 48z" class="rg"/>';
-    return [hills, [.18, haze(30, far)], [.26, wave], [.36, b], [.7, boat]];
+    const boat = `<g class="boat">${g(300, 208, .6, '<g class="hull"><path d="M690 576h120l-18 24h-84z" class="c1"/><path d="M746 570v-66l46 60z" class="w"/><path d="M740 570v-54l-34 48z" class="rg"/></g>')}</g>`;
+    return [hills, [.18, haze(30, far)], [.26, wave], [.3, boat], [.36, b]];
   },
 
   /* Service: the civic hall on its hill, above the town */

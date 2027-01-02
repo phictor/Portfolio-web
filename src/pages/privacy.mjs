@@ -19,7 +19,7 @@ const sections = [
   ],
   [
     'Cookies and your choice of look',
-    'This site sets no cookies. It’s bright by day and dark by night in Ibadan. If you press the button in the top bar to change that, your browser remembers the one word “dark” or “light” so that the next page matches. It never leaves your device, and changing back or clearing your browser data removes it.'
+    'This site sets no cookies. It’s bright by day and dark by night in Ibadan. If you press the button in the top bar to change that, your browser remembers the one word “dark” or “light” so that the next page matches. If you pause the moving picture, it remembers that in the same way. Neither leaves your device, and changing back or clearing your browser data removes it.'
   ],
   [
     'Links to other sites',
@@ -37,7 +37,7 @@ const sections = [
   ],
   [
     'Accessibility',
-    'The site is designed to work with a keyboard, a screen reader and enlarged text. If your device is set to reduce motion, the opening scene stays still.',
+    'The site is designed to work with a keyboard, a screen reader and enlarged text. If your device is set to reduce motion, nothing on the site moves by itself. Everyone else can stop the moving picture with the button beside the clock.',
     `If any part is hard to use, write to ${mail()} and I’ll send you the information another way.`
   ]
 ];

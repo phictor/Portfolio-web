@@ -52,7 +52,7 @@ export function useScene() {
   setInterval(tick, 20000);
 
   /* On wide screens the clock steps aside once the page's panel reaches it. */
-  if (!home && panel) new IntersectionObserver(([e]) => clock.classList.toggle('away', e.isIntersecting), { rootMargin: '0px 0px -' + Math.max(0, innerHeight - 184) + 'px' }).observe(panel);
+  if (!home && panel) new IntersectionObserver(([e]) => clock.parentElement.classList.toggle('away', e.isIntersecting), { rootMargin: '0px 0px -' + Math.max(0, innerHeight - 184) + 'px' }).observe(panel);
 
   /* The arrow on the panel's edge goes once the panel starts to rise. */
   const edge = document.querySelector('.edge');

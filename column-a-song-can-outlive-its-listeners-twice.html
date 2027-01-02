@@ -26,17 +26,20 @@
 <link rel="alternate" type="application/rss+xml" title="The Adediran Perspective" href="feed.xml">
 <link rel="preload" href="fonts/rethink-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
+<link rel="modulepreload" href="js/services/anime.js">
 <link rel="modulepreload" href="js/services/draw.js">
 <link rel="modulepreload" href="js/services/light.js">
 <link rel="modulepreload" href="js/services/page.js">
 <link rel="modulepreload" href="js/services/scenes.js">
 <link rel="modulepreload" href="js/services/theme.js">
 <link rel="modulepreload" href="js/services/time.js">
+<link rel="modulepreload" href="js/hooks/use-arrive.js">
 <link rel="modulepreload" href="js/hooks/use-copy.js">
 <link rel="modulepreload" href="js/hooks/use-figures.js">
 <link rel="modulepreload" href="js/hooks/use-filter.js">
 <link rel="modulepreload" href="js/hooks/use-finder.js">
 <link rel="modulepreload" href="js/hooks/use-glow.js">
+<link rel="modulepreload" href="js/hooks/use-life.js">
 <link rel="modulepreload" href="js/hooks/use-mail.js">
 <link rel="modulepreload" href="js/hooks/use-menu.js">
 <link rel="modulepreload" href="js/hooks/use-old-links.js">
@@ -56,7 +59,7 @@
 </div></header>
 <main>
 <div class="hero mini" id="top">
-<div class="view"><div class="scene" id="scene" data-scene="press" aria-hidden="true"></div><button type="button" id="clock" title="Change the light">Ibadan</button></div>
+<div class="view"><div class="scene" id="scene" data-scene="press" aria-hidden="true"></div><div class="sky"><button type="button" id="clock" title="Change the light">Ibadan</button><button type="button" id="still" aria-label="Pause the moving picture" hidden><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path class="stop" d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/><path class="go" d="M8 5v14l11-7z"/></svg></button></div></div>
 <div class="open read"><div class="title long pad"><h1>A Song Can Outlive Its Listeners Twice</h1></div></div>
 <a class="edge" href="#content" aria-label="Go to the content"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg></a>
 <div class="band pad" id="content">

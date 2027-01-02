@@ -87,10 +87,19 @@ h1 { font-size:clamp(46px,min(8vw,13svh),112px); line-height:.9; letter-spacing:
 .net { stroke:var(--hi); opacity:.4; fill:none }
 .node { fill:#e67f49; stroke:var(--hi); stroke-width:2.5 }
 
+/* Moved by js/hooks/use-life.js */
+.bird { transform-box:fill-box; transform-origin:50% 100% }
+.hull { transform-box:fill-box; transform-origin:50% 100% }
+
 /* The picture behind each page, its title, the clock and the film */
 .hero { --s1:#86adff; --s2:#cfdcff; --s3:#ffe7d8; --hi:#171d4d; --haze:#c3cffa; --dark:#232f86; --d:0%; --orb:#fffaf0; --w:#fff3ea; --win:#39408a; --lit:#39408a; --star:0; --cloud:#fff; position:relative; display:flex; flex-direction:column; min-height:min(calc(100svh - 56px),860px); overflow:clip; isolation:isolate; color:var(--hi); background:linear-gradient(var(--s1),var(--s2) 52%,var(--s3) 82%) }
+.sky { display:flex; gap:8px }
 #clock { background:none; border:1px solid currentColor; border-radius:99px; min-height:52px; padding:0 20px; font-weight:500; font-size:var(--fine); white-space:nowrap; font-variant-numeric:tabular-nums }
-#clock:hover { background:color-mix(in srgb,currentColor 12%,transparent) }
+#clock:hover,#still:hover { background:color-mix(in srgb,currentColor 12%,transparent) }
+#still { background:none; border:1px solid currentColor; border-radius:50%; width:52px; height:52px; padding:0; display:grid; place-items:center }
+#still[hidden],#still .go,#still.paused .stop { display:none }
+#still.paused .go { display:inline }
+#still svg { width:20px; height:20px }
 .title { position:relative; z-index:2; padding-block:clamp(16px,4vh,52px) 0; display:grid; gap:clamp(16px,2.6vh,26px); justify-items:start; pointer-events:none }
 .title>* { pointer-events:auto }
 h1 span { display:block }
@@ -116,7 +125,10 @@ h1 small { font-size:.5em; letter-spacing:-.01em }
 .edge:hover svg { translate:0 3px }
 .edge.met svg { opacity:0 }
 .mini .band>:first-child { border-radius:0 0 var(--r) var(--r); padding-top:0 }
-.mini #clock { position:absolute; top:18px; right:max(5vw,18px,calc(50vw - var(--half))); min-height:44px; background:var(--s1); color:var(--nav,inherit) }
+.mini .sky { position:absolute; top:18px; right:max(5vw,18px,calc(50vw - var(--half))); color:var(--nav,inherit) }
+.mini #clock { min-height:44px }
+.mini #clock,.mini #still { background:var(--s1) }
+.mini #still { width:44px; height:44px }
 .cine .film::after { content:""; display:block; height:110svh }
 .film .hero { min-height:calc(100svh - 56px) }
 .cine .film .hero { position:sticky; top:56px }
@@ -138,14 +150,17 @@ h1 small { font-size:.5em; letter-spacing:-.01em }
 @media (prefers-reduced-motion:reduce) { .film .hero::before,.film .btn.main::before { animation:none!important } }
 
 @media (min-width:901px) {
-  .mini #clock { transition:opacity .2s,visibility .2s }
-  .mini #clock.away { opacity:0; visibility:hidden }
-  #clock { position:absolute; top:18px; right:max(5vw,18px,calc(50vw - var(--half))); color:var(--nav,inherit); min-height:44px }
+  .mini .sky { transition:opacity .2s,visibility .2s }
+  .mini .sky.away { opacity:0; visibility:hidden }
+  .sky { position:absolute; top:18px; right:max(5vw,18px,calc(50vw - var(--half))); color:var(--nav,inherit) }
+  #clock { min-height:44px }
+  #still { width:44px; height:44px }
 }
 
 @media (max-width:640px) {
   .acts { gap:10px }
   .acts .btn,#clock { min-height:46px; padding:0 18px; font-size:16px }
+  #still { width:46px; height:46px }
   .mini { --side:12px }
   .mini .band { padding-inline:12px }
   .mini .band>* { padding:20px 18px }
@@ -159,7 +174,9 @@ h1 small { font-size:.5em; letter-spacing:-.01em }
   .who { max-width:60vw }
   .scene { min-height:96px }
   .film .scene svg:nth-child(5) { display:none }
-  #clock { position:absolute; top:18px; right:5vw; color:var(--nav,inherit); min-height:44px }
+  .sky { position:absolute; top:18px; right:5vw; color:var(--nav,inherit) }
+  #clock { min-height:44px }
+  #still { width:44px; height:44px }
 }
 
 @media (min-width:641px) {
@@ -177,7 +194,8 @@ h1 small { font-size:.5em; letter-spacing:-.01em }
 }
 
 @media (max-width:900px) and (min-height:521px) {
-  .mini #clock { top:auto; bottom:calc(var(--edge) + 16px); right:auto; left:max(5vw,18px); padding:0 16px; font-size:15px }
+  .mini .sky { top:auto; bottom:calc(var(--edge) + 16px); right:auto; left:max(5vw,18px) }
+  .mini #clock { padding:0 16px; font-size:15px }
 }
 
 @media (max-width:900px) and (max-height:520px) {
@@ -187,7 +205,7 @@ h1 small { font-size:.5em; letter-spacing:-.01em }
 
 /* Very short screens have no room for the clock here; the button in the top bar still changes the look */
 @media (max-width:900px) and (max-height:600px) {
-  .mini #clock { display:none }
+  .mini .sky { display:none }
 }
 
 /* On narrow screens the introduction is taller, so the sun and moon stay below it */
@@ -323,6 +341,10 @@ summary::before { content:""; width:9px; height:9px; border:solid currentColor; 
 @media (max-width:640px) {
   #start-here .text { display:none }
 }
+
+/* Below the screen and not yet seen: js/hooks/use-arrive.js */
+.cards>li.wait { opacity:0 }
+@media print { .cards>li.wait { opacity:1 } }
 
 /* Home page: three ways in */
 .paths { padding-block:clamp(28px,4vw,56px) 8px }
@@ -591,6 +613,7 @@ td:nth-child(2) { font-weight:800; font-size:22px }
   .who,.lead,.title .lead,.mini .title .lead { font-size:35px }
   .btn { min-height:78px; padding:0 42px }
   #clock,.mini #clock { min-height:60px; padding:0 28px }
+  #still,.mini #still { width:60px; height:60px }
   footer .mail { font-size:48px }
   .article { font-size:31px }
   .article>* { max-width:1120px }

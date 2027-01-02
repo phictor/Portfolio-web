@@ -22,12 +22,12 @@ function house(x, y, w) {
 }
 export const tree = (x, y, z) => box(x - z * .06, y, z * .12, z, 't1') + [[0, 0, .5, 2], [-.4, .18, .36, 2], [.38, .2, .34, 1], [-.14, -.14, .28, 3]].map(([a, b, r, c]) => `<circle cx="${f(x + a * z)}" cy="${f(y + b * z)}" r="${f(r * z)}" class="t${c}"/>`).join('');
 export function palm(x, y, z) {
-  let o = `<path d="M${f(x)} ${f(y + z * 1.6)}Q${f(x + z * .1)} ${f(y + z * .7)} ${f(x + z * .02)} ${f(y)}l${f(z * .08)} 0Q${f(x + z * .22)} ${f(y + z * .7)} ${f(x + z * .14)} ${f(y + z * 1.6)}z" class="dr"/>`;
+  let o = `<path d="M${f(x)} ${f(y + z * 1.6)}Q${f(x + z * .1)} ${f(y + z * .7)} ${f(x + z * .02)} ${f(y)}l${f(z * .08)} 0Q${f(x + z * .22)} ${f(y + z * .7)} ${f(x + z * .14)} ${f(y + z * 1.6)}z" class="dr"/><g class="fronds" style="transform-origin:${f(x + z * .05)}px ${f(y)}px">`;
   [[-.8, .1], [-.7, -.3], [-.3, -.55], [.35, -.55], [.8, -.25], [.85, .15], [-.45, .4], [.5, .42]].forEach(([a, b], i) => {
     const X = x + z * .05, ex = X + a * z, ey = y + b * z;
     o += `<path d="M${f(X)} ${f(y)}Q${f(X + a * z * .5)} ${f(y + b * z - z * .3)} ${f(ex)} ${f(ey)}Q${f(X + a * z * .45)} ${f(y + b * z * .7 - z * .02)} ${f(X)} ${f(y)}z" class="t${1 + i % 3}"/>`;
   });
-  return o;
+  return o + '</g>';
 }
 export function row(W, y, w, amp, ph) {
   let o = '';

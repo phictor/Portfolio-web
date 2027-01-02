@@ -19,6 +19,7 @@
   .who,.lead,.title .lead,.mini .title .lead { font-size:35px }
   .btn { min-height:78px; padding:0 42px }
   #clock,.mini #clock { min-height:60px; padding:0 28px }
+  #still,.mini #still { width:60px; height:60px }
   footer .mail { font-size:48px }
   .article { font-size:31px }
   .article>* { max-width:1120px }

@@ -11,7 +11,9 @@ import { useFilter } from './hooks/use-filter.js';
 import { useMenu } from './hooks/use-menu.js';
 import { useMail } from './hooks/use-mail.js';
 import { useFinder } from './hooks/use-finder.js';
+import { useArrive } from './hooks/use-arrive.js';
+import { useLife } from './hooks/use-life.js';
 import { useCopy } from './hooks/use-copy.js';
 
 root.classList.toggle('cine', motion);
-[useOldLinks, useTheme, useMenu, useMail, useCopy, useFilter, useFinder, useScene, useFigures, useGlow, useSpine, useWeb].forEach(use => use());
+[useOldLinks, useTheme, useMenu, useMail, useCopy, useFilter, useFinder, useScene, useFigures, useGlow, useSpine, useWeb, useArrive, useLife].forEach(use => use());

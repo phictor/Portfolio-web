@@ -12,8 +12,9 @@ Personal website of Dr Emmanuel A. Adediran: plain HTML, CSS and JavaScript, wit
 | `src/services/` | Helpers for the builder, such as the formatting used in columns |
 | `src/components/` | Reusable parts: the page frame (`layout.mjs`), the one card and the layouts that hold it (`cards.mjs`: `cards`, `pair`, `block`, `stack`), lists of facts, research projects, publications, the timeline |
 | `src/css/` | One style file per part. Colours are at the top of `base.css` |
-| `js/hooks/` | What moves or responds: the scene and clock, figures, look (light or dark), glowing cards, career lines, web of work, publication filter, column search, email address, menu, copy button |
+| `js/hooks/` | What moves or responds: the scene and clock, figures, look (light or dark), glowing cards, career lines, web of work, cards arriving and numbers counting up, birds, palms and boat with their pause button, publication filter, column search, email address, menu, copy button |
 | `js/services/` | What the hooks rely on: the drawing kit and pictures, the light for each hour, the time in Ibadan, page helpers |
+| `js/vendor/` | Anime.js 5.1.0 (MIT), only its `animate` function. To update: `npm i animejs esbuild`, then bundle `export { animate } from 'animejs/animation'` with esbuild (`--bundle --minify --format=esm`) |
 | `js/site.js` | Starts the hooks |
 | `downloads/` | Files visitors can download. The lab sheet is printed to PDF from `src/downloads/labs.html` |
 | `images/` | The sharing pictures and the phone icon |

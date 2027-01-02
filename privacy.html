@@ -25,17 +25,20 @@
 <link rel="alternate" type="application/rss+xml" title="The Adediran Perspective" href="feed.xml">
 <link rel="preload" href="fonts/rethink-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
+<link rel="modulepreload" href="js/services/anime.js">
 <link rel="modulepreload" href="js/services/draw.js">
 <link rel="modulepreload" href="js/services/light.js">
 <link rel="modulepreload" href="js/services/page.js">
 <link rel="modulepreload" href="js/services/scenes.js">
 <link rel="modulepreload" href="js/services/theme.js">
 <link rel="modulepreload" href="js/services/time.js">
+<link rel="modulepreload" href="js/hooks/use-arrive.js">
 <link rel="modulepreload" href="js/hooks/use-copy.js">
 <link rel="modulepreload" href="js/hooks/use-figures.js">
 <link rel="modulepreload" href="js/hooks/use-filter.js">
 <link rel="modulepreload" href="js/hooks/use-finder.js">
 <link rel="modulepreload" href="js/hooks/use-glow.js">
+<link rel="modulepreload" href="js/hooks/use-life.js">
 <link rel="modulepreload" href="js/hooks/use-mail.js">
 <link rel="modulepreload" href="js/hooks/use-menu.js">
 <link rel="modulepreload" href="js/hooks/use-old-links.js">
@@ -54,7 +57,7 @@
 </div></header>
 <main>
 <div class="hero mini" id="top">
-<div class="view"><div class="scene" id="scene" data-scene="woods" aria-hidden="true"></div><button type="button" id="clock" title="Change the light">Ibadan</button></div>
+<div class="view"><div class="scene" id="scene" data-scene="woods" aria-hidden="true"></div><div class="sky"><button type="button" id="clock" title="Change the light">Ibadan</button><button type="button" id="still" aria-label="Pause the moving picture" hidden><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path class="stop" d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/><path class="go" d="M8 5v14l11-7z"/></svg></button></div></div>
 <div class="open read"><div class="title pad"><h1>Privacy, terms and accessibility</h1></div></div>
 <a class="edge" href="#content" aria-label="Go to the content"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg></a>
 <div class="band pad" id="content">
@@ -62,11 +65,11 @@
 <p class="soft">Last updated 30 December 2026</p>
 <section id="who-runs-this-site"><h2>Who runs this site</h2><div><p>This is the personal website of Dr Emmanuel Adebowale Adediran, Department of Software Engineering, Lead City University, Ibadan, Nigeria. I’m also Convener and Director of the university’s Centre for Technology, Innovation and Advanced Research Development (CTIARD).</p><p>For anything on this page, write to <a href="contact.html" data-mail="leunamme.narideda gn.ude.ucl" data-show>adediran.emmanuel at lcu.edu.ng</a>.</p></div></section>
 <section id="your-privacy"><h2>Your privacy</h2><div><p>This site has no contact form, account, newsletter, advert or analytics, and it doesn’t load anything from other companies while you read it.</p><p>The company that hosts the site may record technical details of each visit, such as your IP address, browser and the time, to deliver the pages and keep them secure. Its own privacy policy covers that.</p><p>If you email me, I receive your address and whatever you write. I use it to reply and to deal with what you asked about. I don’t sell it or add you to a mailing list. My email is provided by Lead City University.</p><p>You can ask me what I hold about you, or ask me to correct or delete it. If you’re in Nigeria and unhappy with my answer, you can complain to the Nigeria Data Protection Commission. Elsewhere, you can contact your own data protection authority.</p></div></section>
-<section id="cookies-and-your-choice-of-look"><h2>Cookies and your choice of look</h2><div><p>This site sets no cookies. It’s bright by day and dark by night in Ibadan. If you press the button in the top bar to change that, your browser remembers the one word “dark” or “light” so that the next page matches. It never leaves your device, and changing back or clearing your browser data removes it.</p></div></section>
+<section id="cookies-and-your-choice-of-look"><h2>Cookies and your choice of look</h2><div><p>This site sets no cookies. It’s bright by day and dark by night in Ibadan. If you press the button in the top bar to change that, your browser remembers the one word “dark” or “light” so that the next page matches. If you pause the moving picture, it remembers that in the same way. Neither leaves your device, and changing back or clearing your browser data removes it.</p></div></section>
 <section id="links-to-other-sites"><h2>Links to other sites</h2><div><p>Papers, profiles and code open on other sites, such as Google Scholar, ORCID and journal pages. Those sites have their own privacy and cookie policies.</p></div></section>
 <section id="using-this-site"><h2>Using this site</h2><div><p>The site is for general information about my work. I try to keep it accurate, but details can go out of date. If something is wrong, tell me and I’ll look into it.</p><p>Research results are described with their limits. The pages linked beside each result are the full record. Products marked as prototypes aren’t offered for sale here, and nothing on this site is an offer or a contract.</p></div></section>
 <section id="copyright"><h2>Copyright</h2><div><p>The text, page design and illustrations are © 2026–2027 Emmanuel Adediran. You’re welcome to link to the site and to quote short passages with credit. Published papers belong to their authors or publishers, under the terms on each paper’s page.</p><p>The illustrations were drawn for this site, with no stock photos. The typeface is Rethink Sans, used under the <a href="fonts/OFL.txt">SIL Open Font License</a>. Product and company names belong to their owners.</p></div></section>
-<section id="accessibility"><h2>Accessibility</h2><div><p>The site is designed to work with a keyboard, a screen reader and enlarged text. If your device is set to reduce motion, the opening scene stays still.</p><p>If any part is hard to use, write to <a href="contact.html" data-mail="leunamme.narideda gn.ude.ucl" data-show>adediran.emmanuel at lcu.edu.ng</a> and I’ll send you the information another way.</p></div></section>
+<section id="accessibility"><h2>Accessibility</h2><div><p>The site is designed to work with a keyboard, a screen reader and enlarged text. If your device is set to reduce motion, nothing on the site moves by itself. Everyone else can stop the moving picture with the button beside the clock.</p><p>If any part is hard to use, write to <a href="contact.html" data-mail="leunamme.narideda gn.ude.ucl" data-show>adediran.emmanuel at lcu.edu.ng</a> and I’ll send you the information another way.</p></div></section>
 </div>
 </div>
 </div>

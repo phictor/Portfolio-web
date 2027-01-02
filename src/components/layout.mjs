@@ -57,7 +57,8 @@ const topBar = p => `<a class="skip" href="#content">Skip to content</a>
 <button type="button" id="look" aria-label="Change the look"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="moon" d="M20.5 14.2A8.5 8.5 0 1 1 9.8 3.5a6.8 6.8 0 0 0 10.7 10.7z"/><path class="sun" d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
 </div></header>`;
 
-export const clock = '<button type="button" id="clock" title="Change the light">Ibadan</button>';
+/* The clock, and the button that stops the small movements in the picture. Without motion the second one stays hidden. */
+export const clock = '<div class="sky"><button type="button" id="clock" title="Change the light">Ibadan</button><button type="button" id="still" aria-label="Pause the moving picture" hidden><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path class="stop" d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/><path class="go" d="M8 5v14l11-7z"/></svg></button></div>';
 
 /* Every page but home: like home, it opens on the whole picture, holds there while the light changes, then the content passes over it. */
 const picturePage = p => `<div class="hero mini" id="top">

@@ -1,5 +1,5 @@
 /* Opens the pages in a real browser, with the site's security settings on. It checks accessibility in both looks,
-   sideways scrolling on small and large screens, errors, the publication filter and the column search.
+   sideways scrolling on small and large screens, errors, the publication filter, the column search and the movement.
    Needs: npm install --no-save playwright axe-core. Run: node tests/browser.mjs */
 import { createServer } from 'node:http';
 import { createRequire } from 'node:module';
@@ -46,6 +46,27 @@ await page.goto(site + 'columns.html');
 await page.fill('#find', 'relay');
 await page.waitForTimeout(400);
 if (!await page.locator('#found>li').count()) faults.push('columns: the search finds nothing');
+
+/* Movement: every card arrives, the numbers end as written, the pause button works, and nothing loads for less motion. */
+await page.goto(site + 'service.html');
+await page.locator('#still').waitFor();
+const end = await page.evaluate(() => document.documentElement.scrollHeight);
+for (let y = 0; y < end; y += 500) { await page.evaluate(y => scrollTo({ top: y, behavior: 'instant' }), y); await page.waitForTimeout(60); }
+await page.waitForTimeout(2000);
+if (await page.locator('.wait').count()) faults.push('service: some cards never arrive');
+const numbers = (await page.locator('.grow dd').allInnerTexts()).join(' ');
+if (numbers !== '300+ 1,850') faults.push(`service: the numbers end at ${numbers}`);
+await page.evaluate(() => scrollTo({ top: 0, behavior: 'instant' }));
+const birds = () => page.evaluate(() => document.querySelector('.birds').style.transform);
+const moves = async () => { const from = await birds(); await page.waitForTimeout(400); return from !== await birds(); };
+if (!await moves()) faults.push('service: the picture does not move');
+await page.click('#still');
+if (await moves()) faults.push('service: the pause button does not stop the picture');
+const calm = await browser.newPage({ reducedMotion: 'reduce' });
+calm.on('request', r => r.url().includes('/vendor/') && faults.push('less motion: the animation library still loads'));
+await calm.goto(site + 'index.html');
+await calm.waitForTimeout(400);
+if (await calm.locator('#still').isVisible()) faults.push('less motion: the pause button shows');
 
 await browser.close();
 server.close();

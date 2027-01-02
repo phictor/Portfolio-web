@@ -53,3 +53,7 @@
 @media (max-width:640px) {
   #start-here .text { display:none }
 }
+
+/* Below the screen and not yet seen: js/hooks/use-arrive.js */
+.cards>li.wait { opacity:0 }
+@media print { .cards>li.wait { opacity:1 } }

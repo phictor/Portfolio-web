@@ -35,3 +35,7 @@
 .ln3 { stroke:#232f86; opacity:.45; fill:none }
 .net { stroke:var(--hi); opacity:.4; fill:none }
 .node { fill:#e67f49; stroke:var(--hi); stroke-width:2.5 }
+
+/* Moved by js/hooks/use-life.js */
+.bird { transform-box:fill-box; transform-origin:50% 100% }
+.hull { transform-box:fill-box; transform-origin:50% 100% }
