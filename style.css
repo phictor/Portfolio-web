@@ -532,7 +532,7 @@ td:nth-child(2) { font-weight:800; font-size:22px }
 .article>* { width:100%; max-width:680px; margin-inline:auto }
 .article .soft span { white-space:nowrap }
 .article { display:grid; gap:20px; font-size:clamp(18px,1.4vw,19.5px); line-height:1.65; overflow-wrap:anywhere }
-.article>p:not(.soft),.article div p,.article details p,.article li { text-align:justify; text-wrap:wrap; hyphens:auto; -webkit-hyphens:auto; hyphenate-limit-chars:6 3 2 }
+.article>p:not(.soft),.article blockquote p,.article div p,.article details p,.article li { text-align:justify; text-wrap:wrap; hyphens:auto; -webkit-hyphens:auto; hyphenate-limit-chars:6 3 2 }
 .article h2 { margin-top:14px; font-size:var(--h2) }
 .article h3 { margin-top:8px; font-size:var(--h3) }
 .article ul,.article ol { display:grid; gap:8px; padding-left:1.3em; list-style:disc }
